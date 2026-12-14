@@ -6,7 +6,7 @@ description: >-
 
 # Demurrage money at a glance
 
-This resource argues for a small, regular holding charge, known as demurrage, on two things: **money**, including the token money that nations and communities issue, and **the coin of each Web3 network**. Web3 networks are where such a charge can be applied reliably, because every balance is recorded on a shared ledger.
+A small, regular holding charge, known as demurrage, should apply to two things: **money**, including the token money that nations and communities issue, and **the coin of each Web3 network**. Web3 networks are where such a charge can be applied reliably, because every balance is recorded on a shared ledger.
 
 The charge is presented as necessary, not optional. Without it, money and network coins can be held and built up indefinitely at almost no cost, so those who already hold the most can keep growing their share, and their influence with it. A holding charge stops this perpetual accumulation and so prevents wealth inequality from emerging in the first place.
 
@@ -24,7 +24,7 @@ This page sets out the argument in brief and the main proposals that follow from
 6. On a Web3 network the charge can be applied automatically, consistently and transparently, because every balance is recorded on a shared ledger.
 7. Applied to a network's own coin, the charge can fund the network through its treasury, keep transaction fees low and stop ownership and influence concentrating. Communities and nations can issue token money with their own rules on the same network.
 
-One distinction runs through the whole resource: money being a [store of value](../money/store-of-value-storability-saving-and-hoarding.md) is not the same as money having low-cost storability. Money can keep its purchasing power over time while still costing something to hold idle.
+One distinction runs throughout: money being a [store of value](../money/store-of-value-storability-saving-and-hoarding.md) is not the same as money having low-cost storability. Money can keep its purchasing power over time while still costing something to hold idle.
 
 <br>
 

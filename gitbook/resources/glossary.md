@@ -1,6 +1,6 @@
 # Glossary
 
-These definitions describe how terms are used in this resource. Terms are listed alphabetically.
+These definitions describe how terms are used in this documentation. Terms are listed alphabetically.
 
 | Term                 | Meaning                                                                                                                                                                                                                                             |
 | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -39,7 +39,7 @@ These definitions describe how terms are used in this resource. Terms are listed
 | Token                | A digital asset created on top of a Web3 network, usually through a smart contract, with its own rules. Tokens can represent money, ownership, membership or other forms of value.                                                                  |
 | Token money          | A token designed to be used as money by a particular community, with its own supply, governance and demurrage rules.                                                                                                                                |
 | Transaction fee      | A payment, usually in the network coin, for having a transaction processed. It compensates node operators and makes spam costly.                                                                                                                    |
-| Treasury             | Funds held on behalf of a network or community. In this resource, the network treasury receives demurrage income and spends it on node operation, maintenance and development.                                                                      |
+| Treasury             | Funds held on behalf of a network or community. In this documentation, the network treasury receives demurrage income and spends it on node operation, maintenance and development.                                                                      |
 | Velocity             | How often money changes hands over a period. Total spending depends on both the quantity of money and its velocity.                                                                                                                                 |
 | Wallet               | Software that manages the credentials controlling an address and is used to authorise transactions. The assets themselves are recorded on the ledger, not stored in the wallet.                                                                     |
 

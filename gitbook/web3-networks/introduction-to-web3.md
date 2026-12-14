@@ -6,7 +6,7 @@ description: >-
 
 # Introduction to Web3
 
-The previous section explained why money that can be held at almost no cost gives its holders an advantage, and how demurrage could reduce it. The rest of this resource applies those ideas to Web3 networks.
+The previous section explained why money that can be held at almost no cost gives its holders an advantage, and how demurrage could reduce it. The rest of this documentation applies those ideas to Web3 networks.
 
 Before looking at how exchange works on these networks, it helps to be clear about what Web3 means and what a Web3 network is. This page gives a short summary of both, and the pages that follow go into more detail.
 
@@ -36,7 +36,7 @@ Instead of relying on one company to keep the authoritative record of who owns w
 
 This allows people to hold and transfer digital assets directly, rather than holding a balance on a platform that the platform controls. It is where the idea of ownership in "read, write and own" comes from.
 
-The term Web3 was coined in 2014 by Gavin Wood, a co-founder of Ethereum. It is sometimes written as Web 3.0, although that name has also been used for other ideas, such as the semantic web. This resource uses Web3 only in the sense described here.
+The term Web3 was coined in 2014 by Gavin Wood, a co-founder of Ethereum. It is sometimes written as Web 3.0, although that name has also been used for other ideas, such as the semantic web. This documentation uses Web3 only in the sense described here.
 
 <br>
 
@@ -58,7 +58,7 @@ These are aims rather than guarantees. Networks differ in how decentralised and 
 
 A Web3 network is a digital system in which many independent computers keep a shared record of balances and transactions, and agree on changes to that record by following a common set of rules. The record is known as a distributed ledger. The rules are defined by the network's protocol and applied by the software that each participant runs.
 
-Bitcoin, launched in 2009, was the first widely used network of this kind and was designed mainly to transfer its own coin. Ethereum, launched in 2015, added general-purpose programs known as smart contracts, which made it possible to create tokens and applications on top of the network. Much of this resource assumes a programmable network of this kind, since tokens and smart contracts depend on it.
+Bitcoin, launched in 2009, was the first widely used network of this kind and was designed mainly to transfer its own coin. Ethereum, launched in 2015, added general-purpose programs known as smart contracts, which made it possible to create tokens and applications on top of the network. Much of this documentation assumes a programmable network of this kind, since tokens and smart contracts depend on it.
 
 <br>
 
@@ -91,7 +91,7 @@ No bank or payment company keeps the definitive record of the transfer. The reco
 
 ## Why Web3 networks matter for money
 
-Web3 networks are central to this resource for several reasons:
+Web3 networks are central to this documentation for several reasons:
 
 * **Each network is a monetary system.** Every network has a native coin with its own rules for supply and use. Those rules shape who the network rewards and who gains influence over it.
 * **Networks need lasting income.** Node operators must be paid for as long as the network runs. This raises the question of how a network pays for itself over the long term without relying on high fees or continually issuing new coins.

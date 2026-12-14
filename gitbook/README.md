@@ -4,7 +4,7 @@
 
 Money exists to help people exchange goods and services. Unlike the food, goods and labour it buys, though, money can usually be held for years at almost no cost. This gives its holders an advantage: they can wait for better terms, hold money back from circulation and let it build up in fewer hands.
 
-Silvio Gesell's answer was demurrage, a small, regular charge on holding money, so that keeping it idle carries a cost just as keeping goods does. This resource explains the problem, how demurrage addresses it, and why it suits Web3 networks, where a charge on balances can be applied automatically, consistently and transparently.
+Silvio Gesell's answer was demurrage, a small, regular charge on holding money, so that keeping it idle carries a cost just as keeping goods does. This documentation explains the problem, how demurrage addresses it, and why it suits Web3 networks, where a charge on balances can be applied automatically, consistently and transparently.
 
 Applied to a Web3 network's own coin, demurrage can fund the network through a treasury, keep transaction fees low, reward uses that support the network and stop ownership and influence concentrating in the hands of a few. Communities can also create token money with their own demurrage rules on the same networks.
 
@@ -20,7 +20,7 @@ The analysis builds on the [video course](https://silviogesell.com/video-course/
 * **Web3 network coins:** Why a network needs its own coin and why demurrage should apply to it, the options for implementing it, who pays under fees and holding charges, the risks, the recommended design and how to pilot it.
 * **Web3 tokens:** How tokens can act as money for particular communities, how token money can be designed and governed, where it could be adopted, and how a nation's token money can serve as collateral, liquidity and a deposit for public services.
 * **Background:** A short history of demurrage, from Gesell and the stamped money of the 1930s to regional and digital currencies.
-* **Resources:** Connections to the related resources, a glossary, and sources and further reading.
+* **Resources:** Connections to related topics, a glossary, and sources and further reading.
 
 To see how the case is tested, read what the evidence establishes and what remains uncertain, compare [who pays for the network](web3-network-coins/who-pays-under-holding-charges-and-transaction-fees.md) under different funding models and see [how a pilot can be reviewed and stopped if it falls short](web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge.md).
 
