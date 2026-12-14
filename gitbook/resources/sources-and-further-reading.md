@@ -1,6 +1,6 @@
 # Sources and further reading
 
-These sources support the main arguments in this resource and include competing views. Core reading comes first, followed by further reading by topic. Closely related sources are linked together in one entry.
+These sources support the main arguments in this documentation and include competing views. Core reading comes first, followed by further reading by topic. Closely related sources are linked together in one entry.
 
 <br>
 
@@ -10,13 +10,13 @@ These sources support the main arguments in this resource and include competing 
 
 [**The Natural Economic Order**](https://www.silvio-gesell.de/the-natural-economic-order.html) **(1916), Silvio Gesell**
 
-The main source of the case for [demurrage](../money/demurrage.md). Gesell argues that money has an advantage over goods because it is cheap to hold, that this advantage allows its owners to demand basic interest, and that a regular charge on holding money would remove it. The book also proposes public ownership of land, which is outside the scope of this resource.
+The main source of the case for [demurrage](../money/demurrage.md). Gesell argues that money has an advantage over goods because it is cheap to hold, that this advantage allows its owners to demand basic interest, and that a regular charge on holding money would remove it. The book also proposes public ownership of land, which is outside the scope of this documentation.
 
 <br>
 
 [**Video course**](https://silviogesell.com/video-course/)**, Silvio Gesell Foundation**
 
-A structured introduction to Gesell's ideas, presented by the [Silvio Gesell Foundation](https://silviogesell.com/), on which the analysis in this resource builds. Josh Sidman's [video course on Gesell's ideas](https://www.youtube.com/watch?v=-tD_qkVrb7k\&list=PLOJIrice_aQHAbgeyEmK-LnQZrVv0nH_m) was the basis for the original version of this resource, as the [foreword](../foreword-and-disclaimers.md) explains.
+A structured introduction to Gesell's ideas, presented by the [Silvio Gesell Foundation](https://silviogesell.com/), on which the analysis in this documentation builds. Josh Sidman's [video course on Gesell's ideas](https://www.youtube.com/watch?v=-tD_qkVrb7k\&list=PLOJIrice_aQHAbgeyEmK-LnQZrVv0nH_m) was the basis for the original version of this documentation, as the [foreword](../foreword-and-disclaimers.md) explains.
 
 <br>
 
