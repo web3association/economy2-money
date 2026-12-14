@@ -93,7 +93,7 @@
       {
         "group": "Resources",
         "pages": [
-          "resources/connections-to-related-resources",
+          "resources/connections-to-related-topics",
           "resources/glossary",
           "resources/sources-and-further-reading"
         ]
@@ -255,7 +255,7 @@
     },
     {
       "source": "/money/resources/connections-to-related-resources",
-      "destination": "/resources/connections-to-related-resources"
+      "destination": "/resources/connections-to-related-topics"
     },
     {
       "source": "/money/resources/glossary",
@@ -264,6 +264,10 @@
     {
       "source": "/money/resources/sources-and-further-reading",
       "destination": "/resources/sources-and-further-reading"
+    },
+    {
+      "source": "/resources/connections-to-related-resources",
+      "destination": "/resources/connections-to-related-topics"
     }
   ]
 }
