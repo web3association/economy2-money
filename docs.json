@@ -12,18 +12,14 @@
     "default": "dark"
   },
   "navigation": {
-    "groups": [
-      {
-        "group": "Money",
-        "pages": [
-          "overview",
-          "foreword-and-disclaimers"
-        ]
-      },
+    "pages": [
+      "overview",
+      "scope",
+      "foreword-and-disclaimers",
       {
         "group": "Introduction",
         "pages": [
-          "introduction/demurrage-money-at-a-glance",
+          "introduction/the-argument-in-brief",
           "introduction/the-holding-charge-and-the-choices-that-follow",
           "introduction/a-simple-worked-example",
           "introduction/common-questions"
@@ -115,7 +111,7 @@
     },
     {
       "source": "/money/introduction/demurrage-money-at-a-glance",
-      "destination": "/introduction/demurrage-money-at-a-glance"
+      "destination": "/introduction/the-argument-in-brief"
     },
     {
       "source": "/money/introduction/the-holding-charge-and-the-choices-that-follow",
