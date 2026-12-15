@@ -1,11 +1,12 @@
 # Table of contents
 
 * [Overview](README.md)
+* [Scope](scope.md)
 * [Foreword and disclaimers](foreword-and-disclaimers.md)
 
 ## Introduction
 
-* [Demurrage money at a glance](introduction/demurrage-money-at-a-glance.md)
+* [The argument in brief](introduction/the-argument-in-brief.md)
 * [The holding charge and the choices that follow](introduction/the-holding-charge-and-the-choices-that-follow.md)
 * [A simple worked example](introduction/a-simple-worked-example.md)
 * [Common questions](introduction/common-questions.md)
