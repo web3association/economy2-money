@@ -107,6 +107,10 @@ People often have a reason to keep coins where they are. A position in the netwo
 
 Suppose Alice has 1,000 coins in a position she wants to keep. She borrows 900 coins against it and buys what she needs. Her position stays in place, and she can withdraw it once she repays the loan.
 
+The gain is having both the position and the spending power. If Alice had spent her own coins instead, the position would be gone. With a loan she can spend now and get the position back later by repaying. This is worthwhile when the position brings something of its own, such as a reduced rate or staking rewards, or when her coins are tied up and could not be spent at all.
+
+The network benefits too, because her coins stay committed while the loan runs and she needs to obtain coins to repay it.
+
 **Why loans should be fully collateralised**
 
 The loan and the collateral are the same coin, so the protocol does not need an external price oracle to compare them. If the coin's price falls, both fall together, so a price change cannot cause a liquidation.
@@ -132,7 +136,7 @@ This reduces the incentive to create artificial tokens merely to qualify for a l
 The two functions are complementary:
 
 * Token exchange improves markets for hosted assets
-* Single-asset lending improves the availability of the native coin
+* Single-asset lending lets people use the value of coins they have committed elsewhere
 * Both create optional, longer-term demand
 * Both provide a service to other network users
 
@@ -269,7 +273,7 @@ As with derivatives, these applications can use the network coin without receivi
 
 A network-level incentive should be reserved for uses that provide clear benefits to the whole ecosystem.
 
-Token exchange liquidity improves the markets through which hosted assets are exchanged. Single-asset lending makes the native coin available without requiring lenders to accept direct exposure to another token or requiring the protocol to compare external asset prices.
+Token exchange liquidity improves the markets through which hosted assets are exchanged. Single-asset lending lets people use the value of committed coins without requiring lenders to accept direct exposure to another token or requiring the protocol to compare external asset prices.
 
 These functions are complementary and closely aligned with network access.
 
@@ -361,7 +365,7 @@ Token exchange liquidity:
 
 Single-asset lending:
 
-* Makes network coins available to borrowers
+* Lets borrowers use the value of coins they have committed elsewhere
 * Does not require lenders to pair the coin with another asset
 * Needs no external price oracle, because the loan and the collateral are the same coin
 * Runs automatically, because every loan is fully collateralised
