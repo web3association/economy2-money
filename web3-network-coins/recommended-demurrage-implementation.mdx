@@ -52,7 +52,7 @@ The initial qualifying uses should be limited to:
 * Single-asset lending of the network coin
 * Network coins committed as genuine contract collateral
 
-Reduced rates should not normally be zero. Qualifying positions may also generate staking rewards, lending income or exchange fees; the combined outcome should not create a low-risk mechanism through which large holders can compound their ownership indefinitely.
+Reduced rates should never be zero once the charge is running. Qualifying positions may also generate staking rewards, lending income or exchange fees; the combined outcome should not create a low-risk mechanism through which large holders can compound their ownership indefinitely.
 
 The difference between the base and reduced rates should be meaningful but not so large that users are effectively compelled to enter financial protocols. A participant should remain able to retain a directly accessible balance and pay the base rate.
 
@@ -73,7 +73,7 @@ Raw transaction volume or wallet counts should not independently determine eligi
 
 Token exchange and single-asset lending reductions should initially be broadly comparable. This allows participants to choose according to the contribution and risk involved rather than directing activity towards whichever category receives the largest subsidy.
 
-Where one position performs several functions, reductions should not be added together automatically. The applicable rate should reflect the underlying contribution, subject to a defined minimum rate.
+Where one position genuinely performs several qualifying functions—such as providing token exchange liquidity while also serving as contract collateral—those reductions can stack so that both productive uses are incentivised, subject to a published minimum charge that is never zero once the charge is running. Even with a non-zero charge, a stacked position can still cross a zero per cent net return if trading volume and fee rewards rise on an established, stable token pair. Temporary spikes are not a problem, but low-risk positions should not earn a zero or positive net return over prolonged periods; if sustained fees let a stable, low-risk pair compound passively without exposing holders to real risk of loss, governance should narrow the reduction for that category or raise the minimum charge.
 
 Multi-asset lending, stablecoin issuance, collateralised debt positions, derivatives and synthetic assets may use the network coin, but should not initially receive protocol-level reductions. Additional categories should be introduced only when they demonstrate a direct, broadly shared and verifiable network benefit.
 
@@ -148,7 +148,7 @@ The initial recommended implementation therefore consists of:
 * Equal application of demurrage to wallet and smart-contract balances.
 * Network coin taxes used as an income source for the ecosystem treasury.
 * A base demurrage rate for ordinary balances and reduced but non-zero rates for staking, token exchange liquidity, single-asset lending and contract collateral use cases.
-* Incentivised use cases could be stacked together to achieve multiple rate reductions but even combined these should always have an ongoing demurrage charge.
+* Qualifying uses (such as token exchange liquidity plus contract collateral) can stack reductions subject to a published minimum charge—never zero once the charge is running—reviewed over time so low-risk positions do not keep a zero or positive net return over prolonged periods without real risk of loss.
 * Treasury that prioritises node operation costs and then it would help with funding essential network development and maintenance.
 * Transaction fees would be minimised and only be used for the purpose of resource allocation and spam prevention.
 * Demurrage rates would initially be very conservative and be governed through bounded, gradual and well communicated changes.

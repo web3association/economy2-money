@@ -50,8 +50,6 @@ The first spreadsheet compares fee arrangements with annual holding charges of 0
 
 {% embed url="https://docs.google.com/spreadsheets/d/18uxCbSpag4xotIpxdNlbZk4fKwn_1rIwg65Pod3__xs/edit?gid=0#gid=0" %}
 
-Source: [https://docs.google.com/spreadsheets/d/18uxCbSpag4xotIpxdNlbZk4fKwn\_1rIwg65Pod3\_\_xs](https://docs.google.com/spreadsheets/d/18uxCbSpag4xotIpxdNlbZk4fKwn_1rIwg65Pod3__xs)
-
 <br>
 
 **Key takeaways**
@@ -65,8 +63,6 @@ Source: [https://docs.google.com/spreadsheets/d/18uxCbSpag4xotIpxdNlbZk4fKwn\_1r
 The second spreadsheet varies investment returns and appreciation. Read its outputs in three units: coins held, market value in the pricing currency and percentage of the total supply. Compare the assumed investment yield with the charge and allow for timing differences between earnings and collection. Neither spreadsheet observes how holders would respond in practice.
 
 {% embed url="https://docs.google.com/spreadsheets/d/1M6G4NXRzf_ECmqUrcjCrB5RITkoSHTgsB55l8L3w6ZY/edit?usp=sharing" %}
-
-Source: [https://docs.google.com/spreadsheets/d/1M6G4NXRzf\_ECmqUrcjCrB5RITkoSHTgsB55l8L3w6ZY/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1M6G4NXRzf_ECmqUrcjCrB5RITkoSHTgsB55l8L3w6ZY/edit?usp=sharing)
 
 <br>
 

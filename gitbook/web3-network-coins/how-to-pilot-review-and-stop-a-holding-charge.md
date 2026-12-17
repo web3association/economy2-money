@@ -35,3 +35,9 @@ A trial charter could require the treasury to call a public review after two con
 ## Decide whether to continue
 
 At the end date, compare collected revenue, user costs, withdrawals and service reliability with the original fee system and the mixed funding option. Continue only if the agreed funding and access criteria are met. If the trial ends, stop new accrual at a published timestamp, reconcile accrued amounts, remedy incorrect charges and restore the announced fee schedule. Publish results even when the pilot closes.
+
+<br>
+
+## What to record between payments
+
+During a pilot, the network should track how long different groups hold balances, what share of supply ends up sitting with market makers and exchanges, how wide conversion spreads become, whether payments fail and how many real hours of maintenance and node operation the treasury can actually buy. Comparing ordinary wallets against automated switching wallets—both before and after merchant contracts renew—shows whether demand holds up in practice. If funding or access deteriorates, the network should test a lower holding rate or mixed funding, and stop the trial if neither restores the agreed minimum level of service.
