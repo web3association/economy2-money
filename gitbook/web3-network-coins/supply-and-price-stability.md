@@ -482,7 +482,7 @@ If the coin appreciates by 5 per cent while the holder pays a 2 per cent charge,
 
 If appreciation is 1 per cent and demurrage is 3 per cent, inactivity produces a negative net return.
 
-A fixed or contractionary supply may therefore require a higher demurrage rate during periods of rapid growth. An expansionary supply can reduce appreciation and allow a lower rate to produce the same net holding cost.
+Under a fixed or contractionary supply, rapid growth may therefore call for a higher demurrage rate if people start holding coins back from use. Appreciation [does not justify a higher rate by itself](../superintelligence-and-money/adjusting-holding-charges.md#does-increasing-purchasing-power-justify-higher-demurrage). An expansionary supply can reduce appreciation and allow a lower rate to produce the same net holding cost.
 
 The relationship is difficult to manage precisely because future appreciation cannot be known in advance.
 

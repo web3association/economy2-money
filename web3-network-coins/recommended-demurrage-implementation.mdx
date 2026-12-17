@@ -60,7 +60,7 @@ The difference between the base and reduced rates should be meaningful but not s
 
 Lending hands coins from the lender to the borrower. There is still one set of coins, and the treasury charges them once, at the rate that applies wherever they are held. The lender bears the reduced rate through the loan, not as a second payment to the treasury.
 
-The loan agreement records who owes what. The amount owed falls over time at the reduced rate, so lenders share the effect of demurrage but lose less than if they had left the coins idle.
+The loan agreement records who owes what. The amount owed falls over time at the reduced rate, so lenders share the effect of demurrage but lose less than if they had left the coins idle. The network sets this rate as the starting point for each loan, and lenders and borrowers can agree different terms.
 
 Suppose Alice lends Bob 1,000 coins for a year, and he locks coins of his own as collateral. The base rate is 5 per cent and the reduced rate is 3 per cent.
 
@@ -89,7 +89,7 @@ This assumes the coin's purchasing power stays the same. If it rises by more tha
 
 If lenders stop losing anything for long periods, large holders can avoid the charge by lending, and it does less to limit concentration.
 
-A trial should track how many coins are offered, how many are borrowed and what lenders earn. If too few people offer to lend, the gap between the base and reduced rates may be too small. The network can widen it by lowering the reduced rate, though never to zero, or by raising the base rate, which also affects everyone who is not lending. If many coins wait without being borrowed, the gap may be wider than it needs to be.
+A trial should track how many coins are offered, how many are borrowed and what lenders earn. If too few people offer to lend, the gap between the base and reduced rates may be too small. The network can widen it by raising the base rate, which also affects everyone who is not lending, or by lowering the reduced rate, though never to zero. Lowering the reduced rate only changes where loans start, so it has less effect once competition decides what borrowers owe. If many coins wait without being borrowed, the gap may be wider than it needs to be.
 
 ## Qualification rules
 

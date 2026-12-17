@@ -24,9 +24,11 @@ A charge can also encourage people to [put their balances to productive use](aut
 
 ## Does increasing purchasing power justify higher demurrage?
 
-No. As superintelligence reduces the cost of providing goods and services, people can buy more with the same money. Once they can meet their needs more cheaply, they may choose to [support people and projects they care about](paying-for-free-goods.md) or wait until they find something worth paying for.
+Not by itself. As superintelligence reduces the cost of providing goods and services, people can buy more with the same money. Once they can meet their needs more cheaply, they may choose to [support people and projects they care about](paying-for-free-goods.md) or wait until they find something worth paying for.
 
 **The same balance can buy more goods without giving its holder a larger share of the money supply.** Falling prices alone tell us little about whether ownership is concentrating or people are struggling to exchange what they produce.
+
+Rising purchasing power does make money more attractive to hold. A higher rate is worth considering if that demand starts to keep money out of use or lets a few holders build up a larger share. Demurrage then acts as [a counterweight](../money/demurrage.md#demurrage-as-a-counterweight).
 
 <br>
 

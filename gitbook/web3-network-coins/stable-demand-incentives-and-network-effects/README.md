@@ -309,7 +309,7 @@ The network should also avoid spreading incentives across too many protocols. Fr
 The strongest candidates are functions closely connected to the purpose of a digital-asset network:
 
 * Token exchange liquidity, which improves markets for assets hosted on the network.
-* Single-asset lending, which makes the network coin available to borrowers without requiring exposure to another asset or reliance on cross-asset price oracles.
+* Single-asset lending, which lets people borrow against coins they have committed elsewhere without requiring exposure to another asset or reliance on cross-asset price oracles.
 
 Other financial applications may use the network coin voluntarily, but this does not mean they should all receive a network-level reduction.
 
