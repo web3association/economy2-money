@@ -19,6 +19,7 @@
 * [Interest](money/interest.md)
 * [Consequences of low-cost storable money](money/consequences-of-low-cost-storable-money.md)
 * [Demurrage](money/demurrage.md)
+* [Who creates money, and does the charge reach it?](money/who-creates-money.md)
 
 ## Web3 Networks
 
@@ -52,6 +53,19 @@
 * [Token money adoption possibilities](web3-tokens/token-money-adoption-possibilities.md)
 * [Implementation and usage possibilities](web3-tokens/implementation-and-usage-possibilities.md)
 * [Collateral, liquidity and public-services deposits](web3-tokens/collateral-liquidity-and-public-services-deposits.md)
+
+## Superintelligence <a href="#superintelligence-and-money" id="superintelligence-and-money"></a>
+
+* [Will superintelligence make money unnecessary?](superintelligence-and-money/functions-of-money.md)
+* [Why would people pay for something that costs nothing to produce?](superintelligence-and-money/paying-for-free-goods.md)
+* [Could superintelligence coordinate an economy without money?](superintelligence-and-money/direct-exchange.md)
+* [Could energy or computing capacity serve as money?](superintelligence-and-money/energy-and-computing-credits.md)
+* [How does superintelligence affect the effectiveness of demurrage?](superintelligence-and-money/automated-asset-switching.md)
+* [How should superintelligence help manage demurrage?](superintelligence-and-money/adjusting-holding-charges.md)
+
+## Evidence and open questions
+
+* [What the evidence establishes and what remains uncertain](evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md)
 
 ## Background
 

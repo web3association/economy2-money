@@ -8,9 +8,7 @@ description: >-
 
 A periodic charge creates an incentive not to retain the network coin. This is the intended effect of demurrage, but it also creates a potential problem for the network.
 
-Users can exchange digital assets rapidly. If the network coin carries a cost that alternative assets do not, participants may hold tokens, stablecoins or external assets and acquire the network coin only when they need to pay for network resources.
-
-If this behaviour becomes widespread, demand for the coin may be brief and transactional. Users buy it immediately before submitting a transaction, while node operators and other recipients sell it shortly after receiving it.
+Users can exchange digital assets rapidly. If the network coin carries a holding cost that alternative assets do not, participants may hold tokens, stablecoins or external assets and buy the network coin only moments before submitting a transaction, while node operators and other recipients sell it as soon as they receive it. Payment volume can therefore rise while the time users actually hold each coin falls, leaving dealers and liquidity providers carrying most of the inventory.
 
 The resulting sell pressure can weaken the coin's market value. This can reduce the purchasing power of node rewards, make the network less expensive to attack and limit the value of treasury income.
 
@@ -49,6 +47,8 @@ Digital assets can be exchanged from almost anywhere. A wallet can receive the n
 Users can also receive information about prices and accepted assets immediately. They can minimise their network-coin balance and purchase only the amount required for an upcoming transaction.
 
 This flexibility strengthens competition between assets. A user can compare the demurrage rate, expected appreciation, liquidity and risk of the network coin with the properties of many tokens.
+
+A wallet can compare the cost of [switching out and back](../../superintelligence-and-money/automated-asset-switching.md) with the holding charge due before the next payment. As conversion costs fall, switching can become worthwhile even when the next payment is due soon.
 
 A carrying charge that would produce gradual behavioural change in a physical system may produce rapid digital conversion. The network must therefore provide compelling reasons for users to maintain longer-term exposure to its coin.
 

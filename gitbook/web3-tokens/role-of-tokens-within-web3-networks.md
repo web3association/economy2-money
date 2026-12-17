@@ -70,7 +70,7 @@ It can provide a medium of exchange, unit of account and store of value within a
 
 Creating a token does not automatically make it money. Participants must be willing to receive it in exchange for goods and services with the expectation that other people will also accept it.
 
-A token created for another purpose can still acquire monetary use. If two participants value the asset and are willing to exchange it, it can function as a medium of exchange even when that was not its original purpose.
+A token created for another purpose can still acquire monetary use. It starts to serve as a medium of exchange when people accept it because they expect to spend it with others.
 
 Web3 networks therefore create an open environment in which different forms of token money can emerge and compete.
 

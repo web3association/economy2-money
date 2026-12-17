@@ -54,8 +54,6 @@ The effect becomes more significant as products and production systems become mo
 
 No individual performs all of these tasks. Thousands of people and organisations contribute different forms of knowledge, labour and equipment. Their contributions are coordinated through an extensive division of labour.
 
-Modern wealth therefore depends heavily on specialisation. Many of the goods and services that people now use could not exist through isolated, self-sufficient production.
-
 <br>
 
 ## Specialisation and productivity
@@ -68,23 +66,23 @@ Different people also possess different abilities, resources and circumstances. 
 
 Specialisation allows production to take place at a larger scale. Instead of every household maintaining its own small production process, one specialist or organisation can produce for many participants. This can reduce duplicated effort and improve the use of equipment and resources.
 
-However, these gains are only possible when specialists can exchange their output for the many goods and services they no longer produce themselves.
+Specialists still need a way to obtain what others produce. They can trade for it or agree to share the output.
 
 <br>
 
 ## The dependence created by the division of labour
 
-The division of labour is a double-edged process. It greatly increases productive capacity, but it also makes individuals dependent on the wider community.
+The division of labour greatly increases productive capacity, but it also makes individuals dependent on the wider community.
 
 In an advanced division-of-labour economy, almost no one produces all or even most of the things they need. A farmer may produce food but depend on other people for machinery, fuel, clothing, housing and medical care. A software developer may provide valuable technical work but produce none of their own food or physical necessities.
 
-Once people give up self-sufficiency, access to the products of other people's labour becomes essential. Individuals must be able to convert what they produce into the different goods and services they require.
+Once people give up self-sufficiency, access to the products of other people's labour becomes essential. In an economy organised around exchange, people must be able to trade what they produce for the goods and services they require.
 
-A person's ability to obtain food and shelter no longer depends only on their capacity to produce something useful. It also depends on the reliability of the system through which their contribution can be exchanged.
+Suppose a farmer delivers a good harvest to a wholesaler, but the payment fails to arrive. The farmer needs that money to buy a spare part for the tractor before the next sowing season. The grain is in the wholesaler's store and the part is on the supplier's shelf, yet the farmer may miss the chance to sow the next crop.
 
-The exchange process therefore becomes a vital part of the economic structure. If exchange becomes unreliable, producers may be unable to obtain necessities even when the economy possesses sufficient productive resources.
+A person's ability to obtain food and shelter depends both on their capacity to produce something useful and on the reliability of the system through which they exchange it. When exchange breaks down, people can lose access to necessities even when the economy produces enough for everyone.
 
-In an advanced division-of-labour system, the robustness of exchange is not merely a matter of convenience. The lives and security of the participants depend on it.
+In a society built on the division of labour, people's livelihoods and security depend on reliable exchange.
 
 <br>
 
@@ -99,8 +97,6 @@ This becomes more difficult as the number of participants increases. People incr
 One possible approach is to give a central authority responsibility for production and distribution. The authority determines which work should be performed, who should perform it and how the resulting goods and services should be allocated.
 
 Centralised coordination can organise resources directly, but it also concentrates decision-making power and creates a potential administrative bottleneck. A central authority must gather and process substantial amounts of information about resources, production and individual needs.
-
-If the objective is to allow individuals to choose their own work and decide voluntarily which exchanges they will enter, direct central allocation may not be consistent with that objective.
 
 A decentralised alternative is to allow individuals to choose their own productive activities and exchange the resulting goods and services with one another.
 

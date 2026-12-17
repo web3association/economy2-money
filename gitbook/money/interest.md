@@ -126,7 +126,7 @@ From Gesell's perspective, postponing consumption does not by itself explain why
 
 Fructification theory connects interest to the productive capacity of nature.
 
-This explanation is associated with the French economist Anne Robert Jacques Turgot. A person possessing money can use it to purchase productive land. Land may produce crops, rents or other forms of income. The money holder will therefore not lend the money unless the loan offers a return comparable to the income available from land ownership.
+This explanation is associated with the French economist [Anne Robert Jacques Turgot](https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-the-distribution-of-riches) (1766). A person possessing money can use it to purchase productive land. Land may produce crops, rents or other forms of income. The money holder will therefore not lend the money unless the loan offers a return comparable to the income available from land ownership.
 
 Under this theory, the return on land creates an opportunity cost for lending. Interest exists because the owner of money could instead use it to acquire a productive natural asset.
 
@@ -158,7 +158,7 @@ Productive business arrangements could also take the form of shared ownership or
 
 ## Time-preference theory
 
-Time-preference theory is associated particularly with the Austrian school of economics. It begins from the proposition that people generally prefer present consumption to future consumption.
+Time-preference theory is associated particularly with the Austrian school of economics, notably Eugen von Böhm-Bawerk and [Irving Fisher's _The Theory of Interest_](https://oll.libertyfund.org/titles/fisher-the-theory-of-interest) (1930). It begins from the proposition that people generally prefer present consumption to future consumption.
 
 Under this view, £100 available today is ordinarily considered more valuable than £100 available several years from now. Someone who gives up present control of money must therefore be compensated for waiting. Interest is the price that brings present and future preferences into balance.
 
@@ -190,7 +190,7 @@ His alternative was to locate the cause of basic interest in the characteristics
 
 ## Gesell's monetary theory of interest
 
-Gesell argued that basic interest is not a consequence of natural fertility, the productivity of capital or a universal preference for present consumption. He described it as a consequence of the form of money adopted by society.
+Gesell argued in [_The Natural Economic Order_](https://www.silvio-gesell.de/the-natural-economic-order.html) (1916) that basic interest is not a consequence of natural fertility, the productivity of capital or a universal preference for present consumption. He described it as a consequence of the form of money adopted by society.
 
 Money is a human institution created to facilitate exchange. Its characteristics are therefore not fixed by nature. If a particular form of money creates economic advantages for its holder, those advantages arise from the design of the monetary system.
 
@@ -241,20 +241,7 @@ Gesell regarded this tendency as artificial rather than natural because it arise
 
 ## Money creation through bank lending
 
-Most money in modern fiat economies does not exist as physical notes and coins. It exists as deposits recorded within the banking system.
-
-Commercial banks create deposit money when they make loans. If a bank approves a loan of £1,000, it credits the borrower's account with a deposit of £1,000. The borrower can then transfer or spend that deposit.
-
-The act of lending creates:
-
-* a £1,000 asset for the bank, representing the borrower's obligation to repay; and
-* a £1,000 deposit liability, representing the money available in the borrower's account.
-
-When the principal is repaid, the corresponding deposit money is removed from circulation. The borrower must also pay the financing charges associated with the loan, including interest and fees.
-
-Banks do not create money without limits. Their lending is constrained by factors including capital requirements, liquidity, regulation, credit risk, the availability of creditworthy borrowers and the expected profitability of lending.
-
-Nevertheless, bank lending remains a principal mechanism through which the quantity of deposit money expands and contracts.
+Most money in modern fiat economies exists as commercial bank deposits created when banks make loans, rather than as physical notes and coins. How bank credit creation works—and whether a holding charge reaches bank deposits or unbacked claims—is covered in [who creates money, and does the charge reach it?](who-creates-money.md).
 
 <br>
 
@@ -274,7 +261,7 @@ When debt and interest-bearing financial claims grow more quickly than the incom
 
 ## Growth of debt
 
-Household, corporate and government debt have all increased substantially over long periods in modern economies. The existing charts illustrate this rise in nominal debt across different sectors of the United States economy.
+Household, corporate and government debt have all increased substantially over long periods in modern economies. The charts below, drawn from [Federal Reserve Economic Data (FRED)](https://fred.stlouisfed.org/), illustrate this rise in nominal debt across different sectors of the United States economy.
 
 <figure><img src="../.gitbook/assets/householddebt.png" alt=""><figcaption></figcaption></figure>
 
@@ -292,7 +279,7 @@ Under this interpretation, rising debt is not simply the consequence of personal
 
 ## Interest and the growth imperative
 
-Felix Fuders and other contemporary Gesellian scholars connect interest-bearing debt to what they describe as a growth imperative.
+[Felix Fuders](https://doi.org/10.1007/978-3-031-37768-6) and other contemporary Gesellian scholars connect interest-bearing debt to what they describe as a growth imperative.
 
 If financial claims increase through compound interest, the income available to meet those claims must also increase, or some claims must be reduced through default, restructuring, taxation or inflation.
 

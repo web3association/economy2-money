@@ -33,7 +33,8 @@
           "money/store-of-value-storability-saving-and-hoarding",
           "money/interest",
           "money/consequences-of-low-cost-storable-money",
-          "money/demurrage"
+          "money/demurrage",
+          "money/who-creates-money"
         ]
       },
       {
@@ -78,6 +79,23 @@
           "web3-tokens/token-money-adoption-possibilities",
           "web3-tokens/implementation-and-usage-possibilities",
           "web3-tokens/collateral-liquidity-and-public-services-deposits"
+        ]
+      },
+      {
+        "group": "Superintelligence",
+        "pages": [
+          "superintelligence-and-money/functions-of-money",
+          "superintelligence-and-money/paying-for-free-goods",
+          "superintelligence-and-money/direct-exchange",
+          "superintelligence-and-money/energy-and-computing-credits",
+          "superintelligence-and-money/automated-asset-switching",
+          "superintelligence-and-money/adjusting-holding-charges"
+        ]
+      },
+      {
+        "group": "Evidence and open questions",
+        "pages": [
+          "evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain"
         ]
       },
       {

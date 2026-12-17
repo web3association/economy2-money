@@ -8,7 +8,7 @@ description: >-
 
 Money's durability, liquidity and ability to preserve purchasing power provide important benefits. They allow people to transfer value through time, prepare for future expenses and respond to uncertainty.
 
-Silvio Gesell nevertheless argued that conventional money combines these useful qualities with comparatively low carrying costs. Its owner can often postpone spending, lending or investing without experiencing the same immediate losses faced by people holding goods or offering labour.
+[Silvio Gesell](https://www.silvio-gesell.de/the-natural-economic-order.html) nevertheless argued that conventional money combines these useful qualities with comparatively low carrying costs. Its owner can often postpone spending, lending or investing without experiencing the same immediate losses faced by people holding goods or offering labour.
 
 In Gesell's theory, this initial monetary asymmetry creates a chain of effects involving interest, productive investment, employment and wages, production and competition, monetary circulation, inflation and deflation, economic crises and the distribution of income and wealth.
 
@@ -22,7 +22,7 @@ These effects should not be understood as automatic or as the only forces operat
 
 **Interest establishes an investment threshold**
 
-Using terminology later associated with John Maynard Keynes, Gesell's argument can be expressed by saying that the monetary rate of interest establishes a threshold that the expected return on productive investment must exceed.
+Using terminology later associated with [John Maynard Keynes](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm), Gesell's argument can be expressed by saying that the monetary rate of interest establishes a threshold that the expected return on productive investment must exceed.
 
 The expected marginal efficiency of capital is the anticipated return from creating or acquiring an additional productive asset. Examples could include purchasing machinery, building a factory, constructing housing, developing new technology or expanding productive capacity. An investor compares the expected return from a project with the returns available from alternative uses of the same funds.
 
@@ -251,7 +251,7 @@ The distributional effect is not as simple as a direct transfer from poor borrow
 
 Gesell's objection concerned basic interest specifically. It did not concern compensation for risk, administration or genuine financial services.
 
-Nevertheless, ownership of net interest-bearing assets is generally concentrated among households and institutions possessing greater financial wealth. People with few assets may receive interest through savings or pensions while simultaneously paying it through mortgages, consumer debts, rent, taxation and the prices charged by indebted businesses.
+Nevertheless, ownership of net interest-bearing and financial assets is heavily concentrated among wealthier households and institutions (see, for example, the [Federal Reserve Distributional Financial Accounts](https://www.federalreserve.gov/releases/z1/dataviz/dfa/distribute/chart/)). People with few assets may receive interest through savings or pensions while simultaneously paying it through mortgages, consumer debts, rent, taxation and the prices charged by indebted businesses.
 
 Gesell's structural claim was that basic interest tends to favour participants who possess more financial assets than debt.
 
