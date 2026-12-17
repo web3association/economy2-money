@@ -49,8 +49,8 @@ The initial qualifying uses should be limited to:
 
 * Consensus staking
 * Token exchange liquidity
-* Single-asset lending of the network coin
-* Network coins committed as genuine contract collateral
+* [Fully collateralised single-asset lending](/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options#single-asset-lending-and-borrowing) of the network coin
+* Network coins locked as collateral for a set period
 
 Reduced rates should never be zero once the charge is running. Qualifying positions may also generate staking rewards, lending income or exchange fees; the combined outcome should not create a low-risk mechanism through which large holders can compound their ownership indefinitely.
 
@@ -58,17 +58,17 @@ The difference between the base and reduced rates should be meaningful but not s
 
 ## How lent coins are charged
 
-Lending hands coins from the lender to the borrower. There is still one set of coins, and the treasury charges them once, at the rate that applies wherever they are held. The lender pays the treasury nothing on coins that have been lent out.
+Lending hands coins from the lender to the borrower. There is still one set of coins, and the treasury charges them once, at the rate that applies wherever they are held. The lender bears the reduced rate through the loan, not as a second payment to the treasury.
 
 The loan agreement records who owes what. The amount owed falls over time at the reduced rate, so lenders share the effect of demurrage but lose less than if they had left the coins idle.
 
-Suppose Alice lends Bob 1,000 coins for a year. The base rate is 5 per cent and the reduced rate is 3 per cent.
+Suppose Alice lends Bob 1,000 coins for a year, and he locks coins of his own as collateral. The base rate is 5 per cent and the reduced rate is 3 per cent.
 
 * **Bob owes Alice 970 coins.** The amount owed falls by 30 coins over the year.
 * **Alice is better off lending.** Left idle, her coins would have fallen to 950.
-* **The treasury collects up to 50 coins.** It charges Bob while he holds the coins, then whoever he pays.
+* **The treasury collects up to 50 coins.** It charges Bob while he holds the borrowed coins, then whoever he pays. His locked collateral is charged separately.
 
-Alice might be able to charge interest as well, but this is unlikely on a low-risk loan. Everyone holding coins has the same reason to lend them or put them to another productive use, so lenders compete for borrowers. A riskier loan could still carry interest to [cover the chance of default](/money/interest#risk-premium).
+Alice might be able to charge interest as well, but this is unlikely on a low-risk loan while more coins are offered than borrowed. Everyone holding coins has the same reason to lend them or put them to another productive use, so lenders compete for borrowers. A loan without full collateral, made outside the network's lending protocol, could still carry interest to [cover the chance of default](/money/interest#risk-premium).
 
 Each loan is matched to particular lenders' coins, and one lender's coins can be split between several borrowers. Coins still waiting to be borrowed are idle, so they pay the base rate. Suppose Alice and Carol each offer 1,000 coins and only Alice's are borrowed. Alice is owed 970 coins after a year, while Carol's fall to 950.
 
@@ -76,9 +76,20 @@ Borrowers are matched with the best terms first, then with whoever offered first
 
 **What lenders can earn**
 
-Losing less may be all a lender gains. Interest becomes more likely when borrowers compete for coins or a loan is risky.
+Losing less may be all a lender gains. The 970 coins Bob owes are a starting point, and competition can move it either way:
 
-A trial should track how many coins are offered, how many are borrowed and what lenders earn. If too few people offer to lend, the gap between the base and reduced rates may be too small. The network can widen it by lowering the reduced rate, though never to zero, or by raising the base rate, which also affects everyone who is not lending. If many coins wait without being borrowed, the gap may be wider than it needs to be. The trial should also watch for people who borrow only to buy an uncharged asset and repay the smaller amount later, because that demand could bring interest back.
+* **More coins offered than borrowed.** Lenders compete by accepting less back, such as 965 coins.
+* **More borrowers than coins.** Borrowers compete by promising more back, such as 985. Once the amount owed passes 1,000, the lender is earning interest.
+
+Borrowing can also offset the charge. Suppose Bob keeps 1,000 coins in a position at the reduced rate, which costs him 30 coins a year. He borrows 1,000 coins against it and spends them. Over the year his debt falls from 1,000 to 970 coins, so he gains back the 30 coins he lost on the position.
+
+If many people want to do this, there may not be enough coins to borrow. To secure a loan, borrowers agree to owe more at the end of the year, such as 980 coins or 990. At 1,000 coins the debt no longer falls, so borrowing offsets nothing and this reason to borrow disappears. The closer the amount owed gets to 1,000, the less lenders lose.
+
+This assumes the coin's purchasing power stays the same. If it rises by more than about 3 per cent over the year, Bob would have done better to keep his coins than to spend them now. When people expect that, fewer will borrow and lenders may have to accept less back. If purchasing power falls, borrowing becomes more attractive.
+
+If lenders stop losing anything for long periods, large holders can avoid the charge by lending, and it does less to limit concentration.
+
+A trial should track how many coins are offered, how many are borrowed and what lenders earn. If too few people offer to lend, the gap between the base and reduced rates may be too small. The network can widen it by lowering the reduced rate, though never to zero, or by raising the base rate, which also affects everyone who is not lending. If many coins wait without being borrowed, the gap may be wider than it needs to be.
 
 ## Qualification rules
 
@@ -99,7 +110,17 @@ Token exchange and single-asset lending reductions should initially be broadly c
 
 Where one position genuinely performs several qualifying functions—such as providing token exchange liquidity while also serving as contract collateral—those reductions can stack so that both productive uses are incentivised, subject to a published minimum charge that is never zero once the charge is running. Even with a non-zero charge, a stacked position can still cross a zero per cent net return if trading volume and fee rewards rise on an established, stable token pair. Temporary spikes are not a problem, but low-risk positions should not earn a zero or positive net return over prolonged periods; if sustained fees let a stable, low-risk pair compound passively without exposing holders to real risk of loss, governance should narrow the reduction for that category or raise the minimum charge.
 
+Locking coins as collateral qualifies whatever the coins secure, because the network gains predictable demand either way. What matters is that they cannot be withdrawn before the agreed date.
+
 Multi-asset lending, stablecoin issuance, collateralised debt positions, derivatives and synthetic assets may use the network coin, but should not initially receive protocol-level reductions. Additional categories should be introduced only when they demonstrate a direct, broadly shared and verifiable network benefit.
+
+**Stacking locking with lending**
+
+Lending lowers the rate on a holder's position, and locking that position as collateral lowers it further. The amount the borrower owes falls at the same rate as the position it is matched to.
+
+Suppose Alice lends Bob 1,000 coins at a reduced rate of 3 per cent. After a year her position has fallen to 970 coins, and Bob owes 970. If she also locks the position and the rate drops to 2 per cent, it falls to 980 and Bob owes 980. He pays back 10 coins more, in return for coins that stay available to him for the whole year. Either way, the borrowed coins pay the base rate while they sit in his wallet.
+
+Repeating the cycle does not add to the reduction. If Alice borrows against her position and lends those coins too, each new position comes with a matching debt that falls at the same rate, so she still ends the year with 980.
 
 ## Transaction fees
 
@@ -172,7 +193,7 @@ The initial recommended implementation therefore consists of:
 * Equal application of demurrage to wallet and smart-contract balances.
 * Network coin taxes used as an income source for the ecosystem treasury.
 * A base demurrage rate for ordinary balances and reduced but non-zero rates for staking, token exchange liquidity, single-asset lending and contract collateral use cases.
-* Qualifying uses (such as token exchange liquidity plus contract collateral) can stack reductions subject to a published minimum charge—never zero once the charge is running—reviewed over time so low-risk positions do not keep a zero or positive net return over prolonged periods without real risk of loss.
+* Qualifying uses (such as token exchange liquidity or lending plus contract collateral) can stack reductions subject to a published minimum charge—never zero once the charge is running—reviewed over time so low-risk positions do not keep a zero or positive net return over prolonged periods without real risk of loss.
 * Treasury that prioritises node operation costs and then it would help with funding essential network development and maintenance.
 * Transaction fees would be minimised and only be used for the purpose of resource allocation and spam prevention.
 * Demurrage rates would initially be very conservative and be governed through bounded, gradual and well communicated changes.

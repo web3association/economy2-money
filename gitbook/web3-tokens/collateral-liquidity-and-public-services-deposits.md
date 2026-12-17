@@ -43,7 +43,7 @@ Conventional collateral usually sits idle. A tenancy deposit held in a protectio
 
 On a Web3 network, collateral can be held in a productive position while it secures an agreement. The contract locks the position rather than an idle balance, so the money remains available to the wider economy until it is needed. The two main productive forms are:
 
-* **Single-asset lending.** The collateral is lent to borrowers through a lending protocol. It finances spending and investment, and the holder may earn interest.
+* **Single-asset lending.** The collateral is lent to borrowers through a lending protocol. It finances spending and investment, and the holder may earn interest. Loans are [fully collateralised](../web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options.md#single-asset-lending-and-borrowing), so the holder is still repaid if a borrower stops paying.
 * **Exchange liquidity.** The collateral is paired with other tokens in an exchange pool, making trading cheaper for everyone using the market. The holder earns a share of trading fees.
 
 The same balance therefore does two jobs at once. It secures the agreement, and it provides financial liquidity for lending, borrowing and token exchange.
@@ -56,9 +56,11 @@ Productive positions carry their own risks. A lending protocol can fail, and a l
 
 If a national token carries demurrage, collateral should pay it too. Exempting collateral entirely would create an easy way to avoid the charge, because participants could set up artificial agreements simply to hold balances free of cost. The [risks and challenges](../web3-network-coins/risks-and-challenges.md) page explains that every exemption creates a potential avoidance route.
 
-Instead, productive positions can pay a reduced rate, following the approach set out in [recommended demurrage implementation](../web3-network-coins/recommended-demurrage-implementation.md) for the network coin. Collateral held in an exchange-liquidity position can stack both reductions so that both productive uses are incentivised, subject to a published minimum charge that is never zero once the charge is running. Lent collateral has no second reduction to stack, because the treasury [charges whoever holds the coins](../web3-network-coins/recommended-demurrage-implementation.md#how-lent-coins-are-charged) rather than the lender.
+Instead, productive positions can pay a reduced rate, following the approach set out in [recommended demurrage implementation](../web3-network-coins/recommended-demurrage-implementation.md) for the network coin. Locking money as collateral for a set period earns a reduction of its own, because the issuer or network can rely on it staying in place. There is no need to check what the collateral secures. Anyone could write a contract with themselves, but someone who locks money without using it to secure anything only wastes the opportunity.
 
-Lending collateral costs less than leaving it idle. As an illustration, suppose the standard rate is 5 per cent a year and productive positions receive a 2 per cent reduction, so they pay 3 per cent. Alice's £1,000 tenancy collateral is lent to borrowers for the whole year. The amount she is owed falls by about £30 over the year. Any interest would reduce that cost, but she may not be able to charge any. If she had kept the same £1,000 idle in her wallet, it would have cost her about £50.
+This reduction can stack with the one for exchange liquidity or [lending](../web3-network-coins/recommended-demurrage-implementation.md#qualification-rules), so that people have a reason to keep locked money productive. The combined charge is never zero once the charge is running.
+
+Lending collateral costs less than leaving it idle. As an illustration, suppose the standard rate is 5 per cent a year and productive positions receive a 2 per cent reduction, so they pay 3 per cent. Alice's £1,000 tenancy collateral is lent to borrowers for the whole year. The amount she is owed falls by about £30 over the year, before any further reduction for locking it. Any interest would reduce that cost, but she may not be able to charge any. If she had kept the same £1,000 idle in her wallet, it would have cost her about £50.
 
 The small net cost is deliberate. Temporary surges in trading fees or lending demand can still push a stacked position to or above a zero per cent net return, even on an established, stable token pair. What matters is preventing low-risk positions from remaining at or above zero over prolonged periods, because sustained risk-free compounding lets large holders keep increasing their share of the currency; if that occurs, the reduction for that category should be narrowed so lasting positive returns come only from bearing real risk of loss.
 
@@ -69,6 +71,12 @@ The incentive therefore points in one direction. Idle balances pay the full char
 ## Public-services deposits
 
 A government could require participants to maintain a minimum balance in qualifying currency. For the currency issuer, the important questions are how the balance is valued, whether it remains available to meet a claim and how it can be released. A deposit held for registration remains the participant's asset. Pledging it as security would be an additional condition.
+
+A nation can set a minimum deposit threshold for access to certain public services. The deposit that meets this threshold should not be used as collateral for a loan. It gives people something to lose if they misuse services or break an agreement, and someone who had already borrowed and spent its value could walk away at no cost.
+
+People can still [borrow against anything they hold above the threshold](../web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options.md#single-asset-lending-and-borrowing). If the threshold is 1,000 units and someone holds 1,500, they can borrow up to 500 and keep their access to services. Any part pledged to someone else, such as a landlord, should not back a loan either, because the lender would be repaid first.
+
+A nation might require the deposit to include both its own currency and a network coin, so that people support the money they use and the network it runs on. The same rules then apply to both.
 
 Suppose Alice's tenancy requires 100 currency units of security. An agreed dispute process awards the landlord 100 units for damage. The pledged lending position shows 100 units, but only 80 can be withdrawn today. Under terms that give the approved claim first priority, those 80 go to the landlord and Alice receives no release of collateral. If the remaining 20 arrive next week, they complete the payment. If the provider fails, the contract must say who absorbs the loss. With an explicit holder top-up obligation Alice owes the remaining 20. With recovery limited to collateral and no guarantee, the landlord bears the shortfall. The same agreement must say whether the deposit still qualifies while a claim is pending.
 

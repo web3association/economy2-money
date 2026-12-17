@@ -27,7 +27,7 @@ Financial liquidity incentives should satisfy several objectives:
 * **Strengthen network effects:** The incentivised use should become more valuable as participation increases. Financial markets create a strong example. Deeper liquidity reduces slippage, attracts users and makes it easier for additional participants to supply liquidity. A competing network may copy the software, but it cannot immediately reproduce an established market's liquidity. This can create a durable network effect based on genuine utility rather than artificial restrictions.
 * **Make the coin easier to obtain:** Everyone using the network may need access to the coin for fees or other protocol-level resources. An incentive should therefore make coins more available rather than merely removing them from circulation. Positions that allow users to exchange or borrow coins are generally more useful than arrangements that lock coins without making them accessible.
 * **Avoid automatic wealth concentration:** A charge reduction should compensate a participant for providing a useful function or accepting risk. It should not create a guaranteed positive return that allows existing holders to compound their ownership indefinitely. The incentive must account for the demurrage reduction, income received from the financial protocol, lock-up restrictions, market and smart-contract risks and the opportunity cost of alternative uses.
-* **Resist manipulation:** Eligibility should depend on the function provided rather than the technical appearance of a position. If any smart contract qualifies, participants can create contracts that merely store coins. If every token pairing qualifies, participants can create tokens and inactive markets they control. Raw volume and wallet counts do not solve the problem because trades and addresses can be generated artificially. The protocol must distinguish genuine availability and economic activity from nominal deposits designed only to obtain the lower charge.
+* **Resist manipulation:** Eligibility should depend on the function provided rather than the technical appearance of a position. If any smart contract qualifies, participants can create contracts that merely store coins they can withdraw at any time. If every token pairing qualifies, participants can create tokens and inactive markets they control. Raw volume and wallet counts do not solve the problem because trades and addresses can be generated artificially. The protocol must distinguish genuine availability and economic activity from nominal deposits designed only to obtain the lower charge.
 * **Avoid excessive fragmentation:** Spreading incentives across many financial protocols divides the available coin supply. If every exchange, lending market, stablecoin, derivative and synthetic-asset protocol receives an incentive, each market may remain shallow. Governance and implementation also become more complex. A focused incentive structure is easier to understand, evaluate and maintain.
 
 <br>
@@ -112,15 +112,35 @@ The network should therefore avoid relying exclusively on token exchange liquidi
 
 ## Single-asset lending and borrowing
 
-A single-asset lending protocol allows participants to lend the network coin and other participants to borrow the same asset.
+A single-asset lending protocol lets some participants lend the network coin and others borrow it, using the same coin as collateral. At the network level every loan should be fully collateralised, meaning the borrower always has at least as much locked as they owe.
 
 Lenders make coins available without pairing them with another token. Once their coins are borrowed, they lose less to demurrage and may also receive fees from borrowers. The amount a borrower owes falls at the reduced rate, while the treasury collects the charge from [whoever holds the coins](../recommended-demurrage-implementation.md#how-lent-coins-are-charged).
 
-Borrowers gain access to the network coin for transaction fees, exchange liquidity or other productive uses. This can make the coin easier to obtain without requiring existing holders to sell their positions.
+<br>
 
-Because the deposited and borrowed asset is the same, the protocol does not need an external price oracle to determine the relative value of two different assets. A decline in the coin's value relative to fiat money or tokens affects both sides of the loan equally.
+**Why borrow against your own coins?**
 
-This avoids the cross-asset liquidation risk found in multi-asset lending. Interest accrual and loan conditions can be measured directly in the network coin. This can provide a simpler way to make the network coin available than lending arrangements that depend on external asset prices.
+People often have a reason to keep coins where they are. A position in the network coin might pay a reduced charge because it supports the network, or someone might hold more than the deposit threshold for [access to public services](../../web3-tokens/collateral-liquidity-and-public-services-deposits.md#public-services-deposits). Borrowing against the position lets them keep it and still use its value.
+
+Suppose Alice has 1,000 coins in a position she wants to keep. She borrows 900 coins against it and buys what she needs. Her position stays in place, and she can withdraw it once she repays the loan.
+
+<br>
+
+**Why loans should be fully collateralised**
+
+The loan and the collateral are the same coin, so the protocol does not need an external price oracle to compare them. If the coin's price falls, both fall together, so a price change cannot cause a liquidation.
+
+Unpaid costs can. If Alice does not pay the interest, or her collateral is charged at a higher rate than her debt falls, the debt slowly catches up with the collateral. The protocol closes her position before the debt exceeds it, repays the lender and returns anything left over.
+
+All of this can run automatically for any number of loans. A loan without full collateral needs someone to assess the borrower, chase missed payments and settle disputes. Those loans are better offered by lenders and applications that choose to take on the risk. A business such as Bob's bakery would use one of them if it had no coins to lock.
+
+<br>
+
+**Using a lending position as collateral**
+
+Full collateral also makes a lender's position safe enough to secure another agreement. Suppose Carol lends her coins through the protocol and pledges that position to her landlord. If her borrower stops paying, the protocol closes the borrower's position and repays Carol. The landlord can still claim the full amount Carol is owed.
+
+A borrower's position works differently, because the lender has first claim on it. If Alice owes 900 of her 1,000 coins, only 100 are left to cover anyone else's claim. Coins already pledged to a landlord should not also be used to borrow.
 
 <br>
 
@@ -163,7 +183,7 @@ A holder could offer coins for lending, borrow them back and offer them again to
 
 This gains nothing when each loan is [matched to particular lenders' coins](../recommended-demurrage-implementation.md#how-lent-coins-are-charged) and waiting coins pay the base rate. The same 1,000 real coins are still waiting, and the extra loans and debts cancel out. A reduction based on the share of coins borrowed would reward the loop, so that figure should not set the rate.
 
-Someone who borrows against the same coin faces no price risk and can borrow close to the full amount, but they are using their own money. A business such as Bob's bakery needs coins it does not have. It must offer other security or be trusted to repay, so the lender takes on some risk.
+Repeating the cycle does not multiply the extra reduction for [locking a lending position](../recommended-demurrage-implementation.md#qualification-rules) either, because each new position comes with a matching debt that falls at the same rate.
 
 <br>
 
@@ -398,7 +418,8 @@ Single-asset lending:
 
 * Makes network coins available to borrowers
 * Does not require lenders to pair the coin with another asset
-* Mechanism doesn't rely on external price oracles
+* Needs no external price oracle, because the loan and the collateral are the same coin
+* Runs automatically, because every loan is fully collateralised
 * Provides an alternative for holders unwilling to accept token-pairing liquidity risks
 
 Multi-asset lending, stablecoins, collateralised debt positions, derivatives and synthetic assets may all use the network coin voluntarily. However, they are less compelling targets for network-level incentives because they introduce greater complexity, external dependencies, qualification problems or weaker ecosystem benefits.
