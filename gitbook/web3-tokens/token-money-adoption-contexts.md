@@ -124,7 +124,7 @@ The association can let members vote on the rate, publish redemption reserves an
 
 **Mutual credit and commitment pooling**
 
-A local community does not always need upfront national-currency reserves—or a holding charge—to start trading. Under commitment pooling, promoted by [Grassroots Economics](https://grassrootseconomics.org/commitment-pooling) (which previously ran Kenya's centrally issued Sarafu currency), local producers issue vouchers backed by their own goods or work and exchange them through a shared pool. As with [mutual credit](../superintelligence-and-money/direct-exchange.md), participants can start trading before they have any national currency to spend.
+A local community does not always need upfront national-currency reserves—or a holding charge—to start trading. Under commitment pooling, promoted by [Grassroots Economics](https://grassrootseconomics.org/commitment-pooling) (which previously ran Kenya's centrally issued Sarafu currency), local producers issue vouchers backed by their own goods or work and exchange them through a shared pool. As with [mutual credit](../resources/glossary.md), participants can start trading before they have any national currency to spend.
 
 The model fits smaller, high-trust communities best. Its main weakness is default: someone must bear the loss when a voucher issuer fails to honour a commitment. Because redeemable local vouchers are issued against specific promises and retired on redemption, they have less need of a holding charge than general-purpose money or Web3 network coins intended to circulate indefinitely and fund shared infrastructure.
 

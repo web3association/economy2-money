@@ -99,7 +99,7 @@ The network should therefore avoid relying exclusively on token exchange liquidi
 
 A single-asset lending protocol allows participants to lend the network coin and other participants to borrow the same asset.
 
-Lenders make coins available without pairing them with another token. They may receive fees from borrowers as well as a reduction in demurrage.
+Lenders make coins available without pairing them with another token. Once their coins are borrowed, they lose less to demurrage and may also receive fees from borrowers. The amount a borrower owes falls at the reduced rate, while the treasury collects the charge from [whoever holds the coins](/web3-network-coins/recommended-demurrage-implementation#how-lent-coins-are-charged).
 
 Borrowers gain access to the network coin for transaction fees, exchange liquidity or other productive uses. This can make the coin easier to obtain without requiring existing holders to sell their positions.
 
@@ -135,6 +135,14 @@ Applying comparable reductions can reduce this distortion. Participants can choo
 The network may still want especially deep token exchange liquidity because of its importance to hosted asset markets. Any additional incentive should be designed so that fake pairings and artificial volume cannot obtain it cheaply.
 
 The objective is not to force all network coins into one protocol. It is to maintain sufficient liquidity across the most useful functions without unnecessarily fragmenting the supply.
+
+**Recursive lending**
+
+A holder could offer coins for lending, borrow them back and offer them again to make lending look busy. After nine rounds, 1,000 coins would appear as 10,000 offered and 9,000 borrowed, with nothing lent to anyone else.
+
+This gains nothing when each loan is [matched to particular lenders' coins](/web3-network-coins/recommended-demurrage-implementation#how-lent-coins-are-charged) and waiting coins pay the base rate. The same 1,000 real coins are still waiting, and the extra loans and debts cancel out. A reduction based on the share of coins borrowed would reward the loop, so that figure should not set the rate.
+
+Someone who borrows against the same coin faces no price risk and can borrow close to the full amount, but they are using their own money. A business such as Bob's bakery needs coins it does not have. It must offer other security or be trusted to repay, so the lender takes on some risk.
 
 **Liquidity positions as collateral**
 

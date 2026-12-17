@@ -50,7 +50,7 @@ A ledger holding charge applies automatically to token money and network coins r
 
 ## What happens to banks and lending?
 
-Lending continues by matching borrowers with existing money—including through lending pools that pay a reduced holding charge—rather than stopping credit. Whether commercial banks may also create new deposit claims when they lend, or whether new money creation is restricted to a public issuer, is a separate choice for each nation. See [who creates money, and does the charge reach it?](../money/who-creates-money.md).
+Lending continues by matching borrowers with existing money, including through lending pools. Lenders whose money is borrowed lose less than they would by leaving it idle. Under one-for-one backing, banks can no longer create new deposits in the charged currency when they lend. During a transition they still could, provided those deposits pay the charge directly. Who issues new money, and how much, is a separate choice for each nation. See [who creates money, and does the charge reach it?](../money/who-creates-money.md).
 
 <br>
 

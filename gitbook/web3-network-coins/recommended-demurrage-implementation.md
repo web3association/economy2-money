@@ -67,6 +67,34 @@ The difference between the base and reduced rates should be meaningful but not s
 
 <br>
 
+## How lent coins are charged
+
+Lending hands coins from the lender to the borrower. There is still one set of coins, and the treasury charges them once, at the rate that applies wherever they are held. The lender pays the treasury nothing on coins that have been lent out.
+
+The loan agreement records who owes what. The amount owed falls over time at the reduced rate, so lenders share the effect of demurrage but lose less than if they had left the coins idle.
+
+Suppose Alice lends Bob 1,000 coins for a year. The base rate is 5 per cent and the reduced rate is 3 per cent.
+
+* **Bob owes Alice 970 coins.** The amount owed falls by 30 coins over the year.
+* **Alice is better off lending.** Left idle, her coins would have fallen to 950.
+* **The treasury collects up to 50 coins.** It charges Bob while he holds the coins, then whoever he pays.
+
+Alice might be able to charge interest as well, but this is unlikely on a low-risk loan. Everyone holding coins has the same reason to lend them or put them to another productive use, so lenders compete for borrowers. A riskier loan could still carry interest to [cover the chance of default](../money/interest.md#risk-premium).
+
+Each loan is matched to particular lenders' coins, and one lender's coins can be split between several borrowers. Coins still waiting to be borrowed are idle, so they pay the base rate. Suppose Alice and Carol each offer 1,000 coins and only Alice's are borrowed. Alice is owed 970 coins after a year, while Carol's fall to 950.
+
+Borrowers are matched with the best terms first, then with whoever offered first. Carol can wait, offer better terms or move her coins to token exchange liquidity or another productive use. [Borrowing her own coins and offering them again](stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options.md#single-asset-lending-and-borrowing) would gain her nothing, because the same 1,000 coins would still be waiting.
+
+<br>
+
+**What lenders can earn**
+
+Losing less may be all a lender gains. Interest becomes more likely when borrowers compete for coins or a loan is risky.
+
+A trial should track how many coins are offered, how many are borrowed and what lenders earn. If too few people offer to lend, the gap between the base and reduced rates may be too small. The network can widen it by lowering the reduced rate, though never to zero, or by raising the base rate, which also affects everyone who is not lending. If many coins wait without being borrowed, the gap may be wider than it needs to be. The trial should also watch for people who borrow only to buy an uncharged asset and repay the smaller amount later, because that demand could bring interest back.
+
+<br>
+
 ## Qualification rules
 
 Eligibility should depend on the economic function performed rather than on depositing coins into a particular contract.
@@ -75,7 +103,7 @@ Qualifying rules should consider:
 
 * The amount and duration of the commitment
 * Whether the coins are genuinely available to other users
-* Liquidity depth or borrowing utilisation where relevant
+* Liquidity depth, or whether the coins have been borrowed, where relevant
 * Withdrawal conditions and reliability
 * Distribution across independent providers
 * Resistance to artificial markets, transactions and self-dealing
