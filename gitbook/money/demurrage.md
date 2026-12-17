@@ -76,7 +76,7 @@ For example, an annual demurrage rate of 5 per cent applied gradually would repr
 
 The charge becomes more significant as the amount and duration of the balance increase. A person holding £1 million would face a proportionately larger cost than someone holding £1,000.
 
-This proportionality is central to the proposed incentive. Small working balances used for ordinary exchange would incur comparatively small charges, while large and prolonged idle balances would become increasingly expensive to maintain.
+Everyone pays the same percentage, so what matters is how much is held and for how long. A working balance spent within weeks costs very little, while a large balance left idle for years costs far more in total.
 
 <br>
 
@@ -277,6 +277,8 @@ Risk, expected demand and real resource constraints would continue to determine 
 The store of value function and demurrage can be understood as counterweights.
 
 Stable purchasing power makes money more desirable to receive and retain. Demurrage discourages excessive retention by attaching a cost to monetary balances.
+
+Gradually rising purchasing power and demurrage work well together. Rising purchasing power gives people a reason to hold money, and demurrage keeps that demand from turning into hoarding. Inflation and demurrage do not balance in this way, because both push people out of the currency. Demurrage can also keep debts manageable. If [the amount owed falls by 3 per cent a year](../web3-network-coins/recommended-demurrage-implementation.md#how-lent-coins-are-charged), that offsets a rise in purchasing power of about 3 per cent, which would otherwise make the loan harder to repay.
 
 If money is too unstable or loses purchasing power rapidly, people may stop accepting it or exchange it immediately for other assets. If it is too attractive to hold, circulation may decline.
 

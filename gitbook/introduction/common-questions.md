@@ -74,4 +74,4 @@ Yes. A nation could issue its currency as token money with its own holding charg
 
 ## Has demurrage been tried?
 
-Only on a small scale, such as in the Austrian town of Wörgl in 1932–33, Germany's regional Chiemgauer since 2003 and Kenya's mobile-phone currency Sarafu in 2020–21 (roughly 40,000 users). No national currency or large network has used it. See [a short history of demurrage](../background/a-short-history-of-demurrage.md) and [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md).
+Only on a small scale, such as in the Austrian town of Wörgl in 1932–33, Germany's regional Chiemgauer since 2003, Kenya's mobile-phone currency Sarafu in 2020–21 (roughly 40,000 users) and the blockchain currency Circles since 2022. No national currency or large network has used it. See [a short history of demurrage](../background/a-short-history-of-demurrage.md) and [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md).

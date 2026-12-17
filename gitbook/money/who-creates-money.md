@@ -97,7 +97,7 @@ One-for-one backing settles part of the first question. Once it applies in full,
 
 ## Where productive credit comes from
 
-Where lenders pass on existing money rather than creating new deposits, productive investment can draw on several sources: on-chain lending pools funded by savers seeking to avoid the full idle holding charge, capped-return and revenue-linked finance explored in [Contributionism](https://docs.contributionism.io), and public investment banks (such as regional public-capital funds proposed by David Schweickart) that allocate long-term credit to local priorities. Public banks can widen access where private finance falls short, though they carry a persistent risk of political favouritism and poorly screened loans; Contributionism examines organisational financing in full.
+Where lenders pass on existing money rather than creating new deposits, productive investment can draw on several sources: lending applications funded by savers seeking to avoid the full idle holding charge, capped-return and revenue-linked finance explored in [Contributionism](https://docs.contributionism.io), and public investment banks (such as regional public-capital funds proposed by David Schweickart) that allocate long-term credit to local priorities. Public banks can widen access where private finance falls short, though they carry a persistent risk of political favouritism and poorly screened loans; Contributionism examines organisational financing in full.
 
 <br>
 
