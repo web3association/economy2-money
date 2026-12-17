@@ -43,7 +43,7 @@ Conventional collateral usually sits idle. A tenancy deposit held in a protectio
 
 On a Web3 network, collateral can be held in a productive position while it secures an agreement. The contract locks the position rather than an idle balance, so the money remains available to the wider economy until it is needed. The two main productive forms are:
 
-* **Single-asset lending.** The collateral is lent to borrowers through a lending protocol. It finances spending and investment, and the holder earns interest.
+* **Single-asset lending.** The collateral is lent to borrowers through a lending protocol. It finances spending and investment, and the holder may earn interest.
 * **Exchange liquidity.** The collateral is paired with other tokens in an exchange pool, making trading cheaper for everyone using the market. The holder earns a share of trading fees.
 
 The same balance therefore does two jobs at once. It secures the agreement, and it provides financial liquidity for lending, borrowing and token exchange.
@@ -56,13 +56,13 @@ Productive positions carry their own risks. A lending protocol can fail, and a l
 
 If a national token carries demurrage, collateral should pay it too. Exempting collateral entirely would create an easy way to avoid the charge, because participants could set up artificial agreements simply to hold balances free of cost. The [risks and challenges](../web3-network-coins/risks-and-challenges.md) page explains that every exemption creates a potential avoidance route.
 
-Instead, productive positions can pay a reduced rate, following the approach set out in [recommended demurrage implementation](../web3-network-coins/recommended-demurrage-implementation.md) for the network coin. Collateral held in a lending or exchange-liquidity position can stack both reductions so that both productive uses are incentivised, subject to a published minimum charge that is never zero once the charge is running.
+Instead, productive positions can pay a reduced rate, following the approach set out in [recommended demurrage implementation](../web3-network-coins/recommended-demurrage-implementation.md) for the network coin. Collateral held in an exchange-liquidity position can stack both reductions so that both productive uses are incentivised, subject to a published minimum charge that is never zero once the charge is running. Lent collateral has no second reduction to stack, because the treasury [charges whoever holds the coins](../web3-network-coins/recommended-demurrage-implementation.md#how-lent-coins-are-charged) rather than the lender.
 
-The return from the position can offset part of the reduced charge. As an illustration, suppose the standard rate is 5 per cent a year and productive positions receive a 2 per cent reduction, so they pay 3 per cent. Alice's £1,000 tenancy collateral is held in a lending position earning 2 per cent. She pays about £30 in holding charges and earns about £20 in interest, so holding the collateral costs her about £10 over the year. If she had kept the same £1,000 idle in her wallet, it would have cost her about £50.
+Lending collateral costs less than leaving it idle. As an illustration, suppose the standard rate is 5 per cent a year and productive positions receive a 2 per cent reduction, so they pay 3 per cent. Alice's £1,000 tenancy collateral is lent to borrowers for the whole year. The amount she is owed falls by about £30 over the year. Any interest would reduce that cost, but she may not be able to charge any. If she had kept the same £1,000 idle in her wallet, it would have cost her about £50.
 
 The small net cost is deliberate. Temporary surges in trading fees or lending demand can still push a stacked position to or above a zero per cent net return, even on an established, stable token pair. What matters is preventing low-risk positions from remaining at or above zero over prolonged periods, because sustained risk-free compounding lets large holders keep increasing their share of the currency; if that occurs, the reduction for that category should be narrowed so lasting positive returns come only from bearing real risk of loss.
 
-The incentive therefore points in one direction. Idle balances pay the full charge, while money committed to productive uses pays less and earns a return.
+The incentive therefore points in one direction. Idle balances pay the full charge, while money committed to productive uses pays less and may earn a return.
 
 <br>
 
@@ -117,7 +117,7 @@ The approach has not been tried at scale, and several questions remain:
 
 * **Lock-up.** Requiring too much collateral could reduce the currency available for ordinary exchange. Minimum deposits and collateral requirements should be no larger than their purpose needs.
 * **Protocol risk.** A failure in a recognised lending or liquidity protocol could cost depositors their security and damage trust in the system. The nation would need clear rules on which protocols qualify and what happens if one fails.
-* **Access when needed.** A lending position may not be withdrawable immediately if most of the pool has been lent out. Agreements need to allow for this, or use positions that remain accessible.
+* **Access when needed.** A lending position may not be withdrawable immediately if the money has been lent out. Agreements need to allow for this, or use positions that remain accessible.
 * **Value of collateral.** If the currency loses purchasing power, collateral may no longer cover the obligation it secures. Network coins can move further against local prices than the national currency, so collateral held in them may need a larger margin. Stable purchasing power matters more when money is widely used as security.
 * **Due process.** A security deposit should be drawn on only after a court decision or the dispute process an agreement sets out, never at an official's discretion.
 * **Administrative powers.** A national token's governing authority may be able to freeze balances. Participants need to know when collateral can be withheld and by whom.

@@ -54,6 +54,8 @@ The [risks and challenges](../web3-network-coins/risks-and-challenges.md) page n
 
 To keep a holding charge intact, the cleanest long-term rule is **one-for-one backing with no fractional-reserve banking in the charged currency**: every balance a bank, exchange or app promises to its customers is held in full on the ledger, where the holding charge applies automatically.
 
+The rule covers balances that customers can spend or withdraw at any time. Someone who lends gives up the money until it is repaid, so a claim on a loan or lending pool is not a deposit and should not be offered as one. The holding charge [follows the coins to whoever holds them](../web3-network-coins/recommended-demurrage-implementation.md#how-lent-coins-are-charged), so lending does not let them escape it.
+
 Without that rule, intermediaries can keep a thin reserve of charged money on the ledger and let most customer balances circulate off-ledger without paying the charge. One-for-one backing works whoever issues the underlying currency—whether a central bank, a national token issuer or a permissionless Web3 network—and matches how on-ledger single-asset lending already transfers existing units rather than creating new ones.
 
 The trade-off is that banks can no longer expand credit elastically by creating new deposit money on demand, which can tighten lending during rapid shifts unless savers and lending pools fill the gap. For a nation moving away from a conventional banking system, full one-for-one backing may therefore not be practical in the initial stages. During a transition, fractional-reserve bank deposits can remain permitted temporarily provided law applies the same holding charge directly to those customer deposit balances.
@@ -89,7 +91,7 @@ Sovereign money and a holding charge answer two different questions, so neither 
 
 Sovereign money alone leaves issued balances free to sit idle and does nothing to fund a shared Web3 network. A holding charge without one-for-one backing—or an equivalent direct charge on fractional-reserve deposits during a transition—leaves banks free to create off-ledger deposit balances that bypass the charge and fuel credit cycles.
 
-Whether to end private bank money creation permanently is therefore a choice for each nation. Requiring one-for-one backing on a national token ledger already means lenders pass on existing units rather than creating new ones—the exact way single-asset lending works in [collateral, liquidity and public-services deposits](../web3-tokens/collateral-liquidity-and-public-services-deposits.md).
+One-for-one backing settles part of the first question. Once it applies in full, banks can no longer create deposits in the charged currency, and lenders pass on existing units, as single-asset lending does in [collateral, liquidity and public-services deposits](../web3-tokens/collateral-liquidity-and-public-services-deposits.md). Each nation still has to choose who issues new units, how much they issue, who receives the gain and how long the transition lasts.
 
 <br>
 
