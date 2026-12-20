@@ -1,106 +1,90 @@
 ---
-description: >-
-  How commercial banks create most modern money, whether a holding charge
-  reaches bank deposits or unbacked claims and how sovereign money fits.
+description: "How to follow a charge through bank accounts, cash, tokens, loans and collateral to the people who bear it."
 ---
 
-# Who creates money, and does the charge reach it?
+# Which balances are charged and who pays?
 
-Most money in modern fiat economies does not exist as physical notes and coins. It exists as electronic deposits recorded within the banking system, and commercial banks create most of those deposits when they make loans.
-
-That raises a direct question for any holding charge. If a charge applies to currency on a ledger while banks or wallet providers issue their own uncharged claims on top of it, most of the money in circulation can sit outside the charge's reach.
+A bank has £100 in reserves. Its customers have £1,000 in current accounts. At 5% a year the authority could collect £5, £50 or £55 from the same arrangements. It depends on which balances the rule covers. Even after fixing the amount, the bank could recover it from customers in several different ways.
 
 <br>
 
-## What most money is today
+## Who creates the balances?
 
-In the United Kingdom in 2014, commercial bank deposits accounted for 97 per cent of broad money, according to the [Bank of England](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy). Rather than simply lending out existing savings, a commercial bank creates new deposit money whenever it approves a loan.
+In December 2013 bank deposits accounted for 97% of the money held by the UK public, according to the [Bank of England](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-in-the-modern-economy-an-introduction.pdf#page=2). A rule covering notes and coins alone would have missed most of the balances in that example.
 
-If a bank approves a loan of £1,000, it credits the borrower's account with a new deposit of £1,000. The act of lending creates:
+A bank approving a credit line of £1,000 gives a customer permission to borrow. If the customer draws the whole amount into a current account, the bank records [a loan and a new deposit](../money-creation-banking-and-credit/how-commercial-banks-create-money.md). The unused permission, the loan still to be repaid and the balance available today are three different things. Only the last is money in the customer's account.
 
-* a £1,000 asset for the bank, representing the borrower's obligation to repay; and
-* a £1,000 deposit liability, representing money the borrower can spend immediately.
-
-When the borrower repays the principal, that deposit money is removed from circulation, while interest and fees remain with the lender.
-
-Banks do not create money without limits. Lending is constrained by capital requirements, liquidity rules, credit risk, profitability, borrower demand and central-bank interest rates. Even within those limits, private bank lending is the main channel through which the money supply expands and contracts—and over the twentieth century, mortgages roughly doubled as a share of bank lending across 17 advanced economies ([Jordà, Schularick and Taylor, 2014](https://www.nber.org/papers/w20501)), directing much newly created money into existing land and housing rather than new productive capacity.
+When the customer buys an oven the deposit passes to the oven maker. If the firms use different banks, the first bank may also [transfer reserves to the second](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md). Banks use reserves to settle with one another. The baker cannot spend those same reserves a second time. [Repaying loan principal](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) can reduce deposits again.
 
 <br>
 
-## Where a holding charge lands
+## Collecting £50 once
 
-Whether a holding charge reaches a balance depends on the form that money takes:
+Assume constant balances over one year. The first bank holds £100 of reserves and £1,000 of loans against £1,000 of deposits and £100 of equity. The objective is to collect the equivalent of 5% of the deposits.
 
-| Kind of money | Does a ledger holding charge reach it? |
-| --- | --- |
-| Token money or a network coin on a shared ledger | Yes, automatically on every balance |
-| Physical notes and coins | Only through stamps, expiry dates or a similar mechanism |
-| Commercial bank deposits | Only if law applies the charge directly to deposits, or banks pass on charges on their reserves |
-| Private claims issued against charged money | Only as far as they are backed by the underlying charged units |
+| Rule | On reserves | Further amount on deposits | Total |
+| --- | ---: | ---: | ---: |
+| Reserves only | £5 | £0 | £5 |
+| Deposits only | £0 | £50 | £50 |
+| Both in full | £5 | £50 | £55 |
+| Both with a credit for reserves already charged | £5 | £50 − £5 | £50 |
 
-<br>
+The first rule raises only a tenth of the intended sum. The third could be deliberate if the authority wants to charge the bank separately for access to reserves. If the sole aim is to reach the deposits, assessing them directly is simpler. Where a charge already applies to the reserves, credit the £5 against the assessment for the same institution and period.
 
-## Why unbacked claims break a ledger charge
+A credit needs boundaries. If the bank holds reserves against several products, allocate the relevant amount once. Cap the offset at the assessment on eligible claims. Carrying £100 of reserves on the last day of the month tells us little about average reserves during the month. Compare the [same time intervals](stamped-money-holding-charges-and-transaction-fees.md), publish reconciliation totals and allow an independent check without collecting everyone's shopping history.
 
-Suppose a bank, custodian or wallet provider holds 100 units of charged token money in reserve and issues 1,000 units of deposit claims against it to its customers.
-
-At an annual holding charge of 5 per cent, the ledger collects 5 units from the provider's 100-unit reserve. Charging all 1,000 units circulating as customer claims would collect 50 units. Ninety per cent of the circulating claims escape the charge.
-
-The [risks and challenges](../web3-network-coins/risks-and-challenges.md) page notes that wrapping charged coins in a smart contract cannot avoid a ledger charge—but that holds only when the wrapper is backed one-for-one. As soon as an intermediary issues more claims than the charged money it holds, it can offer customers near-uncharged balances while shrinking the base the charge collects from.
+A custody provider promising to keep all £1,000 on hand should be able to show where it is, who owns it and when it can be withdrawn. With £1,000 held in charged reserves the authority collects £50 there and no additional assessment is due. A deposit-taking bank could instead report and pay the additional £45 in the table. [Converting the bank to full reserves](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md) would also change how £900 of its lending was funded. The arithmetic of the charge supplies no reason on its own to make that change.
 
 <br>
 
-## One-for-one backing and transition
+## Who loses income?
 
-To keep a holding charge intact, the cleanest long-term rule is **one-for-one backing with no fractional-reserve banking in the charged currency**: every balance a bank, exchange or app promises to its customers is held in full on the ledger, where the holding charge applies automatically.
+**Incidence** means where a cost ultimately falls after people adjust. Suppose the bank must remit £50 from its own funds. It has ten customers, one with £550 and nine with £50 each. Compare three ways to cover the same annual bill. Hold balances and all other terms fixed for this first calculation.
 
-The rule covers balances that customers can spend or withdraw at any time. Someone who lends gives up the money until it is repaid, so a claim on a loan or lending pool is not a deposit and should not be offered as one. The holding charge [follows the coins to whoever holds them](../web3-network-coins/recommended-demurrage-implementation.md#how-lent-coins-are-charged), so lending does not let them escape it.
+| How the bank covers £50 | Customer with £550 | Each customer with £50 | Bank's owners |
+| --- | ---: | ---: | ---: |
+| 5% on each balance | £27.50 | £2.50 | £0 |
+| £5 per account | £5 | £5 | £0 |
+| Accept lower profit | £0 | £0 | £50 |
 
-Without that rule, intermediaries can keep a thin reserve of charged money on the ledger and let most customer balances circulate off-ledger without paying the charge. One-for-one backing works whoever issues the underlying currency—whether a central bank, a national token issuer or a permissionless Web3 network—and matches how on-ledger single-asset lending already transfers existing units rather than creating new ones.
+An account fee costs the small holder a tenth of the balance and the large holder less than 1%. Once the account is open, it gives neither a reason to pay a supplier one day sooner. Passing on the full bill as a percentage preserves that incentive. Both methods raise exactly £50 here.
 
-The trade-off is that banks can no longer expand credit elastically by creating new deposit money on demand, which can tighten lending during rapid shifts unless savers and lending pools fill the gap. For a nation moving away from a conventional banking system, full one-for-one backing may therefore not be practical in the initial stages. During a transition, fractional-reserve bank deposits can remain permitted temporarily provided law applies the same holding charge directly to those customer deposit balances.
+A bank could also cut deposit interest, raise loan rates or withdraw services in less profitable places. A lender adding five percentage points to £1,000 of loans for a full year would recover £50 if everyone agreed, paid and kept borrowing. New borrowers could go elsewhere. Existing fixed-rate customers might owe the same amount for years. If only those least able to switch accept the new terms, look at which firms lose credit as well as the average rate among firms that still borrow.
 
-<br>
-
-## The sovereign money proposal
-
-A separate reform—often called sovereign money or full-reserve banking—tackles money creation directly. Proposed in various forms by Irving Fisher (*100% Money*), the Chicago Plan and modern groups such as [Positive Money](https://positivemoney.org/uk/archive/sovereign-money-common-critiques/) and the [International Movement for Monetary Reform](https://monreform.org/), it would confine money creation to a public monetary authority and require banks to lend only money that already exists.
-
-<br>
-
-**The case for sovereign money**
-
-Supporters argue that ending private bank money creation would curb credit-fuelled housing bubbles, reduce household and private debt, make bank runs on payment accounts impossible and direct the gains from creating new money to the public budget rather than commercial lenders. An IMF working paper ([Benes and Kumhof, 2012](https://www.imf.org/en/publications/wp/issues/2016/12/31/the-chicago-plan-revisited-26178)) modelled substantial reductions in US public and private debt and output volatility under a full-reserve transition, though it represents one macroeconomic model rather than official IMF policy.
+[German research on negative policy rates](https://www.bundesbank.de/en/publications/research/research-brief/2023-56-negative-interest-rate-policy-665708) found banks more reliant on household deposits were more likely to charge negative rates on corporate deposits and increased their earnings from fees and commissions. That experience shows why examining the posted household rate alone can miss important adjustments. The study does not assign a specific share of a general currency charge to borrowers.
 
 <br>
 
-**The case against sovereign money**
+## Can a claim escape its backing's charge?
 
-Critics warn that cutting off elastic bank credit creation could starve productive businesses of finance, concentrate excessive power in a public committee deciding how much new money to issue and push credit creation into less regulated shadow-banking institutions. Public scepticism is also high: in a June 2018 referendum, [75.72 per cent of Swiss voters](https://www.electionguide.org/elections/id/3089) rejected a sovereign-money (*Vollgeld*) initiative.
+A wallet provider holds 1,000 tokens and issues 1,000 transferable receipts. People can pay with the receipts. The provider's pooled balance loses 50 tokens over the year. The contract has to say what a receipt now buys.
 
-<br>
+* If each receipt entitles its owner to a share of the pool, it now buys 0.95 tokens. A customer can see 100 receipts throughout and end up able to withdraw only 95 tokens.
+* If each receipt remains redeemable for one token, the provider must find 50 more. Interest on other assets, a customer fee or the owner's capital could pay. Without these, withdrawals by earlier holders may leave [later holders short](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md).
+* If the provider holds only 100 tokens and other assets against 1,000 receipts, a charge confined to the tokens collects five. The quality of the other assets governs solvency. The coverage rule governs the amount assessed.
 
-## How the two reforms fit
+A second firm can issue receipts for the first firm's receipts. Count the final customer's balance once when the intermediate claims are held exclusively for that customer. Check that an intermediary cannot claim the same credit twice or spend the backing for itself. Where two different people can spend two independent promises, tracing both back to one reserve is exactly what reveals the gap.
 
-Sovereign money and a holding charge answer two different questions, so neither replaces the other:
-
-| Question | Reform |
-| --- | --- |
-| Who creates money, and who captures the gain from creating it? | Sovereign money (public issuance) |
-| What does it cost to hold money idle once it exists? | A holding charge (demurrage) |
-
-Sovereign money alone leaves issued balances free to sit idle and does nothing to fund a shared Web3 network. A holding charge without one-for-one backing—or an equivalent direct charge on fractional-reserve deposits during a transition—leaves banks free to create off-ledger deposit balances that bypass the charge and fuel credit cycles.
-
-One-for-one backing settles part of the first question. Once it applies in full, banks can no longer create deposits in the charged currency, and lenders pass on existing units, as single-asset lending does in [collateral, liquidity and public-services deposits](../web3-tokens/collateral-liquidity-and-public-services-deposits.md). Each nation still has to choose who issues new units, how much they issue, who receives the gain and how long the transition lasts.
+Classifying every promise as money would also capture next year's wages and the farmer's unpaid invoice. Start with claims routinely usable for payments at face value or immediately convertible at a predictable price. Examine redemption delays, guarantees, transfers and actual use. A new name on an account need not change its availability. An investor who really accepts a year's wait and a risk of loss gives up a different service.
 
 <br>
 
-## Where productive credit comes from
+## Where does a loan leave the charge?
 
-Where lenders pass on existing money rather than creating new deposits, productive investment can draw on several sources: lending applications funded by savers seeking to avoid the full idle holding charge, capped-return and revenue-linked finance explored in [Contributionism](https://docs.contributionism.io), and public investment banks (such as regional public-capital funds proposed by David Schweickart) that allocate long-term credit to local priorities. Public banks can widen access where private finance falls short, though they carry a persistent risk of political favouritism and poorly screened loans; Contributionism examines organisational financing in full.
+Alice lends Bob 1,000 existing coins for a year. Bob pays the oven maker immediately. Suppose the maker holds the coins for that year at 5%. The maker owes 50. Alice owns a claim on Bob, who still owes 1,000 unless the contract says otherwise.
+
+Now let Bob also pledge 1,000 of his own coins, charged at 3%. They fall to 970. If the loan agreement separately reduces the debt to 970, Bob can use the remaining collateral to settle it. Alice receives 30 less because of the loan terms. The collector receives 30 from the collateral and 50 from the oven maker. Adding a further 30 for the reduction in Alice's claim would count income nobody collected.
+
+Bob could have spent his own 1,000 on the oven and ended with the same number of coins. The arrangement needs some other benefit to justify it. A baker with no coins to pledge needs someone willing to [bear a loss](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md). Test the effect on that baker separately.
+
+Finance can come from a bank, a saver, an investor sharing revenue or a public lender. [David Schweickart's proposal](https://dschwei.sites.luc.edu/intrvwds.pdf#page=6) allocates public investment funds to regions and uses public banks. Such lenders could serve neglected areas. They also have to screen projects and resist political favouritism. The [choice of funding for wages and equipment](../money-creation-banking-and-credit/financing-working-capital-and-investment.md) remains open under either charging rule.
 
 <br>
 
-## What remains open
+## Which routes remain outside the system?
 
-Two large practical questions remain untested at national scale. First, how a country transitions existing mortgages, loans and commercial bank deposits onto a fully backed token ledger without disrupting credit or triggering sharp price changes. Second, whether lending funded strictly from existing balances would supply enough flexible working capital during rapid economic shifts, or whether credit would migrate into unregulated near-money substitutes outside the backing rule.
+Physical cash can stay outside an account charge. Requiring stamps has access and enforcement costs. Leaving small notes uncharged preserves a practical reserve during outages, though users with secure storage may accumulate larger amounts. A [changing conversion rate between cash and deposits](https://www.imf.org/en/blogs/articles/2019/02/05/blog-cashing-in-how-to-make-negative-interest-rates-work) could extend a negative rate to notes, at the cost of different prices in cash and electronic units.
+
+A [network coin and a payment token](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) can have separate issuers and separate rules. Paying a fee in the coin to transfer a token leaves open whether the token is charged. Foreign accounts and claims issued outside a participating system can provide further alternatives.
+
+Trying to reach every substitute could require intrusive monitoring or restrictions on withdrawal. If people with the most choice can switch cheaply and the remaining burden falls on households keeping money for rent, that is a reason to reconsider the charge. Compare [protecting necessary balances](exemptions-thresholds-and-reduced-rates.md) with leaving ordinary payments uncharged before extending enforcement.

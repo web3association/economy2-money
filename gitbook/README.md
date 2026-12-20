@@ -2,33 +2,40 @@
 
 <figure><img src=".gitbook/assets/money-header.png" alt=""><figcaption></figcaption></figure>
 
-People have long used money to exchange goods and services, compare prices and save for later. Its form has varied from commodities such as grain and silver to coins, banknotes and bank deposits. What makes any of them useful as money is the confidence that others will accept them in payment.
+A farmer has delivered grain to a mill. The mechanic has the part to repair the tractor and needs payment today. The mill will pay next week, too late for the farmer to sow. Would it help more to pay earlier, offer credit, share a tractor or change the money people use?
 
-Money can usually be kept for longer and at less cost than many of the things it buys. A grower with ripe fruit may have only days to sell it. A worker cannot sell yesterday's labour. A buyer with money to spare can wait for better terms.
+People need to be able to pay one another in time, finance useful work and share the benefits when more can be produced. Whoever controls money and credit can influence who trades, on what terms and who can afford to refuse.
 
-Silvio Gesell proposed demurrage, a small, regular charge on holding money, to reduce that bargaining advantage. Web3 networks can apply the charge directly to balances on a shared ledger and use the proceeds to pay for running the network.
+In [an economy with a trusted currency and accountable institutions](choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md), protect everyday payments, keep several sources of finance open and secure access to essentials. A trading group can start by [settling debts between members](implementation-and-transition/how-should-alternative-exchange-systems-be-introduced.md). The [available evidence](evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md) tests parts of these proposals. The full combination remains untested.
 
 <br>
 
 ## Outcomes
 
-* Money circulates and does its job of helping people exchange, rather than being held back from those who need it.
-* People who hold money have no built-in advantage over people who sell goods and their own labour.
-* Money, network coins and the influence that comes with them are widely spread rather than building up in a few hands.
-* Networks have a lasting income to pay for their operation, maintenance and improvement and, in time, wider public goods.
-* Using a network stays affordable for everyone.
-* Communities and nations can have money that suits their own needs, without one failed experiment putting a shared network at risk.
+* People can reliably exchange goods and services with one another.
+* People can meet their needs and benefit from increases in society's productive capacity.
+* People can compare prices, make payments and enter long-term agreements with confidence in the value of money.
+* People can save for future needs without taking unsuitable risks.
+* Individuals and organisations can finance worthwhile activities on reasonable terms.
+* People can refuse unreasonable terms even when they have less time to wait than the other party.
+* No small group gains lasting economic or political control through owning, issuing or managing money.
+* Payments and finance remain dependable through crises and changes in production, demand and technology.
+* People retain control over their financial decisions, privacy and participation in different systems of exchange.
+* Communities can choose and improve their own arrangements while continuing to trade with others.
 
 <br>
 
 ## Recommendations
 
-* **Charge for holding money:** Apply [demurrage](money/demurrage.md), a small, regular and predictable charge on balances, so that keeping money idle has a cost.
-* **Charge for holding the network coin:** Apply the same principle to [each Web3 network's own coin](web3-network-coins/why-apply-demurrage-to-the-network-coin.md), which every user, node operator and application depends on being able to obtain.
-* **Fund the network from the charge:** Send collected coins to [a treasury](web3-network-coins/recommended-demurrage-implementation.md) that spends them on node operation, maintenance and development, rather than burning them or returning them to holders.
-* **Keep transaction fees minimal:** Set [fees](web3-network-coins/who-pays-under-holding-charges-and-transaction-fees.md) only high enough to allocate resources and prevent spam.
-* **Reduce the rate for productive uses:** Give staking, exchange liquidity, lending and contract collateral [a lower rate](web3-network-coins/stable-demand-incentives-and-network-effects/README.md)—never zero once the charge is running, even when qualifying uses stack—and adjust reductions if low-risk positions keep a zero or positive net return over prolonged periods without real risk of loss.
-* **Require one-for-one backing for deposits:** Stop banks, exchanges and apps from running fractional reserves in a charged currency, so [every balance they promise is held in full on the ledger](money/who-creates-money.md) and pays the holding charge—or charge fractional-reserve deposits directly during a transition where full backing is not yet in place.
-* **Separate the network coin from tokens:** Keep the coin's policy simple and predictable, and let communities issue [token money](web3-tokens/token-money-design-and-governance.md) with their own supply and demurrage rules.
-* **Put national money to work:** Where a nation issues token money, let it serve as [contract collateral, liquidity and a deposit for public services](web3-tokens/collateral-liquidity-and-public-services-deposits.md) at a reduced charge. The [Tax documentation](https://tax.economy2.org/non-distortionary-taxes/public-services-and-collateral-in-the-currency) covers who would hold a deposit.
-* **Pilot before relying on it:** Introduce the charge through [a time-limited trial](web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge.md) with a published budget, a fixed review date and a way to stop, measuring voluntary balances, asset switching and network funding before expanding it.
+* **Currency:** Use a [common, publicly accountable unit](choosing-a-monetary-system/should-people-share-the-same-currency.md) where the advantage over separate currencies with efficient conversion persists through different shocks and people agree how to share losses. Keep other ways to pay open.
+* **Payments:** Provide [protected spending balances](choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md), affordable transfers between providers, public money including cash and an independent way to pay when the usual service fails.
+* **Money creation:** Keep [supervised bank lending that creates deposits](choosing-a-monetary-system/who-should-create-money.md) where owners bear losses first and customers can move protected balances if a bank fails.
+* **Finance:** Give borrowers, including those without property, [competing sources of finance](choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md) with repayments timed to expected earnings.
+* **Purchasing power:** Retain a [credible low inflation target](choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) where it works, allow time to recover from shocks and publish the effects on prices, earnings and debts.
+* **Other ways to exchange:** Use [clearing, mutual credit, pooled commitments or direct provision](choosing-a-monetary-system/when-should-alternatives-to-money-be-preferred.md) where they meet needs more reliably or at lower cost than prompt payment and ordinary credit.
+* **Economic security:** Secure [essentials and a minimum income](choosing-a-monetary-system/should-everyone-receive-a-dividend.md) independently of variable payments from [a shared surplus](dividends-and-access-to-production/social-wealth-funds-and-productive-assets.md), new money or holding charges.
+* **Monetary dividends:** [Pay a dividend from new money](choosing-a-monetary-system/should-everyone-receive-a-dividend.md#should-the-issuer-pay-everyone-when-more-money-is-wanted) only if a lasting need for extra balances remains after lending and repayments, supply can respond, the issuer can withdraw any excess and the authorised payment improves on [other ways to issue money](monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md).
+* **Holding charges:** Keep ordinary money free of [demurrage](choosing-a-monetary-system/should-holding-money-carry-a-charge.md), a recurring charge on balances, and consider a [voluntary, reversible trial](implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md) only if unequal power to wait still harms others after simpler remedies and the trial protects essential funds.
+* **Required balances:** Keep essential services open to people without savings and require [security for a specific obligation](choosing-a-monetary-system/should-people-be-required-to-hold-money.md) only when the protection justifies the cost and less restrictive options fall short.
+* **Control:** [Limit the powers of issuers, providers and automated agents](choosing-a-monetary-system/who-should-govern-monetary-systems.md), protect privacy and give people effective ways to challenge decisions, change providers and withdraw permission.
+* **Transition:** [Test changes in stages](implementation-and-transition/a-practical-sequence-for-monetary-reform.md), protecting existing agreements and expanding only when the gains justify the costs and people can still pay, borrow and leave safely.

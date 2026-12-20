@@ -1,67 +1,87 @@
 ---
-description: "How automation changes the need to earn and spend money, and why its distribution still matters when necessities are free."
+description: "How free goods, automated production and shared services change the reasons to earn, spend and hold money."
 ---
 
 # Will superintelligence make money unnecessary?
 
-Superintelligence could make it possible to meet most basic needs without money. Even then, money would remain useful wherever people use prices to allocate scarce resources or [choose to reward others](paying-for-free-goods.md).
+A household gets a textbook for free. A machine bakes its bread. The family still has to find £800 for rent by Friday. Which part of its need for money has disappeared?
+
+The textbook bill has gone. The bread bill depends on who controls the bakery and what they charge. If a family member used to earn £500 a week baking, the need to find money elsewhere may have become more urgent.
+
+**Superintelligence** here means the ability of advanced artificial intelligence to perform a wide range of intellectual tasks at a speed and scale beyond unaided human ability. Consider separately what a system can work out, what people and machines can actually deliver and who has a right to the result. An improvement in one can leave the others unchanged.
 
 <br>
 
 ## The declining need to earn money
 
-Superintelligence can take over the work that earns a family its income. Losing a wage leaves the rent due. Getting a home rent-free removes a bill.
+A tenant pays £800 a month from wages. Suppose an income guarantee now covers the £800. The tenant can keep the home during a gap in paid employment. The landlord still receives £800 and the authority paying the guarantee still needs a way to finance it.
 
-A basic income or dividends from widely shared ownership of automated production can reduce the need to sell one's labour. People who receive that income in money may still buy everything they need. Direct access to housing, food and other necessities reduces how much money they need in the first place.
+Give the tenant a secure right to occupy the home without paying rent instead. The tenant's need to earn and spend that £800 disappears. Someone must still arrange repairs, decide who can move into vacant homes and settle any remaining debt on the building. Those obligations may still be in pounds.
 
-The order of these changes matters. People who lose their earnings before they gain access to what machines produce can find even cheaper goods beyond their reach.
+A third possibility is that a machine takes over the tenant's job first. Even if the cost of building another home falls sharply, the rent on this one may stay the same. A reliable transition depends on the order in which [work, income and access change](what-happens-when-human-labour-becomes-less-necessary.md).
 
 <br>
 
 ## The declining need to spend money
 
-People need less money when things they used to buy become free. Digital goods are likely to come first. Once a textbook exists, superintelligence can translate it and tutor each reader at almost no extra cost, so anyone with a suitable device can learn without paying.
+Suppose a community pays once to commission a textbook and permits everyone to copy it. Another reader can benefit at very little additional cost. A tutor responding to every question still uses computing capacity. A teacher spending an hour with one pupil cannot devote that hour to another pupil at the same time.
 
-Physical goods also need materials, energy and land, so they are likely to become cheap before they become free. A community could share the remaining cost of basics such as clothing and let everyone take what they need.
+Machines could eventually deliver some physical goods in abundance too. Even then it helps to distinguish four cases.
 
-Cheap production is not enough on its own. If one company controls access, it can keep charging, and people still need money to pay.
+| Offer to the household | What still limits access? | Who might still use money? |
+| --- | --- | --- |
+| An open design anyone can copy | A device, knowledge and the ability to make the object | The person obtaining materials or equipment |
+| A free loaf from a public bakery | The agreed allowance, stock and opening times | The bakery buying flour and electricity |
+| A cheap loaf sold by several bakeries | Income and the ability to reach a shop | Customers and suppliers |
+| An unlimited service using facilities the community already maintains | Continued provision of those facilities | Possibly nobody for that service, even if other trades continue |
+
+A price of zero can mean another person pays, the cost of an extra user is negligible or supply is ample enough that nobody needs to ration use. Check what happens when the next thousand people ask at once.
+
+<br>
+
+## Which functions can disappear separately?
+
+Money lets people compare values, settle exchanges, carry purchasing power through time and specify future obligations. These [functions of money](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md) can come apart. Follow a school arranging lunch.
+
+| Function | What could replace it? | What brings it back? |
+| --- | --- | --- |
+| Unit of account | Plan ten recipes using quantities of flour, oven hours, nutrition and time | The school needs to compare bids or decide what else it could afford with the same budget |
+| Medium of exchange | Supply meals by entitlement and swap spare ingredients directly | A farm needs a means of payment it can use with an unrelated repairer |
+| Store of value | Guarantee future meals or reserve grain | The family wants to preserve the option to meet a different, unforeseen need |
+| Standard for deferred payment | Promise 100 lunches each day next term | The school and bakery want a common way to settle changes, cancellations or compensation |
+
+A planner might calculate that giving the school another oven hour would cost the town 40 loaves elsewhere. This is an opportunity cost. Even if the planner expresses it as £40, nobody has necessarily acquired a transferable £40 claim. Conversely, a family can keep savings in another asset, let an agent convert it at checkout and still pay every bill in pounds.
 
 <br>
 
 ## What remains scarce?
 
-Even if building a home costs almost nothing, only a limited number of homes can overlook a particular bay. Some limits arise from choices people make. A private club might restrict membership to keep the group small enough for members to know one another.
+A machine could make another house without finding another plot overlooking a particular bay. A club may choose to stay small so its members know one another. Someone may want an hour with a particular musician, even when an excellent performance is available to everyone.
 
-Scarcity creates a need to decide who gets access. A community can [allocate places by lottery, rotation or priority](direct-exchange.md). Where it chooses to sell them, the distribution of money helps determine who gets in.
+Scarcity requires a way to choose among incompatible uses. A sale is one option. [Priority, rotation, a lottery or a negotiated exchange](direct-exchange.md) may suit the purpose better. Where an allowance can be passed on, ask whether it is becoming a new means of payment.
 
 <br>
 
 ## What happens to purchasing power?
 
-As ordinary goods become cheaper, the same sum of money buys more of them. Once anyone can obtain as much as they need for free, having more money gives them no further advantage in obtaining those goods.
+If the price of bread halves, every pound buys twice as much bread. If a household's bread budget falls from £6 to £2 at the same time, it can afford four loaves at 50p instead of six at £1. With a secure right to ten loaves a week, its money income could fall to zero without affecting its access to bread.
 
-If incomes stay the same, households can spend the money they save on other things. If many bid for the same limited supply of homes, rents and land values can rise. Some of the gains from cheaper necessities then pass to landowners.
-
-A household can afford more of almost everything it uses each day and still find it harder to live where it wants.
+The family can still be worse off if it loses the ability to choose a supplier, move home or pay an unexpected bill. A right tied to a workplace or a place of residence can be worth a great deal while a person stays and very little on the day they need to leave. Compare [who benefits from cheaper production](who-benefits-from-increasingly-abundant-production.md) across the whole household budget.
 
 <br>
 
 ## Why distribution and circulation still matter
 
-People with large balances can outbid others for scarce assets and direct a disproportionate share of financial support towards the activities they favour. Even when everyone has enough to live on, concentrated purchasing power can give a few people considerable influence over the opportunities available to others.
+Where everyone can obtain the bread they want freely, a millionaire cannot use money to secure any more useful bread. The same person can still bid for land near the bakery, buy the business that controls its equipment or direct substantial payments towards [projects they value](paying-for-free-goods.md).
 
-[Demurrage](../money/demurrage.md) makes it costly to leave money idle and gives holders a reason to spend, lend or invest. A treasury can return the proceeds to circulation by paying a wider group of contributors.
-
-Money can still change hands frequently and keep returning to the same landowners or organisations. To judge whether a holding charge helps spread economic power, examine both how readily money circulates and whose share of it grows over time.
+If households save £100 a month on necessities and bid an extra £100 for the same limited homes, a landlord could eventually receive the gain. If they can build elsewhere, negotiate longer leases or obtain housing directly, the effect can be different. A pound passing through many hands can keep ending up with the same owner. A [holding charge](../money/demurrage.md) could prompt further transfers. To judge its effect on [concentration](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md), measure who can refuse terms and obtain alternatives alongside financial holdings.
 
 <br>
 
 ## How does the role of money change?
 
-**Superintelligence does not make money unnecessary.** It changes what people primarily use it for.
+At one limit, everyone can freely obtain whatever they want, now and later. Nobody needs to promise an exchange, save for a shortage or compete for access. A transferable claim would confer little extra freedom. At another limit, production is almost effortless but one owner can exclude everyone else. A cheap production process could then coexist with very expensive access.
 
-As automation reduces the need for paid work and more goods and services become freely available, receiving wages and paying for necessities become less important uses of money. People increasingly use it to support the people, projects and communities they care about and to secure access to scarce assets and experiences they value.
+Between those limits, remove the need to pay where provision works better without charging each user. Keep a dependable common unit and accessible payment options for exchanges people still choose. Protect [access to essentials](../dividends-and-access-to-production/why-distribute-purchasing-power.md) through changes in employment. Test whether people can leave an arrangement without losing the means to live.
 
-An automated wallet can exchange other assets for a currency moments before a payment. Even if people regularly spend that currency, they may have little reason to hold it between payments.
-
-That makes [uses that sustain demand for a currency or network coin](automated-asset-switching.md) more important. People can hold funds as collateral for the duration of a contract, provide liquidity so others can exchange assets or stake coins to secure a network. Each gives people a reason to keep funds committed even when their next payment is months away.
+The need to hold a particular currency is a further question. [An automated wallet](automated-asset-switching.md) could acquire money moments before payment while a dealer carries the balance for months. A successful payment says little about [who wants to keep the money](will-people-still-want-to-hold-money.md).

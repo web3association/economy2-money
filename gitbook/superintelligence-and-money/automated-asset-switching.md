@@ -1,70 +1,82 @@
 ---
-description: "How automated wallets manage public-service deposits, collateral and spare balances, and what makes a holding charge effective."
+description: "What an automated wallet may do, who holds the money after a trade and how to keep paying when many agents switch at once."
 ---
 
-# How does superintelligence affect the effectiveness of demurrage?
+# What happens when financial agents manage our money?
 
-Superintelligence makes it easier to keep savings in other assets and buy a currency just before a payment. It also makes it easier to maintain a deposit, secure a contract and find productive uses for money between payments.
+A shop has 500 local units and owes a supplier exactly 500 in one month. Its wallet can leave the money where it is, convert it into pounds or lend it until the day before payment. The shopkeeper asks the wallet to save money. How much risk may it take with the delivery of next month's flour?
 
-**A wallet can reduce the time it takes to acquire money. It cannot shorten the period for which a deposit must remain funded.** The effect of demurrage therefore depends on why people hold the currency and what they can do with it while it is committed.
+An agent acts on a person's behalf within powers they grant. Predicting the cheapest route, recommending it, reserving a quote and moving money are different powers. A service can be good at the first task while the shopkeeper has a strong reason to keep the last decision.
 
 <br>
 
 ## The declining cost of exchanging assets
 
-An automated wallet can compare the holding charge due before the next payment with the cost of exchanging into another asset and back. As conversion costs fall, switching can pay even over short periods. The wallet still needs to account for changes in exchange rates, delays and the cost of missing a payment.
+Assume one local unit trades for £1, a simple annual holding charge of 1% on the original balance and no income on pounds. For a month the charge costs 500 × 1% ÷ 12, about 0.42 units. The shop must find that much extra to settle a bill for exactly 500. A 1% fee to redeem today would cost five units before any cost of buying back.
 
-For a currency used only at checkout, payment volume can rise while customers hold very little. A dealer who takes over their balances may recover the holding cost through the difference between buying and selling prices. Customers can then pay part of the charge indirectly.
+Now let a dealer offer a cheaper route out and back. Include both legs and the gap between quoted buying and selling prices once. Assume unchanged prices, immediate settlement and no other risk for the moment.
 
-<br>
+| Time until the bill | Charge avoided on 500 | Saving if switching costs 20p | Saving if switching costs £5 |
+| --- | ---: | ---: | ---: |
+| One month | £0.42 | £0.22 | −£4.58 |
+| Six months | £2.50 | £2.30 | −£2.50 |
+| Twelve months | £5 | £4.80 | £0 |
 
-## Temporary and persistent demand for money
+The five-unit redemption fee alone takes a year of charges to recover on these assumptions. With a 20p round trip, the threshold is 0.2 ÷ 5 of a year, about 14.6 days on a 365-day basis. A better agent can lower the cost of finding a quote. It cannot make a dealer supply the other side of every trade at that price.
 
-| Reason to hold money | How long is the balance needed? | What can a wallet change? |
-| --- | --- | --- |
-| Purchases and taxes | Until payment clears | Acquire the currency just before settlement |
-| Emergency reserves | While a failed conversion could leave a bill unpaid | Reduce the reserve if another payment route is reliable |
-| Public-service deposits | Throughout registration, subject to agreed relief | Maintain the minimum and choose among qualifying assets |
-| Contract collateral | Until the secured obligation ends or the other party releases the collateral | Substitute another approved position if the agreement permits |
-| Lending and exchange liquidity | While funds are committed to borrowers or available to traders | Compare earnings, charges, risk and withdrawal terms |
-| Network staking | While coins secure the network and during any withdrawal delay | Choose how much to commit beyond other obligations |
-
-A minimum deposit creates demand for the amount required. A member can still keep most of their wealth elsewhere. Demand above the minimum depends on the currency's usefulness, reliability and the terms available to holders.
+If the local unit rises to £1.02 before the shop buys back, 500 units cost £510. That £10 change overwhelms a 22p expected saving. If the bill is in pounds instead, holding the local units until the last moment exposes the shop to the opposite movement. Start with the [currency and date of the obligation](../monetary-systems-and-monetary-policy/currencies-for-countries-local-communities-online-communities-and-games.md).
 
 <br>
 
-## Public-service deposits and financial commitments
+## Where did the 500 units go?
 
-As part of its membership arrangements, a nation could require adults who register for the full range of public services to maintain a [minimum deposit](../web3-tokens/collateral-liquidity-and-public-services-deposits.md). It could require a share in the national currency and accept recognised network coins for the remainder. If either qualifies for the whole deposit, an agent can move between them without affecting eligibility.
+If the shop sells them to a dealer, the dealer now holds them. It might resell them to someone paying tax tomorrow, wait a month for the shop to return or quote a lower price because holding them costs money. A dealer selling to another dealer moves the problem along. If the issuer redeems and cancels the units, the stock can instead shrink.
 
-The deposit belongs to the member. Using it as security for a claim requires a separate agreement and a process for deciding when compensation is due. The holding charge accrues while the deposit is maintained.
-
-A reduced holding charge can reward members who keep their deposits in approved lending or liquidity positions. The rules should give members time to correct a shortfall and specify any penalties for deliberately failing to meet the requirement. Members without savings could build the deposit from a citizen's dividend. Members should be able to [withdraw funds during hardship](https://tax.economy2.org/non-distortionary-taxes/public-services-and-collateral-in-the-currency) and rebuild the deposit afterwards. Urgent care should remain available to everyone.
+In the first case a customer can appear to avoid the whole charge while paying for it indirectly in the dealer's price. In the second, the issuer needs something to deliver on redemption. For a fixed stock of network coins someone still holds every coin. A treasury collecting a fixed fraction can receive the same number while the value of that income falls. Compare [voluntary inventories and compulsory balances](will-people-still-want-to-hold-money.md) before inferring demand from transaction volumes.
 
 <br>
 
-## Automating the productive use of money
+## What if all the wallets choose Friday afternoon?
 
-With the member's permission, a wallet can monitor the qualifying balance and replenish deductions from earnings or other funds. Even a member who spends very little may need to acquire more currency regularly to keep the deposit funded.
+Suppose 100 shops each have £500 and must deliver 500 local units by 4 pm. Set fees aside and hold the rate at £1 per unit. Suppliers receiving the units will keep them until the next day. Twenty thousand units are offered for sale by other customers and the dealer has 10,000 of its own available. No further deliveries can clear today.
 
-Where the rules allow, the same deposit can secure an agreement and finance borrowers or provide exchange liquidity. A wallet can compare the income and reduced holding charge against the risk of loss and the time needed to withdraw. A position that earns more but cannot meet a claim when it falls due may be unsuitable as collateral.
+The agents request 50,000 units. Only 30,000 can reach them in time. Filling complete orders in sequence serves 60 shops and leaves 40 without units. Dividing equally gives each shop 300 and leaves every one short by 200. The value of that choice depends on whether a part payment secures a delivery or triggers the same failure as paying nothing.
 
-<br>
+<figure><img src="../.gitbook/assets/friday-payments.svg" alt="One hundred shops need 50,000 units. Sellers and dealer can supply 30,000 before closing. Sixty shops can settle in full or all can pay 300. Keeping 200 each in advance can close the gap."><figcaption></figcaption></figure>
 
-## The importance of consistent financial incentives
+If each shop had kept 200 in advance, orders for the remaining 300 each would fit the 30,000 available. That conclusion assumes the advance purchases came from other holders or earlier supply. If they depleted the same dealer and sellers by 20,000, only 10,000 would remain on Friday. The shortfall would be unchanged. The same shortage can now interrupt more deliveries. Each shop holds 200 and needs 300. The remaining 10,000 supplies 33 complete orders of 300 with 100 left. Without the early purchases, 60 shops could pay in full. The remaining 67 shops now hold 13,400 between them. Together with the 100 unused units, that could settle another 27 bills if they agreed to pool balances and choose who goes first. A promise to repay the other shops later would transfer risk to them. Check whose inventory backs each fallback and who can share it.
 
-A wallet following the rules can still defeat their purpose. If eligibility depends on the balance on one date each year, an agent can acquire the currency for that date and sell it the next day. A continuous commitment requires evidence that the funds remained available throughout the agreed period.
-
-The same principle applies to reduced charges. Reward genuine lending, usable liquidity and collateral that stays locked for an agreed period. Otherwise agents can supply unused markets or withdraw coins early simply to obtain a discount.
-
-Where one balance qualifies for several reductions, count it once and keep the combined charge above zero. Review the reductions if fees and rewards consistently cover or exceed the charge with little risk of loss. A positive charge alone cannot prevent passive accumulation.
+Return to the case with no early purchases. What if the suppliers sell half of each receipt back before the deadline? The first 60 complete payments release 15,000 units for another 30 shops. Their receipts release 7,500, enough for the final ten. Extra rounds need time and buyers for the pounds offered. A locked settlement window can turn an adequate daily flow into a missed deadline.
 
 <br>
 
-## What determines whether demurrage remains effective?
+## When is a reserve worth keeping?
 
-Check where the money goes when idle balances fall. More credit reaching borrowers or deeper markets for exchange can be useful outcomes. Frequent transfers between a holder's own accounts achieve neither.
+Keep 200 units for a month at 1%. The charge is about 17p. Suppose a failed payment costs £80 in lost production. If the reserve cuts the chance of failure by one percentage point, it saves 80p in expected loss. If it cuts it by one tenth of a percentage point, it saves 8p.
 
-For a national currency, measure how much people hold beyond required deposits, what it costs households to maintain them and whose share of the currency grows. For a fixed-supply network coin, selling transfers the charge to another holder. Even if the treasury collects the same number of coins, a fall in their value can leave it unable to pay for the same work.
+The break-even reduction is about 0.21 percentage points before other costs. A partial reserve may provide no protection when a complete outage prevents obtaining the remaining 300. Compare holding the full bill, paying early, agreeing to pay pounds, obtaining a guaranteed quote with delivery and maintaining an independent payment route. A household unable to absorb a large loss may reasonably insure even where the average financial return looks poor.
 
-Before [changing the rate](adjusting-holding-charges.md), compare holding periods, actual conversion prices and merchant renewals. If people maintain their deposits but move every spare unit elsewhere, the requirement is working. It tells us little about whether people would willingly hold more.
+The [Financial Stability Board's assessment of AI in finance](https://www.fsb.org/2024/11/fsb-assesses-the-financial-stability-implications-of-artificial-intelligence/) identifies common providers and correlated behaviour as possible sources of instability. The Friday figures are an illustration. Test whether agents actually use the same quotes, deadlines, providers and responses to bad news. They could also spread demand by arranging payments earlier.
+
+<br>
+
+## What authority should a person delegate?
+
+A shop could give its agent the following instructions for an initial trial.
+
+* Read the invoice and compare the full cost of payment routes. Show the amount the supplier will receive, when it will clear and how long the quote lasts.
+* Protect the 500 units due and any charge needed before settlement. Permit spending from a separate allowance for explicitly approved suppliers. Ask before adding a payee or changing the currency of an obligation.
+* Do not borrow, pledge the balance, lock it in an investment or treat a possible future refund as available cash without separate authority.
+* Stop and alert the shopkeeper if a quote expires, payment status is uncertain or a fallback depends on the failed provider. Check whether the first payment settled before trying again.
+
+A tighter mandate may miss savings. Compare the actual fees, failures and staff time against a scheduled bank transfer and a simple balance alert. Require the service to disclose commissions and whether it trades against the customer. An agent paid by the dealer can choose the route that earns the highest commission even when its displayed fee is zero.
+
+<br>
+
+## Who can intervene when a payment goes wrong?
+
+Let the user inspect what the agent was authorised to do, revoke future authority and pay another way. Keep a record of the instruction, quote, amount, recipient and settlement status without making every purchase available to every service. Provide assistance outside the affected application.
+
+Stopping the next transfer cannot return a payment already settled. Agree in advance who advances funds while a dispute is investigated, who covers an unauthorised conversion and how to challenge the provider's account. A system that can act faster than the user can respond needs limits in place before it acts.
+
+Begin with advice and routine transactions whose maximum loss the user understands. Extend authority only when the service beats the simpler alternative through failed conversions, common outages and disputed payments. The [public authority overseeing money](adjusting-holding-charges.md) faces a related problem on a much larger scale.

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="724" height="385" viewBox="0 0 724 385" role="img" aria-labelledby="title desc">
+  <title id="title">Three ways to pay for a £2 loaf</title>
+  <desc id="desc">Bob can use the coin at once. In this card example he waits for a payout of £1.98. Two tokens can be transferred before they are redeemed for pounds.</desc>
+  <rect width="724" height="385" rx="16" fill="#f5f8f6"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#183e3a">
+    <text x="24" y="38" font-weight="bold" font-size="23">What can Bob spend after selling the loaf?</text>
+    <g font-size="15" font-weight="bold" fill="#416861">
+      <text x="26" y="83">Method</text>
+      <text x="157" y="83">At the till</text>
+      <text x="469" y="83">For the next purchase</text>
+    </g>
+    <g transform="translate(0 96)">
+      <rect x="16" width="692" height="79" rx="10" fill="#fff" stroke="#d1e2d9"/>
+      <text x="27" y="46" font-size="20" font-weight="bold">Cash</text>
+      <text x="157" y="46" font-size="19">£2 coin accepted</text>
+      <path d="M380 39h58v-6l11 8-11 8v-6h-58z" fill="#207865"/>
+      <text x="469" y="34" fill="#12634e" font-weight="bold" font-size="20">£2 in cash</text>
+      <text x="469" y="58" font-size="17">Available immediately</text>
+    </g>
+    <g transform="translate(0 186)">
+      <rect x="16" width="692" height="79" rx="10" fill="#fff" stroke="#d1e2d9"/>
+      <text x="27" y="46" font-size="20" font-weight="bold">Card</text>
+      <text x="157" y="46" font-size="19">£2 approved</text>
+      <path d="M380 39h58v-6l11 8-11 8v-6h-58z" fill="#207865"/>
+      <text x="469" y="34" fill="#12634e" font-weight="bold" font-size="20">£1.98 on payout</text>
+      <text x="469" y="58" font-size="17">After a 2p fee</text>
+    </g>
+    <g transform="translate(0 276)">
+      <rect x="16" width="692" height="79" rx="10" fill="#fff" stroke="#d1e2d9"/>
+      <text x="27" y="46" font-size="20" font-weight="bold">Token</text>
+      <text x="157" y="46" font-size="19">Two tokens received</text>
+      <path d="M380 39h58v-6l11 8-11 8v-6h-58z" fill="#207865"/>
+      <text x="469" y="34" fill="#12634e" font-weight="bold" font-size="20">Two tokens</text>
+      <text x="469" y="58" font-size="17">Pounds on conversion</text>
+    </g>
+  </g>
+</svg>

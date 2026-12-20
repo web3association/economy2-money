@@ -1,72 +1,85 @@
 ---
-description: "Why electricity and computing credits can work within a network and why a national currency should be independent of either resource."
+description: "What a promise of electricity or computing work buys, when it can circulate and who bears a shortage."
 ---
 
 # Could energy or computing capacity serve as money?
 
-Electricity and computing credits can serve as money among people who can reliably use them. For general exchange, keep the currency independent of the price and availability of any one resource.
+A bakery accepts 100 electricity credits for bread. Each entitles the holder to one kilowatt-hour. The ovens need 100 kilowatt-hours tomorrow morning. Has the bakery secured its power?
 
-Society benefits when superintelligence makes energy and computing more abundant and affordable. If savings, wages and debts are denominated in those resources, the same advances can sharply reduce what those savings and wages buy. A sudden shortage can make debts harder to repay just when households are already struggling with higher bills.
+It has if the issuer can deliver on the right connection, at the right time and fast enough to operate the ovens. A claim on power available at noon on another grid may be valuable to somebody else. The bakery still needs a way to make the exchange.
 
 <br>
 
 ## Why energy and computing capacity are attractive forms of money
 
-As machines take on more work, producers across the economy need electricity and computing capacity. A transferable claim on either gives people a reason to accept it even if they have little confidence in the local currency. Shann Turnbull proposed [local currencies tied to renewable energy](https://www.ethicalmarkets.com/wp-content/uploads/2012/03/WhatDefinesCapitalism.pdf) with a charge for holding them.
+If machines do more of the work, a claim on what keeps them running could interest many producers. A generator could finance construction by selling future electricity. A household expecting to use it could secure part of its future supply. A transferable promise would let the household pass unused power to someone else.
 
-What the holder can rely on depends on the arrangement.
+[Shann Turnbull proposed a currency redeemable in renewable electricity](https://hetecon.net/wp-content/uploads/2019/11/Turmbull1.pdf), including a charge for holding it. The idea is strongest where many people share a grid, expect to use the power and trust a redemption arrangement more than the local currency. A group of researchers could have similar reasons to exchange claims on a computing facility.
 
-| Arrangement | What the holder receives |
-| --- | --- |
-| Payment in electricity | Power delivered at an agreed time and place, which the recipient must use or store |
-| Redeemable credit | A provider's promise to supply a specified amount of electricity or computing work |
-| Currency linked to an energy price | A monetary unit whose value tracks a chosen price, with no right to physical delivery |
-| Currency backed by generating assets | A claim whose security depends on the assets, their earnings and the holder's rights if the issuer fails |
+Before comparing the proposals, establish what the holder can demand.
+
+| Arrangement | What the holder can claim | What can go wrong? |
+| --- | --- | --- |
+| Delivery of electricity | Power now at a specified connection | It arrives before the user needs it and storage is costly |
+| Redeemable credit | A provider's promise of a defined service later | The provider lacks capacity at the promised time |
+| A payment indexed to electricity prices | Money calculated from a reference price | The holder faces a different local price or cannot find a supplier |
+| A claim backed by generating assets | Rights over specified assets or receipts under the agreement | Selling the equipment takes time and gives up future output |
+| A share in a generator | A share of returns and any voting rights | Costs rise with revenues or the business makes a loss |
+
+All five can have a price in pounds. Only some entitle the holder to power. A community could also quote every contract in kilowatt-hours but settle the resulting debt in pounds. That changes who bears price changes without requiring every shop to arrange physical delivery.
 
 <br>
 
-## Unpredictable changes in supply and demand
+## When are two kilowatt-hours interchangeable?
 
-A breakthrough in generation or storage can bring large amounts of cheaper electricity to market. If the price of electricity falls faster than the price of other goods, savings denominated in kilowatt-hours buy less of those goods. People can depend on electricity more than ever while paying very little for each additional kilowatt-hour.
+A kilowatt measures a rate of power. A kilowatt-hour measures energy. An oven drawing ten kilowatts for ten hours needs 100 kilowatt-hours. A supply limited to five kilowatts could deliver the same amount in twenty hours. It cannot run that oven on its own.
 
-The opposite can happen quickly. A drought can reduce hydroelectric output, a storm can damage transmission lines and a heatwave can raise demand for cooling. Where supply cannot keep up, [electricity prices can rise sharply](https://www.eia.gov/EnergyExplained/electricity/prices-and-factors-affecting-prices.php). A borrower who owes a fixed quantity of electricity and earns income in another currency may have to give up more of that income to settle the debt.
+Suppose 100 units of midday generation can be sold for 5p per kilowatt-hour. Evening delivery costs 20p per kilowatt-hour. The midday claim is worth £5 at the quoted price and the evening claim £20. Store all 100 and recover 80 in the evening. The output is worth £16. Against selling at midday, £11 is available to cover storage, equipment wear, network charges, financing and risk. If these cost £12, selling at midday pays £1 more.
 
-Computing capacity presents a further difficulty. An hour on different processors buys different amounts of work. A provider can promise to complete a specified task to an agreed standard by a deadline. Better algorithms or hardware can still make that same task much cheaper to perform.
+A promise of 100 evening units using that store needs 125 midday units at the assumed 80% recovery. Issuing one evening claim per midday unit would leave the store short by twenty for every hundred promised. An issuer accepting redemptions at any hour must also cover days when demand peaks and generation falls together.
+
+The [US Energy Information Administration explains why prices vary by place and time](https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php). The prices and storage losses above are illustrative. A household tariff held steady throughout the day can shift the timing risk to a supplier that buys at varying prices.
+
+<br>
+
+## What does an hour of computing buy?
+
+Two machines can each run for an hour. One completes 60 usable jobs and the other 240. At £12 an hour the cost per completed job is 20p on the first machine and 5p on the second. A promise of 240 jobs requires four hours on the first or one on the second. Four consecutive hours are useless if the answer is due in an hour.
+
+Specify the task, data access, accuracy, response time, memory, availability and treatment of failed work. The [MLPerf inference benchmarks](https://docs.mlcommons.org/inference/benchmarks/) illustrate how a comparison can specify a workload, accuracy targets and time constraints. A successful benchmark run gives no guarantee of available capacity for an individual customer's workload tomorrow.
+
+An hour on named equipment protects access to that equipment. A contract for a completed task lets the provider adopt a more efficient method and keep the saving until competitors offer less. A credit for £12 of service leaves both the number of jobs and the equipment open. A provider can honour that credit at its own prices while reducing what it buys. Transferring any of the credits can be difficult if the next user cannot move their data or use the facility under acceptable terms.
+
+<br>
+
+## What happens when the service becomes cheaper?
+
+A worker agrees to receive the value of 1,000 kilowatt-hours each month. Another agrees to £200. Both initially earn the same when electricity costs 20p per kilowatt-hour. Each uses 200 kilowatt-hours a month at that price or the new price. Ignore standing charges, taxes and other price changes.
+
+| Electricity price | Indexed pay | Power bill | Left from indexed pay | Left from £200 |
+| --- | ---: | ---: | ---: | ---: |
+| 10p | £100 | £20 | £80 | £180 |
+| 20p | £200 | £40 | £160 | £160 |
+| 40p | £400 | £80 | £320 | £120 |
+
+The indexed contract covers more power than the worker needs. It also changes the budget for rent and food. Indexing just 200 kilowatt-hours and fixing the rest at £160 would leave £160 after the bill in each case, provided the reference price matches the bill. The employer now bears the power price risk on that portion.
+
+A borrower owing 1,000 kilowatt-hours and earning pounds faces the reverse exposure. A doubling of the price doubles the pounds needed to settle. A generator able to deliver the promised output may prefer that debt because its production matches the obligation.
 
 <br>
 
 ## Unequal access and dependence on providers
 
-A kilowatt-hour is a standard quantity of energy. The ability to use it depends on where and when it can be delivered. Someone with storage can use midday electricity after sunset. Someone without it must rely on the grid to supply power when they need it.
+Consider 100 credits promising evening delivery. A breakdown leaves the issuer able to supply only 60 kilowatt-hours. At a replacement price of 40p, buying the missing 40 costs £16. An issuer with £10 in usable reserves can buy 25. Fifteen claims remain uncovered. If it distributes the available 85 proportionately, each credit secures 0.85 kilowatt-hours. A first-come rule can instead leave the last fifteen holders with nothing.
 
-A provider that promises delivery at any time across a region must arrange enough generation, storage and transmission capacity to meet those commitments. Restricting redemption to off-peak hours or a single grid reduces the provider's obligations and narrows the range of people willing to accept the credit.
-
-A shortage can expose both risks at once. **The market price of electricity can rise while a credit issued by a provider that cannot deliver loses value.** The holder may have to buy expensive replacement power just as their means of paying for it weakens.
-
-If only a few providers can guarantee delivery, they gain influence over which credits people accept and on what terms. Even widespread ownership of generation leaves a community dependent on whoever controls access to the grid.
-
-<br>
-
-## The advantages of an independent monetary system
-
-A nation can agree how it will issue and withdraw money without tying either decision to electricity production. If electricity halves in price, a wage fixed in kilowatt-hours also halves in value when converted into the national currency. A wage fixed in the national currency stays the same, leaving the worker with more to spend after paying the electricity bill, all else being equal.
-
-Energy prices still affect production costs and [what money can buy](functions-of-money.md#what-happens-to-purchasing-power). The advantage of an independent currency is that its rules can remain predictable while the price of electricity adjusts to changing conditions. People can judge the currency against the range of goods and services they use, even as the cost of individual inputs changes dramatically.
-
-<br>
-
-## Creating stable demand while discouraging accumulation
-
-A tax payable in the national currency gives residents a reason to acquire it by the due date. An automated wallet can do that moments before payment. A requirement to maintain part of a [public-services deposit](../web3-tokens/collateral-liquidity-and-public-services-deposits.md) in the national currency gives residents a continuing reason to hold it.
-
-The community can agree on the minimum deposit, the share held in national currency, which other assets qualify and when people can withdraw funds in hardship. A change in electricity prices leaves those requirements intact unless the community chooses to revise them. These rules make part of demand easier to anticipate. Participation, exemptions and voluntary holdings can still change, so a deposit requirement cannot guarantee stable purchasing power.
-
-Contract collateral, lending and exchange liquidity give people further reasons to commit funds. [Demurrage](../money/demurrage.md) makes it costly to accumulate idle balances. A reduced charge for funds that provide a useful service can encourage people to keep money available to others while still contributing towards shared costs.
+A shortage can raise the value of delivered power while undermining the claim. Someone needing power today cannot run an oven on a future compensation award. Compare backup providers, priority for essential loads, audited commitments, a reserve and clear rules for sharing losses with [the backing of other redeemable money](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md).
 
 <br>
 
 ## Where energy and computing credits remain useful
 
-Electricity credits can help households prepay bills, trade surplus generation locally or shift consumption to times when power is plentiful. Computing credits can reserve access to specialised equipment. In each case the parties can agree delivery terms that match a service they expect to use.
+Use a claim on capacity where the parties want the service and can specify delivery and remedies. Permit voluntary circulation where it saves conversion or helps finance useful supply. A local credit may be preferable to unreliable national money for particular exchanges. Check whether providers outside the original group take it without a large discount, especially during a shortage.
 
-Keep those agreements separate from general-purpose money. That leaves households free to secure the energy or computing capacity they need without tying the purchasing power of their other savings to the same supplier or market.
+For general pricing and long-term commitments, favour a unit that can remain dependable across a broad range of purchases as the cost of one input changes. A wider basket can spread exposure but still needs prices, weights, revision rules and a way to settle. A provider promising delivery of the whole basket takes on several supply risks.
+
+The strongest reason to reconsider a separate general unit would be an economy where the same reliably deliverable service accounts for most people's costs, different suppliers can honour the credits and households prefer the exposure through both abundance and shortage. Even there, compare ordinary money plus a contract for the amount actually needed. [Requiring people to hold a balance](will-people-still-want-to-hold-money.md) would tell us little about which arrangement they prefer.
