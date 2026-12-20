@@ -1,0 +1,141 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Money",
+  "colors": {
+    "primary": "#346DDB",
+    "light": "#346DDB",
+    "dark": "#346DDB"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "favicon": "/favicon.png",
+  "redirects": [
+    {
+      "source": "/money",
+      "destination": "/overview"
+    },
+    {
+      "source": "/money/overview",
+      "destination": "/overview"
+    },
+    {
+      "source": "/money/foreword-and-disclaimers",
+      "destination": "/foreword-and-disclaimers"
+    },
+    {
+      "source": "/money/introduction/demurrage-money-at-a-glance",
+      "destination": "/introduction/the-argument-in-brief"
+    },
+    {
+      "source": "/money/introduction/the-holding-charge-and-the-choices-that-follow",
+      "destination": "/choosing-a-monetary-system/should-holding-money-carry-a-charge"
+    },
+    {
+      "source": "/money/introduction/a-simple-worked-example",
+      "destination": "/introduction/a-simple-worked-example"
+    },
+    {
+      "source": "/money/introduction/common-questions",
+      "destination": "/introduction/common-questions"
+    },
+    {
+      "source": "/money/money/nature-of-exchange",
+      "destination": "/exchange-and-the-nature-of-money/from-self-sufficiency-to-specialisation"
+    },
+    {
+      "source": "/money/nature-of-exchange",
+      "destination": "/exchange-and-the-nature-of-money/from-self-sufficiency-to-specialisation"
+    },
+    {
+      "source": "/money/money/money-definition-functions-and-forms",
+      "destination": "/exchange-and-the-nature-of-money/what-functions-does-money-perform"
+    },
+    {
+      "source": "/money/money-definition-functions-and-forms",
+      "destination": "/exchange-and-the-nature-of-money/what-functions-does-money-perform"
+    },
+    {
+      "source": "/money/money/store-of-value-storability-saving-and-hoarding",
+      "destination": "/saving-liquidity-and-interest/storing-value-and-the-cost-of-storage"
+    },
+    {
+      "source": "/money/store-of-value-storability-saving-and-hoarding",
+      "destination": "/saving-liquidity-and-interest/storing-value-and-the-cost-of-storage"
+    },
+    {
+      "source": "/money/money/interest",
+      "destination": "/saving-liquidity-and-interest/what-makes-up-an-interest-rate"
+    },
+    {
+      "source": "/money/interest",
+      "destination": "/saving-liquidity-and-interest/what-makes-up-an-interest-rate"
+    },
+    {
+      "source": "/money/money/consequences-of-low-cost-storable-money",
+      "destination": "/saving-liquidity-and-interest/gesells-theory-of-basic-interest"
+    },
+    {
+      "source": "/money/consequences-of-low-cost-storable-money",
+      "destination": "/saving-liquidity-and-interest/gesells-theory-of-basic-interest"
+    },
+    {
+      "source": "/money/money/demurrage",
+      "destination": "/money/demurrage"
+    },
+    {
+      "source": "/money/web3-tokens/role-of-tokens-within-web3-networks",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/money/web3-tokens/token-money-design-and-governance",
+      "destination": "/choosing-a-monetary-system/who-should-govern-monetary-systems"
+    },
+    {
+      "source": "/money/web3-tokens/token-money-adoption-contexts",
+      "destination": "/monetary-systems-and-monetary-policy/currencies-for-countries-local-communities-online-communities-and-games"
+    },
+    {
+      "source": "/money/web3-tokens/token-money-adoption-possibilities",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/money/web3-tokens/implementation-and-usage-possibilities",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/money/web3-tokens/collateral-liquidity-and-public-services-deposits",
+      "destination": "/choosing-a-monetary-system/should-people-be-required-to-hold-money"
+    },
+    {
+      "source": "/money/background/a-short-history-of-demurrage",
+      "destination": "/evidence-and-open-questions/the-history-of-demurrage"
+    },
+    {
+      "source": "/money/resources/connections-to-related-resources",
+      "destination": "/resources/connections-to-related-topics"
+    },
+    {
+      "source": "/money/resources/glossary",
+      "destination": "/resources/glossary"
+    },
+    {
+      "source": "/money/resources/sources-and-further-reading",
+      "destination": "/resources/sources-and-further-reading"
+    },
+    {
+      "source": "/resources/connections-to-related-resources",
+      "destination": "/resources/connections-to-related-topics"
+    },
+    {
+      "source": "/background/a-short-history-of-demurrage",
+      "destination": "/evidence-and-open-questions/the-history-of-demurrage"
+    },
+    {
+      "source": "/introduction/the-holding-charge-and-the-choices-that-follow",
+      "destination": "/choosing-a-monetary-system/should-holding-money-carry-a-charge"
+    }
+  ],
+  "navigation": {}
+}

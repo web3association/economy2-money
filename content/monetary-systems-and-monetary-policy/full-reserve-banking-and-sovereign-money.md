@@ -1,0 +1,94 @@
+---
+description: "How fully backing payment accounts, separating lending and giving the public authority sole power to issue money change different balance sheets."
+---
+
+# Full-reserve banking and sovereign money
+
+A household wants its £1,000 to be available on demand. A bakery wants £1,000 to buy an oven that will last ten years. Can the payment account be made safe without losing the loan?
+
+Yes, if someone else is willing to fund the loan on suitable terms. The difficult questions are what that funding costs, who bears the risk and where the next borrower will find money in a bad year.
+
+## Which rule is changing?
+
+Start with [a bank making a loan](../money-creation-banking-and-credit/how-commercial-banks-create-money.md). It records a new debt owed by the bakery and a new deposit the bakery can spend. When the bakery pays the supplier, the bank may have to obtain reserves for settlement. Capital, liquidity and credit risk constrain the bank even when no rule fixes a reserve percentage.
+
+Compare four changes. Terminology varies, so specify the rule in each case.
+
+| Design | What customers can spend | What constrains the lender |
+| --- | --- | --- |
+| Regulated banking with deposit protection | A bank deposit | Capital, funding, supervision and the need to settle withdrawals |
+| Narrow payment bank | A claim backed by a restricted pool of liquid assets | The payment bank cannot use those assets for ordinary business loans. A separate lender must find funds. |
+| Full reserves for transaction deposits | A private claim matched pound for pound by settlement money | Creating another covered deposit requires matching reserves, even while it stays at the same bank |
+| Sovereign money | Public money in a transaction account, possibly administered privately | Only the public authority can create the designated money. Lenders transfer funds they obtain from savers, investors or public advances. |
+
+A narrow bank holding short government bonds can face a loss selling them early. Full reserves in the settlement asset remove that particular risk. A private provider can issue a new fully backed receipt when a customer hands over existing public money. Whether the customer owns public money directly is a separate question.
+
+A lender funding loans with term investments can still grow quickly if savers want them. An authority supplying reserves automatically against every qualifying loan could let fully backed deposits expand rapidly. Conversely, a country could offer a direct public account while leaving ordinary deposit creation in place. A [public payment option](public-payment-infrastructure-and-central-bank-digital-currencies.md) gives customers a choice. Exclusive issuance removes one of the choices.
+
+## Can the existing bank convert without calling in its loans?
+
+Use a simplified bank. Its £1,000 of loans are sound, every deposit is spendable and the issuer is willing to advance £900 against the loan book. Ignore interest and fees for the conversion. Owners have £100 of equity throughout.
+
+| Stage | Bank assets | Bank liabilities and equity |
+| --- | --- | --- |
+| Initially | £100 reserves + £1,000 loans | £1,000 deposits + £100 equity |
+| Issuer lends £900 | £1,000 reserves + £1,000 loans | £1,000 deposits + £900 due to issuer + £100 equity |
+| Customers switch to public accounts | £1,000 loans | £900 due to issuer + £100 equity |
+
+Stop after the second row and the deposits are fully reserved. Take the third step and the bank hands over £1,000 of reserves to discharge £1,000 of deposits. Customers now have £1,000 of public money. The bakery still owes its loan.
+
+Check the issuer as well. Assume it began with a £100 bond backing the bank's original reserves and no other business.
+
+| Stage | Issuer assets | Issuer liabilities |
+| --- | --- | --- |
+| Initially | £100 bond | £100 reserves |
+| After advancing £900 | £100 bond + £900 loan to bank | £1,000 reserves |
+| After conversion | £100 bond + £900 loan to bank | £1,000 public account balances |
+
+The household started with £1,000 to spend and ends with £1,000. The £900 advance replaced funding the bank lost. Distributing another £900 to households would require a separate decision and increase their spendable balances to £1,900. Cancelling the issuer's claim against the bank instead would benefit the bank's owners unless conditions passed that benefit on.
+
+## Who finances the next oven?
+
+Suppose £100 of loan principal is repaid from a borrower's public account. The lender now has £100 of settlement money and £900 of loans. Customers have £900 of public money. The bank still owes the issuer £900.
+
+* **Lend the £100 again.** The next borrower receives £100 of existing public money. Customer balances return to £1,000. The bank is back to £1,000 of loans and still owes £900.
+* **Repay £100 to the issuer.** The bank owes £800 and holds £900 of loans. The issuer now has its £100 bond and £800 bank loan against £900 of public balances. The £100 is no longer available to lend.
+* **Find a saver.** After repaying the issuer, the bank can offer a term investment for £100. A saver exchanges £100 of spendable money for a claim payable later. Lending that £100 to the bakery restores customer balances to £900. The bank holds £1,000 of loans funded by £800 from the issuer, £100 from the saver and £100 of equity.
+
+The last case restores the original loan book while the stock of money available to customers is smaller. A separate public issue could restore the stock if warranted. Counting the same £100 as both funding the next oven and retiring the public loan would hide the choice.
+
+[Positive Money's case for sufficient lending](https://positivemoney.org/uk/archive/enough-credit-sovereign-money-system/) emphasises the reuse of repayments alongside savings. The mechanism works in the first case. Test it against the maturity of the public advance, the demand for new credit and the willingness of savers to wait. Even where annual flows match, a seasonal rush of orders can arrive months before the repayments.
+
+## Would public funding solve the shortage?
+
+A standing facility could advance money against new qualifying loans while leaving local lenders to assess borrowers. If the bank must retain losses, it still has reason to screen applications. Setting collateral values generously transfers more risk to the public. Accepting only established mortgages could give property owners an advantage over a new bakery with orders but little land.
+
+Suppose the original loans lose £150 immediately after conversion. The bank has £850 of assets against £900 due. Owners lose their £100 and the issuer faces a £50 shortfall if there is no other recovery. Payment accounts survive. The public still bears a cost through lower net assets, lower future income or support from the budget. Now inflict the same loss on the original bank. Its £100 of reserves and £850 of loans leave £950 against deposits of £1,000. If all deposits are insured and recovered assets go to the insurer, the [insurance scheme](protecting-everyday-payment-balances.md) loses £50. Separation has changed which institution pays and can spare customers the interruption during a rescue. It has done nothing to reduce the loss on these particular loans.
+
+Change the source of funds once more. If £900 comes from long-term investors without a public guarantee, they bear the £50 after equity is exhausted. If they demand 5% while the public facility would charge 3%, the difference on £900 is £18 a year. That may reflect risk the public was accepting cheaply. Compare interest, fees and expected losses together. Which borrowers would still qualify if the bank tried to recover £18 through its loan rates?
+
+Under private funding, a lender promising a saver repayment on demand while investing for ten years has recreated a reason to run. If merchants take shares in that fund at a stable £1, the shares begin to perform the job of deposits. A restriction on the word "deposit" achieves little. A restriction on every transferable short-term claim could reach trade credit and ordinary commercial bills. Start with the promises most likely to make people rely on immediate payment at face value.
+
+## What do the strongest comparisons establish?
+
+Irving Fisher and advocates of the Chicago Plan sought to reduce credit cycles, eliminate runs on payment deposits and lower debt. [Benes and Kumhof's model of the US economy](https://www.imf.org/en/publications/wp/issues/2016/12/31/the-chicago-plan-revisited-26178) found substantial potential gains. In [their simulated transition](https://www.imf.org/external/pubs/ft/wp/2012/wp12202.pdf#page=7) the government uses its position as a creditor of banks to buy back private bank debt, with an exception for lending that finances physical investment. The £900 advance in the example above creates a similar choice. If the issuer gives up £200 of its claim on the bank in exchange for cancelling £200 of eligible household loans, the bank loses £200 on both sides, borrowers owe £200 less and the issuer gives up an asset. The bakery's productive oven loan could remain. This relief requires a decision about who qualifies and what happens to people who had already paid their debts.
+
+The [Swiss National Bank's critique of sovereign money](https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/speeches/2018/ref_20180503_tjn/publications0_en/ref_20180503_tjn.en.pdf#page=2) emphasised the effect on credit and the pressure on the institution replacing deposit funding. Both lenders and officials have incentives that can go wrong. Compare actual screening and losses on competing terms. [In the 2018 Swiss vote, 75.7% voted against the initiative](https://swissvotes.ch/vote/618.00/kurzbeschreibung-de.pdf#page=3). The vote measures support for that proposal. It supplies no observation of lending after adoption.
+
+In a narrower experiment on paper, [Bank of England staff modelled a shift to new digital money](https://www.bankofengland.co.uk/paper/2021/new-forms-of-digital-money). Banks replaced lost deposit funding with more costly long-term borrowing and the estimated effect on credit was modest under their assumptions. Greater migration or less alternative funding could produce a larger effect. A partial switch leaves sources of funding available that may change under a universal rule.
+
+## Does a holding charge require full reserves?
+
+A ledger charges 5% on £100 of reserves while people spend £1,000 of deposits. The ledger collects £5. Full reserves would raise that to £50. Another route is to assess the covered deposits directly at £50 and credit the £5 already collected, leaving £45 to collect. This requires reporting, enforcement and a definition of which balances count. Full backing also requires rules to prevent providers issuing additional promises outside the system.
+
+Those arrangements can match revenue before behaviour changes. The lender's funding needs, customers' ability to switch and the cost passed through in fees can differ. [The coverage of a holding charge](../money/who-creates-money.md) deserves its own test.
+
+## Which change is justified first?
+
+For a country with functioning regulated banks, retain deposit creation while improving payment protection, competition and access to productive finance. Require providers selling custody to demonstrate that the promised assets are available. A new voluntary currency offering redemption can reasonably start with matched backing where users would otherwise bear opaque lending risks.
+
+Reconsider wider separation if recurring bank failures impose high public costs despite credible supervision and a replacement can sustain working capital through a downturn with less public exposure. Measure rejected sound applications, rates, losses, concentration of lending decisions and migration to cash-like substitutes. Make the public advance and its repayment schedule explicit before converting the first account.
+
+[Two ways of funding the next loan](../evidence-and-open-questions/modelling-alternative-monetary-systems.md) leave customers with the same £920 to spend. In one case borrowers obtain £60 and in the other £100. Check the credit offers as well as the money stock.
+
+[Convert part or all of one bank](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md) and follow its public advance through a collateral limit and a loss on the old loans. The same conversion can leave different risks with the public.
