@@ -85,100 +85,28 @@
       "destination": "/money/demurrage"
     },
     {
-      "source": "/money/web3-networks/introduction-to-web3",
-      "destination": "/web3-networks/introduction-to-web3"
-    },
-    {
-      "source": "/money/web3-networks/from-physical-exchange-to-web3-exchange",
-      "destination": "/web3-networks/from-physical-exchange-to-web3-exchange"
-    },
-    {
-      "source": "/money/web3-networks/how-web3-networks-operate",
-      "destination": "/web3-networks/how-web3-networks-operate"
-    },
-    {
-      "source": "/money/web3-networks/network-coins-and-tokens",
-      "destination": "/web3-networks/network-coins-and-tokens"
-    },
-    {
-      "source": "/money/web3-networks/division-of-responsibilities",
-      "destination": "/web3-networks/division-of-responsibilities"
-    },
-    {
-      "source": "/money/web3-network-coins/role-and-necessity-of-the-network-coin",
-      "destination": "/web3-network-coins/role-and-necessity-of-the-network-coin"
-    },
-    {
-      "source": "/money/web3-network-coins/responsibilities-goals-and-constraints",
-      "destination": "/web3-network-coins/responsibilities-goals-and-constraints"
-    },
-    {
-      "source": "/money/web3-network-coins/why-apply-demurrage-to-the-network-coin",
-      "destination": "/web3-network-coins/why-apply-demurrage-to-the-network-coin"
-    },
-    {
-      "source": "/money/web3-network-coins/demurrage-implementation-approaches",
-      "destination": "/web3-network-coins/demurrage-implementation-approaches"
-    },
-    {
-      "source": "/money/web3-network-coins/stable-demand-incentives-and-network-effects",
-      "destination": "/web3-network-coins/stable-demand-incentives-and-network-effects"
-    },
-    {
-      "source": "/money/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options",
-      "destination": "/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options"
-    },
-    {
-      "source": "/money/web3-network-coins/supply-and-price-stability",
-      "destination": "/web3-network-coins/supply-and-price-stability"
-    },
-    {
-      "source": "/money/web3-network-coins/network-development-phases",
-      "destination": "/web3-network-coins/network-development-phases"
-    },
-    {
-      "source": "/money/web3-network-coins/who-pays-under-holding-charges-and-transaction-fees",
-      "destination": "/web3-network-coins/who-pays-under-holding-charges-and-transaction-fees"
-    },
-    {
-      "source": "/money/web3-network-coins/risks-and-challenges",
-      "destination": "/web3-network-coins/risks-and-challenges"
-    },
-    {
-      "source": "/money/web3-network-coins/recommended-demurrage-implementation",
-      "destination": "/web3-network-coins/recommended-demurrage-implementation"
-    },
-    {
-      "source": "/money/web3-network-coins/the-case-for-demurrage",
-      "destination": "/web3-network-coins/the-case-for-demurrage"
-    },
-    {
-      "source": "/money/web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge",
-      "destination": "/web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge"
-    },
-    {
       "source": "/money/web3-tokens/role-of-tokens-within-web3-networks",
-      "destination": "/web3-tokens/role-of-tokens-within-web3-networks"
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
     },
     {
       "source": "/money/web3-tokens/token-money-design-and-governance",
-      "destination": "/web3-tokens/token-money-design-and-governance"
+      "destination": "/choosing-a-monetary-system/who-should-govern-monetary-systems"
     },
     {
       "source": "/money/web3-tokens/token-money-adoption-contexts",
-      "destination": "/web3-tokens/token-money-adoption-contexts"
+      "destination": "/monetary-systems-and-monetary-policy/currencies-for-countries-local-communities-online-communities-and-games"
     },
     {
       "source": "/money/web3-tokens/token-money-adoption-possibilities",
-      "destination": "/web3-tokens/token-money-adoption-possibilities"
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
     },
     {
       "source": "/money/web3-tokens/implementation-and-usage-possibilities",
-      "destination": "/web3-tokens/implementation-and-usage-possibilities"
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
     },
     {
       "source": "/money/web3-tokens/collateral-liquidity-and-public-services-deposits",
-      "destination": "/web3-tokens/collateral-liquidity-and-public-services-deposits"
+      "destination": "/choosing-a-monetary-system/should-people-be-required-to-hold-money"
     },
     {
       "source": "/money/background/a-short-history-of-demurrage",
@@ -414,50 +342,6 @@
           "implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested",
           "implementation-and-transition/how-should-monetary-reforms-respond-to-failure",
           "implementation-and-transition/a-practical-sequence-for-monetary-reform"
-        ]
-      },
-      {
-        "group": "Web3 Networks",
-        "pages": [
-          "web3-networks/introduction-to-web3",
-          "web3-networks/from-physical-exchange-to-web3-exchange",
-          "web3-networks/how-web3-networks-operate",
-          "web3-networks/network-coins-and-tokens",
-          "web3-networks/division-of-responsibilities"
-        ]
-      },
-      {
-        "group": "Web3 Network Coins",
-        "pages": [
-          "web3-network-coins/role-and-necessity-of-the-network-coin",
-          "web3-network-coins/responsibilities-goals-and-constraints",
-          "web3-network-coins/why-apply-demurrage-to-the-network-coin",
-          "web3-network-coins/demurrage-implementation-approaches",
-          {
-            "group": "Stable demand, incentives & network effects",
-            "root": "web3-network-coins/stable-demand-incentives-and-network-effects",
-            "pages": [
-              "web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options"
-            ]
-          },
-          "web3-network-coins/supply-and-price-stability",
-          "web3-network-coins/network-development-phases",
-          "web3-network-coins/who-pays-under-holding-charges-and-transaction-fees",
-          "web3-network-coins/risks-and-challenges",
-          "web3-network-coins/recommended-demurrage-implementation",
-          "web3-network-coins/the-case-for-demurrage",
-          "web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge"
-        ]
-      },
-      {
-        "group": "Web3 Tokens",
-        "pages": [
-          "web3-tokens/role-of-tokens-within-web3-networks",
-          "web3-tokens/token-money-design-and-governance",
-          "web3-tokens/token-money-adoption-contexts",
-          "web3-tokens/token-money-adoption-possibilities",
-          "web3-tokens/implementation-and-usage-possibilities",
-          "web3-tokens/collateral-liquidity-and-public-services-deposits"
         ]
       },
       {
