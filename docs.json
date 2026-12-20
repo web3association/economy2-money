@@ -1,0 +1,287 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Money",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#346DDB",
+    "light": "#346DDB",
+    "dark": "#346DDB"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "navigation": {
+    "pages": [
+      "overview",
+      "scope",
+      "foreword-and-disclaimers",
+      {
+        "group": "Introduction",
+        "pages": [
+          "introduction/the-argument-in-brief",
+          "introduction/the-holding-charge-and-the-choices-that-follow",
+          "introduction/a-simple-worked-example",
+          "introduction/common-questions"
+        ]
+      },
+      {
+        "group": "Money",
+        "pages": [
+          "money/nature-of-exchange",
+          "money/money-definition-functions-and-forms",
+          "money/store-of-value-storability-saving-and-hoarding",
+          "money/interest",
+          "money/consequences-of-low-cost-storable-money",
+          "money/demurrage",
+          "money/who-creates-money"
+        ]
+      },
+      {
+        "group": "Web3 Networks",
+        "pages": [
+          "web3-networks/introduction-to-web3",
+          "web3-networks/from-physical-exchange-to-web3-exchange",
+          "web3-networks/how-web3-networks-operate",
+          "web3-networks/network-coins-and-tokens",
+          "web3-networks/division-of-responsibilities"
+        ]
+      },
+      {
+        "group": "Web3 Network Coins",
+        "pages": [
+          "web3-network-coins/role-and-necessity-of-the-network-coin",
+          "web3-network-coins/responsibilities-goals-and-constraints",
+          "web3-network-coins/why-apply-demurrage-to-the-network-coin",
+          "web3-network-coins/demurrage-implementation-approaches",
+          {
+            "group": "Stable demand, incentives & network effects",
+            "root": "web3-network-coins/stable-demand-incentives-and-network-effects",
+            "pages": [
+              "web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options"
+            ]
+          },
+          "web3-network-coins/supply-and-price-stability",
+          "web3-network-coins/network-development-phases",
+          "web3-network-coins/who-pays-under-holding-charges-and-transaction-fees",
+          "web3-network-coins/risks-and-challenges",
+          "web3-network-coins/recommended-demurrage-implementation",
+          "web3-network-coins/the-case-for-demurrage",
+          "web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge"
+        ]
+      },
+      {
+        "group": "Web3 Tokens",
+        "pages": [
+          "web3-tokens/role-of-tokens-within-web3-networks",
+          "web3-tokens/token-money-design-and-governance",
+          "web3-tokens/token-money-adoption-contexts",
+          "web3-tokens/token-money-adoption-possibilities",
+          "web3-tokens/implementation-and-usage-possibilities",
+          "web3-tokens/collateral-liquidity-and-public-services-deposits"
+        ]
+      },
+      {
+        "group": "Superintelligence",
+        "pages": [
+          "superintelligence-and-money/functions-of-money",
+          "superintelligence-and-money/paying-for-free-goods",
+          "superintelligence-and-money/direct-exchange",
+          "superintelligence-and-money/energy-and-computing-credits",
+          "superintelligence-and-money/automated-asset-switching",
+          "superintelligence-and-money/adjusting-holding-charges"
+        ]
+      },
+      {
+        "group": "Evidence and open questions",
+        "pages": [
+          "evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain"
+        ]
+      },
+      {
+        "group": "Background",
+        "pages": [
+          "background/a-short-history-of-demurrage"
+        ]
+      },
+      {
+        "group": "Resources",
+        "pages": [
+          "resources/connections-to-related-topics",
+          "resources/glossary",
+          "resources/sources-and-further-reading"
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/money",
+      "destination": "/overview"
+    },
+    {
+      "source": "/money/overview",
+      "destination": "/overview"
+    },
+    {
+      "source": "/money/foreword-and-disclaimers",
+      "destination": "/foreword-and-disclaimers"
+    },
+    {
+      "source": "/money/introduction/demurrage-money-at-a-glance",
+      "destination": "/introduction/the-argument-in-brief"
+    },
+    {
+      "source": "/money/introduction/the-holding-charge-and-the-choices-that-follow",
+      "destination": "/introduction/the-holding-charge-and-the-choices-that-follow"
+    },
+    {
+      "source": "/money/introduction/a-simple-worked-example",
+      "destination": "/introduction/a-simple-worked-example"
+    },
+    {
+      "source": "/money/introduction/common-questions",
+      "destination": "/introduction/common-questions"
+    },
+    {
+      "source": "/money/money/nature-of-exchange",
+      "destination": "/money/nature-of-exchange"
+    },
+    {
+      "source": "/money/money/money-definition-functions-and-forms",
+      "destination": "/money/money-definition-functions-and-forms"
+    },
+    {
+      "source": "/money/money/store-of-value-storability-saving-and-hoarding",
+      "destination": "/money/store-of-value-storability-saving-and-hoarding"
+    },
+    {
+      "source": "/money/money/interest",
+      "destination": "/money/interest"
+    },
+    {
+      "source": "/money/money/consequences-of-low-cost-storable-money",
+      "destination": "/money/consequences-of-low-cost-storable-money"
+    },
+    {
+      "source": "/money/money/demurrage",
+      "destination": "/money/demurrage"
+    },
+    {
+      "source": "/money/web3-networks/introduction-to-web3",
+      "destination": "/web3-networks/introduction-to-web3"
+    },
+    {
+      "source": "/money/web3-networks/from-physical-exchange-to-web3-exchange",
+      "destination": "/web3-networks/from-physical-exchange-to-web3-exchange"
+    },
+    {
+      "source": "/money/web3-networks/how-web3-networks-operate",
+      "destination": "/web3-networks/how-web3-networks-operate"
+    },
+    {
+      "source": "/money/web3-networks/network-coins-and-tokens",
+      "destination": "/web3-networks/network-coins-and-tokens"
+    },
+    {
+      "source": "/money/web3-networks/division-of-responsibilities",
+      "destination": "/web3-networks/division-of-responsibilities"
+    },
+    {
+      "source": "/money/web3-network-coins/role-and-necessity-of-the-network-coin",
+      "destination": "/web3-network-coins/role-and-necessity-of-the-network-coin"
+    },
+    {
+      "source": "/money/web3-network-coins/responsibilities-goals-and-constraints",
+      "destination": "/web3-network-coins/responsibilities-goals-and-constraints"
+    },
+    {
+      "source": "/money/web3-network-coins/why-apply-demurrage-to-the-network-coin",
+      "destination": "/web3-network-coins/why-apply-demurrage-to-the-network-coin"
+    },
+    {
+      "source": "/money/web3-network-coins/demurrage-implementation-approaches",
+      "destination": "/web3-network-coins/demurrage-implementation-approaches"
+    },
+    {
+      "source": "/money/web3-network-coins/stable-demand-incentives-and-network-effects",
+      "destination": "/web3-network-coins/stable-demand-incentives-and-network-effects"
+    },
+    {
+      "source": "/money/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options",
+      "destination": "/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options"
+    },
+    {
+      "source": "/money/web3-network-coins/supply-and-price-stability",
+      "destination": "/web3-network-coins/supply-and-price-stability"
+    },
+    {
+      "source": "/money/web3-network-coins/network-development-phases",
+      "destination": "/web3-network-coins/network-development-phases"
+    },
+    {
+      "source": "/money/web3-network-coins/who-pays-under-holding-charges-and-transaction-fees",
+      "destination": "/web3-network-coins/who-pays-under-holding-charges-and-transaction-fees"
+    },
+    {
+      "source": "/money/web3-network-coins/risks-and-challenges",
+      "destination": "/web3-network-coins/risks-and-challenges"
+    },
+    {
+      "source": "/money/web3-network-coins/recommended-demurrage-implementation",
+      "destination": "/web3-network-coins/recommended-demurrage-implementation"
+    },
+    {
+      "source": "/money/web3-network-coins/the-case-for-demurrage",
+      "destination": "/web3-network-coins/the-case-for-demurrage"
+    },
+    {
+      "source": "/money/web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge",
+      "destination": "/web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge"
+    },
+    {
+      "source": "/money/web3-tokens/role-of-tokens-within-web3-networks",
+      "destination": "/web3-tokens/role-of-tokens-within-web3-networks"
+    },
+    {
+      "source": "/money/web3-tokens/token-money-design-and-governance",
+      "destination": "/web3-tokens/token-money-design-and-governance"
+    },
+    {
+      "source": "/money/web3-tokens/token-money-adoption-contexts",
+      "destination": "/web3-tokens/token-money-adoption-contexts"
+    },
+    {
+      "source": "/money/web3-tokens/token-money-adoption-possibilities",
+      "destination": "/web3-tokens/token-money-adoption-possibilities"
+    },
+    {
+      "source": "/money/web3-tokens/implementation-and-usage-possibilities",
+      "destination": "/web3-tokens/implementation-and-usage-possibilities"
+    },
+    {
+      "source": "/money/web3-tokens/collateral-liquidity-and-public-services-deposits",
+      "destination": "/web3-tokens/collateral-liquidity-and-public-services-deposits"
+    },
+    {
+      "source": "/money/background/a-short-history-of-demurrage",
+      "destination": "/background/a-short-history-of-demurrage"
+    },
+    {
+      "source": "/money/resources/connections-to-related-resources",
+      "destination": "/resources/connections-to-related-topics"
+    },
+    {
+      "source": "/money/resources/glossary",
+      "destination": "/resources/glossary"
+    },
+    {
+      "source": "/money/resources/sources-and-further-reading",
+      "destination": "/resources/sources-and-further-reading"
+    },
+    {
+      "source": "/resources/connections-to-related-resources",
+      "destination": "/resources/connections-to-related-topics"
+    }
+  ]
+}
