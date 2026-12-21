@@ -10,7 +10,7 @@ Silvio Gesell proposed demurrage, a small, regular charge on holding money, to r
 
 <br>
 
-## Outcomes
+## Desired outcomes
 
 * Money circulates and does its job of helping people exchange, rather than being held back from those who need it.
 * People who hold money have no built-in advantage over people who sell goods and their own labour.
