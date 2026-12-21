@@ -8,7 +8,7 @@ People need to be able to pay one another in time, finance useful work and share
 
 In [an economy with a trusted currency and accountable institutions](choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md), protect everyday payments, keep several sources of finance open and secure access to essentials. A trading group can start by [settling debts between members](implementation-and-transition/how-should-alternative-exchange-systems-be-introduced.md). The [available evidence](evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md) tests parts of these proposals. The full combination remains untested.
 
-## Outcomes
+## Desired outcomes
 
 * People can reliably exchange goods and services with one another.
 * People can meet their needs and benefit from increases in society's productive capacity.
