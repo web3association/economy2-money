@@ -21,7 +21,7 @@
 ## What is not covered
 
 * Personal financial or investment advice, recommendations to buy particular assets, legal opinions for individual jurisdictions or code for implementing a monetary system.
-* How to share the gains when paid work becomes scarce. The **Economy2 Intelligence** topic compares income guarantees, public services, work and shared ownership in depth. Money covers the payments, funding and holding rules they would rely on.
+* How to share the gains when paid work becomes scarce. The **Intelligence** topic compares income guarantees, public services, work and shared ownership in depth. Money covers the payments, funding and holding rules they would rely on.
 * A full tax and spending programme. [Tax](https://tax.economy2.org) considers how to fund public services. Money tests who would bear a charge, what the proceeds could buy and whether access should depend on holding a deposit.
 * Rules for land ownership or the duration of rights in an organisation. [Land](https://land.economy2.org/problems-with-current-land-arrangements/land-mortgage-credit-and-economic-instability) and [Contributionism](https://docs.contributionism.io/the-contributionist-framework/issuance-duration-expiry-and-transfer) examine these choices. Money considers how they affect credit, income and access to goods.
 * The details of running a shared ledger, choosing validators and setting their pay. Networks examines these decisions. Money follows [what the merchant can spend](monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) even if the service uses an ordinary account. A reason to charge holders of a network coin leaves open whether there is a reason to charge holders of the currency it carries.

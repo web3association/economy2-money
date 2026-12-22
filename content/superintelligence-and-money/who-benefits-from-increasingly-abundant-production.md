@@ -92,7 +92,7 @@ Someone with a secure income may welcome time to care for family or start a proj
 | Paid work shrinks across many activities | [Income, services and shared ownership](../dividends-and-access-to-production/other-ways-to-secure-essentials.md) that do not depend on a job |
 | Essentials remain scarce | More supply and a fair way to allocate it, since a payment alone can raise prices |
 
-People who built, funded or maintained a system have claims based on their contributions and risks. Much of its value may come from [knowledge built up over generations](../the-distribution-of-purchasing-power/who-should-benefit-from-inherited-knowledge-and-productive-capacity.md). Anyone keeping a permanent claim on future production, whether a person, a company or a public fund, should have to justify it. The **Economy2 Intelligence** topic considers who should own productive capacity and how to share its gains.
+People who built, funded or maintained a system have claims based on their contributions and risks. Much of its value may come from [knowledge built up over generations](../the-distribution-of-purchasing-power/who-should-benefit-from-inherited-knowledge-and-productive-capacity.md). Anyone keeping a permanent claim on future production, whether a person, a company or a public fund, should have to justify it. The **Intelligence** topic considers who should own productive capacity and how to share its gains.
 
 ## What should money do?
 

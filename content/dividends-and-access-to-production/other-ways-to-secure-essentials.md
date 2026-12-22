@@ -6,7 +6,7 @@ description: "How income guarantees, targeted payments, direct provision, job gu
 
 **Secure essentials through continuing public funding, and choose the form by what is missing.** Pay cash where shops can supply what people need. Provide the service itself where supply is short or access is the problem. Treat dividends from a fund, a holding charge or new money as extras, because each can fall to zero in the year people need it most.
 
-Money can deliver this support. It cannot decide who should receive it or supply the bread. The **Economy2 Intelligence** topic considers how to share the gains when paid work becomes scarce. This page covers what a monetary system has to connect with.
+Money can deliver this support. It cannot decide who should receive it or supply the bread. The **Intelligence** topic considers how to share the gains when paid work becomes scarce. The approaches below are the ones a monetary system has to connect with.
 
 | Approach | Strongest when | Main weakness |
 | --- | --- | --- |
