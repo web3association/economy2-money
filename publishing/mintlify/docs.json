@@ -82,7 +82,7 @@
     },
     {
       "source": "/money/money/demurrage",
-      "destination": "/money/demurrage"
+      "destination": "/demurrage/gesells-diagnosis-of-the-monetary-system"
     },
     {
       "source": "/money/web3-tokens/role-of-tokens-within-web3-networks",
@@ -170,15 +170,15 @@
     },
     {
       "source": "/money/web3-network-coins/demurrage-implementation-approaches",
-      "destination": "/money/stamped-money-holding-charges-and-transaction-fees"
+      "destination": "/demurrage/stamped-money-holding-charges-and-transaction-fees"
     },
     {
       "source": "/money/web3-network-coins/stable-demand-incentives-and-network-effects",
-      "destination": "/money/monetary-demand-velocity-and-avoidance"
+      "destination": "/demurrage/monetary-demand-velocity-and-avoidance"
     },
     {
       "source": "/money/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options",
-      "destination": "/money/exemptions-thresholds-and-reduced-rates"
+      "destination": "/demurrage/exemptions-thresholds-and-reduced-rates"
     },
     {
       "source": "/money/web3-network-coins/supply-and-price-stability",
@@ -190,7 +190,7 @@
     },
     {
       "source": "/money/web3-network-coins/who-pays-under-holding-charges-and-transaction-fees",
-      "destination": "/money/stamped-money-holding-charges-and-transaction-fees"
+      "destination": "/demurrage/stamped-money-holding-charges-and-transaction-fees"
     },
     {
       "source": "/money/web3-network-coins/risks-and-challenges",
@@ -198,7 +198,7 @@
     },
     {
       "source": "/money/web3-network-coins/recommended-demurrage-implementation",
-      "destination": "/money/exemptions-thresholds-and-reduced-rates"
+      "destination": "/demurrage/exemptions-thresholds-and-reduced-rates"
     },
     {
       "source": "/money/web3-network-coins/the-case-for-demurrage",

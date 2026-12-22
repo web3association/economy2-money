@@ -6,7 +6,7 @@ description: "Why back spendable balances one for one, how competing lenders can
 
 In an integrated economy, give an accountable public issuer responsibility for the unit, its supply and final settlement. **Back every balance spendable or withdrawable on demand at face value with an equal amount of the currency, set aside for its holders.** People can hold the currency directly or through competing providers. Let banks compete to find worthwhile borrowers using funds committed to lending. Require a bank to secure those funds before it pays the borrower.
 
-A new currency can start this way. Where banks already create deposits as they lend, allow that practice during a [funded transition](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md) for as long as necessary to protect payments and worthwhile lending. Where [a holding charge is justified](should-holding-money-carry-a-charge.md), apply it [once to equivalent balances](../money/who-creates-money.md#which-balances-should-the-rule-cover) under either system.
+A new currency can start this way. Where banks already create deposits as they lend, allow that practice during a [funded transition](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md) for as long as necessary to protect payments and worthwhile lending. Where [a holding charge is justified](should-holding-money-carry-a-charge.md), apply it [once to equivalent balances](../demurrage/which-balances-are-charged-and-who-pays.md#which-balances-should-the-rule-cover) under either system.
 
 ## Who gains when a loan creates a deposit?
 

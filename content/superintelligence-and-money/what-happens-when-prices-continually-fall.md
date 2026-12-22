@@ -46,7 +46,7 @@ A £100 balance with no interest or charges buys 100 ÷ 95, or 1.0526 baskets af
 
 Whether a purchase waits depends on the benefit of using it now. A £1,000 machine expected to cost £950 next year offers £50 for waiting if cash earns nothing. If using it for a year would generate £120 after expenses, with identical value thereafter, buying now is £70 better. If first-year earnings would be £20, waiting saves £30. Include wear, financing, new models and the risk that the price fails to fall before buying.
 
-A charge on cash can change that calculation only to the extent that the buyer cannot avoid it cheaply. With an uncharged substitute costing £5 for the round trip the buyer could still save £45 of the expected £50. [Automated switching](automated-asset-switching.md) may leave the heaviest burden on someone holding money for a bill rather than someone free to postpone an investment.
+A charge on cash can change that calculation only to the extent that the buyer cannot avoid it cheaply. With an uncharged substitute costing £5 for the round trip the buyer could still save £45 of the expected £50. [Automated switching](what-happens-when-financial-agents-manage-our-money.md) may leave the heaviest burden on someone holding money for a bill rather than someone free to postpone an investment.
 
 ## Which fall needs a response?
 

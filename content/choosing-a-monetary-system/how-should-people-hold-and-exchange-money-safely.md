@@ -70,7 +70,7 @@ Require a specific reason, a time limit, independent review and a way to meet es
 
 If £1,000 in an account falls to £950 over a year and exchanging it for notes and back costs £10 in total, the notes save £40 before storage and theft risk. Smaller notes make large sums bulky but leave the saving available to anyone with cheap storage. A wallet provider storing notes for thousands of customers could reopen the same route.
 
-Compare [renewal charges and a published conversion schedule](../money/who-creates-money.md#which-routes-remain-outside-the-system). Renewal needs accessible places to pay. A changing exchange value requires shops to show what a note buys and give correct change during an outage. Test a week of essential purchases without power and a return after a long illness. Keep a workable private way to pay, publish the extent of any exception and check who can use it at scale before depending on the charge.
+Compare [renewal charges and a published conversion schedule](../demurrage/which-balances-are-charged-and-who-pays.md#which-routes-remain-outside-the-system). Renewal needs accessible places to pay. A changing exchange value requires shops to show what a note buys and give correct change during an outage. Test a week of essential purchases without power and a return after a long illness. Keep a workable private way to pay, publish the extent of any exception and check who can use it at scale before depending on the charge.
 
 ## When does a public account earn its cost?
 

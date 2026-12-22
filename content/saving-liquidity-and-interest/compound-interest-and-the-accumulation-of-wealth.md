@@ -45,9 +45,9 @@ Change Alice's contract. She keeps £1,000 available to spend at any moment. A p
 
 Who makes this possible? If fees paid by other users fund the reward, trace the transfer from their balances. If the issuer creates units for the reward, compare Alice's growth with growth in the total stock. If every balance grows by 5% and nobody spends, everyone's share stays the same. If Alice's balance grows by 5% and the total by 2%, her share after one year is her opening share multiplied by 1.05 ÷ 1.02. That pattern cannot continue once there is no share left to transfer.
 
-The same £1,000 could also grow in purchasing power while the number of pounds stays fixed. [Changes in prices](../money/demurrage-inflation-and-monetary-issuance.md) affect what a balance buys. A guarantee, a fee paid by other people and cheaper production have different sources and call for different responses.
+The same £1,000 could also grow in purchasing power while the number of pounds stays fixed. [Changes in prices](../demurrage/demurrage-and-inflation.md) affect what a balance buys. A guarantee, a fee paid by other people and cheaper production have different sources and call for different responses.
 
-To prevent a lasting reward for ownership alone, examine what the owner keeps after [charges, concessions and service costs](../money/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership). A bank may have financed productive work. The question for its depositor is what the depositor supplied, for how long, and whose wealth was actually at risk.
+To prevent a lasting reward for ownership alone, examine what the owner keeps after [charges, concessions and service costs](../demurrage/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership). A bank may have financed productive work. The question for its depositor is what the depositor supplied, for how long, and whose wealth was actually at risk.
 
 ## Who ultimately pays?
 

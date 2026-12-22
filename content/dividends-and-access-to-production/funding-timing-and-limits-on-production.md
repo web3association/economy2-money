@@ -37,7 +37,7 @@ Start afresh. Pay £4 to each of the five households with £6 before shopping. A
 | New public money | The issuer increases its outstanding money by £20 | Other buyers' access if spending exceeds supply, or another use of the issue |
 | Charge on holders | People holding covered balances surrender £20 | Their spending, liquidity or the alternative use of receipts |
 
-A charge assessed on opening balances can produce different results again. Collect 20% of the original £100 proportionately. The £14 households pay £2.80 and the £6 households pay £1.20. After the five £4 payments the groups have £11.20 and £8.80 each. With whole loaves they buy 90. The families with £8.80 are each 20p short of a ninth loaf. Allowing them to pool their change changes the result. A time-based [holding charge](../money/who-creates-money.md) would also give people time to change what they hold.
+A charge assessed on opening balances can produce different results again. Collect 20% of the original £100 proportionately. The £14 households pay £2.80 and the £6 households pay £1.20. After the five £4 payments the groups have £11.20 and £8.80 each. With whole loaves they buy 90. The families with £8.80 are each 20p short of a ninth loaf. Allowing them to pool their change changes the result. A time-based [holding charge](../demurrage/which-balances-are-charged-and-who-pays.md) would also give people time to change what they hold.
 
 The person who sends the payment need not bear its eventual cost. A shop might recoup a fee in prices, workers might receive lower wages or owners might accept a smaller surplus. Which happens depends on alternatives available to each side. Test who can switch supplier, currency or job and how long adjustment takes.
 

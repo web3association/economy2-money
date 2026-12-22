@@ -27,7 +27,7 @@ People can rely on the coin only while the network can process and secure their 
 3. **Improve the network and its ecosystem.** Fund useful development, applications, tools and support for people building on the network.
 4. **Consider wider public goods.** Once the earlier commitments are covered, the community can authorise work that benefits people beyond the network, such as open scientific research.
 
-Suppose automation saves £4,000 a year in operating costs. If maintenance and planned improvements still need £3,500 of that saving, only [£500 is available for wider purposes](../superintelligence-and-money/adjusting-holding-charges.md#what-happens-when-the-cost-of-maintaining-the-network-falls).
+Suppose automation saves £4,000 a year in operating costs. If maintenance and planned improvements still need £3,500 of that saving, only [£500 is available for wider purposes](../superintelligence-and-money/how-should-superintelligence-help-manage-monetary-systems.md#what-happens-when-the-cost-of-maintaining-the-network-falls).
 
 Budget in the units suppliers need. Suppose a treasury receives 10,000 coins. It can sell 2,000 at £1 and the other 8,000 at 80p. The proceeds are £8,400 before fees. If operation, maintenance and approved improvements cost £9,000, the network is at least £600 short even though the first quote suggested £1,000 to spare. Secure other funding or revise the work. A higher charge can itself change demand for the coin. [Check whose control survives the spending](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage) even when every bill is paid.
 
@@ -69,7 +69,7 @@ Here the treasury is a separate account able to spend units. An issuer cancellin
 
 Retiring units can make sense when the aim is to reduce the amount outstanding. Suppose 1,000 units are redeemable for goods the issuer can supply only to the value of 950. A uniform deduction of 5% could close the gap if the contract permits it and all claims fall together. Holders give up 50 of the goods they expected. If the promise was repayment in full, imposing this change after issue would break the promise. Compare an issuer contribution or a claim against the party responsible for the loss.
 
-When sales are already falling because customers lack funds, retiring money can deepen the shortage. If every price falls by 5% as well, the smaller balances buy the same goods. Existing debts may remain unchanged. [The comparison with new issuance](demurrage-inflation-and-monetary-issuance.md) shows why both the date and the terms of the contract matter.
+When sales are already falling because customers lack funds, retiring money can deepen the shortage. If every price falls by 5% as well, the smaller balances buy the same goods. Existing debts may remain unchanged. [The comparison with new issuance](demurrage-and-inflation.md) shows why both the date and the terms of the contract matter.
 
 Leaving the proceeds in a treasury can have the same immediate effect on private balances. It also gives the decision-maker a future purchasing budget. A reserve can cover emergencies. An unreviewed accumulation can leave the community with the very concentration of spending power the charge was supposed to reduce. Publish who can release it, for what purpose, up to what limit and when the balance will be reviewed.
 

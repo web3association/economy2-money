@@ -30,7 +30,7 @@ During the Depression a town could have idle workers, materials and work worth d
 
 A [historical review of European currencies](https://library.uniteddiversity.coop/Community_Currencies/Local_Currencies_in_European_History.pdf#page=12) records the German prohibition in 1931. Wörgl began issuing in 1932 and [withdrew its certificates in September 1933](https://www.woergl.at/content/download/3670/111450/file/english.pdf#page=12) after intervention by the authorities. A prohibition tells us about the limits on local issuance. It cannot tell us what demand would have survived a recovery in ordinary credit or the completion of the town's works.
 
-[Fisher favoured dated stamps](https://userpage.fu-berlin.de/~roehrigw/fisher/stamp6.html). A dated note could change hands a hundred times before its next stamp was due. With a fee per sale, each additional transfer cost something. But a dated rule can also produce a last-minute queue of people trying to pass on the bill. A shopkeeper expecting that queue can refuse notes just before the deadline or charge more. Compare [the same note on different payment schedules](../money/stamped-money-holding-charges-and-transaction-fees.md).
+[Fisher favoured dated stamps](https://userpage.fu-berlin.de/~roehrigw/fisher/stamp6.html). A dated note could change hands a hundred times before its next stamp was due. With a fee per sale, each additional transfer cost something. But a dated rule can also produce a last-minute queue of people trying to pass on the bill. A shopkeeper expecting that queue can refuse notes just before the deadline or charge more. Compare [the same note on different payment schedules](../demurrage/stamped-money-holding-charges-and-transaction-fees.md).
 
 ## Keynes and later economists
 

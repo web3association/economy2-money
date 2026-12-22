@@ -85,7 +85,7 @@ A ledger charges 5% on £100 of reserves while people spend £1,000 of deposits.
 
 Direct assessment requires reporting, enforcement and a definition of which balances count. Full backing also requires rules to prevent providers issuing additional promises outside the system.
 
-Those arrangements can match revenue before behaviour changes. The lender's funding needs, customers' ability to switch and the cost passed through in fees can differ. [The coverage of a holding charge](../money/who-creates-money.md) deserves its own test.
+Those arrangements can match revenue before behaviour changes. The lender's funding needs, customers' ability to switch and the cost passed through in fees can differ. [The coverage of a holding charge](../demurrage/which-balances-are-charged-and-who-pays.md) deserves its own test.
 
 ## Which change is justified first?
 

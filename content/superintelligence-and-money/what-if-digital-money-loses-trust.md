@@ -35,7 +35,7 @@ The buyer's discount is the price of taking on delay and uncertainty. It tells u
 
 Suppose the depot used to keep ten £20 parts on hand so every farm could have a repair immediately. If better forecasting and shared transport let it guarantee the same service with six, the depot can release £80 of working capital as it runs down its stock. Across many depots that could reduce demand for short loans. Test the guarantee in a bad season when several tractors need the same part.
 
-Take the change further. A co-operative might automate its workshop and give each member a right to timely repairs. The farmer no longer needs £100 on the day a tractor breaks down. The co-operative may still need cash for imported parts, and members need a rule for sharing the last one. Compare the cost of membership and the wait for an urgent job with [paying for each repair](functions-of-money.md).
+Take the change further. A co-operative might automate its workshop and give each member a right to timely repairs. The farmer no longer needs £100 on the day a tractor breaks down. The co-operative may still need cash for imported parts, and members need a rule for sharing the last one. Compare the cost of membership and the wait for an urgent job with [paying for each repair](will-superintelligence-make-money-unnecessary.md).
 
 A cheaper repair also lets £100 buy more. If the price of a tonne of grain falls from £100 to £80 as well, a tonne still buys one repair, but the farmer needs a quarter more grain to meet a fixed £100 loan repayment. [Falling prices](what-happens-when-prices-continually-fall.md) can improve living standards while putting some borrowers under pressure.
 
@@ -45,7 +45,7 @@ The mill could offer cash at a lower price for grain. A farmer able to wait can 
 
 A lender might still finance a repair against independently confirmed grain deliveries. If several lenders can each produce a record giving them first claim to the same grain, a prudent lender might require more security or lend only to established customers. Cheaper assessment of crop prospects could help a new grower while leaving this obstacle intact. Record rejected applications and the cost of credit for new farms alongside losses on approved loans.
 
-Trade can continue on different terms. Local producers might [share equipment directly](direct-exchange.md) or clear debts among themselves, paying only the difference in cash. A parts supplier abroad may accept neither local credit nor an hour on the tractor. Whoever can supply a currency the exporter accepts can set terms for the whole district. A common unit for old debts can survive long after people have switched the money they use to trade and save.
+Trade can continue on different terms. Local producers might [share equipment directly](could-superintelligence-coordinate-an-economy-without-money.md) or clear debts among themselves, paying only the difference in cash. A parts supplier abroad may accept neither local credit nor an hour on the tractor. Whoever can supply a currency the exporter accepts can set terms for the whole district. A common unit for old debts can survive long after people have switched the money they use to trade and save.
 
 ## Who should advance the money?
 

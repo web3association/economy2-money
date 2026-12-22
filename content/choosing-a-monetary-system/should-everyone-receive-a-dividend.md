@@ -16,7 +16,7 @@ A child may have the same claim as an adult to the proceeds of a shared asset, a
 | A secure minimum | An enforceable income floor and essential services | A universal payment with recovery through taxation where testing means excludes too many |
 | Weak orders despite available capacity | Timely support reaching people likely to spend on that capacity | Restoring credit, public purchasing or interest rate changes that reach the cause faster |
 | More permanent demand for money | Compare equal distribution with lending and buying assets | Demand may reverse, or the public may need an asset or interest income in return |
-| Proceeds from a national holding charge | [Cover essential public services first](../money/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first) | With any surplus, compare a dividend with funding wider public goods |
+| Proceeds from a national holding charge | [Cover essential public services first](../demurrage/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first) | With any surplus, compare a dividend with funding wider public goods |
 
 ## Who is entitled to what?
 
@@ -60,7 +60,7 @@ Suppose the public issuer sells a £600 bond to a household and leaves the proce
 
 The example assumes we know how much people want to hold. In practice, check what people are trying to buy, what suppliers can deliver and how prices respond. Specify which balance needs to change. Compare the cost of paying interest on reserves with the cost of issuing debt. Reducing next year's issue helps only if another issue would otherwise have been warranted.
 
-Prefer a broad distribution where a persistent need for more currency remains after accounting for other changes in supply, the distribution is authorised, supply can respond to spending, withdrawal is feasible and the comparison with [other ways of issuing money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) favours it. Use a temporary instrument for temporary demand. Where the intention is redistribution, compare a funded transfer openly. [A levy and new issue](../money/demurrage-inflation-and-monetary-issuance.md) can produce the same shares under special conditions while leaving different sums available to pay fixed debts.
+Prefer a broad distribution where a persistent need for more currency remains after accounting for other changes in supply, the distribution is authorised, supply can respond to spending, withdrawal is feasible and the comparison with [other ways of issuing money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) favours it. Use a temporary instrument for temporary demand. Where the intention is redistribution, compare a funded transfer openly. [A levy and new issue](../demurrage/demurrage-and-inflation.md) can produce the same shares under special conditions while leaving different sums available to pay fixed debts.
 
 ## What if paid work becomes less important?
 

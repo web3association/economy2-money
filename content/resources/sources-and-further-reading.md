@@ -6,7 +6,7 @@ Start with what money lets people do and how a loan changes two accounts. Gesell
 
 [**What is money?**](https://www.bankofengland.co.uk/explainers/what-is-money) **(2025), Bank of England**
 
-A short introduction to cash, bank deposits and the functions people expect from money in the UK. Follow [a loaf priced in pounds and paid for in euros](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md), then consider [transferable credits and promises to supply goods](../superintelligence-and-money/functions-of-money.md).
+A short introduction to cash, bank deposits and the functions people expect from money in the UK. Follow [a loaf priced in pounds and paid for in euros](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md), then consider [transferable credits and promises to supply goods](../superintelligence-and-money/will-superintelligence-make-money-unnecessary.md).
 
 [**Money creation in the modern economy**](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy) **(2014), Michael McLeay, Amar Radia and Ryland Thomas (Bank of England)**
 
@@ -14,7 +14,7 @@ Explains how [bank lending creates deposits](../money-creation-banking-and-credi
 
 [**The Natural Economic Order**](https://www.silvio-gesell.de/the-natural-economic-order.html) **(1916), Silvio Gesell**
 
-Gesell links [the bargaining advantage of money](../money/demurrage.md) to interest, capital scarcity and employment. Read [the actual proposal](https://www.community-exchange.org/docs/Gesell/en/neo/part4/1.htm) for the weekly stamp and the currency office's separate responsibility for prices. He also proposes public ownership of land.
+Gesell links [the bargaining advantage of money](../demurrage/gesells-diagnosis-of-the-monetary-system.md) to interest, capital scarcity and employment. Read [the actual proposal](https://www.community-exchange.org/docs/Gesell/en/neo/part4/1.htm) for the weekly stamp and the currency office's separate responsibility for prices. He also proposes public ownership of land.
 
 [**The Monopoly of Credit**](https://www.socred.org/images/douglas-archives/MonopolyOfCredit.pdf) **(1931), C. H. Douglas**
 
@@ -46,7 +46,7 @@ Fisher connects the timing of people's needs with opportunities to invest. Compa
 
 [**The General Theory of Employment, Interest and Money, chapter 23**](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm) **(1936), John Maynard Keynes**
 
-Keynes found merit in stamped money and argued that holders could switch to other assets. His discussion of [liquidity preference](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch13.htm) helps explain why someone might still keep money available. Compare [Alice's options when another asset is easy to sell](../money/demurrage.md#what-would-a-saver-accept).
+Keynes found merit in stamped money and argued that holders could switch to other assets. His discussion of [liquidity preference](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch13.htm) helps explain why someone might still keep money available. Compare [Alice's options when another asset is easy to sell](../demurrage/gesells-diagnosis-of-the-monetary-system.md#what-would-a-saver-accept).
 
 [**The Optimum Quantity of Money**](https://www.routledge.com/The-Optimum-Quantity-of-Money/Friedman/p/book/9781412804776) **(1969), Milton Friedman**
 
@@ -131,19 +131,19 @@ The [foreword](../foreword-and-disclaimers.md) identifies this series as the sta
 
 [**Sell Low and Buy High**](https://emiguel.econ.berkeley.edu/wordpress/wp-content/uploads/2021/03/Burke-Bergquist-Miguel_QJE_2018-11-19.pdf#page=1) **(2019), Marshall Burke, Lauren Falcao Bergquist and Edward Miguel**
 
-The linked manuscript reports experiments on credit at harvest and maize prices in Kenya. Compare the terms for an individual farmer with the changes when [many farmers can wait](../money/other-ways-to-improve-peoples-ability-to-wait.md).
+The linked manuscript reports experiments on credit at harvest and maize prices in Kenya. Compare the terms for an individual farmer with the changes when [many farmers can wait](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md).
 
 [**The Employment Effects of Faster Payment**](https://onlinelibrary.wiley.com/doi/10.1111/jofi.12955) **(2020), Jean-Noël Barrot and Ramana Nanda**
 
-The authors find that small contractors paid sooner expanded employment while other firms competing for the same workers lost ground. An increase in one employer's payroll can overstate the additional jobs in the area. The [supplier waiting for a transfer](../money/other-ways-to-improve-peoples-ability-to-wait.md) illustrates why a change in payment terms may help one firm even if it attracts workers from another.
+The authors find that small contractors paid sooner expanded employment while other firms competing for the same workers lost ground. An increase in one employer's payroll can overstate the additional jobs in the area. The [supplier waiting for a transfer](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md) illustrates why a change in payment terms may help one firm even if it attracts workers from another.
 
 [**Longitudinal Small Business Survey 2025, SME employers**](https://www.gov.uk/government/statistics/small-business-survey-2025-businesses-with-employees/longitudinal-small-business-survey-2025-sme-employers-businesses-with-1-to-249-employees) **(2026), UK Government**
 
-Section 6.5 gives the proportion of employers offering trade credit and the share of that group reporting [late payment as a problem](../money/other-ways-to-improve-peoples-ability-to-wait.md#how-common-is-late-payment). The survey counts businesses, so it cannot tell us how many individual orders were lost.
+Section 6.5 gives the proportion of employers offering trade credit and the share of that group reporting [late payment as a problem](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md#how-common-is-late-payment). The survey counts businesses, so it cannot tell us how many individual orders were lost.
 
 [**Late Payments Research**](https://assets.publishing.service.gov.uk/media/66eb01e7ba4b4b3f945016c8/late-payments-research-understanding-variations-in-payment-performance-and-practices-across-business-sectors-and-sizes.pdf#page=28) **(2024), Matt Barnes, Alex Pearson, Sarah Howell and Joe Gooding**
 
-Figure 3.7 records what businesses thought caused payment delays and long terms in their sector. Compare a buyer waiting to be paid with one who can [choose when to pay](../money/other-ways-to-improve-peoples-ability-to-wait.md#is-the-problem-a-broken-promise-or-an-agreed-delay).
+Figure 3.7 records what businesses thought caused payment delays and long terms in their sector. Compare a buyer waiting to be paid with one who can [choose when to pay](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md#is-the-problem-a-broken-promise-or-an-agreed-delay).
 
 [**Negative Nominal Interest Rates: Three Ways to Overcome the Zero Lower Bound**](https://www.nber.org/papers/w15118) **(2009), Willem Buiter**
 
@@ -155,7 +155,7 @@ Examines how far banks passed negative policy rates on to borrowers and deposito
 
 [**Household Behavior Below the Zero Lower Bound**](https://nielsjohannesen.net/wp-content/uploads/AJPSW2026-NegativeRates.pdf#page=1) **(2026), Asger Lau Andersen, Niels Johannesen, Jens Brøndum Petersen, Sonja Settele and Johannes Wohlfart**
 
-Working paper comparing Danish depositors facing negative rates at different times. [Asset switching and estimated spending](../money/monetary-demand-velocity-and-avoidance.md) help distinguish changes in bank balances from new orders. The [comparison of Danish and Dutch savers](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) follows deposits across banks and examines how consumption was estimated. Compare [German evidence on fees and corporate deposits](https://www.bundesbank.de/en/publications/research/research-brief/2023-56-negative-interest-rate-policy-665708).
+Working paper comparing Danish depositors facing negative rates at different times. [Asset switching and estimated spending](../demurrage/monetary-demand-velocity-and-avoidance.md) help distinguish changes in bank balances from new orders. The [comparison of Danish and Dutch savers](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) follows deposits across banks and examines how consumption was estimated. Compare [German evidence on fees and corporate deposits](https://www.bundesbank.de/en/publications/research/research-brief/2023-56-negative-interest-rate-policy-665708).
 
 ## Demurrage in practice
 
@@ -225,11 +225,11 @@ Proposes a network on which anyone can write smart contracts and create tokens. 
 
 [**Pooled staking**](https://ethereum.org/staking/pools/), **ethereum.org**
 
-Explains how people can participate through a pool and what a token representing their stake can do. [Separate the operator's work from the owner's return](../money/exemptions-thresholds-and-reduced-rates.md#who-bears-the-loss) and check whose funds are at risk.
+Explains how people can participate through a pool and what a token representing their stake can do. [Separate the operator's work from the owner's return](../demurrage/exemptions-thresholds-and-reduced-rates.md#who-bears-the-loss) and check whose funds are at risk.
 
 [**Liquidations**](https://aave.com/help/borrowing/liquidations), **Aave**
 
-Explains when a position can be liquidated and how the debt and collateral change hands. Compare the [value available to repay a lender](../money/exemptions-thresholds-and-reduced-rates.md#who-bears-the-loss) before and after a price fall.
+Explains when a position can be liquidated and how the debt and collateral change hands. Compare the [value available to repay a lender](../demurrage/exemptions-thresholds-and-reduced-rates.md#who-bears-the-loss) before and after a price fall.
 
 [**In the Shadow of Bank Runs**](https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html) **(2025), Chuan Du, Ria Sonawane and Cy Watsky**
 
@@ -255,7 +255,7 @@ Examines hiring and employment across ages and occupations in US payroll data. C
 
 [**Changing the Boston School Choice Mechanism**](https://www.nber.org/papers/w11965) **(2006), Atila Abdulkadiroglu and colleagues**
 
-Explains why the assignment rule changes what a family has an incentive to report. Test [the same problem with ten applicants for one beachfront home](../superintelligence-and-money/direct-exchange.md).
+Explains why the assignment rule changes what a family has an incentive to report. Test [the same problem with ten applicants for one beachfront home](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md).
 
 [**Pay-what-you-want, identity, and self-signaling in markets**](https://pmc.ncbi.nlm.nih.gov/articles/PMC3358869/) **(2012), Ayelet Gneezy and colleagues**
 
@@ -267,11 +267,11 @@ Proposes electricity claims as a basis for money. Compare [a claim to energy wit
 
 [**The Financial Stability Implications of Artificial Intelligence**](https://www.fsb.org/2024/11/fsb-assesses-the-financial-stability-implications-of-artificial-intelligence/) **(2024), Financial Stability Board**
 
-Outlines risks from common providers and correlated decisions. Compare [simultaneous conversions by many wallets](../superintelligence-and-money/automated-asset-switching.md) with an individually sensible switch.
+Outlines risks from common providers and correlated decisions. Compare [simultaneous conversions by many wallets](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md) with an individually sensible switch.
 
 [**Governance of AI adoption in central banks**](https://www.bis.org/publications/governance-ai-adoption-central-banks) **(2025), Bank for International Settlements**
 
-Examines governance and risk management for central bank use of AI. Compare [forecasting, giving advice and acting on a decision](../superintelligence-and-money/adjusting-holding-charges.md) under a public mandate.
+Examines governance and risk management for central bank use of AI. Compare [forecasting, giving advice and acting on a decision](../superintelligence-and-money/how-should-superintelligence-help-manage-monetary-systems.md) under a public mandate.
 
 ## Choosing and changing a monetary system
 

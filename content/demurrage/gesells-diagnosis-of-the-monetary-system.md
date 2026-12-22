@@ -38,7 +38,7 @@ Alice can keep £1,000 available for a year or lend it to Bob for a bakery oven.
 | Lend at zero interest after allowing for costs | £970 | £970 | £920 |
 | Advantage of lending | −£30 | +£20 | −£30 |
 
-In the middle case Alice avoids the £50 by lending. If her best alternative is to keep the £950, she could even agree to receive £980 back and still break even after the £30 allowance. In the last case the agreement itself cuts the repayment to £950 before costs. [Whoever holds the money after Bob spends it](who-creates-money.md) faces the charge on that money separately.
+In the middle case Alice avoids the £50 by lending. If her best alternative is to keep the £950, she could even agree to receive £980 back and still break even after the £30 allowance. In the last case the agreement itself cuts the repayment to £950 before costs. [Whoever holds the money after Bob spends it](which-balances-are-charged-and-who-pays.md) faces the charge on that money separately.
 
 Give Alice another option. She can hold a readily saleable claim worth £995 after a year's fees, with risks and convenience comparable to money. Lending at zero now leaves her £25 worse off. Her minimum acceptable interest has fallen from £30 to £25. A £50 charge on one asset has reduced the price she needs for the loan by just £5. If the claim costs nothing to use, even that gain disappears.
 

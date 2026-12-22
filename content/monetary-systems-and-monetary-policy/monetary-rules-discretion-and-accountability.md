@@ -51,7 +51,7 @@ The power to lend is separate from the power to freeze a household's payment. Re
 
 ## How can the public tell whether delegation is working?
 
-Publish the data as they were available at each decision, simple benchmark rules, alternative forecasts and the reasons for departures. Show errors in both directions. Track how the action affected workers, borrowers and savers, who obtained emergency finance and how much was recovered. Replaying the rule with revised data alone gives decision-makers knowledge they never had. [The cost of acting on a false warning](../superintelligence-and-money/adjusting-holding-charges.md) matters as much as the number of emergencies a forecasting service detects.
+Publish the data as they were available at each decision, simple benchmark rules, alternative forecasts and the reasons for departures. Show errors in both directions. Track how the action affected workers, borrowers and savers, who obtained emergency finance and how much was recovered. Replaying the rule with revised data alone gives decision-makers knowledge they never had. [The cost of acting on a false warning](../superintelligence-and-money/how-should-superintelligence-help-manage-monetary-systems.md) matters as much as the number of emergencies a forecasting service detects.
 
 A workable starting point for a large economy is a publicly set mandate, delegated decisions within limits, transparent alternatives and independent review. Keep decisions about permanent transfers, guarantees and acceptable public losses with representatives answerable for the budget. A small voluntary system with a narrow promise and reliable redemption may need little discretion beyond enforcing its terms.
 

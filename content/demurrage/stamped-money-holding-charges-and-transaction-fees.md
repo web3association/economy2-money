@@ -75,4 +75,4 @@ For a service whose cost or congestion rises with transactions, a fee per transf
 
 [The history of demurrage](../evidence-and-open-questions/the-history-of-demurrage.md) follows these rules from paper notes to digital accounts. [The regional comparisons](../evidence-and-open-questions/what-have-experiments-with-demurrage-achieved.md) explain why a high turnover figure can survive a fall in sales.
 
-The next choice is [what counts as a balance and who ultimately bears the cost](who-creates-money.md).
+The next choice is [what counts as a balance and who ultimately bears the cost](which-balances-are-charged-and-who-pays.md).

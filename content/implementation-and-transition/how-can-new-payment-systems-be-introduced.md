@@ -37,7 +37,7 @@ If both providers debit the £80, Alice has £540 after wages. If both credit th
 
 Keep the original instruction reference across redirection, record which route may complete it and compare final entries before trying a payment again. [The settlement rules](../exchange-and-the-nature-of-money/how-does-a-payment-work.md) determine whether a pending instruction can still be cancelled. Separate the return of goods or compensation for fraud from the status of the original payment.
 
-Try moving [a bakery's £200 weekly allowance for flour](../superintelligence-and-money/automated-asset-switching.md#can-two-providers-each-accept-a-150-order). Its agent has already placed a binding £150 order through the old provider. Only £50 remains for new orders this week, even if the first invoice arrives next month. Stop the old authority before enabling a replacement. Check that a permission the baker withdrew yesterday stays withdrawn, including when an old device reconnects. The bakery still owes for flour it agreed to buy.
+Try moving [a bakery's £200 weekly allowance for flour](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md#can-two-providers-each-accept-a-150-order). Its agent has already placed a binding £150 order through the old provider. Only £50 remains for new orders this week, even if the first invoice arrives next month. Stop the old authority before enabling a replacement. Check that a permission the baker withdrew yesterday stays withdrawn, including when an old device reconnects. The bakery still owes for flour it agreed to buy.
 
 ## What should a rehearsal try to break?
 

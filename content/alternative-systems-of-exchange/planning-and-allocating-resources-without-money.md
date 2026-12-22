@@ -77,4 +77,4 @@ Tell applicants which facts and priorities determined the allocation. Provide a 
 
 A personal, non-transferable right to one machine day can remain a ration. Allow people to exchange unused days for food, transport and other work, and those claims may begin to [perform the functions of money](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md). Transferability can improve use while letting people with more purchasing power acquire most of the scarce slots. Protect a minimum share separately if it must remain available.
 
-[More capable automated planning](../superintelligence-and-money/direct-exchange.md) could find combinations people miss. The people affected still need authority to set the priorities, challenge bad information and decide when an outside offer is preferable to the plan.
+[More capable automated planning](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md) could find combinations people miss. The people affected still need authority to set the priorities, challenge bad information and decide when an outside offer is preferable to the plan.

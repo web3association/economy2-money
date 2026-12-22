@@ -67,7 +67,7 @@ A money holder who buys an existing site passes the money to its seller and acqu
 
 The economic argument for the [Friedman rule](https://www.columbia.edu/~mu2166/Handbook/paper.pdf#page=8) starts from an extra unit of money that costs very little to supply. If keeping it saves people repeated trips to a bank, costly transfers or lost purchases, making them economise on it can waste real work. In the simplest version, the return forgone by holding money instead of a safe investment should be zero. A zero account fee could still leave a large return forgone.
 
-This case depends on the alternatives, the cost of supplying liquidity and how the public budget is financed. A risky guarantee, an uncovered cost of running the system or widespread harm from delayed trade can change the calculation. [Gesell's case](demurrage.md) is strongest where the option to wait imposes a cost on others that the holder never has to consider.
+This case depends on the alternatives, the cost of supplying liquidity and how the public budget is financed. A risky guarantee, an uncovered cost of running the system or widespread harm from delayed trade can change the calculation. [Gesell's case](gesells-diagnosis-of-the-monetary-system.md) is strongest where the option to wait imposes a cost on others that the holder never has to consider.
 
 A community deciding how to fund payment services should compare [fees and balance charges](stamped-money-holding-charges-and-transaction-fees.md) against the cost of supplying them. A community trying to restore lost exchange should first identify a particular trade, the constraint on it and who could remove that constraint. The two enquiries can lead to different answers.
 

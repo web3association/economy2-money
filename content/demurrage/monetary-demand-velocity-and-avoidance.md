@@ -12,7 +12,7 @@ How much a currency is used for payments, how much people choose to keep and how
 
 Paying a supplier, financing new equipment or committing funds to a lending pool can be the intended response to a charge. Buying an existing asset also passes money to its seller. Follow the seller's next decision and the buyer's new rights. The sale of an existing workshop can put it in more capable hands, but a bid for the only access road can leave others dependent on a new owner.
 
-A different result arises if an intermediary gives the seller a transferable receipt that functions just like the currency, promises immediate redemption and absorbs the charge for selected customers. Ask what funds the promise, whether customers retain the same ability to pay and [which claim is charged](who-creates-money.md). The important distinction is what access and risk actually change.
+A different result arises if an intermediary gives the seller a transferable receipt that functions just like the currency, promises immediate redemption and absorbs the charge for selected customers. Ask what funds the promise, whether customers retain the same ability to pay and [which claim is charged](which-balances-are-charged-and-who-pays.md). The important distinction is what access and risk actually change.
 
 ## When does switching pay?
 

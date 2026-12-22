@@ -56,4 +56,4 @@ Suppose a worker receives £3,000 each month, spends it evenly before the next p
 
 A £1,000 payment kept for a week instead costs about 96p. Holding £100,000 throughout the year costs £5,000. The rate is the same. The amount and time held determine the bill, and the income left after essentials determines how readily someone can replace it. For a family with just £100 to spare each year, £50 would absorb half the surplus.
 
-People can still save by reducing debts, financing a business or acquiring assets. Someone who needs rent money next week cannot safely rely on selling an investment in time. [Compare a protected amount with a fixed payment](../money/exemptions-thresholds-and-reduced-rates.md) and check when the money becomes available.
+People can still save by reducing debts, financing a business or acquiring assets. Someone who needs rent money next week cannot safely rely on selling an investment in time. [Compare a protected amount with a fixed payment](../demurrage/exemptions-thresholds-and-reduced-rates.md) and check when the money becomes available.

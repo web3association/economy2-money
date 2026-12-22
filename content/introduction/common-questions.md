@@ -6,7 +6,7 @@ description: "Short answers about paying, saving, borrowing, prices, income, aut
 
 ## Do we need money to exchange what we make?
 
-Sometimes a promise is enough. A neighbour lends you a ladder and you return it. Two firms can [offset bills they owe one another](../alternative-systems-of-exchange/clearing-obligations-between-participants.md). A shop serving strangers usually wants something it can spend with its own suppliers. When people accept something because they expect to pass it on, it is already performing [one of the functions of money](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md). A whole town could [share workshops without individual payments](../superintelligence-and-money/direct-exchange.md) and still need money for imports. Reconsider [what a holding charge achieves](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#should-the-charge-shrink-as-money-disappears-from-everyday-life) as that changes.
+Sometimes a promise is enough. A neighbour lends you a ladder and you return it. Two firms can [offset bills they owe one another](../alternative-systems-of-exchange/clearing-obligations-between-participants.md). A shop serving strangers usually wants something it can spend with its own suppliers. When people accept something because they expect to pass it on, it is already performing [one of the functions of money](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md). A whole town could [share workshops without individual payments](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md) and still need money for imports. Reconsider [what a holding charge achieves](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#should-the-charge-shrink-as-money-disappears-from-everyday-life) as that changes.
 
 ## Why would someone accept money with little value of its own?
 
@@ -62,7 +62,7 @@ When cheaper production cuts the price of a loaf, a family on the same income ca
 
 ## Why combine demurrage with stable or gently falling prices?
 
-A 5% charge leaves £950 from £1,000 after a year. With 2% inflation that buys about £931 worth of the original goods. With 3% deflation it buys about £979. [Gradually falling prices](../money/demurrage-inflation-and-monetary-issuance.md#which-inflation-rate-costs-a-saver-as-much-as-a-charge) can keep the currency attractive while leaving some cost to waiting. A 5% fall offsets that cost completely. These rates illustrate the choice. Aim for stability where falling receipts would make debts harder to pay. [Lower the charge under inflation](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#could-a-smaller-charge-make-inflation-equally-attractive) and the two offers can leave a saver equally well off. A modest positive inflation target can be preferable if it better protects jobs and existing agreements.
+A 5% charge leaves £950 from £1,000 after a year. With 2% inflation that buys about £931 worth of the original goods. With 3% deflation it buys about £979. [Gradually falling prices](../demurrage/demurrage-and-inflation.md#which-inflation-rate-costs-a-saver-as-much-as-a-charge) can keep the currency attractive while leaving some cost to waiting. A 5% fall offsets that cost completely. These rates illustrate the choice. Aim for stability where falling receipts would make debts harder to pay. [Lower the charge under inflation](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#could-a-smaller-charge-make-inflation-equally-attractive) and the two offers can leave a saver equally well off. A modest positive inflation target can be preferable if it better protects jobs and existing agreements.
 
 ## Why lend if the borrower will pay back less?
 
@@ -82,19 +82,19 @@ Only with dependable funding and a large enough payment. [An equal share of a su
 
 ## If machines do the work, will we still need money?
 
-A family receiving free meals can stop paying for them. The kitchen may still buy ingredients, the family may still owe rent and a former kitchen worker may have lost a wage. Separate [the need to earn, pay and hold money](../superintelligence-and-money/functions-of-money.md) and check [who gets the savings](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md).
+A family receiving free meals can stop paying for them. The kitchen may still buy ingredients, the family may still owe rent and a former kitchen worker may have lost a wage. Separate [the need to earn, pay and hold money](../superintelligence-and-money/will-superintelligence-make-money-unnecessary.md) and check [who gets the savings](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md).
 
 ## Can a payment service decide what people are allowed to buy?
 
-An operator can sometimes refuse a transfer or restrict where a balance can be spent. A family might welcome a limit it can change and object to a rule it cannot challenge. [Separate a condition on one payment from a restriction on the money received](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md). Anyone delegating purchases to software needs a way to [limit, check and withdraw that authority](../superintelligence-and-money/automated-asset-switching.md).
+An operator can sometimes refuse a transfer or restrict where a balance can be spent. A family might welcome a limit it can change and object to a rule it cannot challenge. [Separate a condition on one payment from a restriction on the money received](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md). Anyone delegating purchases to software needs a way to [limit, check and withdraw that authority](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md).
 
 ## Can I stop an agent paying on my behalf?
 
-Stop new commitments with every provider the agent can use. If it has already placed a binding £150 order, the supplier may still be entitled to payment. With a £200 limit on orders that week, leave only £50 available for another order until the first one is released or the week ends. Keep track of the £150 due even after a new week starts. [Keep a way to act directly](../superintelligence-and-money/automated-asset-switching.md#what-authority-should-a-person-delegate) and challenge a payment you never authorised.
+Stop new commitments with every provider the agent can use. If it has already placed a binding £150 order, the supplier may still be entitled to payment. With a £200 limit on orders that week, leave only £50 available for another order until the first one is released or the week ends. Keep track of the £150 due even after a new week starts. [Keep a way to act directly](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md#what-authority-should-a-person-delegate) and challenge a payment you never authorised.
 
 ## What is demurrage?
 
-[Demurrage](../money/demurrage.md) is a recurring cost of holding money. A simple annual charge of 1% on 100 units held for a year costs one unit. It can reach next week's payroll as well as savings. A [charge on a particular date](../money/stamped-money-holding-charges-and-transaction-fees.md) gives people an incentive to pass the money on just before that date. A fee on each transfer can discourage the transfer itself.
+[Demurrage](../demurrage/gesells-diagnosis-of-the-monetary-system.md) is a recurring cost of holding money. A simple annual charge of 1% on 100 units held for a year costs one unit. It can reach next week's payroll as well as savings. A [charge on a particular date](../demurrage/stamped-money-holding-charges-and-transaction-fees.md) gives people an incentive to pass the money on just before that date. A fee on each transfer can discourage the transfer itself.
 
 ## Should ordinary money carry a charge?
 
@@ -102,11 +102,11 @@ Yes, where simpler reforms leave holders with a lasting advantage and the charge
 
 ## Isn't demurrage just inflation by another name?
 
-Both can reduce what a saved balance buys. A 5% deduction at stable prices leaves enough for 95 of the original 100 baskets. With the balance untouched, it takes a price rise of about 5.263% to do that. Inflation also reduces what a future fixed payment will buy. [Compare a £25 bill under three rules](../money/demurrage-inflation-and-monetary-issuance.md).
+Both can reduce what a saved balance buys. A 5% deduction at stable prices leaves enough for 95 of the original 100 baskets. With the balance untouched, it takes a price rise of about 5.263% to do that. Inflation also reduces what a future fixed payment will buy. [Compare a £25 bill under three rules](../demurrage/demurrage-and-inflation.md).
 
 ## Would a holding charge stop people saving?
 
-No. At an illustrative 5% a year, a £1,000 balance kept for a year costs £50 and the same amount kept for a month costs about £4.17. The value of having money ready for an emergency can justify that cost. Someone with more time could repay a debt, invest in a business or buy an existing asset. [Following the next holder](../money/monetary-demand-velocity-and-avoidance.md) shows who now holds the money and whether the exchange has financed new production.
+No. At an illustrative 5% a year, a £1,000 balance kept for a year costs £50 and the same amount kept for a month costs about £4.17. The value of having money ready for an emergency can justify that cost. Someone with more time could repay a debt, invest in a business or buy an existing asset. [Following the next holder](../demurrage/monetary-demand-velocity-and-avoidance.md) shows who now holds the money and whether the exchange has financed new production.
 
 ## Would a holding charge remove interest?
 
@@ -114,9 +114,9 @@ It could reduce what some lenders demand, especially if keeping money is their b
 
 ## Where should the money collected go?
 
-A nation should use the receipts [first for essential public services](../money/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first). Flood warnings are also a public good. Rescue crews can help only a limited number of people at a time, yet their work is just as essential. Consider wider public goods once those services are funded.
+A nation should use the receipts [first for essential public services](../demurrage/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first). Flood warnings are also a public good. Rescue crews can help only a limited number of people at a time, yet their work is just as essential. Consider wider public goods once those services are funded.
 
-A [Web3 network charging holders of its own coin](../money/what-should-happen-to-the-proceeds.md#what-should-a-web3-network-fund-first) pays first for secure operation, maintenance and improvements to the network and its ecosystem. Wider public goods come after those commitments.
+A [Web3 network charging holders of its own coin](../demurrage/what-should-happen-to-the-proceeds.md#what-should-a-web3-network-fund-first) pays first for secure operation, maintenance and improvements to the network and its ecosystem. Wider public goods come after those commitments.
 
 ## Does a network need its own money?
 
@@ -124,11 +124,11 @@ No. A network can record payments in another currency. If its coin becomes [shar
 
 ## Would a holding charge make wealth less concentrated?
 
-It depends on [who receives the proceeds](../money/what-should-happen-to-the-proceeds.md). Deducting the same percentage from everyone and retiring the money leaves each person's share unchanged. If the nation spends the proceeds on flood warnings and rescue crews, someone who pays 40% of the charge and earns 10% of the payments for that work ends up with a smaller share, assuming other receipts and spending balance. Now let the same person buy a field from another household at a fair price. Money spreads further. Neither household's net wealth changes at the sale, but the buyer now decides who uses the field and receives its future rent. Compare the next purchase each household can afford. [Control of land and businesses](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md) can still be concentrated.
+It depends on [who receives the proceeds](../demurrage/what-should-happen-to-the-proceeds.md). Deducting the same percentage from everyone and retiring the money leaves each person's share unchanged. If the nation spends the proceeds on flood warnings and rescue crews, someone who pays 40% of the charge and earns 10% of the payments for that work ends up with a smaller share, assuming other receipts and spending balance. Now let the same person buy a field from another household at a fair price. Money spreads further. Neither household's net wealth changes at the sale, but the buyer now decides who uses the field and receives its future rent. Compare the next purchase each household can afford. [Control of land and businesses](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md) can still be concentrated.
 
 ## Does the charge apply to money in a bank account?
 
-Yes, once. [Match spendable balances with settlement money](../money/who-creates-money.md) and pass on the charge collected there. During conversion, a 5% charge on £100 held against £1,000 of deposits collects only £5. Assess the deposits at £50 and credit the £5 already paid, leaving £45 to collect.
+Yes, once. [Match spendable balances with settlement money](../demurrage/which-balances-are-charged-and-who-pays.md) and pass on the charge collected there. During conversion, a 5% charge on £100 held against £1,000 of deposits collects only £5. Assess the deposits at £50 and credit the £5 already paid, leaving £45 to collect.
 
 ## Should someone have to hold money to use a public service?
 
@@ -140,7 +140,7 @@ Only if the rules for that money include it. A merchant can hold both a [network
 
 ## Should money used for lending or collateral cost less to hold?
 
-Only if the discount obtains a worthwhile service at a reasonable cost and avoids [a lasting low-risk gain for the owner](../money/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership). [A lower rate](../money/exemptions-thresholds-and-reduced-rates.md) might reward a useful commitment or pay people to change the label on the same balance. If Bob has to lock up 1,000 spendable coins to borrow 1,000, he can buy the same oven by [spending his own coins](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md). Someone with no savings still needs a lender willing to take a risk.
+Only if the discount obtains a worthwhile service at a reasonable cost and avoids [a lasting low-risk gain for the owner](../demurrage/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership). [A lower rate](../demurrage/exemptions-thresholds-and-reduced-rates.md) might reward a useful commitment or pay people to change the label on the same balance. If Bob has to lock up 1,000 spendable coins to borrow 1,000, he can buy the same oven by [spending his own coins](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md). Someone with no savings still needs a lender willing to take a risk.
 
 ## Has demurrage been tried?
 

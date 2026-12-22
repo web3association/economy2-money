@@ -14,7 +14,7 @@ First suppose a household lends a bakery £100 of existing money. It receives £
 
 A bank changes the problem. When the bakery pays interest from an account at its own bank, the bank reduces what it owes the bakery and records income. The bank has no household shopping account that automatically passes the £10 on. We need to see its own payments too.
 
-This is an accounting question. Showing that the payments can continue leaves open [whether someone should earn a protected return](../money/exemptions-thresholds-and-reduced-rates.md#what-if-the-unit-buys-more) simply for keeping money available. The following bank can use deposits to fund loans. A fully backed payment provider has to finance any payment to account holders separately.
+This is an accounting question. Showing that the payments can continue leaves open [whether someone should earn a protected return](../demurrage/exemptions-thresholds-and-reduced-rates.md#what-if-the-unit-buys-more) simply for keeping money available. The following bank can use deposits to fund loans. A fully backed payment provider has to finance any payment to account holders separately.
 
 ## Can the bank also pay interest on deposits?
 

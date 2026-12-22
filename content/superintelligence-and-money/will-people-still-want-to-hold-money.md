@@ -20,7 +20,7 @@ Suppose the shop receives 500 units in one payment every day and holds no other 
 
 One minute gives 500 × 1 ÷ 1,440. The shop still takes 182,500 units over a 365-day year. Its supplier may still require the whole 500 at one instant. A small average gives no assurance that the right amount can be obtained when needed.
 
-Suppose the same 500 pass from a dealer to the customer, immediately to the shop and back to the dealer one minute later. Ignoring the instant in the customer's hands, the dealer averages about 499.65. The total charge on the shop and dealer together is still five units. Fast conversion changes who receives the bill. The dealer can recover it through a [spread between buying and selling prices](../money/monetary-demand-velocity-and-avoidance.md).
+Suppose the same 500 pass from a dealer to the customer, immediately to the shop and back to the dealer one minute later. Ignoring the instant in the customer's hands, the dealer averages about 499.65. The total charge on the shop and dealer together is still five units. Fast conversion changes who receives the bill. The dealer can recover it through a [spread between buying and selling prices](../demurrage/monetary-demand-velocity-and-avoidance.md).
 
 ## Temporary and persistent demand for money
 
@@ -34,7 +34,7 @@ Suppose the same 500 pass from a dealer to the customer, immediately to the shop
 | Network staking | Other providers can supply the required service | A lock or withdrawal delay while coins secure a network |
 | A compulsory balance | Exemptions, substitution or departure are possible | Eligibility depends on continuous compliance |
 
-A household can value the option to spend without knowing what it will buy. A community can also prefer to hold the currency it expects others to accept when connections fail. A fallback that needs the same device, dealer and network as the main route can fail at exactly the wrong moment. Test [a common interruption](automated-asset-switching.md) before treating those balances as idle.
+A household can value the option to spend without knowing what it will buy. A community can also prefer to hold the currency it expects others to accept when connections fail. A fallback that needs the same device, dealer and network as the main route can fail at exactly the wrong moment. Test [a common interruption](what-happens-when-financial-agents-manage-our-money.md) before treating those balances as idle.
 
 ## Is committed money still available?
 
@@ -60,7 +60,7 @@ Paying a provider to keep a reserve available can be worthwhile even when nobody
 
 Consider 100,000 chargeable units, half providing a qualifying service. A 1% charge on all of them yields 1,000. Reducing the rate on the qualifying half to 0.4% gives 500 plus 200, or 700. The concession costs 300 at unchanged balances. Compare buying the same service for 300 directly. Allow for a smaller base without the discount, any extra costs of checking it and who would otherwise have supplied the service.
 
-If avoiding the full charge is the main reason to classify more positions as productive, the discount could grow while genuine service stays flat. [Compare rates and exemptions](../money/exemptions-thresholds-and-reduced-rates.md) on the service actually added. Test a system with no charge as well.
+If avoiding the full charge is the main reason to classify more positions as productive, the discount could grow while genuine service stays flat. [Compare rates and exemptions](../demurrage/exemptions-thresholds-and-reduced-rates.md) on the service actually added. Test a system with no charge as well.
 
 ## What determines whether demurrage remains effective?
 
@@ -68,4 +68,4 @@ A **demurrage** charge makes a covered balance costly to hold over time. Separat
 
 Publish voluntary household and business holdings, dealer inventories, pledged amounts and compulsory balances without overlap. Compare renewals when restrictions end, actual exchange costs, credit reaching new borrowers, failed payments and who receives the proceeds. Include the people who leave and those unable to pay an agent to switch.
 
-If everyone pays on time but one dealer holds most of the stock, ask who controls conversion and earns the spread. A wallet that places idle funds in a protected claim can restore the very return the charge was meant to prevent. Check the [combined return](../money/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership) and the effect on the next holder. Keep [help with particular payment delays](../money/other-ways-to-improve-peoples-ability-to-wait.md) available independently.
+If everyone pays on time but one dealer holds most of the stock, ask who controls conversion and earns the spread. A wallet that places idle funds in a protected claim can restore the very return the charge was meant to prevent. Check the [combined return](../demurrage/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership) and the effect on the next holder. Keep [help with particular payment delays](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md) available independently.

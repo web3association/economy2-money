@@ -100,15 +100,15 @@
 
 ## Demurrage
 
-* [Gesell's diagnosis of the monetary system](content/money/demurrage.md)
-* [Money as a shared resource](content/money/money-as-a-shared-resource.md)
-* [Stamped money, holding charges and transaction fees](content/money/stamped-money-holding-charges-and-transaction-fees.md)
-* [Which balances are charged and who pays?](content/money/who-creates-money.md)
-* [Demurrage, inflation and monetary issuance](content/money/demurrage-inflation-and-monetary-issuance.md)
-* [What should happen to the proceeds?](content/money/what-should-happen-to-the-proceeds.md)
-* [Exemptions, thresholds and reduced rates](content/money/exemptions-thresholds-and-reduced-rates.md)
-* [Monetary demand, velocity and avoidance](content/money/monetary-demand-velocity-and-avoidance.md)
-* [Other ways to improve people's ability to wait](content/money/other-ways-to-improve-peoples-ability-to-wait.md)
+* [Gesell's diagnosis of the monetary system](content/demurrage/gesells-diagnosis-of-the-monetary-system.md)
+* [Money as a shared resource](content/demurrage/money-as-a-shared-resource.md)
+* [Stamped money, holding charges and transaction fees](content/demurrage/stamped-money-holding-charges-and-transaction-fees.md)
+* [Which balances are charged and who pays?](content/demurrage/which-balances-are-charged-and-who-pays.md)
+* [Demurrage, inflation and monetary issuance](content/demurrage/demurrage-and-inflation.md)
+* [What should happen to the proceeds?](content/demurrage/what-should-happen-to-the-proceeds.md)
+* [Exemptions, thresholds and reduced rates](content/demurrage/exemptions-thresholds-and-reduced-rates.md)
+* [Monetary demand, velocity and avoidance](content/demurrage/monetary-demand-velocity-and-avoidance.md)
+* [Other ways to improve people's ability to wait](content/demurrage/other-ways-to-improve-peoples-ability-to-wait.md)
 
 ## Dividends and access to production
 
@@ -125,17 +125,17 @@
 
 ## Superintelligence and the future of money
 
-* [Will superintelligence make money unnecessary?](content/superintelligence-and-money/functions-of-money.md)
+* [Will superintelligence make money unnecessary?](content/superintelligence-and-money/will-superintelligence-make-money-unnecessary.md)
 * [What happens when human labour becomes less necessary?](content/superintelligence-and-money/what-happens-when-human-labour-becomes-less-necessary.md)
 * [Who benefits from increasingly abundant production?](content/superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md)
-* [Could superintelligence coordinate an economy without money?](content/superintelligence-and-money/direct-exchange.md)
+* [Could superintelligence coordinate an economy without money?](content/superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md)
 * [What could P = NP change about money?](content/superintelligence-and-money/what-if-digital-money-loses-trust.md)
 * [Why would people pay for something that costs nothing to produce?](content/superintelligence-and-money/paying-for-free-goods.md)
 * [Could energy or computing capacity serve as money?](content/superintelligence-and-money/energy-and-computing-credits.md)
-* [What happens when financial agents manage our money?](content/superintelligence-and-money/automated-asset-switching.md)
+* [What happens when financial agents manage our money?](content/superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md)
 * [Will people still want to hold money?](content/superintelligence-and-money/will-people-still-want-to-hold-money.md)
 * [What happens when prices continually fall?](content/superintelligence-and-money/what-happens-when-prices-continually-fall.md)
-* [How should superintelligence help manage monetary systems?](content/superintelligence-and-money/adjusting-holding-charges.md)
+* [How should superintelligence help manage monetary systems?](content/superintelligence-and-money/how-should-superintelligence-help-manage-monetary-systems.md)
 
 ## Evidence and open questions
 

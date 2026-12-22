@@ -40,7 +40,7 @@ Consider ten households with £1,000 of money between them. One owns £550 and a
 | Before | £550 | £50 | 55% |
 | After deduction and distribution | £505 | £55 | 50.5% |
 
-The owner pays £55 and gets £10 back. Each other household pays £5 and receives £10. The result comes from [how the proceeds are shared](../money/what-should-happen-to-the-proceeds.md). If the £100 were destroyed instead, the owner would have £495 out of £900, still 55%.
+The owner pays £55 and gets £10 back. Each other household pays £5 and receives £10. The result comes from [how the proceeds are shared](../demurrage/what-should-happen-to-the-proceeds.md). If the £100 were destroyed instead, the owner would have £495 out of £900, still 55%.
 
 Now include the site. Initially the owner has £1,550 of the £2,000 of wealth, or 77.5%. What would a revaluation do after the distribution?
 
@@ -72,6 +72,6 @@ A [review of 25 studies of political responsiveness](https://www.cambridge.org/c
 
 Where the obstacle is a shortage of acceptable security, test ways to finance entrants. Where it is control over an essential site or network, test open access, competing provision and a right to challenge a refusal. Where the concern is a claim to income or votes long after a contribution ended, examine [how long those rights should last](who-should-benefit-from-inherited-knowledge-and-productive-capacity.md).
 
-A charge with broadly distributed proceeds can reduce concentration of the charged balances. [Repeated rent receipts can restore the largest balance every round](../money/what-should-happen-to-the-proceeds.md#does-the-largest-balance-keep-falling). Judge its wider effect by following control and income after people adjust. Can a new bakery open, can households change supplier and can contributors influence decisions without first buying a large stake? These questions remain important even when the money is evenly divided.
+A charge with broadly distributed proceeds can reduce concentration of the charged balances. [Repeated rent receipts can restore the largest balance every round](../demurrage/what-should-happen-to-the-proceeds.md#does-the-largest-balance-keep-falling). Judge its wider effect by following control and income after people adjust. Can a new bakery open, can households change supplier and can contributors influence decisions without first buying a large stake? These questions remain important even when the money is evenly divided.
 
 A check on concentration is whether a rival can make a payment, finance an order or challenge exclusion without the permission of the person it is trying to replace. [Who can change those terms?](../choosing-a-monetary-system/who-should-govern-monetary-systems.md)

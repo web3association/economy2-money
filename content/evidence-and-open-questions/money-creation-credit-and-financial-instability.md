@@ -31,7 +31,7 @@ In the [UK Credit Conditions Survey for the fourth quarter of 2025](https://www.
 
 There is a further explanation for the last row. Suppose the same 60 qualify on unchanged terms and twenty of the 40 previously refused decide against applying again. Approval rises from 60% to 75% with no improvement for anyone. Ask a sample of firms needing finance what deterred them and repeat the assessment on the same applications under each rule.
 
-Suppliers also extend credit when they deliver before payment. [UK evidence on late payment](../money/other-ways-to-improve-peoples-ability-to-wait.md#how-common-is-late-payment) illustrates why it helps to ask what happened before a business sought credit. A long payment period agreed in advance, an overdue invoice and a payment that cannot yet be used can all leave the supplier asking a bank for the same loan.
+Suppliers also extend credit when they deliver before payment. [UK evidence on late payment](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md#how-common-is-late-payment) illustrates why it helps to ask what happened before a business sought credit. A long payment period agreed in advance, an overdue invoice and a payment that cannot yet be used can all leave the supplier asking a bank for the same loan.
 
 ## Why is housing prominent in the evidence?
 

@@ -94,7 +94,7 @@ In the interrupted case the bakery has £60 to repay. If the bank accepts a part
 
 Both cases use the same method of creating and cancelling money. Their outcomes differ because the next order and the use of the proceeds differ.
 
-Now let a saver advance £100 of existing money. In the continuous case the saver gets £100 back after the sale. In the interrupted case the saver has £60, a claim for £40 and a decision about next week's loan. The mill has the other £40. All £100 still exists in either case. Even if demurrage makes both holders keen to use the money, a buyer of bread must still have it in time. [Keeping money available for exchange](../money/money-as-a-shared-resource.md) and getting income to customers are separate problems.
+Now let a saver advance £100 of existing money. In the continuous case the saver gets £100 back after the sale. In the interrupted case the saver has £60, a claim for £40 and a decision about next week's loan. The mill has the other £40. All £100 still exists in either case. Even if demurrage makes both holders keen to use the money, a buyer of bread must still have it in time. [Keeping money available for exchange](../demurrage/money-as-a-shared-resource.md) and getting income to customers are separate problems.
 
 ## Follow the first batch through to the last
 

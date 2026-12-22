@@ -52,7 +52,7 @@ A planner might calculate that giving the school another oven hour would cost th
 
 A machine could make another house without finding another plot overlooking a particular bay. A club may choose to stay small so its members know one another. Someone may want an hour with a particular musician, even when an excellent performance is available to everyone.
 
-Scarcity requires a way to choose among incompatible uses. A sale is one option. [Priority, rotation, a lottery or a negotiated exchange](direct-exchange.md) may suit the purpose better. Where an allowance can be passed on, ask whether it is becoming a new means of payment.
+Scarcity requires a way to choose among incompatible uses. A sale is one option. [Priority, rotation, a lottery or a negotiated exchange](could-superintelligence-coordinate-an-economy-without-money.md) may suit the purpose better. Where an allowance can be passed on, ask whether it is becoming a new means of payment.
 
 ## What happens to purchasing power?
 
@@ -64,7 +64,7 @@ The family can still be worse off if it loses the ability to choose a supplier, 
 
 Where everyone can obtain the bread they want freely, a millionaire cannot use money to secure any more useful bread. The same person can still bid for land near the bakery, buy the business that controls its equipment or direct substantial payments towards [projects they value](paying-for-free-goods.md).
 
-If households save £100 a month on necessities and bid an extra £100 for the same limited homes, a landlord could eventually receive the gain. If they can build elsewhere, negotiate longer leases or obtain housing directly, the effect can be different. A pound passing through many hands can keep ending up with the same owner. A [holding charge](../money/demurrage.md) could prompt further transfers. To judge its effect on [concentration](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md), measure who can refuse terms and obtain alternatives alongside financial holdings.
+If households save £100 a month on necessities and bid an extra £100 for the same limited homes, a landlord could eventually receive the gain. If they can build elsewhere, negotiate longer leases or obtain housing directly, the effect can be different. A pound passing through many hands can keep ending up with the same owner. A [holding charge](../demurrage/gesells-diagnosis-of-the-monetary-system.md) could prompt further transfers. To judge its effect on [concentration](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md), measure who can refuse terms and obtain alternatives alongside financial holdings.
 
 ## How does the role of money change?
 
@@ -72,4 +72,4 @@ At one limit, everyone can freely obtain whatever they want, now and later. Nobo
 
 Between those limits, remove the need to pay where provision works better without charging each user. Keep a dependable common unit and accessible payment options for exchanges people still choose. Protect [access to essentials](../dividends-and-access-to-production/why-distribute-purchasing-power.md) through changes in employment. Test whether people can leave an arrangement without losing the means to live.
 
-The need to hold a particular currency is a further question. [An automated wallet](automated-asset-switching.md) could acquire money moments before payment while a dealer carries the balance for months. A successful payment says little about [who wants to keep the money](will-people-still-want-to-hold-money.md).
+The need to hold a particular currency is a further question. [An automated wallet](what-happens-when-financial-agents-manage-our-money.md) could acquire money moments before payment while a dealer carries the balance for months. A successful payment says little about [who wants to keep the money](will-people-still-want-to-hold-money.md).

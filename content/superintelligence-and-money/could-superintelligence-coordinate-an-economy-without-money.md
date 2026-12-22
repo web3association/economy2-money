@@ -57,7 +57,7 @@ An online chess club can run as many tournaments as anyone wants at negligible a
 
 In a four-player tournament each player puts ten credits into a prize pool. After entry the players hold 90 each and the pool holds 40. Award 30 to the winner and ten to the runner-up. The balances become 120, 100, 90 and 90. The four players still hold 400 in total. A player who could replace a loss instantly for free would be risking little.
 
-At first, credits buy entry only at the chess club. Then a bridge club accepts five for a tournament. A chess winner can choose another chess entry or two bridge entries. A bridge player will accept credits from someone else because a third club also takes them. When members commonly quote prices, pay one another and keep the proceeds for later, the credits perform [monetary functions](functions-of-money.md) within that community.
+At first, credits buy entry only at the chess club. Then a bridge club accepts five for a tournament. A chess winner can choose another chess entry or two bridge entries. A bridge player will accept credits from someone else because a third club also takes them. When members commonly quote prices, pay one another and keep the proceeds for later, the credits perform [monetary functions](will-superintelligence-make-money-unnecessary.md) within that community.
 
 A transferable ticket to one home for one week remains a particular claim even if someone resells it. Transferability alone is insufficient. Ask what other people will accept, how obligations are measured and why anyone keeps the credit between trades. A town abolishing money could recreate it in the allocation system.
 
