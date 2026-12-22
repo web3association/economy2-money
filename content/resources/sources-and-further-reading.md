@@ -62,11 +62,11 @@ Year-end loans and debt securities by sector. Compare with [household debt servi
 
 [**About gilts**](https://www.dmo.gov.uk/responsibilities/gilt-market/about-gilts/) **UK Debt Management Office**
 
-Explains how the Retail Prices Index affects interest and repayment on index-linked gilts and how the lag depends on the issue date. Compare [the bill a saver needs to meet](../saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md#what-will-alice-need-to-buy-in-five-years) with the index used in the contract.
+Explains how the Retail Prices Index affects interest and repayment on index-linked gilts and how the lag depends on the issue date. Compare [the return an owner can lock in today](../demurrage/where-can-people-earn-a-low-risk-return-today.md) with the [bill a saver needs to meet](../saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md#what-will-alice-need-to-buy-in-five-years).
 
 [**Household Costs Indices for UK household groups, July to September 2026**](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/householdcostsindicesforukhouseholdgroups/julytoseptember2026) **(2026), Office for National Statistics**
 
-Table 1 compares changes in living costs for households grouped by income, housing tenure and other characteristics. These official statistics in development illustrate why a national average can be a poor guide to one household's costs.
+Table 1 compares changes in living costs for households grouped by income, housing tenure and other characteristics. These official statistics in development illustrate why [a national average](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) can be a poor guide to one household's costs.
 
 [**The Great Mortgaging: Housing Finance, Crises, and Business Cycles**](https://www.nber.org/papers/w20501) **(2014), Òscar Jordà, Moritz Schularick and Alan M. Taylor**
 
@@ -157,6 +157,10 @@ Examines how far banks passed negative policy rates on to borrowers and deposito
 
 Working paper comparing Danish depositors facing negative rates at different times. [Asset switching and estimated spending](../demurrage/monetary-demand-velocity-and-avoidance.md) help distinguish changes in bank balances from new orders. The [comparison of Danish and Dutch savers](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) follows deposits across banks and examines how consumption was estimated. Compare [German evidence on fees and corporate deposits](https://www.bundesbank.de/en/publications/research/research-brief/2023-56-negative-interest-rate-policy-665708).
 
+[**The Rate of Return on Everything, 1870–2015**](https://fraser.stlouisfed.org/files/docs/historical/frbsf/workingpapers/frbsf_wp2017-25.pdf) **(2017), Òscar Jordà, Katharina Knoll, Dmitry Kuvshinov, Moritz Schularick and Alan M. Taylor**
+
+Compares returns on bills, bonds, shares and housing with growth across advanced economies. Safe returns were below growth on average but above it for long periods. Use it with [the test of who gains today](../demurrage/where-can-people-earn-a-low-risk-return-today.md). It does not measure what any owner kept after tax and spending.
+
 ## Demurrage in practice
 
 [**Stamp Scrip**](https://userpage.fu-berlin.de/~roehrigw/fisher/) **(1933), Irving Fisher**
@@ -244,6 +248,10 @@ Explains why people can accept payments at face value across different banks. [T
 [**Thematic findings from the 2022 cyber stress test**](https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/letter/2023/thematic-findings-2022-cyber-stress-test.pdf#page=4) **(2023), Bank of England**
 
 Examines how firms could provide emergency access to money and reconcile payments. The exercise concerns recovery from disruption. The costs of maintaining independent routes indefinitely remain open.
+
+[**Independent evaluation of APP scam policies**](https://www.frontier-economics.com/media/2ctd3jq2/app-fraud-evaluation-final-summary-report-26-06-26.pdf) **(2026), Frontier Economics for the Payment Systems Regulator**
+
+Studies the first year of UK rules that make payment providers refund many victims of deception. Compare the fall in losses with the authors' cautions about delayed claims and fraud moving elsewhere, then decide [who should bear the loss](../superintelligence-and-money/how-can-people-protect-payments-from-fraud.md#who-should-bear-the-loss).
 
 [**Generative AI at Work**](https://academic.oup.com/qje/article/140/2/889/7990658) **(2025), Erik Brynjolfsson, Danielle Li and Lindsey R. Raymond**
 

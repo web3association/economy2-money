@@ -1,5 +1,5 @@
 ---
-description: "Rebuild a bank conversion and a holding charge from the underlying payments, then vary timing, credit, participation and production to see when the preferred option changes."
+description: "Follow every payment in a bank conversion and a holding charge, then change the assumptions to see when the preferred option changes."
 ---
 
 # Modelling alternative monetary systems
