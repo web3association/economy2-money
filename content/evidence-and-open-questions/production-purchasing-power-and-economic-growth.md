@@ -67,7 +67,7 @@ In the [September 2025 US estimates, table 2, line 40](https://www.bea.gov/sites
 ## Which response fits?
 
 * Where orders are sound and payment arrives too late, compare an advance, trade credit and faster settlement. Check whether borrowing is repaid from sales.
-* Where people lack income despite spare capacity, compare [transfers and direct provision](dividends-basic-income-and-direct-provision.md) with debt relief. Count additional purchases and what happens when support ends.
+* Where people lack income despite spare capacity, compare [transfers and direct provision](dividends-income-support-and-automation.md) with debt relief. Count additional purchases and what happens when support ends.
 * Where stock accumulates because people want different goods, reallocating labour or accepting a loss can serve them better than subsidising the old output.
 * Where an imported input or local capacity limits supply, more spending may mainly raise prices. Check orders waiting, delivery times and costs alongside unsold stock elsewhere.
 

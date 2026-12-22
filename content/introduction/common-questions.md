@@ -78,7 +78,7 @@ Yes. [Ten households](../the-distribution-of-purchasing-power/who-can-afford-the
 
 ## Could a dividend replace an income guarantee?
 
-Only with dependable funding and a large enough payment. [An equal share of a surplus](../choosing-a-monetary-system/should-everyone-receive-a-dividend.md) can vary while the minimum people need remains the same. If an issuer collects 1,000 units from holders and needs to withdraw all 1,000 from circulation, [nothing remains for a dividend](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md). An [income guarantee](../dividends-and-access-to-production/basic-income-and-guaranteed-minimum-incomes.md) still has to pay. If bread is scarce, people may also need [a share of the available supply](../dividends-and-access-to-production/comparing-approaches-in-the-bakery-economy.md).
+Only with dependable funding and a large enough payment. [An equal share of a surplus](../choosing-a-monetary-system/should-everyone-receive-a-dividend.md) can vary while the minimum people need remains the same. If an issuer collects 1,000 units from holders and needs to withdraw all 1,000 from circulation, [nothing remains for a dividend](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md). An [income guarantee](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#must-a-universal-payment-cost-more) still has to pay. If bread is scarce, people may also need [a share of the available supply](../dividends-and-access-to-production/comparing-approaches-in-the-bakery-economy.md).
 
 ## If machines do the work, will we still need money?
 

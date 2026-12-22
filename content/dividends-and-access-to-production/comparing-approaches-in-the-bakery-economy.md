@@ -41,7 +41,7 @@ With later reimbursement, customers pay £80 today. Only 40 purchases by the fir
 
 Every correctly placed £4 supplement buys four additional loaves. Every misplaced one buys none here. Three correct payments beat an equal dividend on total loaves, 92 against 90. The two missed households still buy only six. If eight is an essential minimum, the equal dividend protects more people.
 
-Take £5 out of the budget to check eligibility and pay five £3 supplements instead. With three correct the total falls to 89. Alternatively, if delivery of twenty loaves costs £5, the fund has only £15 left to spend on bread. Delivering three each to the right families brings sales to 95. Where people can collect purchases themselves, cash may do better. Where they cannot reach the shop, the cash calculation overstates actual access. [Hidden needs and errors](targeted-payments-and-income-support.md) can reverse the ranking twice.
+Take £5 out of the budget to check eligibility and pay five £3 supplements instead. With three correct the total falls to 89. Alternatively, if delivery of twenty loaves costs £5, the fund has only £15 left to spend on bread. Delivering three each to the right families brings sales to 95. Where people can collect purchases themselves, cash may do better. Where they cannot reach the shop, the cash calculation overstates actual access. [Hidden needs and errors](other-ways-to-secure-essentials.md#what-does-better-targeting-gain-and-risk) can reverse the ranking twice.
 
 ## Can the town do it with the original £100?
 

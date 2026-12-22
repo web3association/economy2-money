@@ -187,23 +187,23 @@ A community-maintained account of a currency based on Bitcoin that directs a hol
 
 [**The Labor Market Impacts of Universal and Permanent Cash Transfers**](https://pubs.aeaweb.org/doi/abs/10.1257/pol.20190299) **(2022), Damon Jones and Ioana Marinescu**
 
-Compares Alaska's employment with other US states after the introduction of its annual dividend. Read [how the fund is financed](https://apfc.org/the-fund/fund-structure/) before applying the result to [a newly established fund](../dividends-and-access-to-production/social-wealth-funds-and-productive-assets.md).
+Compares Alaska's employment with other US states after the introduction of its annual dividend. Read [how the fund is financed](https://apfc.org/the-fund/fund-structure/) before applying the result to [a newly established fund](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-can-a-wealth-fund-promise).
 
 [**The Employment Effects of a Guaranteed Income**](https://academic.oup.com/qje/article/141/4/2675/8761769) **(2026), Eva Vivalt and colleagues**
 
-A three-year comparison of monthly payments in two US states. Compare individual hours with employment across a whole state and consider who would finance [a continuing guarantee](../dividends-and-access-to-production/basic-income-and-guaranteed-minimum-incomes.md).
+A three-year comparison of monthly payments in two US states. Compare individual hours with employment across a whole state and consider who would finance [a continuing guarantee](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#must-a-universal-payment-cost-more).
 
 [**Modernising Access to Social Protection**](https://www.oecd.org/en/publications/modernising-access-to-social-protection_af31746d-en/full-report/component-5.html) **(2024), OECD**
 
-Examines why people who qualify for help never receive it. Compare [community and administrative judgements in Indonesia](https://www.povertyactionlab.org/evaluation/effectively-targeting-anti-poverty-programs-indonesia) when assessing [who is missed](../dividends-and-access-to-production/targeted-payments-and-income-support.md).
+Examines why people who qualify for help never receive it. Compare [community and administrative judgements in Indonesia](https://www.povertyactionlab.org/evaluation/effectively-targeting-anti-poverty-programs-indonesia) when assessing [who is missed](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-does-better-targeting-gain-and-risk).
 
 [**Cash, food, or vouchers?**](https://www.sciencedirect.com/science/article/pii/S0304387813001715) **(2014), Melissa Hidrobo and colleagues**
 
-Compares diets under three ways of providing help in Ecuador. Read alongside the [published Mexican study of price effects](https://academic.oup.com/restud/article-abstract/86/1/240/4962153) to distinguish [what households receive from what suppliers can deliver](../dividends-and-access-to-production/direct-provision-of-goods-and-services.md).
+Compares diets under three ways of providing help in Ecuador. Read alongside the [published Mexican study of price effects](https://academic.oup.com/restud/article-abstract/86/1/240/4962153) to distinguish [what households receive from what suppliers can deliver](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#when-is-supplying-the-service-better-than-cash).
 
 [**General Equilibrium Effects of (Improving) Public Employment Programs**](https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA18181) **(2023), Karthik Muralidharan, Paul Niehaus and Sandip Sukhtankar**
 
-Follows private wages and employment after a reform in India. Compare the effects of improving [a public job offer](../dividends-and-access-to-production/guaranteed-employment-and-access-to-productive-capacity.md) with the income paid directly to its workers.
+Follows private wages and employment after a reform in India. Compare the effects of improving [a public job offer](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-would-a-job-guarantee-add) with the income paid directly to its workers.
 
 ## Money, ownership and networks
 
@@ -247,11 +247,11 @@ Examines how firms could provide emergency access to money and reconcile payment
 
 [**Generative AI at Work**](https://academic.oup.com/qje/article/140/2/889/7990658) **(2025), Erik Brynjolfsson, Danielle Li and Lindsey R. Raymond**
 
-Measures customer issues resolved per hour with an AI assistant. Extrapolating to an economy using superintelligence would require further assumptions about demand, prices and who owns the technology. Compare [Humlum and Vestergaard on hours and earnings in Denmark](https://www.nber.org/papers/w33777) with [the bakery's changing demand for labour](../the-distribution-of-purchasing-power/increasing-production-with-less-human-labour.md). Task productivity and household access can move in different directions.
+Measures customer issues resolved per hour with an AI assistant. Extrapolating to an economy using superintelligence would require further assumptions about demand, prices and who owns the technology. Compare [Humlum and Vestergaard on hours and earnings in Denmark](https://www.nber.org/papers/w33777) with [the bakery's changing demand for labour](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md). Task productivity and household access can move in different directions.
 
 [**Canaries in the Coal Mine?**](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf#page=1) **(August 2026), Erik Brynjolfsson, Bharat Chandar and Ruyu Chen**
 
-Examines hiring and employment across ages and occupations in US payroll data. Compare the authors' cautions about earlier trends with [the implications for someone looking for a first job](../superintelligence-and-money/what-happens-when-human-labour-becomes-less-necessary.md).
+Examines hiring and employment across ages and occupations in US payroll data. Compare the authors' cautions about earlier trends with [the implications for someone looking for a first job](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md).
 
 [**Changing the Boston School Choice Mechanism**](https://www.nber.org/papers/w11965) **(2006), Atila Abdulkadiroglu and colleagues**
 

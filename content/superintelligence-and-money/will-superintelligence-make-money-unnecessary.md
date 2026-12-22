@@ -18,7 +18,7 @@ Give the tenant a secure right to occupy the home without paying rent instead. T
 
 Suppose a different home requires a deposit of £800. A portable allowance can help with the next rent payment. It supplies no deposit if every penny goes on rent. A right to remain in the current home can be even harder to take elsewhere. A guarantee accepted by the next landlord or a transferable right to another vacancy could protect the freedom to move without requiring £800 in savings.
 
-A third possibility is that a machine takes over the tenant's job first. Even if the cost of building another home falls sharply, the rent on this one may stay the same. A reliable transition depends on the order in which [work, income and access change](what-happens-when-human-labour-becomes-less-necessary.md).
+A third possibility is that a machine takes over the tenant's job first. Even if the cost of building another home falls sharply, the rent on this one may stay the same. A reliable transition depends on the order in which [work, income and access change](who-benefits-from-increasingly-abundant-production.md).
 
 ## The declining need to spend money
 

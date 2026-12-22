@@ -38,7 +38,7 @@ The difficult objection concerns someone able to work who chooses leisure while 
 
 A duty to take available work looks more persuasive when the work is useful, fairly paid, accessible and compatible with care. Enforcing it requires someone to decide whose illness counts, what counts as work and whether refusing a distant job merits a loss of food or housing. The consequences extend to dependants. An employer can gain power if declining a shift puts the worker's entire income at risk.
 
-Give greater weight to avoiding destitution and coercion. Protect a minimum even when willingness to work is disputed. Reward additional contribution above it, offer [useful work and access to equipment](guaranteed-employment-and-access-to-productive-capacity.md) and make the cost to those providing essentials visible. If essential shifts go unfilled, test higher pay, better conditions, different hours and equipment. Each uses resources. Where these remedies fail, the community must decide what service it can actually maintain and how to share the remaining work.
+Give greater weight to avoiding destitution and coercion. Protect a minimum even when willingness to work is disputed. Reward additional contribution above it, offer [useful work and access to equipment](other-ways-to-secure-essentials.md#what-would-a-job-guarantee-add) and make the cost to those providing essentials visible. If essential shifts go unfilled, test higher pay, better conditions, different hours and equipment. Each uses resources. Where these remedies fail, the community must decide what service it can actually maintain and how to share the remaining work.
 
 ## What belongs to everyone?
 
@@ -46,7 +46,7 @@ The oven designer built on generations of freely available knowledge. The baker 
 
 One response is to keep the design open. Competitors may then pass the saving to customers. Another is to agree a public share of returns in exchange for financing development. A third is to reward the people who develop and operate the oven while funding general access through the ordinary budget. The choice depends on what is genuinely scarce, who bears losses and who can prevent others from using the improvement.
 
-Equal access to inherited knowledge can be valuable even if nobody earns a royalty. Paying a permanent dividend from every bakery's future receipts would create a claim on the work of people yet to arrive. Test [the case for a continuing ownership claim](social-wealth-funds-and-productive-assets.md) separately from [the case for sharing inherited gains](../the-distribution-of-purchasing-power/who-should-benefit-from-inherited-knowledge-and-productive-capacity.md).
+Equal access to inherited knowledge can be valuable even if nobody earns a royalty. Paying a permanent dividend from every bakery's future receipts would create a claim on the work of people yet to arrive. Test [the case for a continuing ownership claim](other-ways-to-secure-essentials.md#what-can-a-wealth-fund-promise) separately from [the case for sharing inherited gains](../the-distribution-of-purchasing-power/who-should-benefit-from-inherited-knowledge-and-productive-capacity.md).
 
 ## Who belongs to the community?
 
@@ -56,7 +56,7 @@ Publish the reason for the boundary, the rules for joining and leaving and a rou
 
 ## Where to start
 
-Secure a dependable minimum through continuing public funding, timely income support and provision of essentials where money alone cannot secure them. Test [a general payment with recovery through tax](basic-income-and-guaranteed-minimum-incomes.md) where deciding eligibility first would leave people without help. Compare that with a well-run guarantee that reaches people promptly and directs more of the same budget towards greater need.
+Secure a dependable minimum through continuing public funding, timely income support and provision of essentials where money alone cannot secure them. Test [a general payment with recovery through tax](other-ways-to-secure-essentials.md#must-a-universal-payment-cost-more) where deciding eligibility first would leave people without help. Compare that with a well-run guarantee that reaches people promptly and directs more of the same budget towards greater need.
 
 Decide separately whether a community should distribute a common return and whether [more money should enter circulation](dividends-from-monetary-issuance-and-demurrage.md). A dividend may serve both purposes for a time. The strongest test comes when one reason disappears. If spending has recovered and the fund has no earnings, what will the family take to the bakery tomorrow?
 

@@ -54,7 +54,7 @@ If the bakery gives the discount immediately but waits a week for payment, custo
 
 A £4 loan to each of the five households short of money raises sales to 100. The bakery receives £100. The households owe £20 between them, even at zero interest. If each again has £6 next week and repays £4 before shopping, it has £2 left for bread. Over two weeks it buys ten plus two loaves, the same twelve as six plus six. The advance helped today at a cost tomorrow.
 
-If next week's income will instead be £14, each can repay £4 and still buy ten. A reliable pay rise makes the same loan a way to bridge dates. A recurring problem needs [a source of continuing income or access](increasing-production-with-less-human-labour.md).
+If next week's income will instead be £14, each can repay £4 and still buy ten. A reliable pay rise makes the same loan a way to bridge dates. A recurring problem needs [a source of continuing income or access](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md).
 
 ## What changes when bread is scarce?
 

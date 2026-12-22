@@ -76,7 +76,6 @@
 * [Who can afford the available bread?](content/the-distribution-of-purchasing-power/who-can-afford-the-available-bread.md)
 * [The concentration of wealth and economic power](content/the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md)
 * [Who should benefit from inherited knowledge and productive capacity?](content/the-distribution-of-purchasing-power/who-should-benefit-from-inherited-knowledge-and-productive-capacity.md)
-* [Increasing production with less human labour](content/the-distribution-of-purchasing-power/increasing-production-with-less-human-labour.md)
 
 ## Monetary systems and monetary policy
 
@@ -117,18 +116,13 @@
 * [Why distribute purchasing power?](content/dividends-and-access-to-production/why-distribute-purchasing-power.md)
 * [Douglas's national dividend and compensated prices](content/dividends-and-access-to-production/douglas-national-dividend-and-compensated-prices.md)
 * [Dividends from monetary issuance and demurrage](content/dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md)
-* [Social wealth funds and productive assets](content/dividends-and-access-to-production/social-wealth-funds-and-productive-assets.md)
-* [Basic income and guaranteed minimum incomes](content/dividends-and-access-to-production/basic-income-and-guaranteed-minimum-incomes.md)
-* [Targeted payments and income support](content/dividends-and-access-to-production/targeted-payments-and-income-support.md)
-* [Direct provision of goods and services](content/dividends-and-access-to-production/direct-provision-of-goods-and-services.md)
-* [Guaranteed employment and access to productive capacity](content/dividends-and-access-to-production/guaranteed-employment-and-access-to-productive-capacity.md)
+* [Other ways to secure essentials](content/dividends-and-access-to-production/other-ways-to-secure-essentials.md)
 * [Funding, timing and limits on production](content/dividends-and-access-to-production/funding-timing-and-limits-on-production.md)
 * [Comparing approaches in the bakery economy](content/dividends-and-access-to-production/comparing-approaches-in-the-bakery-economy.md)
 
 ## Superintelligence and the future of money
 
 * [Will superintelligence make money unnecessary?](content/superintelligence-and-money/will-superintelligence-make-money-unnecessary.md)
-* [What happens when human labour becomes less necessary?](content/superintelligence-and-money/what-happens-when-human-labour-becomes-less-necessary.md)
 * [Who benefits from increasingly abundant production?](content/superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md)
 * [Could superintelligence coordinate an economy without money?](content/superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md)
 * [What could P = NP change about money?](content/superintelligence-and-money/what-if-digital-money-loses-trust.md)
@@ -149,8 +143,7 @@
 * [What have experiments with demurrage achieved?](content/evidence-and-open-questions/what-have-experiments-with-demurrage-achieved.md)
 * [What can negative interest rates teach us?](content/evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md)
 * [Production, purchasing power and economic growth](content/evidence-and-open-questions/production-purchasing-power-and-economic-growth.md)
-* [Dividends, basic income and direct provision](content/evidence-and-open-questions/dividends-basic-income-and-direct-provision.md)
-* [Automation, employment and the distribution of income](content/evidence-and-open-questions/automation-employment-and-the-distribution-of-income.md)
+* [Dividends, income support and automation](content/evidence-and-open-questions/dividends-income-support-and-automation.md)
 * [Modelling alternative monetary systems](content/evidence-and-open-questions/modelling-alternative-monetary-systems.md)
 * [What questions remain unresolved?](content/evidence-and-open-questions/what-questions-remain-unresolved.md)
 
