@@ -5,7 +5,6 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Term | Meaning |
 | --- | --- |
 | A+B theorem | [C. H. Douglas's argument](../the-distribution-of-purchasing-power/douglas-social-credit-and-the-a-plus-b-theorem.md) that industry creates prices faster than it distributes buying power to individuals. He groups payments to individuals as A and payments to other organisations as B. |
-| Additionality | The part of a result that would not otherwise have occurred. For a [loan guarantee](../implementation-and-transition/how-can-access-to-credit-be-maintained.md), check what the borrower could have obtained without it. |
 | Address | An identifier used to send or receive assets on a ledger. The rules governing an address determine who can authorise a transfer. |
 | Agent | A system acting on behalf of a person or organisation. [Permission to compare offers](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md) can be granted separately from permission to move money. |
 | Asset | Something of value someone owns or controls, including [a claim on someone else](../money-creation-banking-and-credit/assets-liabilities-and-promises-to-pay.md). A loan can be an asset for a lender and a debt for a borrower. |
@@ -17,10 +16,9 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Barter | A [direct exchange](../alternative-systems-of-exchange/barter-and-delayed-exchange.md) of goods or services for other goods or services. |
 | Basic income | A regular [individual payment](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#must-a-universal-payment-cost-more) to everyone in the covered population, independent of their earnings or willingness to take a job. |
 | Basic interest | Gesell's [proposed return from an advantage in exchange](../saving-liquidity-and-interest/gesells-theory-of-basic-interest.md) enjoyed by money holders who can afford to wait. Several other influences can affect a safe market rate. |
-| Blockchain | A distributed ledger that groups transactions into blocks, each linked to the one before it. Most Web3 networks are blockchains. |
+| Blockchain | A shared record of transactions, kept by many computers, that groups them into blocks linked in order. Most Web3 networks are blockchains. |
 | Bridge finance | Short-term funding to cover a gap until an expected payment or longer-term source of finance arrives. [The largest gap](../implementation-and-transition/how-can-access-to-credit-be-maintained.md) can occur before the end of the period. |
 | Capacity | The most a producer can supply in a given period with the specified inputs. [Actual output and purchases](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md) can be much lower. |
-| Carrying charge | A cost of keeping something over time. For example, storing grain may require a warehouse. [Demurrage](../demurrage/gesells-diagnosis-of-the-monetary-system.md) imposes a carrying charge on money. |
 | Central bank digital currency (CBDC) | Digital money owed by the central bank. A [retail CBDC](../monetary-systems-and-monetary-policy/public-payment-infrastructure-and-central-bank-digital-currencies.md) would let the public hold that claim digitally. |
 | Central bank money | Money issued by a central bank. [Bank of England notes and reserve balances](../money-creation-banking-and-credit/cash-reserves-and-central-bank-money.md) are examples with different holders. |
 | Chartalism | An account of money that emphasises the unit recognised by a public authority and what it accepts to [settle obligations](../monetary-systems-and-monetary-policy/fiat-money-taxation-and-public-authority.md). |
@@ -30,8 +28,6 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Comparison group | People or places used to estimate what would have happened without the change. [An early and a late change in bank rates](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) provide one example. |
 | Compensated price | A lower effective price for customers supported by a payment that allows the seller to recover agreed receipts. Douglas proposed adjusting prices in relation to consumption and production. |
 | Compound interest | Interest calculated on a balance that includes earlier interest. Reinvesting a payment can earn compound returns across several loans. |
-| Consensus | The process through which nodes agree which transactions are accepted and in what order. |
-| Counterfactual | What would have happened under another choice. A group receiving [the same payment funded differently](../evidence-and-open-questions/what-have-experiments-with-demurrage-achieved.md) helps estimate how much a charge adds. |
 | Credit | An arrangement in which one party provides money, goods or services now in return for [a promise of payment later](../alternative-systems-of-exchange/trade-credit-and-transferable-promises.md). |
 | Credit guarantee | A promise to cover specified losses if a borrower fails to pay. The [amount and timing](../implementation-and-transition/how-can-access-to-credit-be-maintained.md) of cover determine what risk remains with the lender. |
 | Cultural inheritance | Knowledge, methods and institutions passed down through generations. Douglas regarded them as a basis for sharing the benefits of production. |
@@ -47,7 +43,6 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Demurrage | A recurring cost of holding money. [Dated stamps and charges on average balances](../demurrage/stamped-money-holding-charges-and-transaction-fees.md) divide that cost between holders in different ways. |
 | Deposit insurance | A promise to reimburse eligible depositors up to specified limits if a bank fails. [Timing and coverage](../monetary-systems-and-monetary-policy/protecting-everyday-payment-balances.md) affect whether a customer can keep paying bills. |
 | Depreciation | In accounts, the allocation of the cost of using up a long-lived asset over its working life. In a currency market, [a fall in the exchange value of one unit against another](../monetary-systems-and-monetary-policy/exchange-rates-and-the-movement-of-capital.md). |
-| Distributed ledger | A shared record of balances and transactions that many independent participants keep and update, rather than a single organisation. |
 | Dividend | A share of a benefit paid to people with a claim on it, such as shareholders receiving part of a company's profits or residents [sharing a common return](../dividends-and-access-to-production/why-distribute-purchasing-power.md). |
 | Effective demand | Demand backed by the means to buy. In Keynes's account, expected sales help determine the level of employment producers choose. |
 | Equity | The value of an owner's interest after deducting liabilities from assets. [Losses reduce this value](../money-creation-banking-and-credit/why-banks-fail-and-who-bears-the-losses.md) before they exhaust the assets available to creditors. |
@@ -55,13 +50,11 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Exclusion error | Someone entitled to support [misses out](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-does-better-targeting-gain-and-risk). An inclusion error occurs when someone outside the intended group receives it. |
 | False alarm | A [warning](../superintelligence-and-money/how-should-superintelligence-help-manage-monetary-systems.md) about an event that would not have occurred even without intervention. |
 | Fiat money | Money with no general right to redeem it for a fixed quantity of a commodity. [Acceptance, public obligations and policy](../monetary-systems-and-monetary-policy/fiat-money-taxation-and-public-authority.md) can support its value. |
-| Financial liquidity | The ease of trading or raising funds when needed. Market liquidity concerns the size, speed and price of a trade. Funding liquidity concerns the ability to [meet payments on time](../implementation-and-transition/how-can-access-to-credit-be-maintained.md). |
 | Flow | A quantity measured over a period, such as £500 of wages in a week. Compare the [balance at the end of that week](../the-distribution-of-purchasing-power/income-wealth-and-purchasing-power.md). |
 | Fractional-reserve banking | A bank holds less settlement money than it owes on deposits payable on demand. The fraction alone cannot tell us [how much the bank can lend](../money-creation-banking-and-credit/what-limits-money-creation-and-lending.md). |
 | Free banking | An approach allowing [competing banks to issue money](../monetary-systems-and-monetary-policy/free-banking-and-competing-currencies.md) under their own responsibility, often with a shared settlement asset. |
 | Full-reserve banking | A rule requiring [one unit of settlement money](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md) held separately for every unit customers can spend or withdraw at face value on demand. The rule leaves open who issues the settlement money. |
 | Fungible | Made up of interchangeable units, so one unit is equivalent to any other unit of the same asset. Money is normally fungible. |
-| Genesis allocation | The initial distribution of network coins created when a network launches. It often funds early development, contributors and a treasury. |
 | Governance | Who can make, implement, review and change [the rules of a system](../choosing-a-monetary-system/who-should-govern-monetary-systems.md) and how those affected can challenge a decision. |
 | Guaranteed minimum income | An undertaking to bring the resources of those covered up to [a specified minimum](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#must-a-universal-payment-cost-more). |
 | Hoarding | Deliberately withholding money from circulation. An [idle balance](../saving-liquidity-and-interest/saving-hoarding-and-investment.md) alone cannot establish intent. |
@@ -88,35 +81,26 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Mutual credit | An [accounting arrangement](../alternative-systems-of-exchange/mutual-credit.md) where each purchase debits the buyer and credits the seller equally. Members allowed negative balances can buy before selling. |
 | Narrow banking | Restricting the assets a payment bank may hold to a specified set, such as reserves and short public debt. Some assets can still lose value. |
 | National dividend | In Douglas Social Credit, a payment to individuals based on their share in the community's productive capacity, increasingly independent of paid work. |
-| Negative income tax | A [tax schedule](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#must-a-universal-payment-cost-more) that pays people below an income threshold and collects from people above it. |
 | Net wealth | What someone owns less what they owe, valued on the same date. Compare a household's share with [the net wealth of the whole group](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md). A rise in value need not bring cash in time to pay a bill. |
 | Netting | Offsetting obligations under an agreement so that only the remaining amounts need to be settled separately. |
 | Network coin | The native asset of a network. Depending on the rules, it may pay fees, secure the network or carry voting rights. [A token on the same network](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) can follow different rules. |
-| Network coin tax | A charge assessed on holdings of a network's native coin. A treasury can receive the proceeds if the rules assign them to it. |
-| Node | A computer running a Web3 network's software. Nodes check transactions against the rules and keep the ledger up to date. The person or organisation that runs one is a node operator. |
 | Nominal amount | A sum in the units named in a contract or account. Compare [what the same sum buys](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) at different prices. |
 | Nominal GDP | The value of final domestic output at current prices. [Targeting its level](../monetary-systems-and-monetary-policy/price-stability-inflation-and-nominal-spending-targets.md) lets prices and real output vary within a path for the total. |
 | Nominal interest rate | Interest expressed in the units of the contract before allowing for changes in purchasing power. |
-| Non-fungible token | A token that represents something individually distinct, so it cannot be swapped one for one with another token. |
 | Opportunity cost | The value of the best alternative given up. Keeping money available can mean [giving up income](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md) from a longer commitment. |
-| Oracle | A mechanism that supplies information from outside the network, such as a price, to smart contracts. It adds a further source of dependence and risk. |
 | Payment | A transfer accepted in discharge of all or part of an obligation. [An instruction to pay](../exchange-and-the-nature-of-money/how-does-a-payment-work.md) can fail before the transfer is complete. |
 | Peg | A commitment to support an exchange rate or range against another unit or basket. |
-| Permissionless | Open to anyone who follows the protocol's rules, without approval from a central administrator. |
 | Price level | A measure of prices across a set of goods and services. The [choice of basket and weights](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) affects the result. |
 | Price-level target | A specified path for a price index. Past departures affect [how much change the authority seeks next](../monetary-systems-and-monetary-policy/price-stability-inflation-and-nominal-spending-targets.md). |
 | Principal | The amount of a loan outstanding before separately due interest and fees. [Adding unpaid interest to principal](../saving-liquidity-and-interest/compound-interest-and-the-accumulation-of-wealth.md) increases the amount on which later interest is calculated. |
 | Productivity | Output per unit of input. Compare [loaves produced per hour of work](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md) at the same quality and count changes in other inputs separately. |
-| Proof of stake | A consensus approach in which participants commit network coins as security and can lose some or all of them if they break the rules. |
-| Proof of work | A consensus approach in which operators compete by contributing computing power and are rewarded in the network coin. |
-| Protocol | The rules a Web3 network follows, set out in the software its nodes run. |
+| Protocol | The rules a Web3 network follows, set out in the software its operators run. |
 | Public money | In the comparisons here, money issued by a public authority, such as central bank notes. A [guarantee on a bank deposit](../monetary-systems-and-monetary-policy/protecting-everyday-payment-balances.md) still leaves the bank owing the deposit. |
 | Purchasing power | What a unit buys at prevailing prices, or [what someone can afford](../the-distribution-of-purchasing-power/income-wealth-and-purchasing-power.md) with the resources available by a given date. |
 | Real amount | An amount expressed in purchasing power. If prices double, [£100 buys as much as £50 did](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) at the original prices. |
 | Real credit | Douglas's term for the ability of a community to supply goods and services where and when they are wanted. |
 | Real interest rate | The change in purchasing power after allowing for interest and changes in prices over the same period. [A zero nominal rate can yield a real gain](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend). |
 | Redemption | Giving up a claim to receive what its issuer promised. [Selling to a dealer](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md) instead passes the claim to another holder. |
-| Redenomination | Expressing an existing amount in another unit. [Changing the unit](../implementation-and-transition/what-happens-to-existing-savings-wages-and-debts.md) can leave the terms unchanged even though the number is different. |
 | Reduced rate | A lower charge for [a qualifying balance or commitment](../demurrage/exemptions-thresholds-and-reduced-rates.md). A lower rate can apply to a band of balances or to a particular use. |
 | Reserves | In the banking examples, [balances eligible institutions hold at the central bank](../money-creation-banking-and-credit/cash-reserves-and-central-bank-money.md), used to settle payments. A household reserve is money set aside for a future need. A token's reserves are assets held to support redemption. |
 | Resolution | An organised way to deal with a failing institution, [maintain essential services and allocate losses](../implementation-and-transition/how-should-monetary-reforms-respond-to-failure.md). |
@@ -126,7 +110,6 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Settlement | Completing a payment or discharging an obligation through the agreed transfer. [Two banks can settle with one another](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md) after their customers have sent payment instructions. |
 | Settlement finality | The point at which [a transfer or discharge of an obligation](../implementation-and-transition/how-should-monetary-reforms-respond-to-failure.md) becomes unconditional and irrevocable under the applicable rules. |
 | Singleness of money | One pound in a completed payment is [accepted at the same value](../superintelligence-and-money/what-if-digital-money-loses-trust.md) as a pound from another issuer within the same currency. |
-| Smart contract | A program deployed on a Web3 network that runs according to predefined rules when users submit relevant transactions. |
 | Social Credit | C. H. Douglas's proposals to align financial claims with productive capacity, including a national dividend and compensated prices. |
 | Social wealth fund | A [portfolio held for a community](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-can-a-wealth-fund-promise). Returns can be distributed, used for services or reinvested for future members. |
 | Solvency | Having enough assets, valued realistically, to cover liabilities. A [shortage of money today](../money-creation-banking-and-credit/why-banks-fail-and-who-bears-the-losses.md) can arise even when assets exceed debts. |
@@ -138,13 +121,11 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Stock | An amount at a point in time, such as £500 in an account on Friday evening. [Many payments over the week](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md) can leave the closing stock unchanged. |
 | Store of value | An asset or claim used to carry purchasing power into the future. [Its value can change even when storage costs nothing](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md). |
 | Superintelligence | The capacity of advanced AI systems to perform a wide range of intellectual tasks at a speed and scale beyond unaided human ability. [What they can work out](../superintelligence-and-money/will-superintelligence-make-money-unnecessary.md) and what people can obtain depend on different conditions. |
-| Sybil attack | An attempt to gain influence by creating many identities or wallets, for example to multiply voting power in a one-person, one-vote system. |
 | Taper | The rate at which [a payment falls as income rises](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#must-a-universal-payment-cost-more). With a 50% taper, £1 of additional assessed income reduces the payment by 50p. |
 | Term funding | Money committed to a borrower for an agreed period. A [term claim](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md) may be unavailable for the holder to spend until it matures. |
 | Time bank | A group whose members earn [time credits](../alternative-systems-of-exchange/time-banks-and-labour-credits.md) for helping others and can use them to obtain help later. |
 | Time-weighted average | Each balance multiplied by the fraction of the period for which it was held, added across the [whole period](../demurrage/stamped-money-holding-charges-and-transaction-fees.md). |
-| Token | A digital asset created on top of a Web3 network, usually through a smart contract, with its own rules. Tokens can represent money, ownership, membership or other forms of value. |
-| Token money | A token that people accept in payment. Its [issuer, redemption terms and charges](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) can differ from those of the network coin. |
+| Token | A digital asset created on top of a Web3 network with its own rules. Tokens can represent money, ownership, membership or other forms of value. |
 | Trade credit | An arrangement in which a [supplier lets the buyer pay later](../alternative-systems-of-exchange/trade-credit-and-transferable-promises.md). |
 | Transaction fee | A payment due when a transaction takes place. [Compare a stamp per transfer with a weekly stamp](../demurrage/stamped-money-holding-charges-and-transaction-fees.md). |
 | Treasury | A pool of funds managed on behalf of a group. [Receiving a charge and spending the proceeds](../demurrage/what-should-happen-to-the-proceeds.md) are separate decisions. |

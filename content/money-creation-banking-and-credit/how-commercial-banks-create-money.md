@@ -4,11 +4,11 @@ description: "Follow a £1,000 loan from the first account entry to the purchase
 
 # How commercial banks create money
 
-A commercial bank allowed to issue deposits against loans can finance a purchase before any particular saver agrees to wait. Under [one-for-one backing](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md), a provider crediting a customer's spending account must set aside the same amount of settlement money. The bank can still lend from funds it has obtained for that purpose.
+When a commercial bank makes a loan, it usually adds the amount to the borrower's account. No saver's balance falls. The borrower has new money to spend and a new debt to repay. **The bank has created money by making a promise to pay**, and it may have to honour that promise within minutes.
 
-Under the first rule, when a commercial bank makes a loan by crediting a customer's current account, it creates a deposit the customer can spend. The customer also incurs a debt. The bank has created money, and it has made a promise to pay that it may have to honour within minutes.
+The gap between making the promise and honouring it explains both the power of banks to finance new activity and an important limit on that power.
 
-The difference between making that promise and honouring it explains both the power of banks to finance new activity and an important limit on that power.
+This is how banks work in most countries today. Under [one-for-one backing](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md), a bank would have to set aside the same amount of settlement money for every pound in a spending account. It could still lend, using funds it had obtained for that purpose.
 
 ## Two ways to finance the same oven
 

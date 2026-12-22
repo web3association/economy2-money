@@ -38,7 +38,7 @@ Check what people keep when they earn more. Losing 50p of support per pound whil
 
 ## What does better targeting gain and risk?
 
-Five of ten households have £14 for bread and five have £6. Each wants ten £1 loaves and 100 are available. A fund has £20.
+Take [ten households, half of them short of bread](comparing-approaches-in-the-bakery-economy.md), and a fund with £20. Without help the poorer households buy six loaves each.
 
 | How the £20 is paid | Loaves bought | Smallest purchase |
 | --- | ---: | ---: |
@@ -46,7 +46,7 @@ Five of ten households have £14 for bread and five have £6. Each wants ten £1
 | £4 each, with one household missed | 96 | 6 |
 | £2 to everyone | 90 | 8 |
 
-Accurate targeting does most with the money. One mistake leaves a family at six loaves, which the equal payment would have prevented. If eight is the least a family can manage on, pay everyone in time and recover the excess later. The [bakery comparison](comparing-approaches-in-the-bakery-economy.md) follows the same families through more alternatives.
+Accurate targeting does most with the money. One mistake leaves a family at six loaves, which the equal payment would have prevented. If eight is the least a family can manage on, pay everyone in time and recover the excess later.
 
 Count the people who never apply. An [OECD review](https://www.oecd.org/en/publications/modernising-access-to-social-protection_af31746d-en/full-report/component-5.html) identifies lack of information, application costs, stigma and small expected benefits as separate obstacles. Offer automatic enrolment, a private way to explain exceptional costs, urgent help during an appeal and an independent review.
 

@@ -4,9 +4,11 @@ description: "How to match requests, decide who waits and plan future supply whe
 
 # Planning and allocating resources without money
 
+People can share scarce equipment without paying for each use. First look for a schedule that serves everyone. If there is none, use a rule agreed in advance to decide who waits. Then work out whether another machine is worth providing.
+
 Two farmers need a tractor this morning. Only one is available. Before asking who deserves it more, ask whether both really need the morning slot. One farmer may be able to sow after lunch if someone brings the seed forward.
 
-A plan can reveal a way to serve both. Where no such plan exists, the community needs a rule for choosing whose claim takes priority. It also needs to find out whether another machine would be worth providing next year. These are three separate decisions.
+A plan can reveal a way to serve both.
 
 ## Can a better match remove the shortage?
 
@@ -77,4 +79,4 @@ Tell applicants which facts and priorities determined the allocation. Provide a 
 
 A personal, non-transferable right to one machine day can remain a ration. Allow people to exchange unused days for food, transport and other work, and those claims may begin to [perform the functions of money](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md). Transferability can improve use while letting people with more purchasing power acquire most of the scarce slots. Protect a minimum share separately if it must remain available.
 
-[More capable automated planning](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md) could find combinations people miss. The people affected still need authority to set the priorities, challenge bad information and decide when an outside offer is preferable to the plan.
+[Superintelligence](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md) can find combinations people miss and revise a plan as conditions change. The people affected still need authority to set the priorities, challenge bad information and decide when an outside offer is preferable to the plan.

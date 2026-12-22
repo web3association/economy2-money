@@ -38,7 +38,7 @@ This also explains a limit of the argument that machines earn interest because t
 
 ## Could land set a minimum return?
 
-[Turgot's account of the income from land](https://rosenfels.org/pll-v5/pdf/Turgot_0530_EBk_v5.pdf#page=99) offers another reason a person with wealth can insist on a return. Someone able to buy land and collect its fruits can compare a loan with that income. This explanation became known as **fructification**.
+[Turgot's account of the income from land](https://en.wikisource.org/wiki/Reflections_on_the_Formation_and_the_Distribution_of_Riches) offers another reason a person with wealth can insist on a return. Someone able to buy land and collect its fruits can compare a loan with that income. This explanation became known as **fructification**.
 
 A site renting for £50 a year at a price of £1,000 offers 5% before costs. A lender considering an equally secure loan at 2% might prefer the site. But other buyers can make the same comparison. If the price rises to £2,500 with rent unchanged, the yield falls to 2%. Land provides an alternative use of wealth. Its purchase price can itself depend on prevailing interest rates, so taking the yield as fixed risks explaining one rate by another.
 

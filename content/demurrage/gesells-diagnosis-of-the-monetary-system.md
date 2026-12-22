@@ -12,11 +12,11 @@ Under demurrage, anyone could still keep a balance. The longer they kept it, the
 
 ## How a bargain could become a source of income
 
-Suppose a merchant can sell a crop for £1,100. Allow £100 for transport, spoilage, work and a normal reward for organising the sale and taking the risk. That leaves £1,000 for the crop. If the grower's next best option would bring in £900, the merchant might get the crop for £960 and keep an extra £40.
+In [an example of a single sale](../saving-liquidity-and-interest/gesells-theory-of-basic-interest.md#a-sale-without-a-loan), a merchant could pay a grower up to £1,000 for a crop and still cover every cost. The grower's next best option would bring in £900. The merchant gets the crop for £960 and keeps an extra £40.
 
 Why call any of that £40 interest? There is no loan. In [Gesell's account of basic interest](https://www.community-exchange.org/docs/Gesell/en/neo/part5/2.htm), the advantage begins in exchange. Money gives its owner a wide choice of purchases. A producer who needs the means to obtain other people's products must find someone willing to part with it. If spending money on goods repeatedly earns an extra margin, someone who borrows to trade can afford to share that margin with a lender. A charge for access to money can then appear in the terms of a loan.
 
-A second merchant offering £990 would leave only £10 of the margin. Gesell's reply concerns what all those merchants have in common. Even the last bidder can keep the money for a better opportunity. For competition to eliminate the advantage, someone must prefer to trade at a very small margin. Producing for oneself, [using trade credit](../alternative-systems-of-exchange/trade-credit-and-transferable-promises.md) and clearing mutual debts can also reduce dependence on the bidders.
+Rival merchants would bid away some of that margin. Gesell's reply concerns what all those merchants have in common. Even the last bidder can keep the money for a better opportunity. For competition to eliminate the advantage, someone must prefer to trade at a very small margin. Producing for oneself, [using trade credit](../alternative-systems-of-exchange/trade-credit-and-transferable-promises.md) and clearing mutual debts can also reduce dependence on the bidders.
 
 That gives us two questions. What allows the merchant to obtain a margin in this sale? What keeps the return on money high across markets even as new competitors enter? [The argument for basic interest](../saving-liquidity-and-interest/gesells-theory-of-basic-interest.md) examines why Gesell thought issuing more money and attracting more lenders would be insufficient. An alternative source of credit or a buyer with an urgent order can change the answer.
 

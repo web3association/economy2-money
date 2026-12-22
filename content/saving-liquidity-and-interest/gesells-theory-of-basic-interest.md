@@ -54,7 +54,7 @@ Even equal amounts leave the terms open. Suppose the workshop would borrow £1,0
 
 A modern bank can [create a deposit by lending](../money-creation-banking-and-credit/how-commercial-banks-create-money.md). That offers a borrower another route to finance without a saver first cancelling a purchase. Funding costs, risk and capital still constrain what the bank can offer.
 
-A [study of competition among euro area banks](https://www.cpb.nl/sites/default/files/publicaties/download/impact-bank-competition-interest-rate-pass-through-euro-area.pdf#page=3) found that stronger competition was associated with narrower gaps between loan rates and market rates for most loan products studied. That matters to a bakery paying the higher rate. Competition could narrow the bank's margin even if a return common to all lenders remained in the market rate. The result leaves the origin of that return open.
+A [study of competition among euro area banks](https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp885.pdf#page=5) found that stronger competition was associated with narrower gaps between loan rates and market rates for most loan products studied. That matters to a bakery paying the higher rate. Competition could narrow the bank's margin even if a return common to all lenders remained in the market rate. The result leaves the origin of that return open.
 
 ## What is ready access to money worth?
 

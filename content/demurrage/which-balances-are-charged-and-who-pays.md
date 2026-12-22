@@ -8,7 +8,7 @@ A bank has £100 in reserves. Its customers have £1,000 in current accounts. At
 
 ## Who creates the balances?
 
-In December 2013 bank deposits accounted for 97% of the money held by the UK public, according to the [Bank of England](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-in-the-modern-economy-an-introduction.pdf#page=2). A rule covering notes and coins alone would have missed most of the balances in that example.
+Nearly all the money people hold is [bank deposits](../money-creation-banking-and-credit/cash-reserves-and-central-bank-money.md#how-much-money-is-there). A rule covering notes and coins alone would miss most of it.
 
 In a system permitting deposit creation, a bank approving a credit line of £1,000 gives a customer permission to borrow. If the customer draws the whole amount into a current account, the bank records [a loan and a new deposit](../money-creation-banking-and-credit/how-commercial-banks-create-money.md). The unused permission, the loan still to be repaid and the balance available today are three different things. Only the last is money in the customer's account.
 
@@ -69,7 +69,7 @@ Now let Bob also pledge 1,000 of his own coins, charged at 3%. They fall to 970.
 
 Bob could have spent his own 1,000 on the oven and ended with the same number of coins. The arrangement needs some other benefit to justify it. A baker with no coins to pledge needs someone willing to [bear a loss](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md). Test the effect on that baker separately.
 
-Finance can come from a bank, a saver, an investor sharing revenue or a public lender. [David Schweickart's proposal](https://dschwei.sites.luc.edu/intrvwds.pdf#page=6) allocates public investment funds to regions and uses public banks. Such lenders could serve neglected areas. They also have to screen projects and resist political favouritism. The [choice of funding for wages and equipment](../money-creation-banking-and-credit/financing-working-capital-and-investment.md) remains open under either charging rule.
+Finance can come from a bank, a saver, an investor sharing revenue or a public lender. [David Schweickart's proposal](https://thenextsystem.org/sites/default/files/2017-08/NewSystems_DavidSchweickart.pdf) allocates public investment funds to regions and uses public banks. Such lenders could serve neglected areas. They also have to screen projects and resist political favouritism. The [choice of funding for wages and equipment](../money-creation-banking-and-credit/financing-working-capital-and-investment.md) remains open under either charging rule.
 
 ## Which routes remain outside the system?
 

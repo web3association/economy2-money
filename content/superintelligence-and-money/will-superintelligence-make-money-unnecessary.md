@@ -26,7 +26,7 @@ A third possibility is that a machine takes over the tenant's job first. Even if
 
 Suppose a community pays once to commission a textbook and permits everyone to copy it. Another reader can benefit at very little additional cost. A tutor responding to every question still uses computing capacity. A teacher spending an hour with one pupil cannot devote that hour to another pupil at the same time.
 
-Machines could eventually deliver some physical goods in abundance too. Even then it helps to distinguish four cases.
+Superintelligence can also make physical production cheaper to organise and automate. Even where a good becomes abundant, it helps to distinguish four cases.
 
 | Offer to the household | What still limits access? | Who might still use money? |
 | --- | --- | --- |

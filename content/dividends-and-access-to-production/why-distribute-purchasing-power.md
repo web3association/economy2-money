@@ -24,11 +24,11 @@ These aims can pull in opposite directions. A failed harvest may make extra spen
 
 ## Can everyone spend enough while someone goes short?
 
-Ten households each want ten £1 loaves. Five have £14 and five have £6 for bread. Although the households have £100 between them, they buy only 80 loaves. Move £4 from each household with £14 to one with £6. Everyone can now buy ten with the original £100. The former holders lose the freedom to spend their spare £20 elsewhere.
+Yes. [Ten households with £100 between them](../the-distribution-of-purchasing-power/who-can-afford-the-available-bread.md) can leave twenty of 100 loaves unsold because half of them have too little and the others want no more. Sharing the same £100 more evenly sells every loaf.
 
-Change the example. Everyone has £10 and buys ten. The baker earns enough to pay suppliers and wages. The mill still pays other businesses. Those payments alone give no reason to send everyone more money. The [mill's accounts over several batches](../the-distribution-of-purchasing-power/a-mill-a-bakery-and-the-timing-of-payments.md) show why.
+Now suppose everyone has £10 and buys ten. The baker earns enough to pay suppliers and wages. The mill still pays other businesses. Those payments alone give no reason to send everyone more money. The [mill's accounts over several batches](../the-distribution-of-purchasing-power/a-mill-a-bakery-and-the-timing-of-payments.md) show why.
 
-Now let a wealthy customer buy the last twenty loaves for a banquet. Sales reach 100 in the first example too. An authority watching total spending could reasonably leave it alone. Securing the families' access would require changing who obtains bread or increasing supply. An extra £20 for the town to bid with cannot settle who should give way.
+Now let a wealthy customer buy the last twenty loaves for a banquet. Sales reach 100 even while the poorer families go short. An authority watching total spending could reasonably leave it alone. Securing the families' access would require changing who obtains bread or increasing supply. An extra £20 for the town to bid with cannot settle who should give way.
 
 A hotel could offer to take only the loaves left at closing. Reserving twenty until the families can collect then costs the hotel first choice. The baker still needs an agreement covering late collection and unsold stock. Ask who can release the reservation if a family cannot travel. A right that lapses before anyone can use it leaves the original problem intact.
 

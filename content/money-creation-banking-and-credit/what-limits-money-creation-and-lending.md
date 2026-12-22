@@ -14,7 +14,7 @@ Suppose an oven costs £1,000 and lasts ten years. An extra order is expected to
 
 If annual interest on the initial £1,000 is £50, the first year leaves £30 above the £100 allowance. At £90 interest it falls £10 short of that first-year target. If the customer can cancel at a week's notice, Bob may decline even the cheaper offer.
 
-There is a further question about cash. A loan requiring all £1,000 back after a year cannot be repaid from £180 of first-year receipts. Bob would need reserves, another lender or a way to sell the oven. [Matching financing to the project](financing-working-capital-and-investment.md) can matter more than a small change in rate.
+The repayment date can matter more than a small change in rate. [A loan that matches the life of the oven](financing-working-capital-and-investment.md#can-a-long-lived-oven-finance-itself) can be repaid from sales. One due in full after a year cannot.
 
 ## Is there a price both sides will accept?
 

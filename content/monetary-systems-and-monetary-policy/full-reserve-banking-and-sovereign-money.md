@@ -27,23 +27,9 @@ A lender funding loans with term investments can still grow quickly if savers wa
 
 ## Can the existing bank convert without calling in its loans?
 
-Use a simplified bank. Its £1,000 of loans are sound, every deposit is spendable and the issuer is willing to advance £900 against the loan book. Ignore interest and fees for the conversion. Owners have £100 of equity throughout.
+Yes. Take a simplified bank with £1,000 of sound loans, £100 of reserves, £1,000 of deposits and £100 of owners' equity. The issuer backed those reserves with a £100 bond. It now lends the bank another £900, so that reserves match every pound of deposits.
 
-| Stage | Bank assets | Bank liabilities and equity |
-| --- | --- | --- |
-| Initially | £100 reserves + £1,000 loans | £1,000 deposits + £100 equity |
-| Issuer lends £900 | £1,000 reserves + £1,000 loans | £1,000 deposits + £900 due to issuer + £100 equity |
-| Customers switch to public accounts | £1,000 loans | £900 due to issuer + £100 equity |
-
-Stop after the second row and the deposits are fully reserved. Take the third step and the bank hands over £1,000 of reserves to discharge £1,000 of deposits. Customers now have £1,000 of public money. The bakery still owes its loan.
-
-Check the issuer as well. Assume it began with a £100 bond backing the bank's original reserves and no other business.
-
-| Stage | Issuer assets | Issuer liabilities |
-| --- | --- | --- |
-| Initially | £100 bond | £100 reserves |
-| After advancing £900 | £100 bond + £900 loan to bank | £1,000 reserves |
-| After conversion | £100 bond + £900 loan to bank | £1,000 public account balances |
+Stop there and the deposits are fully reserved. If customers go on to switch to public accounts, the bank hands over its £1,000 of reserves to discharge the £1,000 of deposits. Customers now have £1,000 of public money. The bank still has its £1,000 of loans and owes the issuer £900, and the bakery still owes its loan. [The full accounts of the bank and the issuer](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md#convert-one-bank) balance at each stage.
 
 The household started with £1,000 to spend and ends with £1,000. The £900 advance replaced funding the bank lost. Distributing another £900 to households would require a separate decision and increase their spendable balances to £1,900. Cancelling the issuer's claim against the bank instead would benefit the bank's owners unless conditions passed that benefit on.
 

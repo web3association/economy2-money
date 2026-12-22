@@ -48,9 +48,7 @@ Suppose an emergency costs £400 in year two. The fixed contract cannot be cashe
 
 An issuer promising to match an index must find more money when the index rises. If its income falls as food and fuel become dearer, it may struggle precisely when savers need the protection. Check what backs the promise, the minimum purchase, the cost of an early sale and who covers a default. Ask what the issuer must charge borrowers to offer those terms.
 
-Real contracts can also lag behind prices. The [UK Debt Management Office](https://www.dmo.gov.uk/responsibilities/gilt-market/about-gilts/) explains how payments on index-linked gilts follow the Retail Prices Index with a lag, generally three months for gilts first issued from July 2005 and eight months for older issues.
-
-Even an up-to-date index can miss the costs a particular household faces. In the year to September 2026, the [Office for National Statistics](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/householdcostsindicesforukhouseholdgroups/julytoseptember2026) estimated household cost increases of 4.1% for households in the second income decile and 3.7% for those in the ninth. These groups are the second lowest and second highest tenths of households ranked by income. These figures are averages for groups of households. Alice still needs an estimate for the machine itself.
+An index can also lag behind prices or miss the costs a particular household faces. Alice still needs an estimate for the machine itself.
 
 ## How much must Alice set aside under demurrage?
 
