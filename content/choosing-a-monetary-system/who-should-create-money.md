@@ -48,9 +48,14 @@ Demurrage can make lending more attractive to holders with spare money. It also 
 
 ## What would happen to the next borrower?
 
-Suppose £100 of loans are repaid after [conversion to public money](../evidence-and-open-questions/modelling-alternative-monetary-systems.md). The lender must return £80 to the issuer and can raise £40 from savers. It can make a new loan of £60. Requiring only £40 back today leaves enough to lend £100. That is a decision about the duration of public funding even if a private banker chooses the customer.
+Some borrowers could be turned away unless enough money is committed in advance. After [a bank converts to public money](../evidence-and-open-questions/modelling-alternative-monetary-systems.md), it can lend only money it has already obtained. Suppose the public issuer lent it money to make the change, and £80 of that is due back today.
 
-Keep the £80 due and let savers offer £80 instead. The lender can again lend £100. Either change closes the gap. Only the first delays repayment to the issuer. [Calculate how an offer changes](../evidence-and-open-questions/modelling-alternative-monetary-systems.md#when-will-savers-close-the-funding-gap) when a saver faces a charge and the borrower may be reluctant to borrow.
+* Borrowers repay £100 of old loans, so the bank has £100.
+* It returns £80 to the issuer, leaving £20.
+* Savers offer £40, so it can lend £60.
+* New borrowers want £100, so £40 of loans cannot be made.
+
+The issuer could ask for only £40 back today and wait for the rest. That is a decision about how long public funding should last, even if a private banker chooses the customer. Alternatively, savers could offer £80. Either change lets the bank lend the full £100. Only the first delays repayment to the issuer. [Calculate how an offer changes](../evidence-and-open-questions/modelling-alternative-monetary-systems.md#when-will-savers-close-the-funding-gap) when a saver faces a charge and the borrower may be reluctant to borrow.
 
 A system with many small private lenders can diversify credit decisions while a single refinancing rule still excludes every business lacking standard collateral. Conversely, predictable access to a public facility against diversified, independently assessed loans could give a capable new lender a chance to compete with established banks. Compare actual eligibility and losses, including who can change the rules.
 

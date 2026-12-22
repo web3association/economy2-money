@@ -32,14 +32,14 @@ The bank's cash is its account at the issuer. Read across any row.
 
 ## Which rule changes the outcome?
 
-Let P be principal received, U the part payable now to the issuer, S the maximum new saving offered and D new loan demand. Use only non-negative amounts. U cannot exceed the outstanding advance or P in this version. S cannot exceed customers' available money after paying P. Use repayments first and take only the necessary saving.
+The bank takes the same steps whatever the figures.
 
-1. Cash available from repayments is P − U.
-2. New term funding is the smaller of S and the amount by which D exceeds available cash, with a minimum of zero.
-3. Lend the smaller of D and the available cash plus term funding. Any remainder stays in the bank's account.
-4. Subtract actual lending from D to find the unmet demand. Subtract P and new term funding from opening customer money, then add actual lending, to find closing spendable money.
+1. Start with the loan repayments it has received and pay back what is due to the issuer. It cannot pay back more than it has received.
+2. If borrowers want more than what is left, take saving to fill the gap, up to the amount savers offer.
+3. Lend as much as borrowers want and the cash allows. Anything left stays in the bank's account.
+4. To find what customers can still spend, start with their opening money, subtract the repayments and the new saving, then add the new loans.
 
-Hold P and D at £100 each.
+In each row below, borrowers repay £100 and ask for £100 of new loans.
 
 | Due to issuer | Saving offered | Saving taken | New loan | Unfunded | Spendable money at close |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -108,7 +108,7 @@ The last row tests a different aim. Can the baker profitably make both extra bat
 
 Each of the first five families pays 60p more than under the original fixed bills. The organiser needs to know whom to charge and find willing buyers. If attracting them costs the baker more than £2, the gain over selling 80 disappears. [Reserving loaves](../dividends-and-access-to-production/comparing-approaches-in-the-bakery-economy.md) also takes work. Agree how long to hold them, how to check collections and who takes any left at closing.
 
-Let n households prepay, let g additional lots be covered by an independent guarantee and let the oven have a maximum capacity K of at least 80. Release only complete lots that fit. The number baked above 80 is four times the smallest of n + g, five and the number of whole lots that fit into K − 80. The bakery can accept payment for loaves from its existing stock even when the oven is full. Sales equal the smaller of production and demand. For an uncharged alternative, remove the bakery's deduction and use the matching household budgets.
+To try other figures, count the lots paid for early or covered by a guarantee. The bakery can make that many, up to the supplier's limit of five lots and the space left in the oven. Each complete lot adds four loaves. Sales are then the smaller of loaves baked and loaves people can afford.
 
 Vary the response instead of assuming all five buyers act. A buyer facing more than 40p in lost flexibility or risk may wait. If the supplier fails after an order, distinguish returning the prepayment from fulfilling it. If an order merely brings next week's purchase forward, include next week's lower sales. Where four extra loaves can be made but only one can be sold, record the three unused loaves and the resources spent making them. Repeating the calculation with every unsold loaf worth £1 tomorrow gives a very different incentive.
 

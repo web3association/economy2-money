@@ -48,11 +48,21 @@ Locking 1,000 coins to borrow 1,000 of the same coins supplies no more immediate
 
 Suppose a holder lends 1,000 units that secure an obligation. A contract reducing the borrower's debt to 970 reduces the lender's claim by 30. If the secured obligation remains 1,000, it now needs a top-up. If the obligation also falls to 970, the two sides of the holder's position still match. Neither reduction puts 30 in the treasury. Trace the [actual charge on the circulating units](../demurrage/which-balances-are-charged-and-who-pays.md) to whoever holds them.
 
-At a standard 5% and a reduced 3%, a £1,000 lock saves £20 a year. If a claim against another account under the same control costs £5 to arrange, a holder could gain £15 without protecting anyone else. In a separate illustration with a standard rate of 3%, balances of £50 billion yield £1.5 billion. Charging 1% on £10 billion and 3% on the rest yields £1.3 billion. At unchanged prices and costs the concession must retain more than £200 million ÷ 0.03, about £6.67 billion, that would otherwise leave the standard base, to improve receipts. Count each balance once. Test [the extra service supplied](../demurrage/exemptions-thresholds-and-reduced-rates.md) separately from revenue.
+At a standard 5% and a reduced 3%, a £1,000 lock saves £20 a year. If a claim against another account under the same control costs £5 to arrange, a holder could gain £15 without protecting anyone else.
+
+A discount also costs revenue. Suppose people hold £50 billion of the currency and the standard rate is 3%.
+
+| How the £50 billion is charged | Yearly receipts |
+| --- | ---: |
+| All of it at 3% | £1.5 billion |
+| £10 billion at 1% and £40 billion at 3% | £1.3 billion |
+| £10 billion at 1%, £30 billion at 3% and £10 billion exempt | £1 billion |
+
+The discount in the second row costs £200 million a year. It improves receipts only if it stops more than £6.67 billion paying the 3% rate from leaving the currency, because 3% of £6.67 billion is £200 million. This assumes unchanged prices and costs. Test [the extra service supplied](../demurrage/exemptions-thresholds-and-reduced-rates.md) separately from revenue.
 
 Even without fees the 3% charge would leave the purchasing power of a continuously pledged balance intact if prices also fell 3%. A fee for lending that balance can then create a [real gain](../demurrage/how-should-the-rate-be-set.md#what-if-prices-change). Establish whether the owner gives up access or bears significant loss before subsidising the position. A provider unable to release the money on demand cannot count it as backing for someone else's spending account.
 
-Selling a balance to another holder paying the same rate leaves receipts unchanged. Now exempt a quarter of the £40 billion previously charged at 3%. The stock can stay at £50 billion while annual receipts fall to £10 billion × 1% + £30 billion × 3% = £1 billion. During transition, repaying a loan to a bank that creates deposits can also [reduce deposits themselves](should-everyone-receive-a-dividend.md#should-the-issuer-pay-everyone-when-more-money-is-wanted). With full backing, ordinary repayments pass existing units to the lender. Distinguish demand for the currency, the stock outstanding, the balances assessed and what the revenue buys.
+Selling a balance to another holder paying the same rate leaves receipts unchanged. The last row of the table shows what happens when balances move into an exempt form. The total stays at £50 billion while receipts fall by another £300 million. During transition, repaying a loan to a bank that creates deposits can also [reduce deposits themselves](should-everyone-receive-a-dividend.md#should-the-issuer-pay-everyone-when-more-money-is-wanted). With full backing, ordinary repayments pass existing units to the lender. Distinguish demand for the currency, the stock outstanding, the balances assessed and what the revenue buys.
 
 A national currency needed for recurring bills may be harder to leave than a voluntary scheme. If a charge replaces a tax that deters useful work, that benefit could justify costs a local trial would miss. Compare the actual tax displaced, the cost of requiring participation, lost privacy and changes in prices. A payroll reserve can sit untouched as long as a speculative balance. Check who has to keep paying and whether receipts arrive in time to fund services. [A local trial](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md) can inform parts of that comparison while leaving the national choice open.
 

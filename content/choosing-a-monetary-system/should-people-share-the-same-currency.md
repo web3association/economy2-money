@@ -22,17 +22,24 @@ A common public unit can coexist with considerable competition. A privately chos
 
 ## Would two regions do better together?
 
-Imagine two trading regions. Firms convert 20 million units of invoices each year at a cost of 0.5%. The gross saving from eliminating that cost is 100,000 units a year. A common clearing service costing 20,000 a year could reduce conversion to 0.1%, taking the combined cost to 40,000. The additional saving available from a union is then at most 40,000 a year on this measure, before paying for joint institutions.
+Only if the savings outlast the cost of changing and each region can cope with a bad year. In this example a union gains 12,000 units a year and takes ten years to repay the cost of switching. An agreement to insure one another while keeping both currencies could do better.
 
-Now assume the export market of one region contracts while the other is at capacity. With separate units the first might cut rates or let its currency depreciate. This helps if customers respond, producers can expand and debts are largely local. It can make matters worse if fuel and debts are priced outside the region. With a single unit, adjustment must come through changes in local wages and prices, work moving, private risk sharing, changes in spending or transfers between regions.
+| Yearly effect of sharing a currency | Units |
+| --- | ---: |
+| Conversion costs saved | +40,000 |
+| Lost production when one region slumps and cannot adjust its own currency | −20,000 |
+| Cost of joint insurance | −8,000 |
+| **Net gain** | **+12,000** |
 
-Suppose losing the separate adjustment option adds 300,000 units of lost production in one year out of five. That averages 60,000 a year. If effective joint insurance reduces the **additional** loss to 100,000 every fifth year, it averages 20,000. At an annual real cost of 8,000 for the insurance arrangement, the comparison reverses. These are illustrative differences between systems. The cost of a transfer to the paying region and the income it supplies elsewhere should not both be counted as a loss of production.
+* **Conversion costs.** Firms convert 20 million units of invoices a year at a cost of 0.5%, or 100,000. A shared clearing service costing 20,000 could cut the rate to 0.1%, taking the total to 40,000. A union saves at most that remaining 40,000, before paying for joint institutions.
+* **Lost production.** Suppose one region's export market shrinks while the other is at capacity. With its own currency the first could cut interest rates or let its currency fall. This helps if customers respond, producers can expand and debts are mostly local. It can make matters worse if fuel and debts are priced abroad. In a union, wages, prices, workers, private lending or public transfers must adjust instead. Assume this costs 300,000 of production in one year out of five, or 60,000 a year on average. Effective joint insurance cuts it to 100,000, or 20,000 a year.
+* **Insurance.** Running it costs 8,000 a year. Do not add the transfers themselves. They are a cost to one region and income for the other.
 
-At 40,000 of savings and 28,000 of additional annual costs, a one-off transition costing 120,000 would take ten years to recover even before discounting. The region that expects to pay repeatedly may still decline. A union requires consent to loss sharing, credible bank resolution and a way to settle disputes before the first bad year.
+Without the insurance, the lost production would exceed the savings and the union would lose 20,000 a year. The region that expects to pay repeatedly may decline to join. A union needs consent to loss sharing, credible bank resolution and a way to settle disputes before the first bad year.
 
-If the savings last just ten years and arrive at each year end, discounting at an illustrative 3% a year gives a value today of 12,000 × (1 − 1.03⁻¹⁰) ÷ 0.03, about 102,362 units. That leaves 17,638 of the upfront cost uncovered. A longer-lasting gain could justify the move. Include the cost of switching back if either region later wants to leave.
+A one-off change costing 120,000 takes ten years to recover at 12,000 a year. Money received later is worth less than money today. Counting each later year's gain at 3% a year less, ten years of gains are worth about 102,000 now, so the change would still be about 18,000 short. A gain that lasts longer could justify it. Include the cost of switching back if either region later wants to leave.
 
-Could the regions insure one another while keeping their currencies? The union's annual advantage is 40,000 − 28,000 = 12,000. If a credible insurance agreement improves the separate arrangement by another 15,000 a year after its costs, keeping both units wins by 3,000 even before transition costs. Count only gains missing from the original comparison. Would the regions honour the same commitment in a bad year without the institutions of a union?
+The regions could also insure one another while keeping their currencies. If a credible agreement improves the separate arrangement by 15,000 a year after its costs, keeping both units wins by 3,000 a year even before counting the cost of change. Count only gains missing from the table. This works only if both regions would keep the promise in a bad year without the institutions of a union.
 
 ## When should a small country adopt someone else's currency?
 

@@ -1,5 +1,5 @@
 ---
-description: "Which uncertainties could reverse a decision about payments, credit, holding charges and access to essentials, and how to investigate them without putting those essentials at risk."
+description: "Which uncertainties could reverse the advice on payments, credit and holding charges, and how to investigate them safely."
 ---
 
 # What questions remain unresolved?
@@ -59,9 +59,9 @@ Before recruiting for that comparison, choose the outcome the proposal needs to 
 
 Keep the group of people who need deliveries in view even if some never submit an order. At a 20% failure rate, 800 of 1,000 requests succeed on time. With [100 fewer requests](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#who-never-placed-an-order) and a reported failure rate of 17%, only 747 of 900 succeed. That is 53 fewer timely deliveries. Find out who obtained the goods elsewhere. A larger sample cannot correct a count that leaves those people out.
 
-Now assume that each group has 1,000 distinct needs and everyone submits one request. Two hundred of 1,000 requests fail under the comparison rule and 170 of 1,000 fail with a charge. The observed improvement is three percentage points. Under a simple assumption of independent requests the standard error is approximately the square root of (0.20 × 0.80 ÷ 1,000 + 0.17 × 0.83 ÷ 1,000), or 1.74 percentage points. A rough 95% interval extends from a deterioration of 0.4 points to an improvement of 6.4.
+A gain can also be too small to tell from chance. Suppose 200 of 1,000 requests fail without a charge and 170 of 1,000 fail with one. The improvement is three percentage points, but [the true effect could plausibly lie anywhere](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#how-much-evidence-would-be-enough) from slightly worse to about six points better. If the scheme needs a two-point gain to cover its costs, this result does not settle the matter.
 
-Someone who requires a two-point gain to cover costs should see why the result is inconclusive. It allows both an uneconomic intervention and a valuable one. One thousand orders from the same few shops give far less independent information if a single delivery failure affects them all. Assign whole trading areas where necessary, allow for their common shocks and compare enough areas to distinguish the effects that would change the decision. Record movement between them. A single treated town and a single untreated one cannot reliably separate a rule from a local shock.
+One thousand orders from the same few shops tell us far less than the number suggests if one delivery failure affects them all. Assign whole trading areas where necessary, allow for their common shocks and compare enough areas to distinguish the effects that would change the decision. Record movement between them. A single treated town and a single untreated one cannot reliably separate a rule from a local shock.
 
 ## How much voluntary demand survives automated conversion?
 
