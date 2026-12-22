@@ -43,6 +43,8 @@ A more capable system may perform some of the new tasks too. The important compa
 
 Suppose a baker leaves a £500 weekly job and starts another at the same pay after twelve unpaid weeks. The loss against continuous employment is £6,000. The baker has £900 in savings and essential outgoings of £300 a week after allowing for cheaper bread. The immediate gap after using the savings is £2,700.
 
+Suppose a temporary payment covers £225 each week before the bills fall due. The remaining £75 × 12 uses exactly £900. Promise the same £2,700 after four weeks instead. The £900 covers three weeks and a £300 bill goes unpaid in week four. The total support required to meet the bills is unchanged. Paying it in time removes the need to find a lender.
+
 A loan covering £2,700 would bridge the dates if the new job is secure. At £100 a week it takes 27 weeks to repay even without interest. Another delay could leave the baker with both the old debt and a fresh shortfall. An advance of next week's wages helps little if there is no next job.
 
 Where a vacancy is waiting and the obstacle is a qualification, compare training and temporary support with the same money spent on a continuing payment. Where employers repeatedly cancel entry positions, training everyone for the remaining posts can change who wins them without creating another opening. Track time to first job, pay after re-entry and the outcomes of people still looking.

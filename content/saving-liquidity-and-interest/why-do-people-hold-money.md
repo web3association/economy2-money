@@ -10,7 +10,7 @@ Start with the date Bob can repay. A promise to return £1,000 in a year is litt
 
 ## Which payment might fail?
 
-Even with completely predictable expenses, income and payments rarely arrive together. Someone paid £1,000 once a month who spends it evenly holds about £500 on average. Split the pay into two equal instalments at the start of each half-month and the average falls to about £250. The person can buy exactly the same things.
+Even with completely predictable expenses, income and payments rarely arrive together. Someone paid £1,000 once a month who spends it evenly holds about £500 on average. Split the pay into two equal instalments at the start of each half-month and the average falls to about £250. The person can buy exactly the same things. Someone else may hold the difference. If the employer keeps the second £500 until mid-month, it holds £250 more on average. Across the two accounts the average balance is unchanged. At a uniform charge on balances, part of the bill has shifted to the employer.
 
 A business may have to accumulate money before payday. If a bakery owes £1,000 in wages on Friday and its wholesale customer pays on Monday, the weekend matters. A credit line can bridge it. If the bank can withdraw that line just as orders falter, keeping the money in reserve also protects the workers.
 

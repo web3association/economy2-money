@@ -12,7 +12,7 @@ The bank has to decide whether Bob can repay, what it will cost to honour the ne
 
 Suppose an oven costs £1,000 and lasts ten years. An extra order is expected to bring in £180 a year after ingredients, power, labour and maintenance. Set aside £100 each year to recover the cost of the oven over its useful life. That leaves £80 a year before financing and any reward for bearing risk.
 
-If annual interest on the initial £1,000 is £50, the first year leaves £30 above the £100 allowance. At £90 interest it falls £10 short. If the customer can cancel at a week's notice, Bob may decline even the cheaper offer.
+If annual interest on the initial £1,000 is £50, the first year leaves £30 above the £100 allowance. At £90 interest it falls £10 short of that first-year target. If the customer can cancel at a week's notice, Bob may decline even the cheaper offer.
 
 There is a further question about cash. A loan requiring all £1,000 back after a year cannot be repaid from £180 of first-year receipts. Bob would need reserves, another lender or a way to sell the oven. [Matching financing to the project](financing-working-capital-and-investment.md) can matter more than a small change in rate.
 
@@ -30,13 +30,15 @@ Consider the bank's first year on £1,000 outstanding throughout. Assume the fol
 | Return required for the equity committed | −£7 | What the owners require given other uses and unexpected risks |
 | Amount above that requirement | £5 | £12 − £7 |
 
-The £7 is a decision threshold. It is no invoice the owners send to the bank. The calculation allows separately for expected losses across similar loans and the risk that actual losses exceed the average. On these assumptions the bank needs £45 a year, or 4.5%, to meet the threshold.
+The £7 is the owners' required return above any funding cost already counted. It guides their decision about lending. The calculation allows separately for expected losses across similar loans and the risk that actual losses exceed the average. On these assumptions the bank needs £45 a year, or 4.5%, to meet the threshold.
 
 Change one assumption at a time.
 
 - If funding costs rise from 2% to 3%, the minimum rises to £55, or 5.5%. Bob's expected £80 still leaves room for agreement.
-- If the probability of a £500 loss rises from 2% to 10%, the expected loss becomes £50. With funding back at 2%, the minimum is now £85. Bob's £80 cannot cover it.
+- If the probability of a £500 loss rises from 2% to 10%, the expected loss becomes £50. With funding back at 2%, the minimum is now £85. Bob's £80 cannot cover it in the first year if he must also repay £100 of principal.
 - If a credible guarantee halves the £500 loss at the original probability, expected loss falls to £5. A guarantee fee above £5 wipes out that saving unless the guarantee also changes another cost.
+
+Could a 9% loan still work? Suppose Bob repays £90 of principal in year one, then another £90 each year through year nine. The first payment is £90 of principal plus £90 of interest. Interest then falls each year. The final £190 of principal plus £17.10 of interest would exceed £180. Bob can cover that £27.10 gap if he saves the £8.10, £16.20 and £24.30 left over in years two to four. A new schedule buys time by leaving the bank exposed for longer. The bank must price that risk and Bob must trust the later orders.
 
 Raising the rate can itself make repayment less likely. A cautious borrower may walk away while someone expecting a large gain if things go well and a limited personal loss if they go badly accepts. A bank might prefer to lend less, seek [security](collateral-guarantees-and-access-to-credit.md) or refuse the loan even at a high quoted rate.
 

@@ -48,6 +48,8 @@ The first case resolves the backlog. The second can repeat if old loaves are sol
 
 If the bakery wants to make 100 again immediately, it needs another £20 before shopping. Suppose the bank can create deposits. An advance of £20 raises them to £120. If households save another £20 and spend £80, the bakery receives £80 and holds 40 loaves. Repaying the loan reduces its cash to £60 and total deposits to £100. Borrowing financed production without resolving weak sales. If households buy 120 using their savings as well, the bakery can repay £20 and start again with £100. Follow [an interruption in the mill's own orders](../the-distribution-of-purchasing-power/a-mill-a-bakery-and-the-timing-of-payments.md) for another way this can happen.
 
+Give the bakery the same £20 through a loan from households instead. They exchange their entire £20 reserve for a claim on the bakery. After wages they have £100 to shop with. Even if they spend all of it, twenty of the 120 loaves remain until the bakery pays them back. A £20 repayment before closing could finance those purchases if the households want bread. A household building a cash reserve might prefer to keep the repayment. The result depends on the order of payments and why people saved.
+
 ## Does fixed capital create a permanent deficit?
 
 An oven maker can be paid years before the bakery recovers the price of the oven. [Heydorn's defence of Douglas](https://www.socred.org/s-c-action/social-credit-views/the-a-b-theorem/the-core-of-the-core-of-douglas-a-b-theorem-and-hence-of-social-credit-s-economic-diagnosis) asks how money used to retire a loan can still meet charges included later in consumer prices. It is a serious objection to assuming every past payment remains available forever.

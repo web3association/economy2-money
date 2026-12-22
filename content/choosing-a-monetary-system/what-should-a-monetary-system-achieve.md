@@ -20,11 +20,13 @@ A useful monetary system lets strangers compare offers, agree terms, pay one ano
 | Save without unsuitable risk | Reserves protect people against shocks and coercion | Can a household pay for repairs without risking the rent or lending to a stranger? |
 | Finance worthwhile work on reasonable terms | The ability to produce can precede the means to pay | Can a competent baker with confirmed orders and no property start work? |
 | Refuse exploitative terms | One side's urgent need can confer durable power on the other | Can the grower decline today's low offer without losing the crop? |
-| Keep money available for exchange | A large balance can persist or grow even when every bill is paid on time | Can someone keep a dominant share indefinitely or increase it simply by owning money while others bear the risks? |
+| Prevent ownership alone from securing a growing share of wealth | A protected return can finance the next purchase while others bear the risks | After costs and spending, can the holder repeatedly acquire [a larger share of net wealth](../money/exemptions-thresholds-and-reduced-rates.md#does-the-owners-share-of-wealth-grow)? |
 | Prevent control of money from concentrating power | The right to issue, exclude or direct credit can determine who may compete | Can a rival obtain finance or settle a payment without the incumbent's permission? |
 | Keep going through disruption | A useful service can become a common point of failure | Can a second route work while the main operator is offline? |
 | Control their decisions and protect privacy | Records and delegated powers can be used against a participant | Can someone dismiss an agent, challenge a freeze and pay without exposing unrelated purchases? |
 | Choose arrangements suited to their community | Local needs vary and experimentation can reveal better methods | Can a member use local credit and still trade or leave on fair terms? |
+
+Someone with an unchanged 40% share of the money could still be the only buyer able to wait for a crop to spoil. Someone selling that whole balance for the only grain store could keep the same power with no money at all. Follow both the next purchase and the terms others can refuse.
 
 No single measure covers these aims. [Faster circulation](../evidence-and-open-questions/what-have-experiments-with-demurrage-achieved.md) can accompany fewer purchases. More loans might finance higher bids for existing homes. A longer delay before selling the crop might show that the grower has gained a choice.
 

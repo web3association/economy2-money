@@ -58,7 +58,7 @@ Now let all three sign an effective agreement that extinguishes £600 on each in
 | Immediate reuse and part payments as above | £400 | £2,200 | 7 |
 | Binding cancellation and one payment | £400 | £400 | 1 |
 
-Against the first arrangement, netting saves £600 of opening funds. Against the second it saves six transfers and the need to coordinate their timing. At 20p per transfer the latter saves £1.20 in fees. A £5 fee to arrange the agreement would exceed that saving. A missed deadline might cost far more.
+Against the first arrangement, netting saves £600 of opening funds. Against the second it saves six transfers and the need to coordinate their timing. If fees can be paid next week at 20p per transfer, one payment costs 20p and seven cost £1.40. A £5 fee to arrange the agreement would exceed the £1.20 saving. If every fee falls due immediately to an outsider, even one payment needs more than the £400 available. A missed deadline might cost far more.
 
 Under these assumptions the bakery has to part with £400 more than it receives. With no other inflows, credit or forgiveness, it needs at least that much by the end. If the maker accepts £150 on credit, the bakery can finish today's cash payments with £250. There is still a £150 debt. The amount required to finish depends on what counts as finished.
 

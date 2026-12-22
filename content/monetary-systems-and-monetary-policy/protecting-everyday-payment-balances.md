@@ -53,7 +53,9 @@ Agree who can pause a disputed transfer, how quickly someone can obtain emergenc
 
 ## Which protection should come first?
 
-Move towards [fully backed payment accounts](full-reserve-banking-and-sovereign-money.md). Keep insurance, rapid transfer and independent fallbacks working during conversion. Require each custodian to reconcile the settlement money it holds for customers with the balances due, protect it from other creditors and fund operations separately. Where providers can collectively deny access, compare [a public payment option](public-payment-infrastructure-and-central-bank-digital-currencies.md).
+Give the insured bank a funded agreement to transfer all covered balances overnight. Give the fully reserved provider the same access to a replacement operator. If each can recover the household's records and pay the £800 rent on Friday, full backing saves no further late fee. Its advantage is that meeting the claim no longer depends on recovering loans or obtaining money from an insurer. Conversely, a provider with every pound set aside but no accessible records could lose this comparison.
+
+Move towards [fully backed payment accounts](full-reserve-banking-and-sovereign-money.md) where the protection through a wider failure justifies the cost of replacing bank funding. Keep insurance, rapid transfer and independent fallbacks working during conversion. Require each custodian to reconcile the settlement money it holds for customers with the balances due, protect it from other creditors and fund operations separately. Where providers can collectively deny access, compare [a public payment option](public-payment-infrastructure-and-central-bank-digital-currencies.md).
 
 Test the household's Friday rent, a firm's payroll above the insurance limit and a failure affecting several institutions at once. Count the resources needed to keep people paying while claims are sorted out. The [choice of who finances new loans](full-reserve-banking-and-sovereign-money.md) requires a further comparison.
 

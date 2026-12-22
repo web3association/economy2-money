@@ -54,6 +54,8 @@ A community can replace a token with fixed rules. It still needs consent or a pr
 
 A person might authorise a service to pay listed suppliers up to £300 a week and exchange only enough currency to meet those payments. A £260 payment leaves £40. Two agents each seeing the original limit might approve £260 and £120, exceeding the user's limit by £80. Use a shared record of committed amounts or divide the authority in advance. Restrict destinations, require fresh approval for exceptions and let the user cancel future authority through another route.
 
+[Count an order when it binds the customer](../superintelligence-and-money/automated-asset-switching.md#can-two-providers-each-accept-a-150-order), even if payment comes later. Show the user which orders survive cancellation and when every provider has stopped accepting new ones. A disconnected provider with independent authority may still accept an order before it hears about cancellation. Where the user needs an immediate stop, require providers to check for current permission before accepting. Preserve direct payment by the user while automation is suspended.
+
 A monetary authority can use a model to identify missed payments or forecast a shortage. Compare [false warnings, delay and correlated decisions](../superintelligence-and-money/adjusting-holding-charges.md). Automate narrow, reversible responses where the cost of waiting exceeds the likely error. A decision that changes entitlements, freezes a livelihood or reallocates public funds needs identifiable responsibility, intelligible reasons and timely human review. Greater predictive ability cannot settle whose loss is acceptable.
 
 ## Who can act before an appeal is heard?

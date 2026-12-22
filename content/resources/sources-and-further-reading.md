@@ -135,7 +135,7 @@ The linked manuscript reports experiments on credit at harvest and maize prices 
 
 [**The Employment Effects of Faster Payment**](https://onlinelibrary.wiley.com/doi/10.1111/jofi.12955) **(2020), Jean-Noël Barrot and Ramana Nanda**
 
-Compares employment at small US contractors receiving earlier payments with the consequences for competing employers in the same labour markets. The [supplier waiting for a transfer](../money/other-ways-to-improve-peoples-ability-to-wait.md) illustrates why a change in payment terms may help one firm even if it attracts workers from another.
+The authors find that small contractors paid sooner expanded employment while other firms competing for the same workers lost ground. An increase in one employer's payroll can overstate the additional jobs in the area. The [supplier waiting for a transfer](../money/other-ways-to-improve-peoples-ability-to-wait.md) illustrates why a change in payment terms may help one firm even if it attracts workers from another.
 
 [**Longitudinal Small Business Survey 2025, SME employers**](https://www.gov.uk/government/statistics/small-business-survey-2025-businesses-with-employees/longitudinal-small-business-survey-2025-sme-employers-businesses-with-1-to-249-employees) **(2026), UK Government**
 
@@ -290,6 +290,10 @@ The authority responsible for [the sale of the UK bank](../evidence-and-open-que
 [**The role of holding limits for sterling-denominated systemic stablecoins and a potential digital pound**](https://www.bankofengland.co.uk/financial-stability-paper/2025/holding-limits-for-sterling-denominated-systemic-stablecoins-and-a-digital-pound) **(2025), David Copple and colleagues**
 
 Examines how a move out of bank deposits could affect lending and the risks during a run. Use the scenarios to question [how much funding the bank needs and when](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md). A limit on individual holdings and a complete transfer of transaction accounts put different demands on lenders.
+
+[**Final sterling-denominated systemic stablecoins policy statement and Code of Practice**](https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice) **(2026), Bank of England**
+
+The December statement sets out a transitional limit on issuance for each systemic stablecoin. Compare [what a cap can achieve](../choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md) with a bank's need to meet withdrawals and settle payroll on the same day. The rule for these coins establishes no limit for a digital pound.
 
 [**Key Attributes of Effective Resolution Regimes for Financial Institutions**](https://www.fsb.org/2024/04/key-attributes-of-effective-resolution-regimes-for-financial-institutions-revised-version-2024/) **(2024 revision), Financial Stability Board**
 

@@ -16,6 +16,8 @@ A tenant pays £800 a month from wages. Suppose an income guarantee now covers t
 
 Give the tenant a secure right to occupy the home without paying rent instead. The tenant's need to earn and spend that £800 disappears. Someone must still arrange repairs, decide who can move into vacant homes and settle any remaining debt on the building. Those obligations may still be in pounds.
 
+Suppose a different home requires a deposit of £800. A portable allowance can help with the next rent payment. It supplies no deposit if every penny goes on rent. A right to remain in the current home can be even harder to take elsewhere. A guarantee accepted by the next landlord or a transferable right to another vacancy could protect the freedom to move without requiring £800 in savings.
+
 A third possibility is that a machine takes over the tenant's job first. Even if the cost of building another home falls sharply, the rent on this one may stay the same. A reliable transition depends on the order in which [work, income and access change](what-happens-when-human-labour-becomes-less-necessary.md).
 
 ## The declining need to spend money

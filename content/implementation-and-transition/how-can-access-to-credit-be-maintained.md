@@ -25,6 +25,8 @@ A £100 bridge available from Monday and £40 of longer funding available by Wed
 
 Check that the bridge is still available when the lender's other customers draw their own lines. [Put all payments due before the next receipt on one schedule](../choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md#can-the-bank-meet-both-promises-on-wednesday). Mark any collateral already pledged and count each payment only once, including wages already covered by a customer withdrawal.
 
+Suppose the provider lends 80% against £125 of claims. That appears to cover the £100 bridge. If £50 of those claims is already pledged elsewhere, the remaining £75 supports only £60. With the extra £40 of longer funding arriving on Wednesday, the lender would still be £20 short on Monday and £40 short by Wednesday. A release of the earlier pledge on Friday comes too late for payroll.
+
 ## Who should provide the funds?
 
 * **Term savers and investors** can commit money for the period during which a project needs it. Show them the withdrawal terms and expected losses. A parent saving for next week's rent cannot supply the missing term simply by changing account type.

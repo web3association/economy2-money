@@ -71,7 +71,7 @@ Bob's wholesaler might take the two tokens directly. If it wants pounds instead,
 | Redemption with a fixed 10p fee for this request | £1.90 |
 | Sale to a dealer at 96p each | £1.92 |
 
-At this size Bob would get 2p more from the dealer than by paying the redemption fee. If he collects 100 tokens first, one redemption nets £99.90 and the same dealer price gives £96. Waiting saves on fees while exposing him longer to [changes in the issuer's ability to redeem](what-forms-can-money-take.md).
+At this size Bob would get 2p more from the dealer than by paying the redemption fee. Each extra token costs another 4p to sell at a discount. At three tokens the dealer pays £2.88 and redemption brings £2.90, reversing the choice if both are equally quick and accessible. If he collects 100 tokens first, one redemption nets £99.90 and the same dealer price gives £96. Waiting saves on fees while exposing him longer to [changes in the issuer's ability to redeem](what-forms-can-money-take.md).
 
 The payment record may be final while the issuer can still freeze future transfers or refuse redemption under its terms. A shared network changes how participants agree on a transfer. The promise attached to the asset needs its own examination.
 

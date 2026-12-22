@@ -38,7 +38,7 @@ A study of [US free bank notes in the nineteenth century](https://www.minneapoli
 
 [Hayek's case for competing currencies](https://iea.org.uk/publications/research/denationalisation-of-money-0/) goes further. A private issuer could offer a unit managed to keep its purchasing power dependable. If it issues too much, its unit falls against rivals. Customers can leave, cutting the issuer's future income and damaging its reputation. Freedom to choose may constrain a government issuer as well.
 
-Suppose one blue unit costs £1 and one green unit costs 60p. The blue loaf costs £2 and the green loaf £1.80. If the only exchange desk charges 30p per conversion, a buyer holding blue units buying a single green loaf pays £2.10 in total. Buying ten in one transaction costs £18.30. A large trader and a household can face opposite incentives.
+Suppose one blue unit costs £1 and one green unit costs 60p. The blue loaf costs £2 and the green loaf £1.80. If the only exchange desk charges 30p per conversion, a buyer holding blue units buying a single green loaf pays £2.10 in total. Two green loaves bought together cost £3.90 against £4 for two blue loaves. Buying ten in one transaction costs £18.30. A large trader and a household can face opposite incentives.
 
 An automatic wallet can reduce the task of comparing prices. It still needs a dealer willing to buy the old currency. If that dealer also sets the default route and ranks competing issuers, control can shift to the wallet. And a borrower who changes where they save may still owe the original units for twenty years.
 

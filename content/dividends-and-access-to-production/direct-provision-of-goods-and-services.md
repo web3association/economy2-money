@@ -52,6 +52,8 @@ Lower prices also helped buyers outside the programme and reduced what local sel
 
 In a [randomised experiment in northern Ecuador](https://www.sciencedirect.com/science/article/pii/S0304387813001715), cash, food and vouchers all improved measures of food consumption. Food transfers produced the largest increase in calories and vouchers the largest improvement in dietary diversity. The food basket, available retailers and initial diet influenced what each option could achieve. Counting only calories could favour a different programme from one seeking a more varied diet. Neither measure captures every other use a family had for cash.
 
+The [Ecuador study's cost comparison](https://www.sciencedirect.com/science/article/pii/S0304387813001715) changes the ranking again. Including the transfer itself and the costs specific to each method, cash cost $42.99 per transfer, vouchers $43.27 and food $58.22. On the researchers' estimates food was the least cost-effective way of improving even calorie intake. Those urban markets could supply the food. A village cut off from suppliers that needs a delivery faces a different choice.
+
 ## When to supply the essential directly
 
 Favour cash where supply can respond, people have meaningful choice and needs differ. Consider vouchers where the specific use matters enough to justify restrictions and several accessible providers can compete. Prefer direct provision, procurement or reserved capacity where a reliable service, additional stock or access for someone unable to arrange the purchase is decisive.

@@ -48,6 +48,8 @@ Give Alice another option. She can hold a readily saleable claim worth £995 aft
 
 Suppose the oven costs £1,000, brings in £40 a year after operating costs and wear, and retains its value after maintenance. At 5% the annual interest is £50. At 2% it is £20. If those are the terms available to Bob and other costs are covered, the oven goes from losing £10 to earning £20.
 
+The £20 is an annual surplus. If the whole £1,000 falls due after one year, Bob still needs £980 after using that surplus. Selling the oven for £1,000 would cover the gap but end production. Keeping it requires a longer agreement, refinancing or other income.
+
 A single lender who knows how much Bob will pay could keep most of the benefit. Competing lenders could pass it on. A [bank creating a deposit](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) faces different funding and risk constraints from Alice. An oven maker facing a queue of buyers could raise the price. A bakery short of customers may decline even an interest-free loan.
 
 ![From a charge on money to a new oven. At each step the outcome depends on the alternatives, the offers made and the capacity to produce.](../../assets/images/charge-and-oven.svg)

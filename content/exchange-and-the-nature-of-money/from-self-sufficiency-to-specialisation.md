@@ -38,7 +38,9 @@ Suppose the first household grows four sacks and the second sharpens ten tools. 
 
 Both end up with the same goods as before. They could use the time saved to grow more food, do other work, care for someone or rest.
 
-The terms matter. The first household spends four hours growing the two sacks it hands over. In that time it could have sharpened four tools. The second household would need twelve hours to grow those sacks, enough time to sharpen six tools. Five lies between four and six, so both households gain.
+Less work overall is possible. The first household could grow all four sacks and sharpen all ten tools in 18 hours. It would double its own workload and the second household would do none. Saving the most hours and giving both households a reason to take part are different objectives. The second household might supply something else the first values, but so far we have given it only grain and sharpening to offer.
+
+Return to the exchange of two sacks for five sharpened tools. The first household spends four hours growing the two sacks it hands over. In that time it could have sharpened four tools. The second household would need twelve hours to grow those sacks, enough time to sharpen six tools. Five lies between four and six, so both households gain.
 
 ## Who gets the time saved?
 

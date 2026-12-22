@@ -62,6 +62,8 @@ A borrower owing 1,000 kilowatt-hours and earning pounds faces the reverse expos
 
 Consider 100 credits promising evening delivery. A breakdown leaves the issuer able to supply only 60 kilowatt-hours. At a replacement price of 40p, buying the missing 40 costs £16. An issuer with £10 in usable reserves can buy 25. Fifteen claims remain uncovered. If it distributes the available 85 proportionately, each credit secures 0.85 kilowatt-hours. A first-come rule can instead leave the last fifteen holders with nothing.
 
+For the bakery, even 85 kilowatt-hours arriving over ten hours at a steady 8.5 kilowatts will never run the ten-kilowatt oven unaided. Supplying ten kilowatts for eight and a half hours could finish several batches. When power is scarce, compare the work completed under each timetable as well as the number of credits redeemed.
+
 A shortage can raise the value of delivered power while undermining the claim. Someone needing power today cannot run an oven on a future compensation award. Compare backup providers, priority for essential loads, audited commitments, a reserve and clear rules for sharing losses with [the backing of other redeemable money](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md).
 
 ## Where energy and computing credits remain useful

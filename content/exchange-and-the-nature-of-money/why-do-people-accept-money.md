@@ -34,9 +34,9 @@ These mechanisms can reinforce one another. Traders might quote prices in the un
 
 Suppose the supplier owes the authority £30 tomorrow and can discharge that bill with 30 credits. No other bill can be paid this way. A dealer offers 80p for each remaining credit. Assume the supplier cannot buy credits elsewhere, the dealer will honour the offer and there are no fees.
 
-The first 30 credits save £30. Selling the remaining 70 brings in £56. Together the 100 credits are worth £86 to this supplier. Accepting them as full payment for a £100 part would cost £14 compared with a sale for pounds. If the dealer also sells credits for 81p, the supplier has [a cheaper way to pay the bill](../monetary-systems-and-monetary-policy/what-gives-a-currency-its-value.md) and the same 100 credits are worth £80.30 against that alternative.
+The first 30 credits save £30. Selling the remaining 70 brings in £56. Together the 100 credits are worth £86 to this supplier. Accepting them as full payment for a £100 part would cost £14 compared with a sale for pounds. If the dealer also sells credits for 81p, the supplier has [a cheaper way to pay the bill](../monetary-systems-and-monetary-policy/what-gives-a-currency-its-value.md) and could obtain the first 30 for £24.30. Taking 100 credits instead of pounds now saves £24.30 and brings in £56, a total of £80.30.
 
-A different supplier who owes £100 tomorrow might take the entire payment. The first supplier could also take 30 credits and ask for £70. A public obligation gives people a reason to obtain the currency. Whether the reason is strong enough to support each proposed sale at the quoted price depends on the amount, the date and the alternatives.
+Return to the dealer who only buys credits. A different supplier who owes £100 tomorrow might take the entire payment. The first supplier could also take 30 credits and ask for £70. A public obligation gives people a reason to obtain the currency. Whether the reason is strong enough to support each proposed sale at the quoted price depends on the amount, the date and the alternatives.
 
 Changing the name on every price label to credits would still leave the farmer £14 short if the first supplier required the equivalent of £100 and the dealer's offer held. [The unit in which a price is stated](what-functions-does-money-perform.md) is only one part of the agreement.
 

@@ -14,6 +14,8 @@ The operator should preserve the records, identify affected instructions, suspen
 
 Set deadlines around the effects of delay. If pharmacies close at six, the route for obtaining medicine must work before then. A quarterly audit may help prevent a recurrence. It cannot authorise that purchase in time. Establish an alternative decision maker if the usual one is implicated or unavailable.
 
+Suppose 40 people each need a £30 advance in the last hour. The operator has the full £1,200 ready. Two staff can each verify one case every six minutes. At most 20 people get through, even before allowing time for a visit to the pharmacy. Rehearse an earlier start, a second provider and an agreement to pay pharmacies directly against verified purchases. Count how many people obtain their medicine in time.
+
 ## Is the problem time or a loss?
 
 A redeemable local currency has 1,000 units outstanding, each promised one pound. The issuer has £200 available immediately and investments recorded at £800. Holders ask for £400 today. Compare three states before authorising payment.

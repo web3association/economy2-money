@@ -33,6 +33,8 @@ In the bond purchase the central bank takes the bond and credits £100 of reserv
 
 What if buyers expecting the programme had already bid the bond up from £96 to £100? Its owner when the price rose gained £4 on paper. A seller who only just paid £100 gained no such windfall. The lower yield can help a business issuing new debt, reduce future income for someone buying bonds for retirement and encourage the seller to bid for another asset.
 
+Now suppose the central bank sells the bond back to a household for £90, with no interest paid in between. The buyer's bank cancels £90 of its deposit liability and pays the central bank £90 of reserves. Across both trades the public has the bond back and £10 more in deposits. The central bank has issued £10 more reserves than it withdrew and realised a £10 loss. The person selling at £100 and the person buying at £90 need not be the same. To judge the public cost, include any intervening interest on the bond and on reserves.
+
 The [Bank of England explains these channels for quantitative easing](https://www.bankofengland.co.uk/monetary-policy/quantitative-easing). A [study of UK monetary easing between 2008 and 2014](https://www.bankofengland.co.uk/working-paper/2018/the-distributional-impact-of-monetary-policy-easing-in-the-uk-between-2008-and-2014) estimated broadly similar proportional effects across much of the distribution alongside large differences in gains measured in pounds. It considered the wider easing of monetary policy, including the effects on employment. Comparing asset prices before and after a purchase programme alone would miss what might have happened to jobs and debt payments without it.
 
 ## What changes when a public authority spends?

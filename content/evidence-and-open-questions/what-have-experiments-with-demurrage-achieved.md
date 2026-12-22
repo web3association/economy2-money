@@ -48,6 +48,8 @@ A [study of Chiemgauer turnover and local unemployment](https://www.ijccr.net/ar
 | November–December 2020 | Selected users received three transfers of 400 | How did recipients trade after receiving more units? |
 | From February 2021 | A regular monthly charge of 2% began | How might people respond in advance to repeated deductions? |
 
+The [Sarafu records](https://www.nature.com/articles/s41597-022-01539-4) also describe weekly rewards for activity. From December 2020 one transaction in the previous week could qualify a user for the same reward as a far more active trader. A first weekly transfer could therefore secure a reward even if avoiding the charge saved almost nothing. Compare first and subsequent transfers, allow for the rewards and check which goods changed hands.
+
 [In Nairobi in October](https://allisonluedtke.github.io/wobsite/VelocityofMoneyAug2023.pdf#page=15), the operation removed 7.6 million units, around 27% of balances there. The researchers found no discernible response among spenders. The result weakens the claim that a large stock necessarily represented money that could have sustained trade. It does little to predict behaviour when active users know a charge is coming. The [randomised transfers](alternative-systems-of-exchange-in-practice.md) changed the initial purchasing power of some participants. They provide no independent comparison of fee rates.
 
 Suppose spending had remained exactly 100 a month and the measured stock had fallen from 100 to 73 for the whole following month. Measured velocity would rise from 1 to 100 ÷ 73, about 1.37. No additional purchase is required. This is an illustration of the denominator effect, not an estimate of the change in Nairobi.

@@ -43,6 +43,10 @@ In the example every pound ends up in an interest-bearing deposit again. The ban
 
 Paying interest on daily balances changes the numbers. If the total eligible balance averages £100 over the year and earns 4% simple interest, depositors collectively earn £4 regardless of whose account holds it each day. If it averages £95 they earn £3.80. With £10 of loan income, the bank could distribute the remaining £6.20. Who receives it and when they spend it can change the next year's sales.
 
+Could an individual still compound a claim in this economy? Return to interest on opening balances. Suppose one household starts with £25, earns only its deposit interest and keeps it all. The other households earn all the wages and profits and buy all £100 of bread. They need an advance or a different timetable, since they start with just £75. Let the bakery accept £75 now, pay £75 of wages, then collect the other £25 and pay the remaining £15 of wages. It still has £10 for the bank. At year end the saver has £26 and the others have £74.
+
+How long could this continue? After 33 years the saver would hold £25 × 1.04^33, about £91.21. The other households would start the next year with just £8.79 between them. Even if they repeatedly spend their wages on bread, the bakery cannot collect the full £10 for the bank before the bank pays anything out. Paying some interest earlier could buy time. After 36 years the saver alone would have more than £100. By then at least one assumption must fail.
+
 The example establishes that a steady outcome is possible. Whether banks distribute enough income and households spend it in time is a question about behaviour. [Richters and Siemoneit's analysis of monetary growth models](https://www.econstor.eu/bitstream/10419/144750/1/863731139.pdf#page=2) distinguishes the existence of a stationary outcome from whether an economy will return to it after a disturbance.
 
 ## What if somebody keeps £2?
@@ -59,6 +63,6 @@ Suppose £10 of principal is also due after the last row. The bakery has no mone
 
 A replacement loan of £10 credited before repayment could instead restore the opening position once the old £10 is repaid. Gross new lending is positive while net debt growth is zero. A lender refusing renewal would force a different adjustment. A whole loan due at once makes that risk larger.
 
-The example treats households as one group. [When only some households receive the extra income](../the-distribution-of-purchasing-power/a-mill-a-bakery-and-the-timing-of-payments.md), the same total can support fewer orders for bread. Track both who holds the deposits and what each household still wants to buy.
+The principal repayment assumes households act as one group. [When only some households receive the extra income](../the-distribution-of-purchasing-power/a-mill-a-bakery-and-the-timing-of-payments.md), the same total can support fewer orders for bread. Track both who holds the deposits and what each household still wants to buy.
 
 Positive interest by itself requires neither growing output nor a growing stock of debt. The harder question is how often the distribution of income, the need to refinance and the desire to accumulate claims make a stable outcome fragile. Those [pressures on firms, governments and the environment](financial-obligations-growth-and-environmental-limits.md) can matter even where the accounts balance.

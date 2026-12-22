@@ -20,6 +20,8 @@ Circle had [about $3.3 billion of reserves for USDC at the US bank](https://www.
 
 Consider the amounts. $3.3 billion was about 8% of the backing. Even losing that entire slice would leave roughly 92 cents of assets per token on simplified assumptions of exact initial backing, no further losses and equal treatment. A seller accepting 86 cents could have doubted other assets, feared being last to redeem or needed dollars immediately. The temporary price alone cannot tell us which. Neither the 14-cent fall nor the subsequent recovery measures the loss on the bank deposit.
 
+Keep the hypothetical 8% loss and take 100 tokens. If the first 80 holders can each redeem one for a dollar, only $12 remains for the last twenty, or 60 cents each. Equal treatment would have given everyone 92 cents. The order of claims can give even a well-informed holder a reason to sell at 86 cents. This example assumes a loss that the observed price does not establish.
+
 The same study traces a further effect. Holders could exchange USDC for another token, Dai, through a facility quoting a fixed exchange rate. This gave some holders an exit while moving exposure into the assets backing Dai. Check whether two apparent alternatives rely on the same bank or on one another. Compare [who can demand redemption and on what terms](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md).
 
 ## Did payments finish on time?
@@ -39,7 +41,7 @@ Test a second route by disabling the bank, its identity service and the settleme
 | Fully reserved accounts | Settlement money backs every covered pound if the rule is enforced and claims are protected | Access to reserves, fraud, operating failures and finance for borrowers |
 | Direct public accounts | Households have a claim on the public issuer even if their intermediary fails | Ability to change provider, privacy, exclusion and failure of shared infrastructure |
 
-The [UK distinction between safeguarding and deposit insurance](https://www.fca.org.uk/consumers/using-payment-service-providers) matters here. A right to a share of a pool and a guarantee to restore an eligible balance can give different results when assets are missing. A direct public option could protect those choosing it while leaving other banks free to issue deposits. To justify making it exclusive, ask what additional failure exclusivity prevents, how much activity would move to unprotected promises and who could prevent a valid payment.
+The [UK distinction between safeguarding and deposit insurance](https://www.fca.org.uk/consumers/using-payment-service-providers) matters here. The FCA describes two ways authorised payment and electronic money institutions can safeguard funds. They can separate the funds in a bank account or arrange insurance or a comparable guarantee. Check the bank's ability to release the money in the first case and the terms and speed of a claim in the second. A right to a share of a pool and a guarantee to restore an eligible balance can give different results when assets are missing. A direct public option could protect those choosing it while leaving other banks free to issue deposits. To justify making it exclusive, ask what additional failure exclusivity prevents, how much activity would move to unprotected promises and who could prevent a valid payment.
 
 ## How much lending would survive?
 

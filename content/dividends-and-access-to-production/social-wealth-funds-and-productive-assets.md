@@ -42,6 +42,8 @@ A dividend received from a business is part of total return. If a firm pays £50
 
 Borrow the original £1,000 at 4% for the year instead. After an 8% return and £10 fees, repaying £1,040 leaves £30. After a 10% loss it leaves a £150 shortfall. The additional risk to taxpayers matters even if the expected return exceeds the borrowing cost.
 
+A reserve can let the fund keep paying after a loss. Holding £50 of the original £1,000 in cash leaves £950 to invest. At an 8% gain that earns £76. With no return or charge on cash, the fund ends with £1,066 after fees. Only £46 is available above £1,020. Keeping £50 ready buys time to avoid a forced sale. It cannot support that dividend indefinitely. The protection matters especially if bakery wages and the value of a local stake fall together.
+
 ## Whose gain is it?
 
 Pooling can spread risks no single baker should have to bear. Someone whose job and savings both depend on one bakery stands to lose both if it fails. A broad fund can also reach people who lack savings and could never buy shares. An individual account gives people more choice over selling or bequeathing a stake. It also allows ownership to concentrate again after emergencies force sales. A common fund can keep admitting new members without requiring them to buy in.

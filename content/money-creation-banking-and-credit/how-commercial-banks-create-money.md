@@ -125,7 +125,7 @@ A payment of principal uses up a deposit to discharge a debt. A loss reduces the
 
 ## What did the power to create money achieve?
 
-If Alice needed her money for emergencies, the bank loan could allow her to keep that security while Bob bought the oven. If the oven maker had spare capacity, the order could bring additional work into production.
+If Alice needed her money for emergencies, the bank loan could allow her to keep that security while Bob bought the oven. Give a lender using committed funds the same opportunity. If another saver can spare £1,000 for a year, Bob can buy the oven and Alice can keep her deposit under either system. The extra power to issue a deposit matters most when no such saver will commit at an affordable rate. The banking system then has to honour both Alice's deposit and the oven maker's, even if they want cash before Bob repays. If the oven maker had spare capacity, the order could bring additional work into production.
 
 If Bob and another baker were bidding for the only oven available, extra credit might instead raise the price or decide which bakery got it. Lending against an existing asset and financing new production can start with identical bank entries.
 

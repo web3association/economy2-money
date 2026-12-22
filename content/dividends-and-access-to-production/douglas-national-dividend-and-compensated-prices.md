@@ -49,6 +49,8 @@ A household has £6 for bread at £1 a loaf. It wants ten. Give it 25% relief on
 
 If a receipt is credited immediately and can be used for another purchase, the buyer could buy six, recover £1.50, buy one more and recover 25p. Only 75p remains. Whole loaves still prevent an eighth purchase without an advance. A guarantee to settle the last 25p at checkout would remove that barrier. For a single indivisible £8 purchase even the first step would fail.
 
+Moving the credit to the till transfers the wait to the shop. It now has £6 in cash and a £2 claim. If it needs £7 to restock before reimbursement, it must find £1. An advance to the buyer leaves the shop with the full £8. Compare [the shop's next payment](funding-timing-and-limits-on-production.md#who-has-to-advance-the-money) as well as the customer's first purchase.
+
 Someone starting with nothing can use the £2 dividend to buy two loaves. Both price schemes alone deliver nothing. Conversely, a family buying eight loaves every week may value a dependable price reduction more than an uncertain dividend. Combining a dividend with compensation can let a person make the first purchase and stretch the payment further. Count the cost of both.
 
 ## Would the compensation prevent inflation?

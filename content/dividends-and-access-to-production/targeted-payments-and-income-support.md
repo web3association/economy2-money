@@ -26,6 +26,8 @@ The £4 payments win on total purchases if at least three reach the intended gro
 
 Suppose deeper checks cost £5 of the £20 while universal delivery has no extra cost. Five accurately placed £3 payments yield 95 loaves. With one mistake the total falls to 92. With two it falls to 89. Count the cost of universal enrolment too if it needs a new register. A pound paid to an administrator buys work but cannot also buy bread for the same recipient.
 
+Can an appeal save the missed meal? Once five £4 payments have gone out, the fund is empty. Bringing a missed family from six loaves to eight takes another £2. Even if the fund can reclaim the mistaken £4 tomorrow, someone must advance £2 today. Compare that facility with keeping £2 back from the outset. Paying only £3.60 to each of five families would leave each correctly identified family 40p short of a tenth loaf.
+
 ## Where do errors enter?
 
 Someone entitled who receives nothing suffers an **exclusion error**. An **inclusion error** occurs when someone outside the intended group receives money. In the table one mistaken selection creates both because there are only five places. A programme open to everyone meeting a condition can pay an extra person without excluding anyone immediately. The cost may instead fall on the next budget.

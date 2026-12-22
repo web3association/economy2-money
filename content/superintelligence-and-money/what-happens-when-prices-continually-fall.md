@@ -20,6 +20,8 @@ A cheaper way to make one good can reduce its price while others rise. **Deflati
 
 Use fractions to measure purchasing power. The family needs £760 for eight baskets and £200 for the debt. Its income can fall to £960 before access drops below the starting point. If pay and prices both fall 5%, income before debt still buys ten baskets. After debt the family has lost £10 of the amount it needs.
 
+Paying £190 instead of £200 would restore the eight baskets at an income of £950. So would another £10 of pay. Lowering the debt payment permanently reduces the lender's receipts. Deferring £10 until next month leaves the borrower with a larger bill then. Repeating the deferral every month adds £120 to the unpaid balance in a year even without interest.
+
 The lender receives the same £200 and can buy more. A lender depending on that income may also have fixed bills. If the borrower defaults, both can lose. Compare what happens across borrowers, savers, intermediaries and suppliers before inferring an economy-wide contraction from a single debt.
 
 ## What if the fall repeats?

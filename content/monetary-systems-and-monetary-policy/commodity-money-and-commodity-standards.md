@@ -24,9 +24,11 @@ Start with 100 one-gram receipts. Compare three arrangements. Ignore storage fee
 | --- | --- | --- |
 | 100 grams in the vault | Pay 40 grams | 60 grams |
 | 30 grams and a loan due next month for 70 grams | Find another 10 grams or delay some requests | Depends on how the 10 were found |
-| 30 grams and a loan now worth only 50 grams | Even waiting for collection leaves a loss | All holders together can obtain only 80 grams without help |
+| 30 grams and a loan that will pay only 50 grams | Still need ten more grams today | If ten are borrowed and repaid at maturity, 40 grams remain for 60 claims |
 
 In the middle case suppose another store advances ten grams until the loan matures, free of interest. After paying the 40, the store has a claim for 70 and owes ten to the other store. It can cover the remaining 60 at maturity. If it instead sells the entire loan for 63 grams to obtain immediate payment, it gives up seven grams. After the withdrawals, 53 grams remain for 60 claims.
+
+In the last case, borrowing ten grams at no cost gives early holders a gram each. Late holders receive only two thirds of a gram each. Sharing the 80 grams across all 100 receipts instead would give everyone 0.8 grams, but some holders would still have to wait.
 
 The prospect of getting a full gram today while late holders share a loss gives people a reason to hurry. Temporary lending can prevent a forced sale. It cannot make a loan worth 50 deliver 70. [The same distinction arises with modern bank deposits](../money-creation-banking-and-credit/why-banks-fail-and-who-bears-the-losses.md) and with [tokens promising redemption](stablecoins-backing-and-redemption.md).
 

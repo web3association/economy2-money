@@ -4,7 +4,7 @@ description: "Why people will take a currency, how much they will give for it an
 
 # What gives a currency its value?
 
-The supplier will take local credits for a £100 tractor part. Will 100 credits buy it, or will the farmer need 125? [Finding someone willing to accept money](../exchange-and-the-nature-of-money/why-do-people-accept-money.md) settles only the first question.
+The supplier will take local credits for a £100 tractor part. Will 100 credits buy it, or will the farmer need 125? [Finding someone willing to accept money](../exchange-and-the-nature-of-money/why-do-people-accept-money.md) still leaves the price to agree.
 
 Three values can move separately. A credit might repay one credit of debt, exchange for 80p and buy half a loaf. If bread becomes scarce it could buy less bread tomorrow while the first two values stay exactly the same.
 
@@ -13,6 +13,8 @@ Three values can move separately. A credit might repay one credit of debt, excha
 Suppose the supplier owes the council £30. Each credit discharges £1 of that bill. A dealer offers 80p for any credits the supplier cannot use. There are no fees. Assume first that the supplier has no way to buy credits from anyone else. If the credits arrive in time, the first 30 save £30 and selling the remaining 70 brings in £56. That makes £86 in all.
 
 Now let the supplier buy credits from the dealer for 81p as well. The supplier could have settled the bill by buying 30 for £24.30. Taking 30 from the farmer saves that much. Add £56 for the remaining 70 and the offer is worth £80.30 against the best available alternative. What changed? The council still takes a credit for £1. The supplier has gained another way to obtain it.
+
+How many whole credits would cover the part? With no way to buy credits, the supplier needs 30 for the council and another £70 ÷ £0.80 = 87.5 to sell. Round up to 118 credits. With the two-way quote, the supplier needs 30 plus £75.70 ÷ £0.80 = 94.625, or 125 credits in all after rounding. The right to settle a bill can be unchanged while the number of credits needed to persuade a seller rises.
 
 A dealer who can sell to many taxpayers may bid more than 80p. If the entire town owes £30 and hundreds of credits are offered today, the last seller may have difficulty finding any such buyer. Looking at the total tax bill alone misses who can acquire credits, on what terms and by when.
 

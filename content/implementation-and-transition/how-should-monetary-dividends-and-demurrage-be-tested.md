@@ -12,6 +12,8 @@ Start with [the same distribution of money](../choosing-a-monetary-system/should
 
 Give a holder access to every permitted combination of [discounts, staking and collateralised loans](../money/exemptions-thresholds-and-reduced-rates.md#who-bears-the-loss). Deduct costs, trace who bears losses after guarantees and include what happens when a borrower fails or a withdrawal is delayed. A lasting surplus for a passive holder with negligible risk calls for changing the rule even if more bread is sold.
 
+For an owner who spends money on land, record the cash left and the value of the land less debts. Has [the owner's share of total net wealth](../money/exemptions-thresholds-and-reduced-rates.md#does-the-owners-share-of-wealth-grow) risen? Has a worker kept enough in reserve to turn down a poor offer? A smaller balance in the largest account can hide a rise in the owner's control of land and a fall in the worker's bargaining power.
+
 Compare zero and several positive rates over the same price paths. Follow continuing use, switching costs, reserves relative to income and missed essential payments through ordinary months and a disruption. Compare an announced rate with [scheduled reviews](../money/exemptions-thresholds-and-reduced-rates.md#how-should-the-rate-change) using only the information then available. Count both the costs of leaving a problem in place and the costs of changing a rate in response to a temporary fluctuation.
 
 ## Which effects depend on the banking and price rules?
@@ -75,7 +77,9 @@ Identify [the needs people have](where-should-monetary-reform-begin.md) before t
 
 In the third row, 900 − 153 = 747 deliveries arrive in time. The reported failure rate improves by three percentage points even as 53 fewer needs are met. At £25 each, the loss including the extra cost is 53 × £25 + £500 = £1,825. In the last row the gain is 27 × £25 − £500 = £175 before any extra cost of using the other route.
 
-The extra £500 requires 20 more timely deliveries at £25 each. That puts the break-even point at 820 deliveries. With 747 completed through the scheme, at least 73 of the 100 people who never applied need another route in time just to reach that point. If their outcomes are unknown, report the range from 747 to 847. It straddles the threshold. Ask what happened before drawing a conclusion.
+Suppose the 80 deliveries elsewhere each require £2.20 more in transport than the costs already allowed for. The extra £176 turns the £175 gain into a £1 loss. Ask who pays for transport, even when the scheme's own accounts show no expense.
+
+Without that transport cost, the extra £500 requires 20 more timely deliveries at £25 each. That puts the break-even point at 820 deliveries. With 747 completed through the scheme, at least 73 of the 100 people who never applied need another route in time just to reach that point. If their outcomes are unknown, report the range from 747 to 847. It straddles the threshold. Ask what happened before drawing a conclusion.
 
 The reverse can happen when a useful service attracts difficult cases. Report both the share of eligible needs met and the share of submitted requests fulfilled on time. Count one need once through retries, refusals and alternative suppliers. Track needs arising after the start separately, using the same criteria in every group.
 

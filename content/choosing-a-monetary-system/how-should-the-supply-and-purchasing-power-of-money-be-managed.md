@@ -10,11 +10,21 @@ Aim for **stable or gradually rising purchasing power per unit of money** over t
 
 A family keeps £1,000 for a year in case the roof needs repairing. Assume no interest or other charges. Demurrage at an illustrative 5% leaves £950. If prices rise 2%, that buys about £931 worth of last year's goods. If prices fall 3%, it buys about £979. The family pays the same £50 in each case. The second path leaves more reason to accept and keep the currency for bills while preserving a cost to leaving the money idle.
 
+Suppose the roofer has already quoted £1,000, payable after the deduction. The family is £50 short under either price path. Even if the quote falls with the basket by 3%, £970 is still £20 beyond reach. A [protected amount or a timely payment](../money/exemptions-thresholds-and-reduced-rates.md) can close a gap that the price target leaves open.
+
 The [two effects can cancel](../money/demurrage-inflation-and-monetary-issuance.md#which-inflation-rate-costs-a-saver-as-much-as-a-charge). With a 5% fall in prices, £950 buys the whole original basket. A larger fall rewards waiting in real terms. Aim to keep a modest cost on passive balances under ordinary conditions. The issuer cannot guarantee the return on each household's basket or identify a precise price path in advance.
 
 **Why would anyone still favour modest inflation?** It gives more scope to cut interest rates when cash earns zero and makes it easier to reduce some wages relative to others without cutting anyone's pay in pounds. [The European Central Bank explains these arguments](https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.en.html). A charge that also reaches cash and close substitutes can make [negative rates more acceptable to lenders](how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend). Free conversion to uncharged notes or foreign money limits that effect. Wage adjustment and the burden of fixed debts remain real concerns.
 
 Where earnings can hold up, allowing productivity gains to reach buyers through lower prices avoids adding a second cost to holding the currency. Where employment and debt service would suffer, favour stability. Keep an existing inflation commitment during an orderly change if departing abruptly would do greater harm. Consider a continuing positive target only if it protects jobs and agreements better even after allowing for the extra cost to holders and the risk of switching currencies.
+
+## Could a smaller charge make inflation equally attractive?
+
+Give the alternative the same freedom to set the rate. With 3% lower prices and a 5% charge, £950 buys £950 ÷ 0.97, or £979.38 of the original goods. At 2% higher prices the family needs £979.38 × 1.02, about £998.97, to buy as much. A charge of about £1.03 on its opening £1,000 would achieve that. The extra cost of inflation to this saver disappears. The authority collects £1.03 instead of £50.
+
+Could [issuing money](../money/demurrage-inflation-and-monetary-issuance.md) close the difference? Treat £1,000 as the entire opening stock in a miniature economy. The family holds all of it until settlement. Compare the same output, the same frequency of spending and one settlement date. At the higher prices, suppose people will hold £1,000 × 1.02 ÷ 0.97, about £1,051.55 in total. If the issuer can spend the extra £51.55 on the same services, the £52.58 available buys as much at the higher prices as £50 at the lower ones. The family and the public service both end up with the same purchasing power, allowing for rounding.
+
+This comparison assumes people want the extra balances at those prices. It cannot predict what prices will follow an issue. A fixed debt of £1,000 becomes harder to pay from the £950 balance than from £998.97. A new contract could allow for that difference. An old contract changes only by agreement. Compare the cost of changing wages and debts, the risk to jobs and the issuer's ability to adjust supply before choosing the price target.
 
 ## How much spending would support that aim?
 

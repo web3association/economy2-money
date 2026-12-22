@@ -77,6 +77,8 @@ Keep the 80-loaf starting batch. A further twenty can be made for £16, includin
 
 The prepayment works because the fund purchases the output and accepts delivery risk. A £20 transfer to the five buyers followed by their own advance order could achieve the same thing if they can coordinate and trust the baker. A guarantee, cooperative order or [pool of commitments](../alternative-systems-of-exchange/commitment-pooling.md) could help if it secures the actual inputs. If the extra shift is impossible, none creates bread.
 
+Suppose the prepaid batch fails after the £16 has gone on inputs. The fund can withhold £4. Even at £1 a loaf that buys only four replacements, and only if another baker has stock. Requiring the baker to refund £16 immediately helps if the baker has that spare cash. It could exclude the very supplier who needed an advance. Where missing the delivery would leave families hungry, price a second source or an emergency reservation alongside the order.
+
 Give the households free access to a spare oven instead. Keep the same £16 real cost, say £11 for ingredients and energy and £5 for their time. If they can obtain the £11 and choose to do the work they can make the twenty. Calling it free would ignore their time. Where the baker already offers the same service, compare the benefit of learning and independence with the effort and the risks of a failed batch.
 
 ## Which result should guide the decision?

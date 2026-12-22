@@ -62,7 +62,7 @@ When cheaper production cuts the price of a loaf, a family on the same income ca
 
 ## Why combine demurrage with stable or gently falling prices?
 
-A 5% charge leaves £950 from £1,000 after a year. With 2% inflation that buys about £931 worth of the original goods. With 3% deflation it buys about £979. [Gradually falling prices](../money/demurrage-inflation-and-monetary-issuance.md#which-inflation-rate-costs-a-saver-as-much-as-a-charge) can keep the currency attractive while leaving some cost to waiting. A 5% fall offsets that cost completely. These rates illustrate the choice. Aim for stability where falling receipts would make debts harder to pay.
+A 5% charge leaves £950 from £1,000 after a year. With 2% inflation that buys about £931 worth of the original goods. With 3% deflation it buys about £979. [Gradually falling prices](../money/demurrage-inflation-and-monetary-issuance.md#which-inflation-rate-costs-a-saver-as-much-as-a-charge) can keep the currency attractive while leaving some cost to waiting. A 5% fall offsets that cost completely. These rates illustrate the choice. Aim for stability where falling receipts would make debts harder to pay. [Lower the charge under inflation](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#could-a-smaller-charge-make-inflation-equally-attractive) and the two offers can leave a saver equally well off. A modest positive inflation target can be preferable if it better protects jobs and existing agreements.
 
 ## Why lend if the borrower will pay back less?
 
@@ -88,13 +88,17 @@ A family receiving free meals can stop paying for them. The kitchen may still bu
 
 An operator can sometimes refuse a transfer or restrict where a balance can be spent. A family might welcome a limit it can change and object to a rule it cannot challenge. [Separate a condition on one payment from a restriction on the money received](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md). Anyone delegating purchases to software needs a way to [limit, check and withdraw that authority](../superintelligence-and-money/automated-asset-switching.md).
 
+## Can I stop an agent paying on my behalf?
+
+Stop new commitments with every provider the agent can use. If it has already placed a binding £150 order, the supplier may still be entitled to payment. With a £200 limit on orders that week, leave only £50 available for another order until the first one is released or the week ends. Keep track of the £150 due even after a new week starts. [Keep a way to act directly](../superintelligence-and-money/automated-asset-switching.md#what-authority-should-a-person-delegate) and challenge a payment you never authorised.
+
 ## What is demurrage?
 
 [Demurrage](../money/demurrage.md) is a recurring cost of holding money. A simple annual charge of 1% on 100 units held for a year costs one unit. It can reach next week's payroll as well as savings. A [charge on a particular date](../money/stamped-money-holding-charges-and-transaction-fees.md) gives people an incentive to pass the money on just before that date. A fee on each transfer can discourage the transfer itself.
 
 ## Should ordinary money carry a charge?
 
-Yes, where the charge can reach large holders while preserving privacy and [access to emergency reserves](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-only-small-holders-still-pay). Someone holding 40% of a fixed supply can keep that share indefinitely if money costs nothing to hold and their income covers their spending. A guaranteed return paid by others can increase it. [Charge for the amount and time held](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) even when every bill is paid promptly. [Compare rates](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md) by what people can still afford to keep available, where the money goes and whether ownership alone still brings a lasting low-risk gain.
+Yes, where simpler reforms leave holders with a lasting advantage and the charge can reach them while preserving privacy and [access to emergency reserves](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-only-small-holders-still-pay). Someone holding 40% of a fixed supply can keep that share indefinitely if money costs nothing to hold and their income covers their spending. A guaranteed return paid by others can increase it. [Charge for the amount and time held](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) even when every bill is paid promptly. [Compare rates](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md) by what people can still afford to keep available, where the money goes and whether ownership alone still brings a lasting low-risk gain.
 
 ## Isn't demurrage just inflation by another name?
 
@@ -120,7 +124,7 @@ No. A network can record payments in another currency. If its coin becomes [shar
 
 ## Would a holding charge make wealth less concentrated?
 
-It depends on [who receives the proceeds](../money/what-should-happen-to-the-proceeds.md). Deducting the same percentage from everyone and retiring the money leaves each person's share unchanged. If the nation spends the proceeds on flood warnings and rescue crews, someone who pays 40% of the charge and earns 10% of the payments for that work ends up with a smaller share, assuming other receipts and spending balance. [Control of land and businesses](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md) can still be concentrated.
+It depends on [who receives the proceeds](../money/what-should-happen-to-the-proceeds.md). Deducting the same percentage from everyone and retiring the money leaves each person's share unchanged. If the nation spends the proceeds on flood warnings and rescue crews, someone who pays 40% of the charge and earns 10% of the payments for that work ends up with a smaller share, assuming other receipts and spending balance. Now let the same person buy a field from another household at a fair price. Money spreads further. Neither household's net wealth changes at the sale, but the buyer now decides who uses the field and receives its future rent. Compare the next purchase each household can afford. [Control of land and businesses](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md) can still be concentrated.
 
 ## Does the charge apply to money in a bank account?
 
@@ -144,4 +148,4 @@ Yes. [Dated scrip in Wörgl](https://userpage.fu-berlin.de/~roehrigw/fisher/stam
 
 ## What would change the recommendations?
 
-Compare [complete systems](../choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md) under the same conditions. Reconsider full backing if it repeatedly prevents sound investments even with funds arranged in advance. Reconsider the price path if borrowers lose income faster than debts adjust. Change the holding rule if it protects passive returns for the largest holders while others cannot afford a reserve. Check which problems concern the design, which concern rates and which arise only during conversion.
+Compare [complete systems](../choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md) under the same conditions. Keep a supervised mix of public and bank money if full backing repeatedly prevents sound investments even with funds arranged in advance or leaves one authority deciding who can borrow. Reconsider the price path if borrowers lose income faster than debts adjust. Set the holding charge to zero if simpler changes remove the advantage that justified it. Stop it too if the largest holders escape while others cannot afford a reserve. Check which problems concern the design, which concern rates and which arise only during conversion.

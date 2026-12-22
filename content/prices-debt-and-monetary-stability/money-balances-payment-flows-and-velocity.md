@@ -33,7 +33,7 @@ Return to the town. Assume it sells only loaves at £2 and that every final purc
 | Larger precautionary reserves | £400 | £1,200 | 3 |
 | Extra orders and extra baking | £300 | £1,500 | 5 |
 
-Each row changes the starting position independently. The first three rows all represent 600 loaves at £2. The last represents 750. In the second row people arrange to hold less payment money, perhaps moving the rest into accounts outside the measure. Transfers between residents cannot reduce the total outstanding by themselves. Someone else receives what the payer gives up. For the third row the extra measured balances must likewise come from somewhere, such as conversion out of a savings account.
+Each row changes the starting position independently. The first three rows all represent 600 loaves at £2. The last represents 750. In the second row people arrange to hold less payment money, perhaps moving the rest into accounts outside the measure. [Splitting a payday](../saving-liquidity-and-interest/why-do-people-hold-money.md) would do nothing to the ratio if the employer simply held the difference in another payment account. Transfers between residents cannot reduce the total outstanding by themselves. Someone else receives what the payer gives up. For the third row the extra measured balances must likewise come from somewhere, such as conversion out of a savings account.
 
 A holding charge that moves balances into an exempt fund could produce the second row with no extra sales. If the charge goes to a treasury that spends it on meals previously going unprovided, it might produce the last row. In both cases velocity rose. Only one added bread.
 

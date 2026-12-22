@@ -4,7 +4,7 @@ description: "Who finances a sale when payment comes later, how a claim can chan
 
 # Trade credit and transferable promises
 
-The tractor part costs £100 today. The wholesaler owes the farmer £100 in one week, on Friday for grain already delivered. A promise worth £100 next week will get the tractor working today if the right person is willing to wait.
+The tractor part costs £100 today. The wholesaler owes the farmer £100 for grain already delivered. Payment falls due next Friday, a week away. A promise worth £100 next week will get the tractor working today if the right person is willing to wait.
 
 **Trade credit** arises when a supplier lets a customer pay later. The farmer has already financed the wholesaler for a week. There are several ways to get the part before sowing. Each asks someone to provide funds, accept a delay or take a risk.
 
@@ -38,7 +38,7 @@ The toolmaker needs to know that the grain arrived, the claim belongs to the sup
 
 One way to reduce the work of repeated transfers is to use a standard instrument. For example, imagine the farmer draws a **bill of exchange** directing the wholesaler to pay £100 to the farmer's order on Friday. The wholesaler accepts the bill. The farmer signs it over to the supplier, who can in turn sign it over to the toolmaker. Signing it over is called **endorsement**.
 
-The rules matter. In the UK, [sections 31 and 55 of the Bills of Exchange Act 1882](https://www.legislation.gov.uk/ukpga/Vict/45-46/61?view=plain) describe how endorsement and delivery transfer an order bill and how an endorser can be liable to a later holder if the bill is dishonoured and the required steps are taken. Endorsing the bill may leave the supplier exposed after passing it on. Simply forwarding an ordinary invoice gives no assurance of the same rights.
+The rules matter. In the UK, [sections 31](https://www.legislation.gov.uk/ukpga/Vict/45-46/61/section/31) and [55 of the Bills of Exchange Act 1882](https://www.legislation.gov.uk/ukpga/Vict/45-46/61/section/55) describe how endorsement and delivery transfer an order bill and how an endorser can be liable to a later holder if the bill is dishonoured and the required steps are taken. Endorsing the bill may leave the supplier exposed after passing it on. Simply forwarding an ordinary invoice gives no assurance of the same rights.
 
 ## What if the supplier wants money today?
 

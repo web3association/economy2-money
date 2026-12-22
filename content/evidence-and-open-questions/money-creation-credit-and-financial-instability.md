@@ -23,11 +23,13 @@ A simple comparison shows why the answer matters. Imagine all applicants seek th
 | Starting month | 100 | 60% | 60 |
 | More applications | 150 | 60% | 90 |
 | Easier approval | 100 | 90% | 90 |
-| Fewer applications and easier approval | 80 | 75% | 60 |
+| Fewer applications and a higher approval rate | 80 | 75% | 60 |
 
 The second and third rows produce the same lending. The last conceals two movements in opposite directions. In practice people who expect refusal might never apply. Adding safer applicants can also raise the approval share with unchanged standards. Compare the terms offered to similar people, including the deposit required, the interest margin over funding costs and whether they were refused. Ask about purchases postponed before application.
 
 In the [UK Credit Conditions Survey for the fourth quarter of 2025](https://www.bankofengland.co.uk/credit-conditions-survey/2025/2025-q4), lenders reported increased availability of secured household credit over the three months to the end of November and reduced demand for loans for house purchase. The measures differ in coverage and reflect lenders' assessments. They demonstrate why it is useful to ask both questions. They cannot identify what any one household would have borrowed on the old terms.
+
+There is a further explanation for the last row. Suppose the same 60 qualify on unchanged terms and twenty of the 40 previously refused decide against applying again. Approval rises from 60% to 75% with no improvement for anyone. Ask a sample of firms needing finance what deterred them and repeat the assessment on the same applications under each rule.
 
 Suppliers also extend credit when they deliver before payment. [UK evidence on late payment](../money/other-ways-to-improve-peoples-ability-to-wait.md#how-common-is-late-payment) illustrates why it helps to ask what happened before a business sought credit. A long payment period agreed in advance, an overdue invoice and a payment that cannot yet be used can all leave the supplier asking a bank for the same loan.
 

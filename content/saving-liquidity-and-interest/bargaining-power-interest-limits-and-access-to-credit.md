@@ -17,7 +17,7 @@ Suppose a lender could earn £30 on a safe alternative. Assessing the bakery and
 
 In the first case, a rival offering 8% could still cover its costs. A ceiling could secure a similar result if customers cannot readily switch. In the second case a lender may require security, approve only safer customers or stop making small loans. The borrower willing to pay 10% might lose a profitable opportunity. Equally, someone likely to roll over an unaffordable debt may benefit from losing access.
 
-These are estimates, open to challenge. A lower payment might itself reduce defaults. A lender that knows the bakery's orders might assess the risk more accurately. A cooperative with shared records could cut administration costs. Any of these could move Bob from the second case towards the first.
+These are estimates, open to challenge. A lower payment might itself reduce defaults. A lender that knows the bakery's orders might assess the risk more accurately. A co-operative with shared records could cut administration costs. Any of these could move Bob from the second case towards the first.
 
 ## Who can afford to refuse?
 
@@ -40,7 +40,9 @@ A public guarantee could make a capped loan affordable by moving part of the exp
 
 The UK [Financial Conduct Authority's review of high-cost short-term credit](https://www.fca.org.uk/firms/high-cost-credit-consumer-credit/high-cost-short-term-credit) found cheaper loans, better affordability checks and fewer customers with repayment problems after its reforms. The authority [estimated annual savings of about £150 million for 760,000 borrowers](https://www.fca.org.uk/publication/annual-reports/annual-report-2018-19.pdf#page=36). The reforms included more than the price cap. That makes the separate effect of the ceiling harder to identify.
 
-Chile gradually reduced the maximum legal interest rate on affected consumer loans from 54% to 36% under a 2013 reform. A [Central Bank of Chile working paper](https://www.bcentral.cl/en/content/-/details/documento-de-trabajo-n-840) compared households near the limit and estimated that by the end of 2015 there were 9.7% fewer bank consumer borrowers than there would have been without the change. The estimate concerns access. It cannot establish how many excluded households avoided damaging debt or lost a worthwhile loan.
+Chile reduced its maximum rates for certain consumer loans in stages after a 2013 reform. [Carlos Madeira compared households near the limit](https://www.bcentral.cl/en/content/-/details/documento-de-trabajo-n-840) and modelled how many potential borrowers the ceilings excluded. [Table 9 of the published study](https://www.bcentral.cl/documents/33528/3660586/The_impact_of_interest_rate_ceilings_on_households.pdf/44336130-3ed5-3b43-a7a8-439644a470f7?t=1660650945113&version=1.0#page=12) puts the estimated exclusion rate for new bank consumer loans at 12.7% in the third quarter of 2013 and 22.4% in the last quarter of 2015, an increase of 9.7 percentage points. This estimate depends on which households the model predicts would otherwise have borrowed.
+
+Both findings could hold in the same market. Those who still qualify pay less while some others lose access. The Chilean estimate cannot establish how many excluded households avoided damaging debt or lost a worthwhile loan.
 
 ## Which intervention fits the problem?
 

@@ -46,7 +46,7 @@ Assume again that the total cost falls to £3,000 and all 1,000 loaves sell. The
 
 Each row allocates the same £3,000. At £4, owners who distribute the whole £1,000 among twenty equal shareholders can pay £50 each. A household buying 50 loaves saves £100 at the till. If it also owns one share it gains £150 in total. A family without a share gains £100. [Compare a dividend and a price cut when families buy different amounts](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md).
 
-A member of that shareholder household who loses a £500 job and finds no other work leaves the family £350 worse off for the week despite the dividend and cheaper bread. If the job supplied its only cash, even buying the cheaper bread before the dividend arrives could be impossible. Replacing all nine lost wages would cost £4,500, more than the entire saving.
+A member of that shareholder household who loses a £500 job and finds no other work leaves the family £350 worse off for the week despite the dividend and cheaper bread. That comparison assumes the family can still buy 50 loaves. If the job supplied its only cash and it has no reserves, even an immediate £50 dividend buys just 12 whole loaves at £4, leaving £2. Finding another £150 would allow the family to buy the original 50. Replacing all nine lost wages would cost £4,500, more than the entire saving.
 
 ## Could the work itself be shared?
 

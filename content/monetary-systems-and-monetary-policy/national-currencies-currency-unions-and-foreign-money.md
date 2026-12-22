@@ -12,7 +12,7 @@ The best area for sharing a currency depends partly on how its members cope when
 
 Suppose residents make 10,000 purchases across the boundary each month at an average of £20. If each purchase requires conversion at a cost of 1%, they pay £2,000 on £200,000 of trade. A common currency removes that conversion. Payment processing, losses on unpaid bills and differences in local taxes can remain.
 
-Now compare the best practical alternative. Firms net offsetting payments so that only £20,000 crosses the currency market at 1%. Conversion now costs £200. A service costing £300 to operate brings the total to £500. If traders can rely on this service, claiming the whole £2,000 as the saving from union exaggerates the case.
+Now compare the best practical alternative. Firms net offsetting payments so that only £20,000 crosses the currency market at 1%. Conversion now costs £200. A service costing £300 to operate brings the total to £500. If traders can rely on this service, a union saves at most £500 a month on these conversion bills. The £500 includes income for the providers. If they work locally, count the staff time, equipment and risk that union would release when estimating the gain to the valleys together. A smaller bill for traders can partly be a transfer away from local dealers.
 
 Netting leaves a different problem. A contract to deliver next year could change in value before either party is paid. A trader can agree a rate in advance, but someone must bear the risk, post security or find an offsetting trade. The benefit of a common unit can be largest for long-lived supply chains with thin margins.
 
@@ -41,7 +41,7 @@ At the original rate the exporter lacks 200 crowns. Several responses are possib
 * **Change local prices and pay.** A quarter cut in the 800 payroll closes the gap. Unchanged rents and loans then claim a larger share of wages. If every firm cuts pay at once, local demand can fall too.
 * **Borrow through the interruption.** A 200 loan can preserve a profitable relationship through a short closure. At an unchanged monthly deficit it adds 2,400 of debt in a year before interest.
 
-The [European Central Bank's discussion of risk sharing in a monetary union](https://www.ecb.europa.eu/press/key/date/2018/html/ecb.sp180511.cs.html) examines labour mobility, public budgets and cross-border financial claims. The underlying question in the theory of **optimum currency areas** is how much adjustment the members can achieve by other means once they share a currency. A national border alone answers little.
+The [European Central Bank's discussion of risk sharing in a monetary union](https://www.ecb.europa.eu/press/key/date/2018/html/ecb.sp180511.en.html) examines labour mobility, public budgets and cross-border financial claims. The underlying question in the theory of **optimum currency areas** is how much adjustment the members can achieve by other means once they share a currency. A national border alone answers little.
 
 ## Who has a vote and who supplies emergency money?
 

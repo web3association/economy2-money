@@ -25,7 +25,7 @@ Concentration matters most when people depend on decisions they cannot contest. 
 
 Two bakers have equally promising plans. One owns a site worth £200,000 free of debt. The other rents. A lender willing to advance half the recoverable site value can offer the first baker £100,000 against the site. The renter may have to offer someone a share of the business or pay more for an unsecured loan.
 
-If each bakery could earn £8,000 a year after running costs and before finance, borrowing £100,000 at 5% leaves £3,000 before principal repayments. At 9% the same project falls £1,000 short. The first baker can add equipment, build a delivery route and use the resulting income to acquire another site. The second might never open.
+Suppose each bakery could earn £8,000 a year after running costs and before finance. Allow the same cost for the use of the site, including what the owner could get by letting it. Borrowing £100,000 at 5% leaves £3,000 before principal repayments. At 9% the same project falls £1,000 short. The first baker can add equipment, build a delivery route and use the resulting income to acquire another site. The second might never open.
 
 Some of the difference can reflect a real cost of bearing losses. Removing the lender's right to recover property could reduce lending to both bakers. Compare a guarantee, a lease or an advance against confirmed orders. Look for cases where better information or a new way of sharing risk allows an equally capable entrant to compete.
 
@@ -33,7 +33,7 @@ A study using [two decades of Norwegian tax records](https://www.nber.org/papers
 
 ## Could money spread while wealth concentrates?
 
-Consider ten households with £1,000 of money between them. One owns £550 and a site worth £1,000. The other nine each hold £50. Count just those assets, with no debt. Deduct 10% of all money once and return the entire £100 equally, £10 per household. This deliberately large charge makes the arithmetic easy to see.
+Consider ten households with £1,000 of money between them. One owns £550 and a site worth £1,000. The other nine each hold £50. Count just those assets, with no household debt. The issuer is outside these ten households. The calculation measures their portfolios, excluding the issuer's matching obligations. Deduct 10% of all money once and return the entire £100 equally, £10 per household. This deliberately large charge makes the arithmetic easy to see.
 
 | Position | Owner's money | Each other household's money | Owner's share of money |
 | --- | ---: | ---: | ---: |
@@ -53,6 +53,8 @@ Now include the site. Initially the owner has £1,550 of the £2,000 of wealth, 
 A £200 rise in the site's valuation exactly offsets the fall in the owner's wealth share. The owner gained the full £200, but the total being divided also rose. The town still has one site and the same owner decides who can use it.
 
 These are sensitivity tests. Nothing in the deduction implies that site prices will rise £200. It would take evidence on how holders switch assets, what potential buyers can borrow and how rents change to assess that possibility. A revaluation can still matter before a sale if it [changes what a lender accepts as collateral](../prices-debt-and-monetary-stability/credit-creation-asset-prices-and-speculation.md).
+
+At the earlier 50% lending limit a £200 rise gives room to borrow £100 more if the repayments are affordable. The owner's own money fell £45, yet the amount available to bid for another site rose from £550 + £500 = £1,050 to £505 + £600 = £1,105. Drawing the loan adds a debt alongside the funds. The owner can bid £55 more without a further increase in net wealth.
 
 ## How much wealth is held outside money?
 

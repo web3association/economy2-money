@@ -30,6 +30,8 @@ Base the limit on what the group can reasonably expect to buy from the bakery an
 
 If the bakery closes at the last row, the other two hold 30 between them. Suppose the group can recover 12 in outside money, accepted at one per unit, and has a funded reserve of six. Under proportional loss sharing the two creditors receive 12 and six respectively and lose eight and four. The reserve has also lost six. A different priority rule changes the losses, even with exactly the same trade.
 
+What if the group keeps its reserve in vouchers for bread from the same bakery? Suppose the vouchers become worthless when the bakery closes. The group can pay out only the 12 units of outside money. The mechanic receives eight and the miller four. Test the reserve against the very failure it is meant to cover.
+
 ## What changes for a commitment pool?
 
 In the [Grassroots Economics design](https://docs.grassecon.org/edu/faq/), participants can exchange vouchers for promised goods or services. Consider a local trial in which Maya offers an hour of repair, Bob ten loaves and Asha a sack of flour. The three accept one voucher for another for this occasion. Record what each covers and the last useful delivery date. Asha's flour next week cannot be an ingredient for bread promised tomorrow. Bob needs stock now or a separate arrangement.

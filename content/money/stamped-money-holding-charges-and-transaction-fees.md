@@ -47,6 +47,8 @@ The collector needs a rule for money in transit. Suppose Alice loses access at n
 
 Measurement can be continuous even when bills are monthly. Someone who has already transferred the whole balance may be unable to pay the bill. A provider could reserve the amount as it accrues and show what is spendable, deduct little by little or collect later against an agreed limit. Reserving funds reduces what people can spend now. Billing later exposes the collector to non-payment. Show the cost before authorising a payment, carry fractions of a penny forward and allow corrections when a payment is reversed. Rounding every small balance down at each update could reward splitting it.
 
+For example, after six days Alice owes about 86p. If she has only £1,000 and the provider has reserved the fee, she can transfer £999.14. A baker requiring exactly £1,000 would have to accept less or Alice would have to find the difference. The table assumes she pays from other funds.
+
 A rule that forgives all past charges whenever a unit moves has another weakness. Two accounts can pass the same money back and forth. A time charge that accrues up to the instant of transfer and starts again from that instant gives no such saving when both pay the same rate.
 
 ## What does an annual rate mean?

@@ -54,6 +54,8 @@ The same result applies to any number of people. Suppose someone starts with 30%
 
 This calculation takes the same fraction of each person's balance at the instant before distribution. The recipients must get the same proportions under either rule. Those proportions need not be equal. If the entire distribution goes to the treasury, include the treasury as a holder in both calculations.
 
+An allowance can break the match even with no change in recipients. Exempt the first £500 per person. Alice now pays £22.50, Bob receives £11.25 and his share is about 1.18%. With several holders, each allowance can change a different person's share by a different proportion. Increasing or reducing a single equal issue cannot generally reproduce all those changes.
+
 Change who receives the distribution. Suppose the issuer uses all £47.50 to pay Alice for work, while the £50 issue still goes half to each person. Bob now has nothing under the first rule. The difference comes from choosing the recipients. [Other uses for the proceeds](what-should-happen-to-the-proceeds.md) can alter the comparison just as much as changing the rate.
 
 ## What changes if the charge runs throughout the period?

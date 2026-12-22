@@ -72,6 +72,8 @@ How much does that leave for [wider public goods](../money/what-should-happen-to
 
 At £1 and 1%, the community could authorise up to £500 for open computing facilities for research. Compare that use with reducing the charge or funding the research another way. At 50p there is already a gap before the first maintenance bill. Check what the treasury could actually get for its coins, which commitments can wait and how to keep the network running if holders leave.
 
+With £9,500 of commitments, no other receipts and a million coins covered all year, the budget requires 0.95% at £1 or 1.9% at 50p. Those are funding calculations. A subscription could meet the same bills. Decide separately [whether retaining money confers an advantage that still warrants a charge](../money/exemptions-thresholds-and-reduced-rates.md#does-the-owners-share-of-wealth-grow). If the coin merely secures an operator's promise, examine entry requirements and who receives the reward for that work.
+
 ## Could demurrage itself concentrate ownership?
 
 A treasury retaining its receipts can accumulate a large balance. Paying the same few suppliers repeatedly can concentrate ownership elsewhere. If a supplier already holds 100,000 of the million coins, loses 1,000 to the charge and receives all 10,000 for services, it ends with 109,000. Its share rises from 10% to 10.9% before further trades. The supplier also delivered work. Compare the price and value of that work with competing offers.
@@ -83,6 +85,8 @@ If concentration comes from procurement, test alternative suppliers and the term
 Give operators a tested way to suspend automation without suspending ordinary payments. Preserve the last approved rule, reconcile settled and pending transfers, switch to a separately operated route and publish what is uncertain. A small manual team may be unable to handle ordinary volume. Test which urgent claims it can process, how long the queue becomes and how service resumes without double payment.
 
 A rule can be restored after an error. A settled payment, missed delivery or disclosure of personal data may be impossible to undo. Provide notice, a human appeal outside the original decision chain, interim access to essentials, a source of compensation and a record of the resolution. Collect the least information that supports the decision. Publish aggregate results and allow authorised independent inspection of sensitive cases.
+
+If a rate change wrongly reaches every account with an allowance, identify the whole affected group from the rule applied. Restore missed allowances and cover avoidable late charges without waiting for each person to notice. Check a sample independently, including accounts closed since the error, and leave a route for people the search missed.
 
 The [BIS report on governing AI adoption in central banks](https://www.bis.org/publications/governance-ai-adoption-central-banks) examines model, confidentiality and operational risks. Treat the proposed safeguards as design choices to test. A system that predicts more accurately but cannot be challenged, replaced or safely stopped can leave the public worse off.
 

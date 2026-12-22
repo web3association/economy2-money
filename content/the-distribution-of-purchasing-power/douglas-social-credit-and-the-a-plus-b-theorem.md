@@ -41,7 +41,7 @@ That comparison rules out using the gross value of inter-company payments by its
 
 ## What if the earlier money is gone?
 
-The mill paid its workers last week. They bought last week's bread. If the mill now uses the bakery's £40 to repay a loan at a deposit-creating bank, the bank can [cancel that much deposit money](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md). Neither last week's wages nor the cancelled deposit can be offered again today.
+The mill paid its workers last week. They bought last week's bread. If the mill now uses the bakery's £40 to repay a loan at a deposit-creating bank, the bank can [cancel that much deposit money](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md). The mill workers cannot spend last week's wages twice. The bakery that received those wages could still spend the proceeds. If those same £40 pass back to the mill and then disappear on repayment, that is one cancellation. Follow where the money went before counting a gap.
 
 If the mill borrowed £40 of existing money, repayment puts those units in the lender's hands. With [fully backed payments](../choosing-a-monetary-system/who-should-create-money.md), the money can still buy bread. Whether its new owner wants bread today remains an open question. A holding charge gives the lender a reason to use the balance, including many uses outside this bakery.
 

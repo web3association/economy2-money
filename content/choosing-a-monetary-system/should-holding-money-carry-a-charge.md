@@ -32,6 +32,8 @@ With equal payments, each person gets 50. Each year Alice keeps 95% of her previ
 
 Keep the stock fixed, allow holdings of any size and let Alice decline every offer. If her existing entitlement never falls, she can retain 40% for life without ever asking a high price or rejecting a loan application. Stopping the bonus prevents automatic growth. It leaves this ability intact. To reduce what she retains **through inaction alone** under these conditions, some rule must reduce her entitlement over time. Demurrage does that directly.
 
+Why require that reduction? Suppose Alice cannot deny anyone credit, influence a vote or earn a protected premium. Other producers have independent ways to finance orders and no one needs her money to meet a deadline. In that case an unchanged 40% is weak evidence of harm. Ending a preferential reward may be enough. If Alice can repeatedly wait out a seller or buy a growing share of essential assets from the protected proceeds, there is a stronger reason to intervene. Check [what she can reinvest relative to everyone else's wealth](../money/exemptions-thresholds-and-reduced-rates.md#does-the-owners-share-of-wealth-grow) and [whether the worker can still refuse a poor offer](../money/other-ways-to-improve-peoples-ability-to-wait.md#what-if-waiting-means-losing-everything) under the same rules.
+
 Change a condition and other options become possible.
 
 * **Limit balances.** A ceiling of 10,000 per person could end Alice's 40% holding sooner. It requires a rule for the excess and for a farmer receiving a year's income in one sale. Enforcing it across accounts requires knowing which holdings belong together. Prefer a charge where large temporary receipts are useful and there is no defensible maximum balance.
@@ -39,7 +41,7 @@ Change a condition and other options become possible.
 * **Rely on inflation.** Rising prices can make waiting costly, but affect future fixed wages and debts too. Interest can offset the loss. Falling prices can reverse it. A charge sets the cost in units independently of the decision about supply. [Purchasing power can still rise](../money/demurrage-inflation-and-monetary-issuance.md#which-inflation-rate-costs-a-saver-as-much-as-a-charge) if prices fall fast enough.
 * **Create deposits or clear obligations.** A bank can [finance a repair without Alice's consent](../money/money-as-a-shared-resource.md#what-if-the-supply-can-expand). The borrower takes on a debt. Clearing can avoid the need to borrow altogether. Both weaken Alice's control over that trade. Neither changes the reward for retaining her balance.
 
-This is the case for a standing charge even where no payment is late. The strength of the further case for changing the terms of trade depends on how holders respond.
+A standing charge earns its place where a lasting advantage survives the simpler remedies and limiting it is worth the cost to holders. Whether it also improves the terms sellers can get depends on how holders respond.
 
 ## What problem would the charge solve?
 
@@ -94,7 +96,7 @@ A standing incentive that brings 40 of those orders forward could help. One that
 
 Give the grower [a choice of buyers, access to short-term credit on reasonable terms and a dependable payment date](../money/other-ways-to-improve-peoples-ability-to-wait.md). If the crop has already been delivered and the buyer is overdue, enforce the agreed terms. If a week's storage would let the grower refuse an exceptionally low offer, compare the cost of providing storage with collecting a charge from every holder of money.
 
-In [300 UK business interviews](https://assets.publishing.service.gov.uk/media/66eb01e7ba4b4b3f945016c8/late-payments-research-understanding-variations-in-payment-performance-and-practices-across-business-sectors-and-sizes.pdf#page=5), 24% attributed late customer payments to administrative errors and 18% suggested deliberate delay. Respondents could be mistaken about their customers' motives. The figures give reasons to investigate both mechanisms. Charging a customer does little to locate a missing invoice.
+Among the [274 respondents with business customers in a UK survey](https://assets.publishing.service.gov.uk/media/66eb01e7ba4b4b3f945016c8/late-payments-research-understanding-variations-in-payment-performance-and-practices-across-business-sectors-and-sizes.pdf#page=28), 24% cited administrative problems and 18% deliberate delay to obtain free finance. They were asked about late payments or long terms in their sector and could give more than one reason. These are perceptions. Charging a customer does little to locate a missing invoice.
 
 Consider a £1,000 invoice. At a simple 5% annual rate a buyer who retains the money for another four weeks pays £1,000 × 0.05 × 28 ÷ 365, about £3.84. That could affect the timing of an otherwise arbitrary payment. If the buyer has no cash and is waiting for a customer to pay, there is no £1,000 balance to charge. If paying promptly transfers the money to a grower who must hold it for four weeks to meet payroll, the grower bears the £3.84 instead.
 

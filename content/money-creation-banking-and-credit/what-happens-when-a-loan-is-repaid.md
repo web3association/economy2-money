@@ -16,7 +16,7 @@ The same distinction matters for [fully backed banking](../monetary-systems-and-
 
 Now suppose the bank itself owns the loan and Bob pays from an account at that bank. The bank gives up its £1,000 claim on Bob in return for owing him £1,000 less. That part of Bob's deposit is cancelled. No saver receives a new £1,000 deposit in its place.
 
-If the bank sold the loan to a pension fund, the bank might still collect the payment. Follow the proceeds to their owner. If the fund receives £1,000 in its own bank account, the result for deposits looks like repayment to Alice. The name on the collection notice is insufficient to settle the question.
+If the bank sold the loan to a pension fund, the bank might still collect the payment. Follow the proceeds to their owner. If the fund receives £1,000 in its own bank account, the result for deposits looks like repayment to Alice. Look back one step. If the fund paid the bank £1,000 for the loan from a deposit at that same bank, the bank gave up a £1,000 loan asset and cancelled £1,000 of deposits at the sale. The reduction in deposits happened earlier. A comparison starting on repayment day would miss it.
 
 ## Repayment from a different bank
 

@@ -28,7 +28,7 @@ Suppose a shared design archive saves a bakery £100 a year on its own. A new co
 
 The extra £700 depends on the combination. Measuring what would disappear if each were removed gives £800 for the archive and £900 for the controller, claims adding to £1,700. Averaging across both possible orders shares the gain from combining them equally. This is the two-party version of a method known as the [Shapley value](https://www.lamsade.dauphine.fr/~airiau/Teaching/CoopGames/2011/coopgames-7%5B8up%5D.pdf#page=1).
 
-The calculation helps identify where a judgement enters. Why give both orders equal weight? Who counted as a contributor? What if another controller could have been obtained for £50? How much of a saving measured at current prices would survive once every bakery could copy the design? Estimates of marginal contribution depend on the alternatives, including those available to people currently excluded.
+The calculation helps identify where a judgement enters. Why give both orders equal weight? Who counted as a contributor? If a rival can supply an equally effective controller for £50 a year, removing the original controller now costs the bakery just £50. An attribution of £550 under the original assumptions gives little guidance about the fee the inventor could negotiate today. How much of a saving measured at current prices would survive once every bakery could copy the design? Estimates of marginal contribution depend on the alternatives, including those available to people currently excluded.
 
 ## What do inventors, workers and investors have at stake?
 

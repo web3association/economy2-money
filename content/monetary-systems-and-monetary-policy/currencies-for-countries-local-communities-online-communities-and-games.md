@@ -24,7 +24,7 @@ Suppose one local unit can be redeemed for £1 less a 1% fee. A shop has just ta
 | --- | ---: | ---: |
 | Redeem immediately | 500 × 1% = £5 | £495 |
 | Keep a month and spend locally at face value | 500 × 1% ÷ 12 ≈ £0.42 | £499.58 |
-| Keep a month then redeem | £0.42 plus about £5 on the remainder | £494.59 |
+| Keep a month then redeem | About £0.4167 plus 1% of the remaining £499.5833 | £494.59 |
 | Keep a year and spend locally at face value | £5 | £495 |
 
 In the second row the shop still needs about 0.42 units to settle a bill for exactly 500. Spending locally saves about £4.58 relative to immediate redemption. A local price premium above that can erase the advantage. If the supplier quotes 500 units for goods also available for £490, redeeming today leaves £5 after the outside purchase.
@@ -39,7 +39,7 @@ If scarce working money prevents trade among people who already want one another
 
 ## An online community paying contributors
 
-A designer is promised 500 units when a project accepts the work. At the displayed quote of £1 that appears to cover £500 of rent. The dealer will buy 100 at £1 and the next 400 at 85p. The designer receives £440 before fees. The project that advertised a £500 reward could instead agree to pay £500, deliver enough units at an executable quote or guarantee a minimum conversion value. The guarantee needs funding.
+A designer is promised 500 units when a project accepts the work. At the displayed quote of £1 that appears to cover £500 of rent. The dealer will buy 100 at £1 and the next 400 at 85p. The designer receives £440 before fees. The project that advertised a £500 reward could instead agree to pay £500, deliver enough units at an executable quote or guarantee a minimum conversion value. The guarantee needs funding. Suppose two designers rely on the same dealer, who will buy a total of 100 at £1 and the remaining 900 at 85p. The first to sell gets £440. The second gets only £425. Funding both guarantees takes £135, more than twice the first designer's £60 shortfall.
 
 A common token can let members earn from one project and spend in another. Test whether the projects actually accept it without a discount. If the main reason to hold it is a vote on future rewards, the most successful early recipients may acquire the power to set later contributors' pay. Separate a payment for work from a vote over the rules. Give contributors a way to contest a rejected delivery and collect earned balances after leaving.
 

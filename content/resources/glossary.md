@@ -89,7 +89,7 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Narrow banking | Restricting the assets a payment bank may hold to a specified set, such as reserves and short public debt. Some assets can still lose value. |
 | National dividend | In Douglas Social Credit, a payment to individuals based on their share in the community's productive capacity, increasingly independent of paid work. |
 | Negative income tax | A [tax schedule](../dividends-and-access-to-production/basic-income-and-guaranteed-minimum-incomes.md) that pays people below an income threshold and collects from people above it. |
-| Net wealth | The value of assets less debts on a given date. Some assets are difficult or costly to turn into spending money. |
+| Net wealth | What someone owns less what they owe, valued on the same date. Compare a household's share with [the net wealth of the whole group](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md). A rise in value need not bring cash in time to pay a bill. |
 | Netting | Offsetting obligations under an agreement so that only the remaining amounts need to be settled separately. |
 | Network coin | The native asset of a network. Depending on the rules, it may pay fees, secure the network or carry voting rights. [A token on the same network](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) can follow different rules. |
 | Network coin tax | A charge assessed on holdings of a network's native coin. A treasury can receive the proceeds if the rules assign them to it. |

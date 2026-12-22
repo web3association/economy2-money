@@ -41,6 +41,8 @@ One alternative gives each home a published order of priority. Families apply fo
 
 Under [applicant-proposing deferred acceptance](https://economics.mit.edu/sites/default/files/publications/Mechanisms.pdf#page=6) with fixed strict priorities, strict preferences, complete freedom to rank acceptable homes and one place per applicant, families can rank homes in their true order without gaining from a false ranking. [Boston's change of school assignment procedure](https://www.nber.org/papers/w11965) illustrates the reason to change the rules people face. Linked applications, couples seeking neighbouring homes and priorities based on facts people can misreport need separate treatment. The procedure cannot decide whether caring for a neighbour deserves priority in the first place.
 
+Take two homes and three applicants. Sam and Jo prefer the coast. Priya prefers the inland home. The coastal home gives Jo priority over Sam. The inland home gives Sam priority over Priya. In the first round Jo and Priya hold places. Sam then applies inland and displaces Priya. If Priya has lower priority than Jo at the coast, Priya gets neither home. Sam could safely ask for the coast first. The town still owes Priya an explanation of its priorities and, if it promises a home to everyone, another place.
+
 ## How do people discover a better alternative?
 
 An owner might try a building method nobody has yet put into a planning model. High rents can signal a reason to attempt it and a possible reward if it works. They can also reflect exclusion from otherwise usable sites. A planner could invite proposals, reserve a share of materials for experiments and compare occupied homes delivered per unit of land, time and energy.

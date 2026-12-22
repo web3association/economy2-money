@@ -93,6 +93,8 @@ Return to the family buying 50 loaves. Its gain from the bakery's saving is £15
 
 Suppose a family member loses a £500 bakery job and finds no new work. After the £150 gain the family still has £350 less for everything else if it keeps buying 50 loaves. If that job supplied its only income and it has no reserves, even the £150 bill at the lowest price is out of reach.
 
+What if the family cannot buy its 50 and nobody buys them instead? At £4 a loaf, receipts fall by £200. If the whole £3,000 cost was committed this week, the £1,000 surplus falls to £800 and the equal dividend to £40. Advancing £40 lets the family order ten loaves. Those sales bring the surplus back up to £840, or £42 each. After the advance the family has £2 to come, too little for another loaf. A member's share in the bakery therefore needs a separate test against the actual cost of eating.
+
 An equal share of the gain recognises each household's stake. Replacing lost earnings would direct more support to the families that relied on those earnings. Paying all nine displaced workers £500 each would require £4,500. Even the entire £3,000 saving would leave £1,500 to find elsewhere.
 
 The lost work also frees time. Someone with a secure income may welcome the chance to care for family or pursue a new project. Someone facing eviction has less freedom to decide how to use that time. The value of reducing necessary labour depends partly on the terms under which people can stop doing it.

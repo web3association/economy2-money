@@ -38,7 +38,7 @@ Public borrowing and trade add other possibilities. A household can accumulate a
 
 A bank that keeps Alice's deposit may have less need for other funding. It can still decline Bob's application if it doubts his sales. And a bank that expects repayment may [create a deposit for Bob](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) even if Alice goes on holiday. A deposit can help fund a bank while its owner retains the right to spend it. The bank's choice of borrower still matters.
 
-The answer changes with [fully backed payment accounts](../choosing-a-monetary-system/who-should-create-money.md). The bank must set aside the whole spendable balance. Alice can choose how much to commit to a lending pool and how long she is prepared to wait. Demurrage makes that choice more attractive at a given repayment, but she still needs enough money available for emergencies.
+The answer changes with [fully backed payment accounts](../choosing-a-monetary-system/who-should-create-money.md). The bank must set aside the whole spendable balance. Alice can choose how much to commit to a lending pool and how long she is prepared to wait. A charge on the spending balance makes that choice more attractive at a given repayment only to the extent that committing the funds reduces what Alice pays. If the pool passes on the same charge or offers that much less back, the incentive disappears. Alice still needs enough money available for emergencies.
 
 A non-bank fund might instead pool household savings and buy newly issued business bonds. Follow the issuer too. Repaying an old bond, buying a rival and expanding a factory have different consequences for production.
 

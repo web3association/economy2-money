@@ -33,7 +33,9 @@ Return to the original loan without fees. Suppose 95 out of 100 similar borrower
 | Less what the same £1,000 could earn on the 3% benchmark | −£30 |
 | Expected advantage over the benchmark | £20 |
 
-All figures are illustrative. The £30 benchmark is already nominal. Deducting expected inflation from the £20 again would compare returns on different bases. To compare their purchasing power under a common 3% price increase, divide **both** expected payments after costs, £1,050 and £1,030, by 1.03. The difference is about £19.42 in today's money.
+All figures are illustrative. How low could a competing offer go? Hold the £20 expected shortfall and £10 cost fixed. Promising £1,060 would leave £1,030 on average, just matching the safe alternative. A lender who also needs compensation for risk would stop short of cutting the rate to 6%.
+
+The £30 benchmark is already nominal. Deducting expected inflation from the £20 again would compare returns on different bases. To compare their purchasing power under a common 3% price increase, divide **both** expected payments after costs, £1,050 and £1,030, by 1.03. The difference is about £19.42 in today's money.
 
 ## Risk premium
 

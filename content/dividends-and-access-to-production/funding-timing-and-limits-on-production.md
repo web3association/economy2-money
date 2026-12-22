@@ -61,6 +61,8 @@ A sale brings £1 to the shop. It does not establish that a loaf costs society �
 
 A programme serving 100 people at £10 each per week needs £1,000. Suppose regular receipts of £1,000 fall to £800 just as 120 people need help. The gap is £400 each week. A £2,000 reserve covers five weeks. If keeping up with prices raises the amount to £11, the gap becomes £520. The reserve covers three full weeks and £440 of the fourth.
 
+If approving and drawing emergency funds takes two full weeks, waiting until the end of week two risks missing the fourth payment at £11. Arrange the draw by the end of week one for money to arrive before week four starts. Another programme relying on the same £2,000 must have its own provision for those weeks.
+
 Publish the revenue and borrowing authority backing the guarantee once reserves are exhausted. Specify who can authorise extra supply, what other expenditure gives way, how eligibility can be challenged and how long emergency arrangements last. Compare the cost of dependable funding with the damage caused by stopping payments during a slump. Treat [variable dividends](dividends-from-monetary-issuance-and-demurrage.md) as help when available.
 
 Before expanding any scheme, repeat [the same household comparison](comparing-approaches-in-the-bakery-economy.md) with slow settlement, a smaller batch, higher prices and an error about who needs help. The most attractive route can change without any change to the amount promised.

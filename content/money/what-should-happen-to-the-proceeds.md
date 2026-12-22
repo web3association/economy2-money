@@ -14,6 +14,8 @@ Consider a national flood warning service. One household receiving the alert lea
 
 Suppose the warning service and rescue crews cost 5,000 units a year. If the charge brings in 4,000 after collection costs, the budget must provide the other 1,000 from elsewhere. If it brings in 6,000, the remaining 1,000 can help cover other essential services. Only once those costs are covered does it make sense to consider spending a surplus on wider public goods, such as research made freely available to everyone.
 
+Suppose the existing budget already pays every bill. Would a lower rate still prevent a protected advantage from building up? If so, lower it. If the advantage would return, retain the [lowest rate justified on that ground](exemptions-thresholds-and-reduced-rates.md#does-the-owners-share-of-wealth-grow) and direct the surplus to other worthwhile public goods or services. If removing an unnecessary guarantee solves the problem and no other benefit justifies collection, the rate can fall to zero. A useful project deserves comparison with other ways of financing it even when receipts are available.
+
 ## What should a Web3 network fund first?
 
 A nation can issue [its currency as a token on a Web3 network](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#which-treasury-receives-the-charge). The charge on that currency goes to the national budget. A separate charge on the network's own coin goes to the network treasury. Recording both balances on the same ledger gives neither treasury a claim on the other's receipts.

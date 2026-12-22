@@ -10,18 +10,18 @@ First find out who tried to buy, what prevented delivery and how readily product
 
 ## When orders disappear
 
-Suppose customers have cut spending by £100 because several employers may close. At the existing price the bakery can supply the missing 100 loaves. If it cuts shifts, the resulting loss of wages could reduce tomorrow's spending further. An early response can prevent an initial fall in confidence becoming a loss of productive capacity.
+Suppose customers have cut spending by £100 because several employers may close. At the existing price the bakery can supply the missing 100 loaves and no more by the next market. If it cuts shifts, the resulting loss of wages could reduce tomorrow's spending further. An early response can prevent an initial fall in confidence becoming a loss of productive capacity.
 
-Compare several responses on the same horizon. The fractions below are invented to test the comparison.
+Compare several responses on the same horizon. Keep the uncertainty about employers unchanged. The fractions below are invented to test the comparison.
 
 | Intervention | Assumption for the next market | Additional demand for bread at £1 |
 | --- | --- | ---: |
 | Unrestricted £100 payment | Recipients spend £60, half on bread | 30 loaves |
 | £100 to families known to be cutting food purchases | They spend £90 on bread | 90 loaves |
 | Public kitchen orders 100 loaves | Families reduce their own purchases by 40 because they receive meals | 60 loaves net |
-| No new payment | Employers confirm the jobs are safe and families restore previous spending | 100 loaves |
+| No new payment | Families keep the same precautionary reserves | 0 loaves |
 
-The last row could equally yield zero if employers close. The kitchen may feed people more reliably even when it adds fewer sales. A transfer financed by a levy on other bread buyers can undo part of the increase. Trace the [use of existing money and new issue](issuing-money-and-withdrawing-it-from-circulation.md) separately. Count goods reaching people, private spending displaced, public cost and any continuing obligation.
+Now suppose employers confirm that the jobs are safe before the next market. If families restore all £100 of spending, even the last option fills the gap. The same news reaches households offered help. If they too would have gone back to buying 1,000 loaves, there are no extra loaves to sell that day. A programme can still change who gets the available bread. The kitchen may feed people more reliably even when it adds fewer sales. A transfer financed by a levy on other bread buyers can undo part of the increase. Trace the [use of existing money and new issue](issuing-money-and-withdrawing-it-from-circulation.md) separately. Count goods reaching people, private spending displaced, public cost and any continuing obligation.
 
 ## Would cutting interest rates reach the same buyers?
 

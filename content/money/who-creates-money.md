@@ -55,6 +55,8 @@ A wallet provider holds 1,000 tokens and issues 1,000 transferable receipts. Peo
 * If each receipt remains redeemable for one token, the provider must find 50 more. Interest on other assets, a customer fee or the owner's capital could pay. Without these, withdrawals by earlier holders may leave [later holders short](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md).
 * If the provider holds only 100 tokens and other assets against 1,000 receipts, a charge confined to the tokens collects five. The quality of the other assets governs solvency. The coverage rule governs the amount assessed.
 
+A promise to replace the 50 at year end leaves a gap as soon as the first deduction is made. If the provider owes one token on demand throughout, require it to replace each deduction when due or pay the charge separately. A profitable contract for next year cannot meet today's withdrawals.
+
 A second firm can issue receipts for the first firm's receipts. Count the final customer's balance once when the intermediate claims are held exclusively for that customer. Check that an intermediary cannot claim the same credit twice or spend the backing for itself. Where two different people can spend two independent promises, tracing both back to one reserve is exactly what reveals the gap.
 
 Classifying every promise as money would also capture next year's wages and the farmer's unpaid invoice. Start with claims routinely usable for payments at face value or immediately convertible at a predictable price. Examine redemption delays, guarantees, transfers and actual use. A new name on an account need not change its availability. An investor who really accepts a year's wait and a risk of loss gives up a different service.

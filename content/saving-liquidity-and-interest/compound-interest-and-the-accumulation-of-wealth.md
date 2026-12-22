@@ -27,7 +27,7 @@ With principal **P**, a quoted annual rate **r** divided into **m** equal compou
 
 Start with one penny. At 1% a year compounded monthly over 2,000 years, £0.01 × (1 + 0.01 ÷ 12)^24,000 gives about £4.81 million. At 2% it gives about £2.28 quadrillion. This allows fractions of a penny to earn interest from the first month. Rounding each month's payment to the nearest penny would leave the account at one penny forever.
 
-The striking figures assume uninterrupted reinvestment on the same terms across civilisations. They establish what a contract can promise on paper. To collect the last payment, someone must still be able and willing to supply the goods, income or assets behind it. A 2% rise in prices each year would absorb almost all the purchasing power gain from a quoted 2% compounded monthly.
+The striking figures assume uninterrupted reinvestment on the same terms across civilisations. They establish what a contract can promise on paper. To collect the last payment, someone must still be able and willing to supply the goods, income or assets behind it. If prices rise by exactly 2% once a year while interest at a quoted 2% compounds monthly, divide the final balance by 1.02^2,000. In the first year's money the penny grows to about 1.44p. Even the small gain depends on the difference in compounding.
 
 ## Does a larger claim mean a larger share of wealth?
 
@@ -37,7 +37,7 @@ For a separate illustration, suppose Alice owns £1,000 of net wealth and everyo
 
 ![Over 40 years Alice's £1,000 grows to £7,040 at 5% a year. Her 10% share stays at 10% if all wealth grows at 5%, but rises to 26.2% if everyone else's grows at 2%.](../../assets/images/wealth-shares.svg)
 
-With everyone else growing at 2%, their wealth reaches about £19,872. Alice's share becomes £7,040 ÷ (£7,040 + £19,872), about 26.2%. If everyone earns and retains the same proportion, the initial shares persist even as the gap in pounds grows. For someone starting with no wealth, the ability to save out of wages or receive a share of new assets matters especially.
+With everyone else growing at 2%, their wealth reaches about £19,872. Alice's share becomes £7,040 ÷ (£7,040 + £19,872), about 26.2%. If everyone earns and retains the same proportion, the initial shares persist even as the gap in pounds grows. If everyone else's wealth grows at 6%, it reaches about £92,571. Alice still has £7,040 but her share falls to about 7.1%. These rates describe changes in net wealth. A rise in annual output of 6% would tell us too little about debts, spending and asset prices to make the same calculation. For someone starting with no wealth, the ability to save out of wages or receive a share of new assets matters especially.
 
 ## Can money grow simply by being held?
 

@@ -42,6 +42,8 @@ Suppose there are ten equal claims of 100. The issuer has no further assets and 
 | Pay the first five in full | 100 | 60 | The other five lose 40 each |
 | Protect all claims using an outside guarantee | 100 | 100 | The guarantor supplies 200 |
 
+The table shows eventual recoveries. With only 200 available now, even the equal settlement needs another 600 to deliver all ten payments of 80 today. A guarantee covering the final loss of 200 leaves 600 still to find if everyone needs 100 today. The same advance could cover either delay if the other 600 really does arrive tomorrow.
+
 A household needing 90 for rent cannot meet it with 80. A temporary hardship payment can protect that household without rewarding whoever reached the queue first. Fund it explicitly. Changing creditor priorities after people have relied on them can itself undermine confidence. Establish the applicable rights, publish the valuation and allow a challenge to both the balance recorded and the treatment of the claim.
 
 For a currency issuer able to create the promised domestic units, a negative accounting position has different consequences. The issuer may still settle in those units. It cannot create foreign exchange or guarantee what the domestic payment will buy. [The BIS discussion of central bank losses](https://www.bis.org/publications/aer-2024/monetary-policy-21st-century-lessons-learned-challenges-ahead) identifies the importance of fiscal arrangements and credibility for continued independence.
@@ -56,7 +58,7 @@ In early 2009 Zimbabwe adopted a multicurrency system after hyperinflation. [The
 
 ## What does a fair conversion require?
 
-Suppose the grocer owes 1,000 old units on a loan and holds a deposit of 1,000. At ten old units per new unit, both become 100. Converting the deposit at twenty and the loan at ten leaves the grocer with 50 against a debt of 100. If the same bank holds both sides, it gains 50 before any resulting defaults. If separate institutions hold them, trace the gain across both balance sheets.
+Suppose the grocer owes 1,000 old units on a loan and holds a deposit of 1,000. At ten old units per new unit, both become 100. Converting the deposit at twenty and the loan at ten leaves the grocer with 50 against a debt of 100. Compared with converting both at ten, the deposit bank owes 50 less. A separate lender still has a claim of 100. If the shortfall causes the grocer to default, the lender could lose even as the deposit bank gains.
 
 Inventory cash, deposits, loans, prices, wages, benefits, tax liabilities, advance orders and pending transfers. State the conversion time, rounding rule, treatment of arrears and position of people unable to present records on that date. A foreign creditor may still require the original currency. A domestic announcement cannot ensure acceptance elsewhere.
 

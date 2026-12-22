@@ -34,6 +34,8 @@ The first scheme pays out £160. The second pays out £400. Both balance here an
 
 The two schemes still give identical results when earnings change. They can also run identical deficits. If the highest earner falls from £520 to £320, tax above £200 falls from £160 to £60. The top-ups still cost £160. The universal scheme now collects £300 against £400 paid. Both need another £100.
 
+Suppose the four payments must arrive on Monday and the tax collector receives Friday's deductions only on Friday. The universal scheme needs £400 available on Monday against £160 for the top-ups. If both can pay and collect together, that £240 difference in temporary funding disappears. Now check whether the office knows Monday's entitlements before anyone reports Friday's wages. Paying an estimate early puts the cost of an error on whoever has to repay it.
+
 The comparison also shows why making a payment universal without specifying the replacement taxes or the benefits withdrawn tells us little about redistribution. Holding the £160 gross payment budget fixed would allow only £40 for each person. Abolishing the top-ups to fund that payment would leave the person with no earnings £60 worse off.
 
 ## How much of another hour's pay is kept?

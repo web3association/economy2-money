@@ -96,6 +96,24 @@ Check three results separately. How many units does the owner have? What share o
 
 First challenge a protected reward, overlapping discounts or a guarantee priced too cheaply. In this example, ending a discount alone leaves a real gain even at the full rate. Cutting the passive payment to 200 removes that gain at the assumed prices. Pay separately for genuine work and loss exposure. Applying a higher rate to every household to offset one provider's subsidy could make ordinary reserves unaffordable.
 
+## Does the owner's share of wealth grow?
+
+Suppose a holder has £40,000, no debt and no other assets. Other customers' fees fund a guaranteed 3% reward of £1,200 a year. Rates apply to the opening balance. Keeping the account costs £200 a year. The owner also spends £200 of the proceeds on goods. Assume stable prices and no other changes in the owner's wealth.
+
+At a 1% charge the owner keeps £1,200 − £400 − £200 = £600 after costs. After spending, £400 is available to reinvest. Wealth grows by 1%. If the whole community's net wealth including this balance rises from £400,000 to £402,000, the owner's share rises from 10% to £40,400 ÷ £402,000, about 10.05%. If total wealth instead reaches £408,000, the share falls to about 9.90%. Count the fees paid by others in their results and [deduct debts on both sides of the comparison](../saving-liquidity-and-interest/compound-interest-and-the-accumulation-of-wealth.md#does-a-larger-claim-mean-a-larger-share-of-wealth).
+
+Could the gain build up? Keep the 3% reward and 1% charge on each year's opening balance. Each year multiply the balance by 1.02, then deduct the same £200 fee and £200 spending. After ten years the owner holds about £44,380. If total net wealth grows at 0.5% a year to about £420,456, the owner's share reaches 10.56%. Check whether the provider can go on charging other customers enough to honour that offer.
+
+What is the smallest charge that would do the job in the first year? Keep the reward, costs, spending and £402,000 total fixed.
+
+* To hold the share at 10%, the owner can add £200. That takes a £600 charge, or 1.5%.
+* To leave nothing to reinvest after the owner's chosen spending takes £800, or 2%. The owner could still save more by spending less.
+* To remove the protected return after costs takes £1,000, or 2.5%. At 3% the charge absorbs the gross reward even before costs.
+
+The first two rates depend on other people's fortunes or on what the owner chooses to spend. Even the third depends on how costs change. If the £200 account fee stays fixed when the owner doubles the balance, the same 2.5% rule leaves £200 after costs. Check who can repeat the offer, on what scale and who has to keep paying for it. A one-year rise in a share cannot establish a permanent advantage.
+
+Before charging everyone 2.5%, remove or reduce the protected reward where possible. A family earning nothing on its £1,000 emergency fund would lose £25 at that rate. If the community also wants a price for keeping a large balance indefinitely, test what the lowest effective rate would do to [a worker's ability to refuse an offer](other-ways-to-improve-peoples-ability-to-wait.md#what-if-waiting-means-losing-everything). Paying for all existing services neither settles that question nor justifies keeping a charge whose costs outweigh the remaining benefit.
+
 ## Who bears the loss?
 
 **Staking.** An operator can earn a fee for checking transactions. A holder who delegates the work may receive part of the rewards and a transferable claim, as in [pooled staking on Ethereum](https://ethereum.org/staking/pools/). Deduct the operator's fee and any insurance premium. If the operator breaks the rules, whose balance falls? If a guarantor makes the holder whole, check how much it can pay when several operators fail. A payment for running equipment and a protected return to its passive financier have different justifications.

@@ -34,6 +34,8 @@ Start with the intended change in public balances, including a minus sign for a 
 
 ![Collect 1,000 units. With steady demand all 1,000 can return to households. Withdrawing 600 leaves 400. If only 400 is collected the same withdrawal needs another 200.](../../assets/images/dividend-budget.svg)
 
+Put the rescue crews back into the budget. At a target of 99,400 and collections of 1,000 the town can pay out 400. Paying the crews 800 in full leaves another 400 to withdraw, even with no dividend. If the town collects an additional 400 in ordinary taxes and spends it on the crews alongside the first 400, the public ends with 99,400 as intended. Taxpayers have given up 400 they could have spent elsewhere.
+
 ## Who actually gains?
 
 At steady demand, return ten units to everyone. Someone holding 2,500 eligible units throughout pays 25 and receives ten, losing 15. Someone with 100 pays one and gains nine. Someone with no balance receives ten if membership extends to them. The person with the largest bank balance on payday may have very little wealth after rent falls due.

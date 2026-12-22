@@ -64,6 +64,8 @@ The same £400 of output can fund the £400 labour bill in every row. For exampl
 
 The first row requires a lender willing to advance the full £360. The second needs a much smaller facility. These numbers assume the same checks for ordinary purchases, no other charges, full delivery and no premium from mechanics who agree to wait. Keeping cash in reserve may have value beyond the interest saved. A mechanic who has to borrow to cover the wait incurs a cost too.
 
+At what price would the list beat borrowing the whole £360? It saves borrowing £320 at a cost of £24 in time. At a common one-off rate of £24 ÷ £320 = 7.5% the two methods tie. Above that, the list saves more in charges than it costs in time, provided the eight mechanics can still afford to wait.
+
 If the lender will advance only £40, the list plus a loan beats the pool by £35.20 on these assumptions. If nobody will advance even £40 and the ninth mechanic declines an invoice, the pool can make the tenth repair possible. It costs £36 more in organising time than the list. A tenth repair worth £90 to the community **after** its extra parts, labour and other costs then leaves £54 of additional benefit. If the repair would save only £20 after costs, the extra matching work costs £16 more than it gains.
 
 The choice can change again with repeated use. If the group spends five hours setting up the pool once and only an hour each month after that, against two hours every month for the list, they tie at ten hours after five months. Check how often offers change and disputes arise before relying on that saving.
@@ -72,7 +74,7 @@ The choice can change again with repeated use. If the group spends five hours se
 
 Suppose a mechanic needs £30 for fuel before the bread is available. A buyer offers 95p per unit for a divisible claim valued at 40 units. Selling it all yields £38. The mechanic can cover the fuel but gives up £2 of expected value. A different buyer may pay more. If nobody will buy, the stated exchange rate provides no fuel.
 
-A community promising to convert all ten 40-unit claims at that rate needs £380 available if everyone asks at once. The £40 left after paying for parts and kit covers one such conversion. Using it also removes the group's emergency cash. A buyer bringing new pounds, a funded reserve and a promise to look for a buyer later are different protections. A right to deliver output within the group cannot ensure conversion outside it.
+A community promising to convert all ten 40-unit claims at that rate needs £380 available if everyone asks at once. The £40 left after paying for parts and kit covers one such conversion. That leaves £2 of emergency cash and £342 still to pay. The group now holds a voucher, which it may be able to sell later. That will matter little to the next person needing fuel today. A buyer bringing new pounds, a funded reserve and a promise to look for a buyer later are different protections. A right to deliver output within the group cannot ensure conversion outside it.
 
 ## What if one business closes?
 

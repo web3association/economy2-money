@@ -6,7 +6,7 @@ description: "Why back spendable balances one for one, how competing lenders can
 
 In an integrated economy, give an accountable public issuer responsibility for the unit, its supply and final settlement. **Back every balance spendable or withdrawable on demand at face value with an equal amount of the currency, set aside for its holders.** People can hold the currency directly or through competing providers. Let banks compete to find worthwhile borrowers using funds committed to lending. Require a bank to secure those funds before it pays the borrower.
 
-A new currency can start this way. Where banks already create deposits as they lend, allow that practice during a [funded transition](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md) for as long as necessary to protect payments and worthwhile lending. Apply [demurrage once](../money/who-creates-money.md#which-balances-should-the-rule-cover) to equivalent balances from the outset.
+A new currency can start this way. Where banks already create deposits as they lend, allow that practice during a [funded transition](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md) for as long as necessary to protect payments and worthwhile lending. Where [a holding charge is justified](should-holding-money-carry-a-charge.md), apply it [once to equivalent balances](../money/who-creates-money.md#which-balances-should-the-rule-cover) under either system.
 
 ## Who gains when a loan creates a deposit?
 
@@ -42,7 +42,9 @@ Give a supervised bank deposit insurance, owners who bear losses first, prompt t
 * **A lending decision need not change the supply of money.** A profitable loan to bid more for an existing site is a reason one bank might expand deposits. It gives the issuer little reason to expand everyone's means of payment. Requiring committed finance separates the decisions in both directions. A lender declining to renew the loan need not remove money from circulation.
 * **The source of a lender's advantage is easier to challenge.** A new lender can compete for funds without first obtaining the privilege of issuing guaranteed payment balances. Make any public credit support equally accessible on published terms. An incumbent with exclusive access to refinancing could recover the same advantage.
 
-Demurrage strengthens the case by giving holders a continuing reason to offer spare money on terms borrowers can afford. It also applies under the competing system. The difference is what a bank must do when the offers fall short. Full backing makes the cost of securing funds explicit. It can mean a missed investment if no one will commit them in time.
+Test that separation in practice. Suppose the issuer automatically creates £1,000 whenever a bank submits a qualifying £1,000 loan and withdraws it on repayment. A bank choosing those loans can still drive the supply of money up and down. Full backing still protects the payment accounts, but little of the promised independence survives. Limiting aggregate advances would preserve more control while giving the issuer greater influence over who gets the available finance.
+
+Demurrage can make lending more attractive to holders with spare money. It also applies under the competing system. The difference is what a bank must do when the offers fall short. Full backing makes the cost of securing funds explicit. It can mean a missed investment if no one will commit them in time.
 
 ## What would happen to the next borrower?
 

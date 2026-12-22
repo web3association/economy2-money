@@ -64,7 +64,7 @@ Assume the bank closes and the £4,300 is available immediately after all collec
 | A designated £3,000 ranks first | The first £3,000 is paid in full. The other £1,500 receives £1,300. | Holders in the second group lose about £13.33 per £100. |
 | A fund guarantees every deposit in this example | Depositors receive £4,500. | The fund supplies the missing £200 after recoveries. |
 
-Whoever finances the fund ultimately bears a cost. An industry levy can reduce bank profits or change the terms offered to customers. Public support puts other uses of public funds at risk. If a fund pays before loans are collected, it needs access to much more than the eventual £200 loss.
+Whoever finances the fund ultimately bears a cost. An industry levy can reduce bank profits or change the terms offered to customers. Public support puts other uses of public funds at risk. Suppose the £200 of reserves can be released immediately but the remaining £4,100 arrives over several years. To pay all depositors today the fund must find £4,300 now. It can recover £4,100 later if it takes over the claims. Ignore interest here. A fund with only £200 and no power to borrow could cover the ultimate shortfall and still leave depositors waiting.
 
 Real banks have other creditors. Suppose instead £300 of the original funding had come from debt explicitly ranking behind deposits. There would have been £4,200 of deposits and £300 of junior debt. At £4,300 of recoveries the depositors could be paid in full and the junior creditors would receive £100. Those investors might have demanded a higher return for bearing that risk.
 

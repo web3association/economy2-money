@@ -42,7 +42,7 @@ Higher nominal income can reflect higher prices, more production or both. Inflat
 
 Consider three quantities separately. Real output measures what is produced after allowing for price changes. Energy or material intensity measures inputs per unit of output. Total use is the product of the two.
 
-If real output rises 3% while energy per unit falls 2%, total energy use rises by 1.03 × 0.98 − 1 = 0.94%. Efficiency has improved while use has increased. If energy per unit falls 5%, total use falls 2.15%. For emissions, the amount released per unit of energy matters too. Cheaper production may also increase demand and use up part of the expected saving.
+If real output rises 3% while energy per unit falls 2%, total energy use rises by 1.03 × 0.98 − 1 = 0.94%. Efficiency has improved while use has increased. Holding total energy use steady at that growth rate requires energy per unit to fall by 1 − 1 ÷ 1.03, about 2.91%. If energy per unit falls 5%, total use falls 2.15%. For emissions, the amount released per unit of energy matters too. Cheaper production may also increase demand and use up part of the expected saving.
 
 The [IPCC's assessment of emissions trends and drivers](https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter02.pdf) documents sustained emissions declines in some countries alongside growing economies. Globally between 2010 and 2019, growth in population and output per person outweighed reductions in energy use per unit of output and in carbon emissions per unit of energy. Check emissions embodied in imports as well as domestic production. A decline in carbon emissions also leaves separate questions about minerals, water, habitats and the speed of change needed to stay within environmental limits.
 

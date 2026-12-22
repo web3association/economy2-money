@@ -21,6 +21,8 @@ Bob has orders, experience and no property to pledge. An oven costs £1,000. Ali
 
 Alice could lend £400. Six regular buyers could each advance £100. Bob could pay the maker, but the first £600 of promised bread now brings in no new cash. If ingredients for those orders cost £240 and the bakery has no other receipts, financing the purchase in full has left it unable to start. Keep £240 available or negotiate later instalments, then test how the supplier finances the delay.
 
+Now suppose Alice must still have £600 a year from today after a 5% deduction, with no other funds arriving. She needs £600 ÷ 0.95, about £631.58, set aside. She can lend £368.42. With £600 from customers, Bob is £31.58 short of the oven price and £271.58 short including ingredients. If the maker defers £271.58, the bakery can start. Before agreeing, the maker should check what Bob will sell **after** fulfilling the prepaid orders and when those receipts can cover the instalment.
+
 ## What would make a saver accept less than they lend?
 
 Suppose Alice can spare £1,000 for a year. Keeping the money idle costs 5% over the year. Prices fall 3%, so a basket costing £1 today costs 97p next year. Assume full repayment, no fees and no interim payments. Divide the final amount by 0.97 to compare what Alice can buy in today's pounds.

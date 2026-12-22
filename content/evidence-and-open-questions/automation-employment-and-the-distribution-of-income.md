@@ -14,6 +14,8 @@ Take an illustrative team resolving 1,000 cases in 100 hours. At 11.5 an hour th
 
 If answering queries occupies only 40 of the team's 100 working hours, while all other duties still take 60, the same task improvement saves 40 − 40 ÷ 1.15 = 5.22 hours. If minimum staffing requires someone on every shift, even those hours may never appear as lower payroll. Ask what else the workers did, how customers fared and whether the next group of trainees acquired the skill to recognise bad advice.
 
+Suppose each of the original 1,000 cases now needs an extra minute of review outside the recorded handling time. That takes 16.67 hours. An extra 47 seconds a case would use up the entire saving of 13.04 hours. Review could still be worthwhile if it prevents costly mistakes. Include repeat contacts and time customers spend correcting them. These are hypothetical costs to check before applying the study's result elsewhere.
+
 ## How can hours be stable while entry becomes harder?
 
 [Humlum and Vestergaard](https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/) linked surveys of about 25,000 Danish workers in 11 exposed occupations to records through December 2024. Their comparisons found little average effect on earnings or recorded hours for users and adopting workplaces and could rule out average effects larger than about 2% in the comparisons studied. The [working paper](https://www.nber.org/papers/w33777) and subsequent account are part of the same research. Changes in tasks and little movement in pay can coexist.

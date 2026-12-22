@@ -166,6 +166,10 @@ Suppose one household earned all £1,000 of the oven wages. In year one the othe
 
 Lending, sharing ownership of the ovens or distributing income differently could alter the result. A loan helps only if the borrowers can eventually service it. A price cut may let more people eat while leaving a bakery unable to pay its debts. [How gains reach households](who-can-afford-the-available-bread.md) matters as much here as when the ovens are built.
 
+Even the equal distribution depends on what happens to savings between markets. Suppose the issuer deducts 5% from the £900 just once, at the end of year one, and holds the £45. Households now have £855 for nine years of £100 gaps. After eight full withdrawals they have £55. In year ten wages and savings cover £955 of bread, leaving £45 missing. The shortfall arrives years after the deduction.
+
+If instead the issuer buys £45 of the last year's bread for those same families, the bakeries recover their costs and can finish repaying the loans. The families must be willing to spend their remaining £955 as well. Spending the £45 on a different service may be worthwhile too, but the supplier would have to buy bread or pass the money to someone who does for this particular gap to close.
+
 The timing objection has real force. It takes evidence about the distribution and use of income over successive years to establish how widespread or persistent the problem is.
 
 ## What follows for a dividend?

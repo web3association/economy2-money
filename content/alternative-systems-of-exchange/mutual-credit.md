@@ -64,7 +64,7 @@ Restore the original 40-unit limits. Suppose Bob closes after the original repai
 | Share the loss across eight solvent members of a larger group. | Debit each by 5 and credit Bob's account by 40. | Members lose spending power or have to supply more. |
 | Use a reserve built from earlier member fees. | A reserve account with at least +40 pays 40 into Bob's account. | The fee payers funded the reserve, which now covers less of the next loss. |
 
-The first two rows fit the original three people. The last two require a larger group or earlier trading. A reserve in local units can cancel a debit. It cannot pay an outside supplier demanding pounds. Even after a loss has been allocated, Maya still needs willing sellers for her remaining credits.
+The first two rows fit the original three people. The last two require a larger group or earlier trading. Where did a reserve of +40 come from? In a ledger that started at zero it must have a counterpart. Suppose other members had a combined debit of 40 after paying fees. After the reserve clears Bob's account, those members still owe 40 against Maya's +40. A reserve in local units can cancel a debit. It cannot pay an outside supplier demanding pounds. Even after a loss has been allocated, Maya still needs willing sellers for her remaining credits.
 
 Sharing losses gives members a reason to check whom the group admits. It can also invite insiders to approve generous limits for one another. Publish the criteria, report overdue amounts and concentrations, separate approval from personal benefit and give applicants an appeal. Reveal individual trading histories only where needed for a decision. A member leaving with a positive balance needs a fair chance to spend or transfer it before acceptance ends.
 

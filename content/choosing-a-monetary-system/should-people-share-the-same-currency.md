@@ -30,6 +30,8 @@ Suppose losing the separate adjustment option adds 300,000 units of lost product
 
 At 40,000 of savings and 28,000 of additional annual costs, a one-off transition costing 120,000 would take ten years to recover even before discounting. The region that expects to pay repeatedly may still decline. A union requires consent to loss sharing, credible bank resolution and a way to settle disputes before the first bad year.
 
+If the savings last just ten years and arrive at each year end, discounting at an illustrative 3% a year gives a value today of 12,000 × (1 − 1.03⁻¹⁰) ÷ 0.03, about 102,362 units. That leaves 17,638 of the upfront cost uncovered. A longer-lasting gain could justify the move. Include the cost of switching back if either region later wants to leave.
+
 Could the regions insure one another while keeping their currencies? The union's annual advantage is 40,000 − 28,000 = 12,000. If a credible insurance agreement improves the separate arrangement by another 15,000 a year after its costs, keeping both units wins by 3,000 even before transition costs. Count only gains missing from the original comparison. Would the regions honour the same commitment in a bad year without the institutions of a union?
 
 ## When should a small country adopt someone else's currency?

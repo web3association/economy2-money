@@ -61,9 +61,22 @@ A shop could give its agent the following instructions for an initial trial.
 
 A tighter mandate may miss savings. Compare the actual fees, failures and staff time against a scheduled bank transfer and a simple balance alert. Require the service to disclose commissions and whether it trades against the customer. An agent paid by the dealer can choose the route that earns the highest commission even when its displayed fee is zero.
 
+## Can two providers each accept a £150 order?
+
+A bakery lets its agent commit up to £200 a week for flour across all suppliers and accounts. The agent sends two £150 orders through different providers at the same time. Each sees £200 unused. If both accept, the bakery owes £300 even if its bank later refuses one payment. The limit must apply **when the order becomes binding**. A payment limit alone comes too late.
+
+* **Keep one record of the allowance.** Require every provider to reserve the full cost, including delivery and fees, before it can bind the bakery. Approving £150 leaves at most £50 for the next order. A provider unable to confirm a reservation must wait or ask the baker to act directly. Each provider need only learn its own approval and terms. Whoever keeps the shared record can still see activity across providers.
+* **Divide the authority in advance.** Give one provider £150 and the other £50. Either can act within its share while disconnected. If only the second can obtain flour for £150, the order must wait until the first confirms it has surrendered at least £100 of unused authority. Splitting the allowance protects the total at the cost of flexibility.
+
+A quote expiring before acceptance can release a reservation. A delayed acknowledgement leaves the order uncertain. Keep that amount committed until someone establishes whether the supplier accepted. If the first order binds on Friday for delivery on Monday, it counts against Friday's week. Keep the money for Monday's payment separately. A new week's authority cannot release funds already owed.
+
+Choose a single authorised buyer or require the baker to approve each order if suppliers cannot check the limit. The payment network can enforce a limit on transfers it handles. It cannot stop an agent agreeing an invoice elsewhere. Suppliers must know which orders bind and who pays if a provider wrongly confirms one.
+
 ## Who can intervene when a payment goes wrong?
 
 Let the user inspect what the agent was authorised to do, revoke future authority and pay another way. Keep a record of the instruction, quote, amount, recipient and settlement status without making every purchase available to every service. Provide assistance outside the affected application.
+
+After accepting the first £150 order, the baker withdraws permission. Stop new reservations, cancel unused authority and tell the baker which providers have confirmed the stop. A disconnected provider with £50 of independent authority might still bind the bakery for that amount until it receives the instruction or its authority expires. If immediate withdrawal matters, require a fresh check before each commitment and suspend automatic orders while that check is unavailable. Keep a direct way for the baker to order, with outstanding commitments visible. Test the stop through a second provider while the first is unavailable.
 
 Stopping the next transfer cannot return a payment already settled. Agree in advance who advances funds while a dispute is investigated, who covers an unauthorised conversion and how to challenge the provider's account. A system that can act faster than the user can respond needs limits in place before it acts.
 

@@ -16,7 +16,7 @@ For net financial claims, group the treasury and central bank together, and grou
 
 ## Which £100 operation changes what?
 
-Start each row afresh. For government spending assume an authorised payment from an existing treasury balance. Measure only the event named.
+Start each row afresh. For government spending assume an authorised payment from an existing treasury balance. Assume the obligation to pay for meals, make the grant or pay the tax arises on the day it is settled. Measure only the event named.
 
 | Operation | Customer spending balances | Banks' reserves | Private net financial claims on the public sector |
 | --- | ---: | ---: | ---: |
@@ -30,7 +30,9 @@ Start each row afresh. For government spending assume an authorised payment from
 
 In the second row the bank owes the lender £100. In the next two a private holder gives up a public bond worth £100. The purchase from a household creates a deposit because its bank has to credit the seller. [Who benefits from the purchase](../the-distribution-of-purchasing-power/who-benefits-from-the-creation-of-money.md) depends also on expectations, subsequent prices and who can now borrow more cheaply.
 
-The meals and the grant make the same financial entries. The public obtains meals in one case. The baker uses labour and ingredients. Net financial claims measure neither the baker's profit nor the value of the meals to children.
+If the government had already accepted a £100 invoice for meals last week, the baker acquired a £100 claim on the public sector then. Today the baker exchanges that claim for a deposit. The bank acquires £100 of reserves and owes the baker £100. Recording a £100 gain in private net claims on each date would count the sale twice.
+
+When settled at once, the meals and the grant make the same financial entries. The public obtains meals in one case. The baker uses labour and ingredients. Net financial claims measure neither the baker's profit nor the value of the meals to children.
 
 ## Does it matter how the spending was financed?
 

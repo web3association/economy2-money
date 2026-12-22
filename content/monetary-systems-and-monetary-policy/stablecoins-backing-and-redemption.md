@@ -16,7 +16,7 @@ Suppose a customer pays £500 to an issuer. The issuer adds £500 to a reserve a
 
 An eligible dealer can buy tokens for 97p and redeem for £1. At a cost of 1p per token, the dealer earns 2p before financing and risk. A small holder facing a fixed £5 charge for redeeming 100 tokens would receive only £95. Selling all 100 to the dealer for £97 could be better. If redemption closes over a weekend, the dealer has to finance the purchase and bear the risk of a loss on Monday.
 
-Check the actual terms. For example, [Circle's USDC terms](https://www.circle.com/legal/usdc-terms) distinguish holding a token from having an eligible Circle Mint account in good standing for direct redemption under those terms. A secondary market price reflects what a buyer will pay now. It can move even when the issuer's formal promise is unchanged.
+Check whose terms apply. [Circle's USDC terms for holders outside the European Economic Area](https://www.circle.com/legal/usdc-terms) require a Circle Mint account in good standing for direct redemption with Circle. Within the area, [Circle France describes a separate route for retail holders](https://www.circle.com/legal/mica-redemption-policy) using a request form, eligibility and identity checks and a bank account in the area. A shop redeeming business receipts cannot assume it qualifies as a retail holder. A secondary market price reflects what a buyer will pay now. It can move even when the issuer's formal promise is unchanged.
 
 ## Which holder can redeem?
 
@@ -75,7 +75,7 @@ Suppose a facility holds 100 units of a second coin available at one for one. Ho
 
 ## Can a fully backed token escape the charge?
 
-Suppose 1,000 tokens promise one pound each on demand and the provider sets aside £1,000. Demurrage at 5% leaves £950 after a year. Deduct 50 tokens from the customers in the same proportions and the remaining 950 are still backed at £1 each. Show the £50 already collected on the backing. Taking another £50 for the same holding would charge twice.
+Suppose 1,000 tokens promise one pound each on demand and the provider sets aside £1,000. Demurrage at 5% leaves £950 after a year. Cancel 50 tokens in proportion to customer balances and the remaining 950 are still backed at £1 each. Merely transferring 50 tokens to the treasury would leave all 1,000 claims outstanding against £950. Give the treasury either the £50 collected on the backing or the corresponding tokens with their backing intact. Taking another £50 for the same holding would charge twice.
 
 Keeping all 1,000 tokens redeemable requires someone to supply £50. A subsidy from the provider can preserve full backing while leaving customers free to keep money indefinitely at no cost. Identify who pays, how long it can continue and whether it creates a privileged route around the [holding rule](../money/who-creates-money.md#which-balances-should-the-rule-cover). If the reserve consists of another token, trace the claim to the final settlement asset.
 

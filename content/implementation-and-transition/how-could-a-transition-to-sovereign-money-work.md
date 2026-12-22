@@ -70,6 +70,15 @@ Return to the instant after full conversion. Suppose £120 of the £1,000 loan b
 
 Writing down its loan to £880 leaves the issuer holding that loan and a £100 bond against £1,000 of public balances. Its net worth is now minus £20 in the example. The balances can remain at face value. Specify whether future net income absorbs the shortfall, the public budget supplies assets or another agreed loss bearer pays. A public issuer can settle in its own unit without earning the lost £20 back. The lost asset still affects future income, risk and accountability.
 
+Would leaving the deposits alone have saved £20? Before conversion, £880 of recoverable loans and £100 of cash would cover £980 of the £1,000 deposits. A fund protecting all deposits would need to supply £20. Check who paid into it and who would replenish it.
+
+Now let the loss emerge just after the first £300 moves, using the £200 advance and all the bank's cash. The bank has £880 left against £700 of deposits and £200 owed to the issuer. Consider two possible rules.
+
+* **The advance ranks first.** The issuer recovers £200. The remaining £680 leaves the fund to find £20 for depositors.
+* **The deposits rank first.** Depositors receive £700. The issuer recovers £180 and bears the £20 loss.
+
+The £300 already converted remains payable in both cases. The underlying loss is the same throughout. The cost to the public depends on priority, the funding of the guarantee and what the issuer charged for taking the risk.
+
 If the loss was known before conversion, recognise it first. Moving sound balances and transferring bad loans at face value would confer a further benefit on the old creditors. [The Chicago Plan](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md) also considers deliberate changes to debt. Assess those transfers on their own merits.
 
 ## What would make the transition acceptable?

@@ -47,7 +47,7 @@ To exchange **at par** means to trade one pound of one form for one pound of ano
 
 If people can reliably convert a deposit into notes, transfer it to another bank and pay bills at face value, there is little reason to sell £100 of deposits for £95. A rival willing to buy them at £96 and convert for £100 could earn £4 before costs. That opportunity depends on access, the right to transfer and confidence that conversion will finish in time.
 
-Now suppose Bob's bank restricts withdrawals to £10 a week and other banks will no longer accept transfers from it. Bob needs £100 of notes today. Even if eventual payment is certain, he may accept £95 now from someone able to wait. If he also doubts the bank will survive, the discount may be larger.
+Now suppose Bob's bank restricts withdrawals to £10 a week and other banks will no longer accept transfers from it. Suppose Bob can still transfer his claim to another customer of the bank. He needs £100 of notes today and has £5 at home. Even if eventual payment is certain, he may sell the £100 claim for £95 in cash to someone able to wait. Without the £5, even that sale would leave him short. If he also doubts the bank will survive, the discount may be larger.
 
 Common settlement, reliable conversion, supervision, protection for eligible deposits and arrangements for [handling bank failure](why-banks-fail-and-who-bears-the-losses.md) support parity in different ways. A guarantee of eventual payment can protect Bob's wealth and still leave him unable to pay a supplier this afternoon.
 

@@ -14,7 +14,7 @@ A **unit of account** gives people a common scale for prices, balances and oblig
 
 With four goods, a trader could quote six separate rates of exchange. Each of the four goods can be paired with three others, and counting each pair once gives 4 × 3 ÷ 2 = 6. With 100 goods there are 100 × 99 ÷ 2 = 4,950 pairs. A list of 100 prices in one unit lets a buyer work out any implied ratio.
 
-The saving is in the number of independent quotes people need to look up. A trader could already achieve it by quoting everything in sacks of flour without requiring anyone to deliver flour. Fees, changing prices and differences between buying and selling rates can still make a real swap cost more than the ratio suggests.
+The saving is in the number of quotes to post and update. The ratios already depend on one another if traders can exchange freely at consistent rates. With one of the 100 goods as the unit, its own price is one and the other 99 prices determine every ratio. A trader could already achieve it by quoting everything in sacks of flour without requiring anyone to deliver flour. Fees, changing prices and differences between buying and selling rates can still make a real swap cost more than the ratio suggests.
 
 Chile provides a practical example. An [IMF study of Chilean pricing](https://www.imf.org/external/pubs/ft/wp/2016/wp16129.pdf#page=14) describes the *Unidad de Fomento*, an accounting unit adjusted for consumer prices. A contract can be expressed in these units and paid in pesos. The [Central Bank of Chile publishes the peso values](https://si3.bcentral.cl/siete/ES/Siete/Cuadro/CAP_PRECIOS/MN_CAP_PRECIOS/UF_IVP_DIARIO?idSerie=F073.UFF.PRE.Z.D).
 

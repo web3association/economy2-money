@@ -36,6 +36,8 @@ Alice pledges 100 units for damage to Bob's flat. The agreement gives an approve
 
 If the position is also pledged to a lender with prior rights to 50 of the available 80, Bob gets only 30 today. Of 1,500 units with 1,000 dedicated to one claim, at most 500 remain uncommitted. Record priority and test simultaneous withdrawals. Even a secured borrower can default while the security falls in value or cannot be sold in time.
 
+Change the claim to 30 against 100 held separately. Once the time for making other claims has expired, release the uncontested 70 even if the decision on 30 takes weeks. If 30 is only the amount secured and actual damage costs 50, state whether the remaining 20 can be claimed separately. A limit on the amount tied up can leave the borrower liable for more.
+
 A cash deposit, a claim on a loan and a share of a trading pool can all appear as 100 on the first day. A pool can end up holding more of the asset other people are trying to sell. Check the amounts that can be withdrawn and sold together after fees. A freeze can prevent withdrawal even if the price holds. Require notice, independent review and a funded means of meeting justified claims during a dispute. A reduced charge on a position cannot supply the missing 20.
 
 An asset priced in the same unit as the claim avoids one source of exchange risk. It can still fail to pay. If a claim in national currency is secured by a network coin, specify who tops up a fall, how quickly the coin can be sold and whether selling into a falling market worsens the loss. [Buying network services](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) does not require households to accept that exposure.

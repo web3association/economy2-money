@@ -26,7 +26,7 @@ Sustained growth in spending faster than real output raises the broad price leve
 
 An imported fuel shortage raises delivery, heating and fertiliser costs. A weaker currency can amplify the shock. A bakery could absorb some of the increase in lower profits, cut hours, use a different fuel or raise prices. Which option it takes depends on contracts, competition and its ability to keep operating.
 
-Suppose the bakery usually charges 25% above a unit cost of £1.60. The price is £2 and the difference is 40p. When cost reaches £1.92, the same percentage gives £2.40 and a difference of 48p. More pounds of gross profit per loaf are compatible with an unchanged percentage mark-up. With the new cost and a price of £2.64, the mark-up would instead be 37.5%. Establishing why it rose requires evidence about rivals, capacity, risks and costs left out of the calculation.
+Suppose the bakery usually charges 25% above a unit cost of £1.60. The price is £2 and the difference is 40p. When cost reaches £1.92, the same percentage gives £2.40 and a difference of 48p. The bakery earns more gross profit per loaf at an unchanged percentage mark-up. At 500 loaves instead of 600, even total gross profit is unchanged (500 × 48p = 600 × 40p = £240). With the new cost and a price of £2.64, the mark-up would instead be 37.5%. Establishing why it rose requires evidence about rivals, capacity, risks and costs left out of the calculation.
 
 A one-off increase in market power can raise the price level. Continuing inflation needs a reason for prices to keep increasing. Repeated shortages, further increases in mark-ups or continued growth in spending relative to capacity could supply it.
 

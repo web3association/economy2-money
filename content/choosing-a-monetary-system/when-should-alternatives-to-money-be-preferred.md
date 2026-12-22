@@ -14,6 +14,8 @@ If they cannot cancel but can divide payments, the bakery can send £400 around 
 
 If the inn disputes its bill, cancelling its debt might take away a valid defence. Separate the contested item, agree how to handle a member failing between calculation and payment and compare enforcement costs. Use clearing first where it can extinguish existing obligations cheaply. It cannot finance a business that owes more than it is owed.
 
+Suppose the inn accepts only £500 of its £600 bill. With consent, cancel £500 around the circle. The bakery still owes the maker £500, the maker owes the inn £100 and the inn disputes the last £100 owed to the bakery. If the bakery starts with only £400 it now needs a £100 advance or an agreement to wait. Clearing what everyone accepts need not settle who is right about the rest.
+
 ## When is an agreement to pay later enough?
 
 A regular customer wants bread on Monday and will be paid on Friday. The baker can record the bill, set a limit and refuse more credit after default. Adding a transferable voucher or common ledger is worthwhile only if it solves a further problem. If the baker needs flour on Tuesday, the mill may take the customer's promise, or a lender can advance money against it.

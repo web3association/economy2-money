@@ -22,6 +22,8 @@ A programme that takes over existing maintenance can displace the contractor's s
 
 A credible £15 option may force employers offering £12 for comparable work to improve pay or conditions. A firm with substantial margins may absorb that change. A marginal employer could raise prices, reduce hours, invest in equipment or close. A parent who must travel an extra hour and arrange childcare may still prefer the £12 job. Compare net pay and control over hours.
 
+For the same eight hours the public job pays £120 against £96. If it adds £30 of travel and care costs, the worker has £6 less available than with the private job. The guarantee can improve the offers available to nearby workers while doing little for someone who lives further away. Compare spending some of the £200 allowance on travel with arranging the work closer to home.
+
 A [randomised reform of India's rural employment guarantee](https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA18181) improved the way an existing scheme worked across groups of local areas. The researchers attributed 86% of the income gains to earnings outside the programme, through higher real wages and employment in the private sector. Looking only at programme wages would have missed most of the estimated benefit.
 
 This comparison concerns better delivery of an existing option where employers had room to adjust. It gives little guidance on the cost of offering a permanent full-time position to everyone in an economy already short of workers. Check effects on other employers, prices, displaced workers and people who never take a programme job.

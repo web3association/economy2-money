@@ -8,11 +8,13 @@ A farmer sells grain to a mill. The mill pays on time and both can see the £100
 
 The price, the debt and the balance can all be expressed in pounds while only some people can use them. The answer matters even if a new method of planning makes the repair much cheaper.
 
+First check the agreement. If a final credit settles the mill's debt, the farmer may now have a claim against the provider while the mill owes nothing further. If the agreement requires usable funds and the credit is provisional, the mill may still owe the farmer. Record who must make good the payment before asking the mill to send it twice.
+
 ## What would a proof change?
 
 The [P versus NP question](https://www.claymath.org/millennium/p-vs-np/) asks whether every yes-or-no problem with short, efficiently checkable evidence for a yes answer can also be decided efficiently. P = NP would mean it can. Here efficiency means the time required grows at most as a polynomial in the size of the input. A proof of equality would change the mathematical basis for trusting many digital protections. The definition of efficiency allows running times too long for any practical use. A proof alone gives no date for cheaper repairs or unreliable payments. [Stephen Cook explains the distinction](https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf#page=91).
 
-Consider two developments separately. A practical advance lets mechanics schedule work and share spare parts at very little cost. A loss of confidence in widely used digital approvals leaves banks, shops and currency networks unable to rely on their usual evidence of consent. Either could matter without a resolution of the mathematical question.
+Consider two developments separately. A practical advance lets mechanics schedule work and share spare parts at very little cost. A loss of confidence in widely used digital approvals leaves banks, shops and currency networks unable to rely on their usual evidence of consent. Either could matter without a resolution of the mathematical question. Treat the four cases below as scenarios. Before restricting payments, look for independent evidence of disputed approvals or failed settlement and test whether the proposed remedy restores access.
 
 ## Can the farmer afford the repair?
 
@@ -52,6 +54,8 @@ Take ten farmers with the same £100 claim and a £100 repair. Compare three off
 * **Lend the shortfall.** If all ten sell for £85, another £150 would complete the repairs. The farmers have given up their claims and still owe £150 plus any interest. This works best for a profitable crop and a short delay.
 * **Buy the claims at face value.** An authorised public fund advancing the whole amount needs £1,000 available now. If it recovers £850 in total it loses £150 before costs. Full recovery leaves only funding and administration costs. Record each transfer of rights independently so the same claim cannot also be paid to the grower.
 * **Arrange the repairs.** If nobody can safely take title, a co-operative could allocate its own workshop time. Decide whose crop is most at risk, publish the rule and hear objections before the final slot goes. The growers keep their claims. The workshop still needs parts and a source of payment.
+
+In the first route private buyers already supply £850 and bear any shortfall on the claims. Together with the £150 loan that makes the same £1,000 of immediate funding as a public purchase. With full recovery the buyers gain £150 before costs while farmers still owe £150. If recovery is only £700, buyers lose £150. A public buyer would then lose £300. Compare the cost of tying up funds, the risks shifted to farmers and the protection each can actually obtain.
 
 Prefer an advance against a confirmed claim where the delay is temporary. A standing guarantee at face value could let weak providers pass losses to everyone else. Require providers to contribute to the cost, investigate repeated failures and limit new commitments. Where ownership is contested, fund urgent help separately and let an independent decision settle title. The [Bank of England's exercise](https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/letter/2023/thematic-findings-2022-cyber-stress-test.pdf#page=4) examined alternatives including emergency cash and credit. It gives no estimate of the cost of running a replacement for years.
 

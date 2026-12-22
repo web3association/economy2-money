@@ -26,7 +26,7 @@ Suppose annual rent after costs is £10,000 and is expected to stay there indefi
 
 The investor may still be unable to borrow. A lender advancing at most 80% of the purchase price initially provides £160,000. At £250,000 the limit rises to £200,000. A new buyer needs £50,000 of their own, £10,000 more than before. A lower rate can raise entry costs for someone short of savings if sellers capture much of the benefit.
 
-An existing owner who still owes £160,000 could now have room to borrow another £40,000 against the same property. If lenders accept that valuation and the owner's income covers payments, some of the new borrowing could fund another bid. Credit can lift prices and higher prices can support further credit.
+An existing owner who still owes £160,000 could now have room to borrow another £40,000 against the same property. If lenders accept that valuation and the owner's income covers payments, the extra £40,000 could fund the deposit on another £200,000 property. It still leaves £10,000 to find on a second £250,000 property. A lender that requires the deposit to come from savings would rule out this route. Drawing £40,000 increases cash and debt together, leaving the owner's net wealth unchanged until prices or income change. Credit can lift prices and higher prices can support further credit.
 
 ## When does speculation amplify a rise?
 

@@ -35,7 +35,7 @@ Collect only records needed to resolve the comparison. Permit correction, restri
 
 ## Would a simpler intervention reach the same orders?
 
-In [the district with 100 orders](../choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md), 20 missed the deadline. Suppose eight failures involved overdue invoices and six concerned credit. If two customers appear on both lists, the maximum number of distinct orders covered by either list is 8 + 6 − 2 = 12. If the other categories were four access failures and two missing parts, all separate, two of the 20 failures now lack an explanation. Investigate them. Do not allocate them to a reform merely to make the totals fit.
+In [the district with 100 orders](../choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md), 20 missed the deadline. Suppose eight failures involved overdue invoices and six concerned credit. If exactly two orders appear on both lists, the lists cover 8 + 6 − 2 = 12 distinct orders. Matching names alone could merge two purchases by the same customer. If the other categories were four access failures and two missing parts, all separate, two of the 20 failures now lack an explanation. Investigate them. Do not allocate them to a reform merely to make the totals fit.
 
 Ask about the two overlapping cases. If early payment removes the need for borrowing, credit adds at most four successes after that change. If a lender must fund the buyer before the invoice can be paid, neither change works by itself for those two. Seek comparable transactions where each remedy operates alone. The appropriate sequence depends on the direction of the dependency.
 

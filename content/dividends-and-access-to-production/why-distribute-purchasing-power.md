@@ -28,6 +28,8 @@ Change the example. Everyone has £10 and buys ten. The baker earns enough to pa
 
 Now let a wealthy customer buy the last twenty loaves for a banquet. Sales reach 100 in the first example too. An authority watching total spending could reasonably leave it alone. Securing the families' access would require changing who obtains bread or increasing supply. An extra £20 for the town to bid with cannot settle who should give way.
 
+A hotel could offer to take only the loaves left at closing. Reserving twenty until the families can collect then costs the hotel first choice. The baker still needs an agreement covering late collection and unsold stock. Ask who can release the reservation if a family cannot travel. A right that lapses before anyone can use it leaves the original problem intact.
+
 ## Is a minimum owed to people who could work?
 
 A reliable minimum gives someone time to turn down unsafe work, leave an abusive household, recover, study or provide care. A person who never needs to claim it still gains an option. A society can insure against risks that people cannot foresee or cover individually. Children and people already unable to earn also need a basis for access when they have had no opportunity to contribute to an insurance pool.
