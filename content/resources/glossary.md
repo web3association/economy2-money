@@ -57,16 +57,17 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Fiat money | Money with no general right to redeem it for a fixed quantity of a commodity. [Acceptance, public obligations and policy](../monetary-systems-and-monetary-policy/fiat-money-taxation-and-public-authority.md) can support its value. |
 | Financial liquidity | The ease of trading or raising funds when needed. Market liquidity concerns the size, speed and price of a trade. Funding liquidity concerns the ability to [meet payments on time](../implementation-and-transition/how-can-access-to-credit-be-maintained.md). |
 | Flow | A quantity measured over a period, such as £500 of wages in a week. Compare the [balance at the end of that week](../the-distribution-of-purchasing-power/income-wealth-and-purchasing-power.md). |
-| Fractional-reserve banking | A bank holds less settlement money than the deposits it owes. The fraction alone cannot tell us [how much the bank can lend](../money-creation-banking-and-credit/what-limits-money-creation-and-lending.md). |
+| Fractional-reserve banking | A bank holds less settlement money than it owes on deposits payable on demand. The fraction alone cannot tell us [how much the bank can lend](../money-creation-banking-and-credit/what-limits-money-creation-and-lending.md). |
 | Free banking | An approach allowing [competing banks to issue money](../monetary-systems-and-monetary-policy/free-banking-and-competing-currencies.md) under their own responsibility, often with a shared settlement asset. |
-| Full-reserve banking | A rule requiring [matching settlement assets](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md) for the full amount of specified deposits. The rule leaves open who can issue the settlement asset. |
+| Full-reserve banking | A rule requiring [one unit of settlement money](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md) held separately for every unit customers can spend or withdraw at face value on demand. The rule leaves open who issues the settlement money. |
 | Fungible | Made up of interchangeable units, so one unit is equivalent to any other unit of the same asset. Money is normally fungible. |
 | Genesis allocation | The initial distribution of network coins created when a network launches. It often funds early development, contributors and a treasury. |
 | Governance | Who can make, implement, review and change [the rules of a system](../choosing-a-monetary-system/who-should-govern-monetary-systems.md) and how those affected can challenge a decision. |
 | Guaranteed minimum income | An undertaking to bring the resources of those covered up to [a specified minimum](../dividends-and-access-to-production/basic-income-and-guaranteed-minimum-incomes.md). |
-| Hoarding | Deliberately holding back spending to keep money available. Its consequences depend on why the money is held and how others respond. |
+| Hoarding | Deliberately withholding money from circulation. An [idle balance](../saving-liquidity-and-interest/saving-hoarding-and-investment.md) alone cannot establish intent. |
 | Holding charge | A charge for retaining a balance over time, also called demurrage. [Where the proceeds go](../money/what-should-happen-to-the-proceeds.md) is a separate choice. |
 | Holding period | The time between receiving a balance and spending, transferring or redeeming it. Compare [who holds the balance next](../superintelligence-and-money/automated-asset-switching.md). |
+| Idle balance | Money someone keeps available without spending or committing it over the period in question. It may be [a necessary reserve](../saving-liquidity-and-interest/why-do-people-hold-money.md). |
 | Incidence | [Who ultimately bears a cost](../money/who-creates-money.md), allowing for changes in prices, fees and other terms. |
 | Income | A flow of earnings, receipts from assets and transfers over a period. A loan can increase spendable funds while leaving income unchanged. |
 | Inflation | A rise in a general price index over a period. |
@@ -113,7 +114,7 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Purchasing power | What a unit buys at prevailing prices, or [what someone can afford](../the-distribution-of-purchasing-power/income-wealth-and-purchasing-power.md) with the resources available by a given date. |
 | Real amount | An amount expressed in purchasing power. If prices double, [£100 buys as much as £50 did](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) at the original prices. |
 | Real credit | Douglas's term for the ability of a community to supply goods and services where and when they are wanted. |
-| Real interest rate | The change in purchasing power after allowing for interest and the change in prices over the same period. |
+| Real interest rate | The change in purchasing power after allowing for interest and changes in prices over the same period. [A zero nominal rate can yield a real gain](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend). |
 | Redemption | Giving up a claim to receive what its issuer promised. [Selling to a dealer](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md) instead passes the claim to another holder. |
 | Redenomination | Expressing an existing amount in another unit. [Changing the unit](../implementation-and-transition/what-happens-to-existing-savings-wages-and-debts.md) can leave the terms unchanged even though the number is different. |
 | Reduced rate | A lower charge for [a qualifying balance or commitment](../money/exemptions-thresholds-and-reduced-rates.md). A lower rate can apply to a band of balances or to a particular use. |
@@ -124,6 +125,7 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Seigniorage | The benefit an issuer obtains from supplying money. Distinguish [the value issued from the income earned](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) after costs. |
 | Settlement | Completing a payment or discharging an obligation through the agreed transfer. [Two banks can settle with one another](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md) after their customers have sent payment instructions. |
 | Settlement finality | The point at which [a transfer or discharge of an obligation](../implementation-and-transition/how-should-monetary-reforms-respond-to-failure.md) becomes unconditional and irrevocable under the applicable rules. |
+| Singleness of money | One pound in a completed payment is [accepted at the same value](../superintelligence-and-money/what-if-digital-money-loses-trust.md) as a pound from another issuer within the same currency. |
 | Smart contract | A program deployed on a Web3 network that runs according to predefined rules when users submit relevant transactions. |
 | Social Credit | C. H. Douglas's proposals to align financial claims with productive capacity, including a national dividend and compensated prices. |
 | Social wealth fund | A [portfolio held for a community](../dividends-and-access-to-production/social-wealth-funds-and-productive-assets.md). Returns can be distributed, used for services or reinvested for future members. |

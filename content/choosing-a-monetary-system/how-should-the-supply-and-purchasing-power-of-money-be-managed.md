@@ -1,10 +1,26 @@
 ---
-description: "How price and spending targets respond to the same shocks, which tools to use and how to correct a mistaken diagnosis."
+description: "How demurrage changes the choice between stable, falling and rising prices, and how to respond when incomes or production fall."
 ---
 
 # How should the supply and purchasing power of money be managed?
 
-Protect people's ability to plan around the value of money. In an economy with a credible low inflation target, keep that reference and allow time to adjust after shocks. Publish the intended path back, what is happening to total spending and employment, and how the choice affects borrowers and savers. Change the framework where a different promise would protect agreements and access to work more reliably.
+Aim for **stable or gradually rising purchasing power per unit of money** over time. Let improvements in production bring moderate falls in prices where earnings and obligations can adjust. Prefer broadly stable prices where fixed debts, fragile demand or inflexible wages make even a gradual fall costly. Avoid engineering a fall in prices by cutting spending while people are losing work.
+
+## Why pair demurrage with stable or gently falling prices?
+
+A family keeps £1,000 for a year in case the roof needs repairing. Assume no interest or other charges. Demurrage at an illustrative 5% leaves £950. If prices rise 2%, that buys about £931 worth of last year's goods. If prices fall 3%, it buys about £979. The family pays the same £50 in each case. The second path leaves more reason to accept and keep the currency for bills while preserving a cost to leaving the money idle.
+
+The [two effects can cancel](../money/demurrage-inflation-and-monetary-issuance.md#which-inflation-rate-costs-a-saver-as-much-as-a-charge). With a 5% fall in prices, £950 buys the whole original basket. A larger fall rewards waiting in real terms. Aim to keep a modest cost on passive balances under ordinary conditions. The issuer cannot guarantee the return on each household's basket or identify a precise price path in advance.
+
+**Why would anyone still favour modest inflation?** It gives more scope to cut interest rates when cash earns zero and makes it easier to reduce some wages relative to others without cutting anyone's pay in pounds. [The European Central Bank explains these arguments](https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.en.html). A charge that also reaches cash and close substitutes can make [negative rates more acceptable to lenders](how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend). Free conversion to uncharged notes or foreign money limits that effect. Wage adjustment and the burden of fixed debts remain real concerns.
+
+Where earnings can hold up, allowing productivity gains to reach buyers through lower prices avoids adding a second cost to holding the currency. Where employment and debt service would suffer, favour stability. Keep an existing inflation commitment during an orderly change if departing abruptly would do greater harm. Consider a continuing positive target only if it protects jobs and agreements better even after allowing for the extra cost to holders and the risk of switching currencies.
+
+## How much spending would support that aim?
+
+Suppose 100 units sold for £1 each. Better methods now allow 105 sales. Stable prices would mean £105 of spending. A 3% price fall would mean 105 × £0.97 = £101.85. Receipts can rise while goods become cheaper. If spending instead falls to £90, the same £0.97 price attracts orders for only about 92.78 units. Investigate the missing orders before celebrating cheaper goods.
+
+Neither £105 nor £101.85 tells the issuer how much money to create. People can make more payments with the same units, hold bigger reserves or switch currencies. Track the balances people choose to keep, the payments they make and what producers can deliver. [Reusing money and issuing it](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) have different consequences for the next holder.
 
 ## Which promise should people rely on?
 
@@ -12,7 +28,7 @@ An inflation target guides future changes in prices. A price-level target promis
 
 A rule fixing the quantity of money is easier to state. If people want to hold twice as much between payments, the same stock may support much less spending at yesterday's prices. A [commodity standard](../monetary-systems-and-monetary-policy/commodity-money-and-commodity-standards.md) or a cap may restrain a government otherwise likely to overissue. Its holders accept the adjustment through prices, credit, earnings or employment. Competing substitutes can still expand. A promise to convert into another currency brings that issuer's policy and [the cost of defending the conversion](../monetary-systems-and-monetary-policy/exchange-rates-and-the-movement-of-capital.md).
 
-Consider a one-good economy producing 100 units at £1. Next year the expected output is 102 and the intended price £1.02. Expected spending is £104.04. Compare what hitting each target exactly would require. The figures describe destinations under fixed quantities. Actual policy can change quantities and takes time.
+Consider a one-good economy producing 100 units at £1. For comparison, take an existing 2% inflation target. Next year the expected output is 102 and the intended price £1.02. Expected spending is £104.04. Compare what hitting each target exactly would require. The figures describe destinations under fixed quantities. Actual policy can change quantities and takes time.
 
 | Next year's output | Spending at £1.02 each | Price at £104.04 of spending |
 | ---: | ---: | ---: |
@@ -44,6 +60,10 @@ Even a stable average price path can leave a family short. Keep a way to meet an
 
 ## Which instrument reaches the problem?
 
+With [fully backed payments](who-should-create-money.md), ordinary lending moves money from one holder to another. A bank with an excellent applicant may need funding even when nobody needs more currency overall. A country can also need more units for payments while households are unwilling to take on debt. Let competing lenders judge individual projects. Give the issuer responsibility for aggregate supply, a published price objective and a duty to explain who receives each issue and how it can be withdrawn.
+
+Keep the [holding charge predictable](../money/exemptions-thresholds-and-reduced-rates.md#how-should-the-rate-change). Raising it whenever prices fall risks pushing people out of the currency just when they need reserves. Revisit it if the return to waiting changes persistently. Keep the budget for essential services independent of how much new money is warranted.
+
 Use [settlement liquidity](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md) for a temporary inability to pay across banks. Adjust the policy rate where financing costs and saving choices can change spending in time. Buying assets can lower longer-term yields when short rates have little room, but the initial effect may favour asset owners. Tightening lending rules against concentrated leverage can be preferable to curtailing sound investment everywhere.
 
 A transfer can reach buyers who cannot borrow and have immediate needs. Compare redirecting existing expenditure, borrowing, direct provision and [new issuance](should-everyone-receive-a-dividend.md). If the extra money will be wanted only briefly, a loan that expires may be easier to reverse. A permanent payment needs continuing funding. In a currency union a local authority must use resources it can raise or obtain by agreement. It cannot promise a change in the common policy rate.
@@ -54,4 +74,4 @@ Publish the diagnosis and its strongest rival. Set a date to check orders, spare
 
 If orders return but fuel deliveries do not, end general stimulus and switch to supply and hardship measures. If a presumed shortage turns out to be unwanted inventories alongside falling employment and weak orders, reconsider tightening. Set out who can [withdraw additional money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md), what assets or revenue would be used and whose balance sheet bears losses.
 
-Retain the existing target while it commands trust and the authority can explain temporary departures. A level path merits adoption if accumulated misses repeatedly undermine contracts and a credible return is feasible. Favour a nominal income path if protecting receipts through recurrent supply shocks consistently outweighs the greater variation in living costs. Test that judgement against the same history, including the periods in which the alternative performs worst.
+Announce the measure of prices, time horizon and treatment of past misses before changing the target. Publish how far incomes, employment, loan terms and arrears can depart from expectations before policy is reviewed. A level path can protect long contracts from repeated surprises. Favour a nominal income path if protecting receipts through recurrent supply shocks consistently outweighs the greater variation in living costs. Test that judgement against the same history, including the periods in which each alternative performs worst.

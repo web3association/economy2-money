@@ -47,6 +47,8 @@ How did the authority obtain the £100 in the first place? Keep the banking arra
 
 A later central bank purchase of the bond is another transaction. Record who sells it. Calling all public spending money creation would hide these differences. [Compare the entries for seven £100 operations](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) to see which change spending balances, bank reserves and the net claims of the private sector. Whether a government can arrange any particular sequence depends on its monetary institutions.
 
+Under [one-for-one backing](../choosing-a-monetary-system/who-should-create-money.md) the bank cannot use the money reserved for its customers to buy the bond. It needs funds of its own or money committed by investors. Identify who gave up the first £100 of spending power before crediting the grant with an increase in the money supply.
+
 ## Can the first buyer benefit at other people's expense?
 
 Suppose a shop has 100 loaves at £1 each and can bake no more today. A new customer with a £20 payment buys 20 before the regular customers arrive. With fixed prices, the last customers may find the shelves empty. With a single auction before anyone buys, the extra bidding could instead increase the price for everyone. With an idle oven and willing staff, the shop could bake 20 more.

@@ -53,6 +53,16 @@ Suppose the outgoing issuer owes 1,000 units. Holders pledge 200 of those units 
 
 Rehearse a missed conversion, a late wage and a request to redeem through both routes. Offer a way to claim later for people who were offline. Compare retaining the old issuer and changing just the software. Where the old issuer cannot pay, [decide whose claim is reduced](how-should-monetary-reforms-respond-to-failure.md) before promising an exchange at face value. A new token on the same ledger may inherit the same outage. Test payments through an independent service as well.
 
+## What if nobody owes the coin's face value?
+
+A network can split while the shops and farms using it remain in business. Compare an issuer's [redeemable token on two networks](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) with a coin that carries no promise of redemption. In the second case the community can agree which balances the new service recognises. That agreement alone supplies no pounds, grain or guaranteed exchange rate.
+
+Suppose a mechanic has finished a repair and the farmer owes 100 coins. No payment has been attempted. The community splits and the farmer receives 100 units on each successor network. One unit trades for 70p on the first and 20p on the second. Assume the mechanic can sell at those prices without fees. The farmer can offer £70 of immediate purchasing power on one network, £20 on the other or £90 across both. Two entries of 100 tell the mechanic little about the value of the repair.
+
+Change just the invoice. If it promises £100 with the option to pay in coins at the day's rate, handing over both balances leaves £10 due. If it instead promises 100 coins on a specified successor and the mechanic agreed to accept those units in full, the mechanic carries the change in value. If it names only the old network, establish what was agreed, seek a new agreement or take the dispute to an independent decision maker with authority to hear it. A majority of coin holders may have a strong interest in the outcome.
+
+Before switching, check a paid invoice as well. A farmer who can show that the original bill was settled needs a way to challenge a second demand even if the replacement starts from an earlier date. Separate [a dispute over the original payment](how-should-monetary-reforms-respond-to-failure.md#which-transfers-can-be-reversed) from any claim for compensation. Publish what the replacement service will honour and how a former user can make a claim without joining it.
+
 ## When should the old route stay open?
 
 Count all eligible users, payments submitted and refused, recoveries, duplicate entries, support delays and bills settled before the relevant deadline. Compare charges after subsidies and investigate groups worse served than before. Have an independent team reconcile the ledgers and test that an operator cannot inspect unrelated purchases or keep acting after authority is withdrawn.

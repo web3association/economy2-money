@@ -85,9 +85,9 @@ Those arrangements can match revenue before behaviour changes. The lender's fund
 
 ## Which change is justified first?
 
-For a country with functioning regulated banks, retain deposit creation while improving payment protection, competition and access to productive finance. Require providers selling custody to demonstrate that the promised assets are available. A new voluntary currency offering redemption can reasonably start with matched backing where users would otherwise bear opaque lending risks.
+Prefer [one-for-one backing of spendable balances](../choosing-a-monetary-system/who-should-create-money.md) in the settlement currency, segregated for customers. A new provider can adopt it immediately. For an existing bank, convert in stages as replacement funding becomes available. Apply the same holding charge to outstanding fractional-reserve deposits, crediting charges on their backing. Protect those accounts and keep owners exposed to loan losses during the transition.
 
-Reconsider wider separation if recurring bank failures impose high public costs despite credible supervision and a replacement can sustain working capital through a downturn with less public exposure. Measure rejected sound applications, rates, losses, concentration of lending decisions and migration to cash-like substitutes. Make the public advance and its repayment schedule explicit before converting the first account.
+The case for ending deposit creation rests on insulating payment balances from credit losses and allowing the issuer to judge the need for money separately from lenders' demand for funds. [Demurrage changes what savers may offer](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend). Measure rejected sound applications, rates, losses, concentration of lending decisions and migration to cash-like substitutes. Make any public advance and its repayment schedule explicit before converting the first account. Direct accounts at the issuer remain a separate choice.
 
 [Two ways of funding the next loan](../evidence-and-open-questions/modelling-alternative-monetary-systems.md) leave customers with the same £920 to spend. In one case borrowers obtain £60 and in the other £100. Check the credit offers as well as the money stock.
 

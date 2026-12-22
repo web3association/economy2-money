@@ -6,7 +6,7 @@ description: "Calculate what each person could receive if demand for money grows
 
 A town of 100 people uses 100,000 units of money. A 1% charge on balances could collect 1,000 units a year. Can the town promise everyone ten units a year for food?
 
-It could make the first payment if it collects the full sum, has no costs and wants to keep the same amount of money in use. If it needs to withdraw 1,000 units that year, the same collection leaves nothing to distribute.
+The town can make that first payment if all 1,000 units are available. It needs a dependable source for every future payment too. Suppose the town needs 800 to run an essential rescue service and wants to keep the same amount of money in circulation. Paying the crews puts 800 back into circulation. That leaves 200 for a dividend, or two units each before collection costs. Paying ten each as well would require another 800.
 
 ## How much money should stay in circulation?
 
@@ -16,7 +16,7 @@ Production growing by 3% would give no automatic warrant for issuing 3% more mon
 
 ## What the charge adds
 
-**Demurrage** is a charge for holding money over time. Here it applies at 1% a year to eligible balances averaged over the year. Collect it once at year end. Assume a single issuer, no other creation or repayment of money, no cost of collection and no treasury balance carried over. Count units held by the public immediately before collection and after distribution.
+**Demurrage** is a charge for holding money over time. Here it applies at 1% a year to eligible balances averaged over the year. Collect it once at year end. To find the largest possible dividend, assume the town already pays for its services from other revenue. Assume a single issuer, no other creation or repayment of money, no cost of collection and no treasury balance carried over. Count units held by the public immediately before collection and after distribution.
 
 If the town collects 1,000, people hold 99,000 until it pays something back. To end at 103,000 it can distribute 4,000. Of that, 1,000 replaces what it took and 3,000 is a net increase. Whether the town cancels the receipts and issues again or transfers them through its account, the public ends with the same total.
 
@@ -55,7 +55,7 @@ A reserve can smooth a bad year. Saving 600 from an earlier windfall can replace
 Take the first row again and set aside the 1,000 returned from charges. What is the best use of the additional 3,000?
 
 * **A grant.** Each resident gets 30 and owes no repayment. This can reach households that cannot borrow or would use another loan to repay an old one. Some will save or repay debt. A payment to everyone can meet a deadline that detailed eligibility checks would miss.
-* **A loan.** A mill short of working capital can buy grain now. Repayment can remove the money later. The issuer must assess default risk and decide which firms qualify. A loan does little for households permanently unable to pay.
+* **A loan.** A mill short of working capital can buy grain now. Repayment to the issuer can remove the money later. Repaying a lender who advanced existing units passes them back to that lender. The issuer must assess default risk and decide which firms qualify. A loan does little for households permanently unable to pay.
 * **An asset purchase.** A seller exchanges a bond for a more spendable balance. The issuer acquires something it can resell, subject to losses. This can help a stalled market while leaving the people short of bread untouched. Count the income on the acquired asset only if the issuer actually obtains it.
 * **Ordinary public spending or transfers.** Use existing revenue or borrowing to direct help towards need. If a separate monetary operation supplies the extra balances, show that operation too. Do not credit the transfer with both redistributing existing income and independently creating the same sum.
 * **Wait.** If the apparent increase in demand is short-lived, accepting a temporary change in spending or using a reversible facility may be cheaper than arranging a later withdrawal. Waiting can also turn a temporary fall in orders into closures.
@@ -66,4 +66,4 @@ The initial 3,000 is the same only for routes that actually create that amount. 
 
 Consider a direct dividend where expansion is warranted, a broad payment is the best way to reach people and an authorised means of [withdrawing money later](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) exists. Publish who decides the amount, who qualifies, who can challenge a missed payment and what happens if prices or demand depart from expectations. Separate the power to determine monetary conditions from the political choice of beneficiaries.
 
-Without a case for expansion, compare sharing [actual proceeds](../money/what-should-happen-to-the-proceeds.md) with a simpler transfer funded from existing revenue. A successful dividend alone gives no reason to impose a holding charge. Keep any new demurrage scheme to a reversible trial with essential balances protected. Budget for the [minimum income](basic-income-and-guaranteed-minimum-incomes.md) to continue even when both available payments are zero.
+Use the proceeds of a national holding charge [first for essential public services](../money/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first). If a surplus remains, compare a dividend with funding wider public goods. A useful dividend alone cannot establish [why holding money should carry a charge](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md). Budget for the [minimum income](basic-income-and-guaranteed-minimum-incomes.md) to continue even when neither new issue nor charge receipts provide a dividend.

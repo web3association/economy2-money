@@ -47,7 +47,7 @@
 
 * [Storing value and the cost of storage](content/saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md)
 * [Why do people hold money?](content/saving-liquidity-and-interest/why-do-people-hold-money.md)
-* [Saving, hoarding and investment](content/saving-liquidity-and-interest/saving-hoarding-and-investment.md)
+* [Saving, idle balances and investment](content/saving-liquidity-and-interest/saving-hoarding-and-investment.md)
 * [What makes up an interest rate?](content/saving-liquidity-and-interest/what-makes-up-an-interest-rate.md)
 * [Waiting, productivity and time preference](content/saving-liquidity-and-interest/waiting-productivity-and-time-preference.md)
 * [Liquidity and the value of holding money](content/saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md)
@@ -129,6 +129,7 @@
 * [What happens when human labour becomes less necessary?](content/superintelligence-and-money/what-happens-when-human-labour-becomes-less-necessary.md)
 * [Who benefits from increasingly abundant production?](content/superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md)
 * [Could superintelligence coordinate an economy without money?](content/superintelligence-and-money/direct-exchange.md)
+* [What could P = NP change about money?](content/superintelligence-and-money/what-if-digital-money-loses-trust.md)
 * [Why would people pay for something that costs nothing to produce?](content/superintelligence-and-money/paying-for-free-goods.md)
 * [Could energy or computing capacity serve as money?](content/superintelligence-and-money/energy-and-computing-credits.md)
 * [What happens when financial agents manage our money?](content/superintelligence-and-money/automated-asset-switching.md)

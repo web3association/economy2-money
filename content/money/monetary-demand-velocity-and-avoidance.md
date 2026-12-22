@@ -8,6 +8,12 @@ A shop accepts 1,000 local units each week and immediately exchanges almost all 
 
 How much a currency is used for payments, how much people choose to keep and how readily they can leave it are different questions. A holding charge can make the first number rise while the other two deteriorate.
 
+## When is moving money the point?
+
+Paying a supplier, financing new equipment or committing funds to a lending pool can be the intended response to a charge. Buying an existing asset also passes money to its seller. Follow the seller's next decision and the buyer's new rights. The sale of an existing workshop can put it in more capable hands, but a bid for the only access road can leave others dependent on a new owner.
+
+A different result arises if an intermediary gives the seller a transferable receipt that functions just like the currency, promises immediate redemption and absorbs the charge for selected customers. Ask what funds the promise, whether customers retain the same ability to pay and [which claim is charged](who-creates-money.md). The important distinction is what access and risk actually change.
+
 ## When does switching pay?
 
 Suppose a household normally keeps £1,000 available throughout the year. A 5% annual charge costs £50. An automatic service can leave £100 available and place the other £900 in an uncharged asset, converting back as bills arrive. Assume the two assets keep their value, earn no interest and can be exchanged on time. The remaining balance costs £5 a year. That leaves £45 to pay for the service before all the savings disappear.
@@ -30,7 +36,7 @@ A household may also lose money by waiting for conversion. Suppose there is a on
 
 Suppose the dealer sells £9,000 worth over the year and carries that £900 average inventory. It needs £45 ÷ £9,000 = 0.5% of sales to cover the charge alone. If sales fall to £3,000 at the same inventory the figure rises to 1.5%. Buying at 99.5p and selling at £1 yields half a penny per unit before other costs. The difference between the two quotes is the **spread**. At the wider spread the dealer might buy for 98.5p. Recalculate the household's saving using the price it actually gets. Do not add a second fee if the quoted price already includes it.
 
-**The issuer redeems it.** If the issuer pays out £900 of assets and cancels the units, the chargeable stock falls. Check whether the assets are [available at the time of redemption](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md). A bank customer using deposits to [repay a bank loan](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) can also reduce the stock.
+**The issuer redeems it.** If the issuer pays out £900 of assets and cancels the units, the chargeable stock falls. Check whether the assets are [available at the time of redemption](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md). Where lending creates deposits, a customer using them to [repay the lending bank](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) can also reduce the stock. Under [full backing](../choosing-a-monetary-system/who-should-create-money.md), a lender recovering existing units takes over the cost of holding them until the next transfer.
 
 **Nobody wants it at the old price.** With a fixed quantity, the price people offer may fall until someone is willing to hold it. A fixed stock of 1,000 tokens charged at 5% still yields 50 tokens if all remain covered. At £1 each those buy £50 of work priced in pounds. At 60p each they buy £30. For costs contracted in the token itself, examine what suppliers request at renewal and whether they continue supplying.
 
@@ -76,4 +82,4 @@ Report required, restricted, dealer and freely accessible balances separately. S
 
 A variable rate could respond when spending falters. But announcing a future increase may bring conversions forward, and a fall in measured velocity may reflect people taking sensible precautions. A rate increase during a shortage can make a sudden rush more damaging. For a trial, keep the rule predictable, predefine a review date and permit an immediate suspension if people lose access to essentials.
 
-Judge the result by completed trades, the terms offered to sellers, the cost of conversion, the distribution of losses and the reliability of payment through a shock. If the principal result is a smaller stock of voluntary balances and wider spreads, compare [improving the seller's ability to wait directly](other-ways-to-improve-peoples-ability-to-wait.md).
+Judge the result by dependable purchases through a shock, the terms sellers obtain, voluntary use, conversion costs and who controls spendable balances over time. If dealers acquire most of the money, compare their market power with the position before the change. [Reconsider the rate and reductions](exemptions-thresholds-and-reduced-rates.md#how-should-the-rate-change) when equivalent balances escape the charge or essential payments suffer.

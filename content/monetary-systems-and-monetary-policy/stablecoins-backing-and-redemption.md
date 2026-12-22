@@ -18,6 +18,14 @@ An eligible dealer can buy tokens for 97p and redeem for £1. At a cost of 1p pe
 
 Check the actual terms. For example, [Circle's USDC terms](https://www.circle.com/legal/usdc-terms) distinguish holding a token from having an eligible Circle Mint account in good standing for direct redemption under those terms. A secondary market price reflects what a buyer will pay now. It can move even when the issuer's formal promise is unchanged.
 
+## Which holder can redeem?
+
+Keep the full £1,000 available in cash. Two parties each claim the same 500 tokens. The network agrees which account received them, but the earlier holder disputes permission to transfer them. The other 500 tokens are undisputed.
+
+Subject to the terms, honour the undisputed claims and preserve £500 pending a hearing. Paying all three claims in full would require £1,500. A separate guarantee could supply the extra £500. The issuer would still need to establish who ultimately bore the loss.
+
+The [Financial Stability Board's recommendation 9](https://www.fsb.org/uploads/P170723-3.pdf#page=13) calls for a robust legal claim and timely redemption for users of global stablecoins. Inspect who actually owes what under the agreement. A directly held network coin without a redemption promise may have no comparable debtor. A trading platform may owe its customer something different from what the network recognises.
+
 ## When selling reserves creates the loss
 
 Suppose all 1,000 holders have equal direct claims of £1. The reserve contains £200 available immediately and bills that pay £800 in a month. Assume the bills will pay in full but a hurried sale today yields only 80p per pound due. Ignore interest and costs. The unusually large discount makes the consequences easy to see.
@@ -64,6 +72,14 @@ The deposit exposure was real. Treating the whole $3.3 billion as a realised los
 Dai offered facilities that exchanged it at a fixed rate against USDC and other stablecoins. [Du, Sonawane and Watsky reconstruct the weekend of the bank failure](https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html). As holders sought a way out of USDC, those facilities ran short of alternatives and Dai also traded below a dollar. The link ran through the terms of exchange, even though the second currency had no direct deposit at the failed bank.
 
 Suppose a facility holds 100 units of a second coin available at one for one. Holders offer 140 units of the troubled coin. The first 100 can leave on the stated terms. The last 40 need another buyer or a replenished facility. The example isolates a limit on capacity. It cannot tell us the price of either currency in that episode. A fallback is only as independent as the reserves, trading facilities and operators it needs in a crisis.
+
+## Can a fully backed token escape the charge?
+
+Suppose 1,000 tokens promise one pound each on demand and the provider sets aside £1,000. Demurrage at 5% leaves £950 after a year. Deduct 50 tokens from the customers in the same proportions and the remaining 950 are still backed at £1 each. Show the £50 already collected on the backing. Taking another £50 for the same holding would charge twice.
+
+Keeping all 1,000 tokens redeemable requires someone to supply £50. A subsidy from the provider can preserve full backing while leaving customers free to keep money indefinitely at no cost. Identify who pays, how long it can continue and whether it creates a privileged route around the [holding rule](../money/who-creates-money.md#which-balances-should-the-rule-cover). If the reserve consists of another token, trace the claim to the final settlement asset.
+
+A wallet promising immediate redemption of charged currency should segregate one accessible unit for each unit due. A fund that lends the backing or pledges it as stake must identify who waits or bears a loss. A high quoted market value cannot guarantee that the funds will be available on demand.
 
 ## When is a token suitable for ordinary bills?
 

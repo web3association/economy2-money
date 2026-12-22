@@ -23,6 +23,30 @@ The net proceeds match a [card payment charging the seller 1%](../exchange-and-t
 
 If Alice pays the network fee, Bob can receive the full £2. If a wallet pays it, check what the wallet charges or earns from other transactions. If a network charges simply for holding its coin, the rule reaches Bob's ten coins. A separate 1% annual charge on his unchanged 1,000 trading tokens would cost another ten tokens over a year at a simple rate. Either charge could exist without the other.
 
+## Which treasury receives the charge?
+
+Suppose the trading tokens in Bob's wallet are units of a national currency. The ten tokens collected over the year go towards the nation's essential public services. The fee of 0.01 coin was the price of recording one sale. A holding charge on Bob's network coins would be a third payment, due even if he made no sales.
+
+The [network treasury](../money/what-should-happen-to-the-proceeds.md#what-should-a-web3-network-fund-first) uses its coin receipts to pay for secure operation, maintain the protocol and improve the network and its ecosystem. Only then should it consider wider public goods. A country can move its currency to another ledger and still have the same public services to pay for.
+
+## When should a coin carry demurrage?
+
+Start with what the coin does. A network can record payments in another issuer's currency and charge a fee for using space. It may have no reason to create money of its own. A bond that an operator must forfeit for breaking the rules can serve a specific purpose without ever becoming a currency.
+
+Now suppose traders need the same coin to settle bills and it can also be used to direct the network. A few owners can keep a large share indefinitely while other people pay enough in fees to run an excellent service. Even free transfers leave that ownership intact. For shared money, [apply a predictable holding charge](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) where it curbs that advantage at reasonable cost while protecting privacy and emergency balances. Use the receipts for the network. A balanced budget can leave the advantage intact. If traders can settle in other money just as easily, check whether the remaining holders still have that power before continuing the charge. Decide separately whether scarce capacity needs a usage fee and whether the voting rules give owners too much power.
+
+Take a million coins, of which one holder owns 400,000. Suppose a year's charge on unchanged balances collects 10,000. The holder contributes 4,000. After the treasury pays for work, the holder has 396,000 if others earn every contract, 400,000 if it earns 4,000 and 406,000 if it earns them all. That gives it 39.6%, 40% or 40.6%. If the treasury instead destroys all 10,000, 396,000 out of 990,000 is still 40%. The supplier earned those payments by doing work. Check the price and quality of the work, control of delegated votes and ownership of suppliers as well as balances.
+
+[Issuing new coins to operators](../money/demurrage-inflation-and-monetary-issuance.md#two-ways-to-give-bob-the-same-share) could reproduce the change to 39.6% at the time of distribution. The matching issue is 1,000,000 × 0.01 ÷ 0.99, about 10,101 coins to other people. The original holder then has 400,000 out of about 1,010,101 coins. That is attractive when the network also wants more units. Demurrage can continue even when the desired stock is unchanged. If every contract and price adjusts with the unit, the two descriptions can amount to the same rule.
+
+A voluntary account alongside an otherwise identical free one gives a large holder a reason to opt out. Such an offer can test the value of a particular service. It cannot establish the effect of a common rule announced before a coin is issued. Changing an existing coin requires authority, notice and protection for outstanding promises. Compare lost use, wallet concentration and the cost of exit with the continuing benefit. A network can abandon its own coin while keeping the payment service.
+
+## What if the coin rises in value?
+
+At £1 a coin, 100 coins buy a £100 basket. A 2% deduction leaves 98 coins. At £1.05 each they are worth £102.90. If the basket now costs £105 the holder can buy only 98% of it. If it still costs £100 the holder gains 2.9%. A volatile exchange gain differs from a contractual return available year after year at little risk. A network paying operators in coins also needs to check what they can actually sell them for.
+
+Apply the [same return calculation](../money/exemptions-thresholds-and-reduced-rates.md#what-if-the-unit-buys-more) to a holder who delegates stake, earns rewards and borrows against a receipt. Pay for verified operation, capital genuinely exposed to loss and useful availability. Review any discount or guarantee that leaves passive owners a lasting low-risk gain. If the receipt also passes as payment, reconcile it with the coins available for redemption. Locked or forfeitable stake cannot guarantee immediate payment at face value on its own.
+
 ## Which asset should move?
 
 A **network coin** is the native unit of a network. A **token** records a unit, claim or right on top of infrastructure that may also support other assets. Ask what the seller wants to hold and which party owes the next performance.
@@ -76,6 +100,12 @@ An application that changes the number of units in every account, a restriction 
 
 For a contribution discount, ask the shop to check eligibility at purchase. A false certificate can cost the shop the discount. Putting the same test into every transfer could prevent later recipients spending what they earned. A separate service is easier to withdraw if it fails. A rule built into the asset can be valuable where every custodian must respect the same restriction and the rights of subsequent holders are clear.
 
+## Which chain can claim the reserve?
+
+Suppose a community splits over who authorised recent transfers. Each successor network carries forward 100 tokens. The issuer still has £100 in reserve. Accepting a claim for £1 on both copies of every token would promise £200. Recognising only one history could leave a merchant on the other with no payment for goods already delivered.
+
+Set out which evidence the issuer will accept, how merchants can challenge a rejection and who funds any compensation. Stop counting the same reserve as collateral in both places. A successor could trade a [coin without redemption](../implementation-and-transition/how-can-new-payment-systems-be-introduced.md#what-if-nobody-owes-the-coins-face-value) if people independently value it. That choice leaves the [old promises to pay](../superintelligence-and-money/what-if-digital-money-loses-trust.md) to be settled.
+
 ## Which freedoms survive a change of provider?
 
 If every holder has to prove how the units were earned, a payment could reveal relationships irrelevant to the purchase. A public transaction history can make a sensitive purchase visible to a landlord or employer even if the customer's name is absent from the payment itself.
@@ -89,3 +119,9 @@ A shared network has a stronger case where independent organisations need transf
 Imagine a power cut at the token issuer. Operators still record transfers, yet Bob cannot redeem. Now keep the issuer open and stop the ledger. The issuer may have the full £2 in reserve but cannot tell whether Bob has already spent his tokens. Paying him through another channel without checking risks a second claim. A separate bank account funded in advance can cover purchases until the records agree. [Rehearse both failures](../implementation-and-transition/how-can-new-payment-systems-be-introduced.md) before relying on a spare wallet.
 
 Run the comparison in reverse. Keep the same £1 promise and replace the shared ledger with a cooperative's accounts. If Bob still faces the same redemption risk, improving the ledger alone will not fix it. Keep the ledger and replace the issuer. If the same outage still stops payments, a second issuer alone offers little protection. Networks examines when independent operators are worth their cost.
+
+## Can the same money earn more than one reward?
+
+A wallet may offer a receipt for staked coins and accept that receipt as collateral. Its owner might continue to earn staking rewards and qualify for a lower holding charge. Start with the number of coins the owner can recover after fees, penalties and deductions. If the collateral is claimed while the stake is locked, establish who pays and who takes the loss.
+
+Apply the [combined return test](../money/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership) to the asset that people actually use as money. Paying an operator for maintaining the ledger can be justified even when paying a continuing bonus to a passive holder of the currency cannot. Measure any charge on the network coin separately from the rule for the payment token.

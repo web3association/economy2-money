@@ -28,7 +28,9 @@ A transfer to a sound provider could deliver all three promises. The [Bank of En
 
 A token can give access to any of several underlying promises. Check [who can redeem it and when](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md). A market maker willing to buy at a discount provides an exit at a cost. A promise of full redemption next month does little for Friday's rent.
 
-Make a low-cost basic account available without compulsory credit or investment. State the maximum protected amount and when it becomes spendable. Provide a separate route for payroll, client funds or a temporary large receipt where an ordinary limit is inadequate. Charge for unusual guarantees openly. Covering every investor against losses would weaken the incentive to question the risks the bank takes.
+For balances people can spend at face value on demand, [require one unit of settlement money per unit owed](who-should-create-money.md). Keep it legally separate, check total customer liabilities against accessible funds and let a replacement operator take over. If a £1,000 balance and its backing both become £950 after a year's charge, publish the single £50 deduction. A promise to pay £1,000 after collecting the charge from the backing needs £50 from elsewhere. During conversion, keep insurance and transfer arrangements for the remaining deposits.
+
+Make a low-cost basic account available without compulsory credit or investment. State any insurance limit during transition and when the protected money becomes spendable. Apply the backing rule to the full spending balance, including amounts above that limit. Provide a separate route for payroll, client funds or a temporary large receipt where an ordinary limit is inadequate. Charge for unusual guarantees openly. Covering every investor against losses would weaken the incentive to question the risks the bank takes.
 
 ## What happens in a run?
 
@@ -48,11 +50,25 @@ Two cards may depend on the same terminal, power supply or identity check. Cash 
 
 [Sweden's Riksbank](https://www.riksbank.se/en-gb/payments--cash/payment-preparedness/offline-payments/) describes how a compatible physical card and PIN can authorise limited purchases during a communications outage. The terminal stores transactions and submits them later. The shop still needs a working terminal. Someone must cover any purchase the issuer subsequently cannot collect. A long power cut calls for a different arrangement, such as cash or signed emergency orders with limits and agreed reimbursement.
 
+## What if the payment records agree?
+
+The bank opens on Friday. The £600 for rent has gone to a new account. All the bank's records show the same change of payee. The tenant denies asking for it and the landlord has received nothing. The bank holds a pound of settlement money for every pound payable on demand, including the £600 in the receiving account.
+
+A second provider could repeat the transfer to the right landlord. If the first recipient still has the money, someone has to advance another £600. Giving the customer a new login or confirming the reserve total cannot decide who should bear that cost.
+
+Give the tenant a separate way to dispute the change, preserve any agreed protection against late payment and contact the landlord independently. Establish whether the first transfer can still be stopped. If it has settled, decide who can fund an advance, whether it is repayable and how each party can contest a later correction. [Rehearse recovery](../implementation-and-transition/how-should-monetary-reforms-respond-to-failure.md) when several providers share the same evidence. An offline card can help with a connection failure while still relying on the disputed means of approval.
+
 ## What if the provider refuses a legitimate payment?
 
 A system that can stop theft can also block a political opponent or misidentify someone. Limit the data needed for each payment. Make routine purchases possible without disclosing a complete spending history. Retain enough evidence to challenge a debit. Offer an assisted route for someone without a phone, a fixed address or the standard documents, subject to appropriate checks.
 
 Require a specific reason, a time limit, independent review and a way to meet essential bills during a disputed restriction where permitted. Protect the recipient too. A seller needs to know when a payment is final, who bears fraud losses and whether a separate compensation claim can follow. Unrestricted reversal at the buyer's request turns every completed sale into a credit risk for the seller.
+
+## Can people keep cash without making the charge optional?
+
+If £1,000 in an account falls to £950 over a year and exchanging it for notes and back costs £10 in total, the notes save £40 before storage and theft risk. Smaller notes make large sums bulky but leave the saving available to anyone with cheap storage. A wallet provider storing notes for thousands of customers could reopen the same route.
+
+Compare [renewal charges and a published conversion schedule](../money/who-creates-money.md#which-routes-remain-outside-the-system). Renewal needs accessible places to pay. A changing exchange value requires shops to show what a note buys and give correct change during an outage. Test a week of essential purchases without power and a return after a long illness. Keep a workable private way to pay, publish the extent of any exception and check who can use it at scale before depending on the charge.
 
 ## When does a public account earn its cost?
 

@@ -1,0 +1,64 @@
+---
+description: "A cheaper repair, a disputed balance and a choice about who should bear the cost of keeping money usable."
+---
+
+# What could P = NP change about money?
+
+A farmer sells grain to a mill. The mill pays on time and both can see the £100 credit. The mechanic needs £100 for a tractor repair today. The mechanic's bank will accept the farmer's instruction only if someone can independently confirm who can spend the balance. Nobody can do that before sowing starts. Has the farmer been paid?
+
+The price, the debt and the balance can all be expressed in pounds while only some people can use them. The answer matters even if a new method of planning makes the repair much cheaper.
+
+## What would a proof change?
+
+The [P versus NP question](https://www.claymath.org/millennium/p-vs-np/) asks whether every yes-or-no problem with short, efficiently checkable evidence for a yes answer can also be decided efficiently. P = NP would mean it can. Here efficiency means the time required grows at most as a polynomial in the size of the input. A proof of equality would change the mathematical basis for trusting many digital protections. The definition of efficiency allows running times too long for any practical use. A proof alone gives no date for cheaper repairs or unreliable payments. [Stephen Cook explains the distinction](https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf#page=91).
+
+Consider two developments separately. A practical advance lets mechanics schedule work and share spare parts at very little cost. A loss of confidence in widely used digital approvals leaves banks, shops and currency networks unable to rely on their usual evidence of consent. Either could matter without a resolution of the mathematical question.
+
+## Can the farmer afford the repair?
+
+Suppose the mechanic passes on the full £20 saving from better planning. When the payment is disputed, a local buyer will pay £85 in cash for the farmer's entire £100 claim. The buyer can establish the assignment in person, afford to wait and bear the risk of receiving less. Assume the farmer has no other ready money. All figures are illustrative.
+
+| Scenario | Money available today | Repair quote | After allowing for the repair |
+| --- | ---: | ---: | --- |
+| Existing baseline | £100 | £100 | Exactly enough |
+| Computational breakthrough | £100 | £80 | £20 left |
+| Digital trust crisis | £85 | £100 | £15 short |
+| Combined transformation | £85 | £80 | £5 left |
+
+In the last case the farmer can sow, but has surrendered a claim worth up to £100. A tenant selling the same claim to meet a fixed £100 rent is still £15 short. If the only mechanic keeps the saving, the farmer faces that gap too. If nobody can establish even the right to sell the claim, the £85 offer disappears.
+
+The buyer's discount is the price of taking on delay and uncertainty. It tells us little about the general price level. There is a deeper change if shops routinely take £100 of completed payments through one provider for goods that cost £115 through another, even after both payments settle. The [singleness of money](https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system) depends on people being able to treat a pound from either source as worth the same.
+
+## Could better planning reduce the need for money?
+
+Suppose the depot used to keep ten £20 parts on hand so every farm could have a repair immediately. If better forecasting and shared transport let it guarantee the same service with six, the depot can release £80 of working capital as it runs down its stock. Across many depots that could reduce demand for short loans. Test the guarantee in a bad season when several tractors need the same part.
+
+Take the change further. A co-operative might automate its workshop and give each member a right to timely repairs. The farmer no longer needs £100 on the day a tractor breaks down. The co-operative may still need cash for imported parts, and members need a rule for sharing the last one. Compare the cost of membership and the wait for an urgent job with [paying for each repair](functions-of-money.md).
+
+A cheaper repair also lets £100 buy more. If the price of a tonne of grain falls from £100 to £80 as well, a tonne still buys one repair, but the farmer needs a quarter more grain to meet a fixed £100 loan repayment. [Falling prices](what-happens-when-prices-continually-fall.md) can improve living standards while putting some borrowers under pressure.
+
+## What if the split lasts for years?
+
+The mill could offer cash at a lower price for grain. A farmer able to wait can sell elsewhere. One who borrows each spring may have to accept the mill's price, buy from its chosen mechanic and give it first claim on the harvest. A mill with sole access to both districts' payment systems could earn more from changing money than from milling. Compare the prices growers actually receive after conversion and credit costs.
+
+A lender might still finance a repair against independently confirmed grain deliveries. If several lenders can each produce a record giving them first claim to the same grain, a prudent lender might require more security or lend only to established customers. Cheaper assessment of crop prospects could help a new grower while leaving this obstacle intact. Record rejected applications and the cost of credit for new farms alongside losses on approved loans.
+
+Trade can continue on different terms. Local producers might [share equipment directly](direct-exchange.md) or clear debts among themselves, paying only the difference in cash. A parts supplier abroad may accept neither local credit nor an hour on the tractor. Whoever can supply a currency the exporter accepts can set terms for the whole district. A common unit for old debts can survive long after people have switched the money they use to trade and save.
+
+## Who should advance the money?
+
+Take ten farmers with the same £100 claim and a £100 repair. Compare three offers.
+
+* **Lend the shortfall.** If all ten sell for £85, another £150 would complete the repairs. The farmers have given up their claims and still owe £150 plus any interest. This works best for a profitable crop and a short delay.
+* **Buy the claims at face value.** An authorised public fund advancing the whole amount needs £1,000 available now. If it recovers £850 in total it loses £150 before costs. Full recovery leaves only funding and administration costs. Record each transfer of rights independently so the same claim cannot also be paid to the grower.
+* **Arrange the repairs.** If nobody can safely take title, a co-operative could allocate its own workshop time. Decide whose crop is most at risk, publish the rule and hear objections before the final slot goes. The growers keep their claims. The workshop still needs parts and a source of payment.
+
+Prefer an advance against a confirmed claim where the delay is temporary. A standing guarantee at face value could let weak providers pass losses to everyone else. Require providers to contribute to the cost, investigate repeated failures and limit new commitments. Where ownership is contested, fund urgent help separately and let an independent decision settle title. The [Bank of England's exercise](https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/letter/2023/thematic-findings-2022-cyber-stress-test.pdf#page=4) examined alternatives including emergency cash and credit. It gives no estimate of the cost of running a replacement for years.
+
+## Which kind of money would still work?
+
+A fully backed account protects the funds set aside for payment. It can still leave two people claiming the same balance. A public account helps where the issuer can recognise the owner independently and traders will accept the payment. A collection of local banks with separate records and enforceable guarantees may perform better if a national decision could wrongly exclude the entire district. Cash permits immediate local exchange but takes time and money to deliver across borders.
+
+For a [cryptocurrency or token](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md), a community might agree to start again from earlier balances. Growers who delivered grain since then need a way to prove delivery and recover payment. Two successor communities can each recognise a balance. They cannot each collect the same debt from the mill. A coin with no promise of redemption depends on what others still accept for it. Check [which agreement settles an old invoice](../implementation-and-transition/how-can-new-payment-systems-be-introduced.md#what-if-nobody-owes-the-coins-face-value) before treating the new units as payment.
+
+Keep separate ways to pay and [reconsider charging people to hold money](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) if the only reliable reserve now carries a penalty. Judge the replacement by whether an unfamiliar farmer can receive a payment, buy the part and contest a mistake at a reasonable cost without giving a single provider a permanent record of every purchase.

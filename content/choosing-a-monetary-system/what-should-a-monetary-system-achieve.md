@@ -20,6 +20,7 @@ A useful monetary system lets strangers compare offers, agree terms, pay one ano
 | Save without unsuitable risk | Reserves protect people against shocks and coercion | Can a household pay for repairs without risking the rent or lending to a stranger? |
 | Finance worthwhile work on reasonable terms | The ability to produce can precede the means to pay | Can a competent baker with confirmed orders and no property start work? |
 | Refuse exploitative terms | One side's urgent need can confer durable power on the other | Can the grower decline today's low offer without losing the crop? |
+| Keep money available for exchange | A large balance can persist or grow even when every bill is paid on time | Can someone keep a dominant share indefinitely or increase it simply by owning money while others bear the risks? |
 | Prevent control of money from concentrating power | The right to issue, exclude or direct credit can determine who may compete | Can a rival obtain finance or settle a payment without the incumbent's permission? |
 | Keep going through disruption | A useful service can become a common point of failure | Can a second route work while the main operator is offline? |
 | Control their decisions and protect privacy | Records and delegated powers can be used against a participant | Can someone dismiss an agent, challenge a freeze and pay without exposing unrelated purchases? |
@@ -31,7 +32,7 @@ No single measure covers these aims. [Faster circulation](../evidence-and-open-q
 
 A buyer who can wait until fruit is about to spoil may force down the price. A worker with a cash reserve can refuse an unsafe job. Both exercise the same freedom. A policy that makes waiting costly for everyone could weaken the worker first if the buyer can easily switch into another asset.
 
-Give priority to making refusal practical for the party with the least choice. Storage, a competing buyer, access to credit or a dependable income can all change the terms. This judgement rests on the value of consent. Someone facing immediate destitution has little power to contest a demand, even where a formal right to walk away exists. The [case for charging balances](should-holding-money-carry-a-charge.md) becomes stronger where these remedies leave the same people repeatedly able to obstruct exchange.
+Give priority to making refusal practical for the party with the least choice. Storage, a competing buyer, access to credit or a dependable income can all change the terms. This judgement rests on the value of consent. Someone facing immediate destitution has little power to contest a demand, even where a formal right to walk away exists. These measures can give the grower a fair price while leaving the buyer's idle balance untouched. [Charging for time held](should-holding-money-carry-a-charge.md) addresses that separate advantage. Check that the worker can still afford to keep a reserve.
 
 ## How much security can one person demand of another?
 
@@ -53,4 +54,4 @@ Identify who faces the most serious losses and the minimum protection they need.
 
 Prefer the arrangement that preserves worthwhile choices at lower cost where the protections are equivalent. Where the costs buy different rights, make the judgement explicit. A vote on an average fee provides little authority to expose another person's full payment history.
 
-The following choices fit together. People can [share a unit](should-people-share-the-same-currency.md) while choosing different providers, [protect payments](how-should-people-hold-and-exchange-money-safely.md) while retaining bank lending and [share the gains from production](should-everyone-receive-a-dividend.md) without issuing more money. The decisive comparison is between [complete arrangements](which-monetary-arrangements-are-the-most-compelling.md), including what happens when several parts fail together.
+The following choices fit together. People can [share a unit](should-people-share-the-same-currency.md) while choosing different providers, [protect payments](how-should-people-hold-and-exchange-money-safely.md) while banks [lend from committed funds](who-should-create-money.md) and [share the gains from production](should-everyone-receive-a-dividend.md) without issuing more money. The decisive comparison is between [complete arrangements](which-monetary-arrangements-are-the-most-compelling.md), including what happens when several parts fail together.

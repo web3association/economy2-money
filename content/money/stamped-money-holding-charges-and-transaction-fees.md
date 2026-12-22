@@ -67,7 +67,7 @@ An expiry date has a different effect again. A £100 voucher that expires tonigh
 
 ## Which rule fits the purpose?
 
-For a charge intended to change the cost of waiting, a small predictable assessment by elapsed time gives the clearest relationship between a decision and its cost. Use it in a trial only where providers can explain the calculation, protect essential balances and settle final bills on exit. A simple daily measure may be sufficient when overnight movements are rare and the extra precision would cost more than it saves.
+For a charge intended to change the cost of waiting, a small predictable assessment by elapsed time gives the clearest relationship between a decision and its cost. Require providers to explain the calculation, protect essential balances and settle final bills on exit. A simple daily measure may be sufficient when overnight movements are rare and the extra precision would cost more than it saves.
 
 For a service whose cost or congestion rises with transactions, a fee per transfer can reflect that cost. A £1 fee takes 10% of a £10 purchase and 0.1% of a £1,000 purchase. A percentage fee avoids that disparity but charges more for a large payment that may require exactly the same work. Compare both with a subscription or payment from a shared budget where access to small payments matters.
 

@@ -10,7 +10,7 @@ A bank has £100 in reserves. Its customers have £1,000 in current accounts. At
 
 In December 2013 bank deposits accounted for 97% of the money held by the UK public, according to the [Bank of England](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-in-the-modern-economy-an-introduction.pdf#page=2). A rule covering notes and coins alone would have missed most of the balances in that example.
 
-A bank approving a credit line of £1,000 gives a customer permission to borrow. If the customer draws the whole amount into a current account, the bank records [a loan and a new deposit](../money-creation-banking-and-credit/how-commercial-banks-create-money.md). The unused permission, the loan still to be repaid and the balance available today are three different things. Only the last is money in the customer's account.
+In a system permitting deposit creation, a bank approving a credit line of £1,000 gives a customer permission to borrow. If the customer draws the whole amount into a current account, the bank records [a loan and a new deposit](../money-creation-banking-and-credit/how-commercial-banks-create-money.md). The unused permission, the loan still to be repaid and the balance available today are three different things. Only the last is money in the customer's account.
 
 When the customer buys an oven the deposit passes to the oven maker. If the firms use different banks, the first bank may also [transfer reserves to the second](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md). Banks use reserves to settle with one another. The baker cannot spend those same reserves a second time. [Repaying loan principal](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) can reduce deposits again.
 
@@ -76,3 +76,11 @@ Physical cash can stay outside an account charge. Requiring stamps has access an
 A [network coin and a payment token](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) can have separate issuers and separate rules. Paying a fee in the coin to transfer a token leaves open whether the token is charged. Foreign accounts and claims issued outside a participating system can provide further alternatives.
 
 Trying to reach every substitute could require intrusive monitoring or restrictions on withdrawal. If people with the most choice can switch cheaply and the remaining burden falls on households keeping money for rent, that is a reason to reconsider the charge. Compare [protecting necessary balances](exemptions-thresholds-and-reduced-rates.md) with leaving ordinary payments uncharged before extending enforcement.
+
+## Which balances should the rule cover?
+
+Apply the charge once to spendable money, including equivalent claims usable immediately at face value. [Require one-for-one backing](../choosing-a-monetary-system/who-should-create-money.md) of these balances and pass the deduction through transparently. During [conversion](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md), assess remaining fractional-reserve deposits directly with a credit for any charge already paid on the same backing. Continue checking equivalent promises outside banks.
+
+Publish the effective rate reaching each type of customer. Replacing a percentage with account fees can collect the intended amount while removing the incentive and making small accounts expensive. If a provider offers a protected return after the deduction, examine who covers the difference. Use the [same test for staking, lending and collateral](exemptions-thresholds-and-reduced-rates.md#who-bears-the-loss).
+
+Where cash is essential for privacy or outages, compare the cost and accessibility of collecting on notes with a limited exception for small denominations. Count how much can realistically be stored and who can exploit the difference. An account-only charge with unlimited conversion into costless cash cannot deliver the full rule.

@@ -4,7 +4,7 @@ description: "A one-bank economy pays interest on both loans and deposits. Follo
 
 # Does interest require economic growth?
 
-A bank creates £100 when it makes a loan. At 10% interest the borrower owes £110 after a year. Where does the other £10 come from?
+Suppose a bank creates £100 when it makes a loan. At 10% interest the borrower owes £110 after a year. Where does the other £10 come from?
 
 If the whole debt must be paid at once, the borrower has access to only £100 and nothing else can change, the payment is impossible. Most arguments about growth concern something more demanding. Can an economy go on paying interest year after year while the amount of money, outstanding debt, prices and production all stay the same?
 
@@ -13,6 +13,8 @@ If the whole debt must be paid at once, the borrower has access to only £100 an
 First suppose a household lends a bakery £100 of existing money. It receives £10 of interest and spends £10 at the bakery. The bakery can use the receipts to pay interest again next year. The household receives bread for providing finance. Producing the bread takes work even if its quantity never increases.
 
 A bank changes the problem. When the bakery pays interest from an account at its own bank, the bank reduces what it owes the bakery and records income. The bank has no household shopping account that automatically passes the £10 on. We need to see its own payments too.
+
+This is an accounting question. Showing that the payments can continue leaves open [whether someone should earn a protected return](../money/exemptions-thresholds-and-reduced-rates.md#what-if-the-unit-buys-more) simply for keeping money available. The following bank can use deposits to fund loans. A fully backed payment provider has to finance any payment to account holders separately.
 
 ## Can the bank also pay interest on deposits?
 

@@ -12,7 +12,7 @@ The textbook bill has gone. The bread bill depends on who controls the bakery an
 
 ## The declining need to earn money
 
-A tenant pays £800 a month from wages. Suppose an income guarantee now covers the £800. The tenant can keep the home during a gap in paid employment. The landlord still receives £800 and the authority paying the guarantee still needs a way to finance it.
+A tenant pays £800 a month from wages. Suppose an income guarantee now covers the £800. The tenant can keep the home during a gap in paid employment. The landlord still receives £800 and the authority paying the guarantee still needs a way to finance it. If the landlord [refuses the form of payment](what-if-digital-money-loses-trust.md), the household can be entitled to the full amount and still face eviction.
 
 Give the tenant a secure right to occupy the home without paying rent instead. The tenant's need to earn and spend that £800 disappears. Someone must still arrange repairs, decide who can move into vacant homes and settle any remaining debt on the building. Those obligations may still be in pounds.
 

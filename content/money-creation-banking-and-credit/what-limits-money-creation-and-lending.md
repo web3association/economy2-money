@@ -4,7 +4,7 @@ description: "Why the ability to create a deposit leaves banks facing limits on 
 
 # What limits money creation and lending?
 
-Bob has an order for more bread and wants £1,000 for an oven. A bank could credit his account by £1,000. It would then owe him £1,000 on demand and hold a promise that might take years to collect.
+Bob has an order for more bread and wants £1,000 for an oven. A bank permitted to create deposits could credit his account by £1,000. It would then owe him £1,000 on demand and hold a promise that might take years to collect.
 
 The bank has to decide whether Bob can repay, what it will cost to honour the new deposit and what else it could do with the capacity the loan uses. Bob has to be willing to borrow on the terms offered. Each can put a limit on lending even if the others pose no problem.
 
@@ -69,6 +69,8 @@ Suppose lenders compete to finance a fixed number of sites. Higher bids can rais
 [Jordà, Schularick and Taylor](https://www.nber.org/papers/w20501) assembled long-run credit data for 17 advanced economies. They report that the mortgage share of bank credit roughly doubled over the twentieth century and that property lending booms were associated with deeper subsequent downturns. The series gives a reason to examine the destination of credit. It cannot tell us how many individual mortgages paid for new construction or whether a particular loan should have been refused.
 
 ## Which limit is binding?
+
+Under [full backing](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md), a bank also needs funds it can commit without touching payment reserves. A lower return to holding money can bring in more offers of funding. It cannot turn weak sales into a source of repayment. [Trace an offer below zero interest](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-if-borrowers-are-harder-to-find-than-lenders) through the bakery's orders.
 
 The [UK Credit Conditions Survey for the final quarter of 2025](https://www.bankofengland.co.uk/credit-conditions-survey/2025/2025-q4) provides a useful distinction. Lenders reported increased availability for small businesses and unchanged demand from them over the same period. These are lenders' assessments. They do not show whether businesses discouraged from applying would have borrowed at different terms.
 

@@ -54,6 +54,14 @@ If only £10 is requested in the second row, the bank takes no term funding, len
 
 A bank able to create deposits could make a new loan without waiting for those savings if capital, risk and settlement conditions permit. It still has to meet withdrawals. An issuer allowing the entire public advance to roll over may preserve credit, but has to decide which banks can renew and at what cost. A move to public accounts changes who makes this decision. Compare [the evidence on funding and protection](monetary-reform-and-the-security-of-payments.md).
 
+## When will savers close the funding gap?
+
+Keep £80 due to the issuer. Of the £80 sought from savers, £40 is already available. A second saver can commit another £40 for a year in exchange for £38.80 at the end. Assume the lender offers the saver the entire repayment and covers its own costs separately. A 5% effective holding charge would leave £38. The offer beats holding the money if waiting, administration and expected losses together cost this saver less than the 80p difference. An equally convenient alternative worth £39 would beat both.
+
+If prices fall 3%, £38.80 buys what £40 bought originally. The saver can preserve purchasing power and the borrower can repay fewer pounds. With 60p of costs and no better alternative the offer wins by 20p. With £1 of costs it loses by 20p. Holding the money costs something in both cases. The response can differ even with the same charge.
+
+Now suppose only £50 of loans are worth taking at the terms offered. With £20 left from repayments, the lender needs £30 of saving, even if £80 is offered. Spendable money closes at £1,000 − £100 − £30 + £50 = £920 again. Distinguish a refusal to lend from a refusal to borrow. Ask what borrowers expect to sell, who can offer better terms and when funds are needed. These calculations concern today's funding. The annual charge and agreed repayments fall later.
+
 ## Does a charge produce another loaf?
 
 Take the [ten households in the bakery](../dividends-and-access-to-production/comparing-approaches-in-the-bakery-economy.md). Five start with £14 each and five with £6 each. The bakery starts with no money and can bake 80 loaves from existing supplies. Each household wants at most ten whole loaves at £1. The first five have priority, then share the remainder as evenly as possible among the second five. Everyone can keep change. The figures are for one trading day.

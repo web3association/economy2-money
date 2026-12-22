@@ -16,7 +16,7 @@ If the higher bread price persists unchanged for another year, its contribution 
 
 ## Where does the extra spending come from?
 
-A bank may finance new purchases, a government may spend more than it takes back in taxes or families may draw down reserves together. The effect depends on who receives the money and what they try to buy. A grant used to repay bank debt can reduce deposits. The same grant spent on a scarce building material can raise its price.
+A bank may finance new purchases, a government may spend more than it takes back in taxes or families may draw down reserves together. The effect depends on who receives the money and what they try to buy. Using a grant to repay a bank that created a deposit can reduce deposits. Under [fully backed payments](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md#which-operations-change-a-fully-backed-currency), the lender receiving existing currency can spend or lend it again. The same grant spent on a scarce building material can raise its price.
 
 Where bakeries have spare shifts, an extra £240 could pay for 120 extra loaves at £2. At full capacity, extra orders might instead lengthen queues, increase imports or bid up wages and prices. New credit for equipment adds demand while the equipment is being made and can expand supply later. [Money growth and changes in spending](money-balances-payment-flows-and-velocity.md) can therefore precede or follow each other.
 

@@ -1,16 +1,56 @@
 ---
-description: "How retiring money, returning it to holders, sharing it equally or paying for services changes who can spend and who wants to wait."
+description: "What a nation and a Web3 network should fund first, and how spending, sharing or retiring the proceeds changes who holds the money."
 ---
 
 # What should happen to the proceeds?
 
-Alice holds £800 and Bob holds £200. Deduct 5% from each. The issuer now has £50, Alice has £760 and Bob has £190. Has the distribution of money become more equal?
+**Use the proceeds of demurrage on a national currency to help fund essential public services first.** A Web3 network should use the charge on its own coin to run, maintain and improve the network and its ecosystem. In both cases, consider wider public goods only once those responsibilities are funded.
 
-If the issuer destroys the £50, Alice holds £760 of £950. Her share is still 80%. If the issuer spends all £50 with Alice, she ends up with £810 of £1,000. Her share has risen to 81%. The same charge could also reduce her share.
+## What should a nation fund first?
+
+People make their currency useful by accepting it from one another. Using the receipts to meet shared costs returns some of that value to the people who sustain it. Start with the [services the nation is responsible for](https://tax.economy2.org/non-distortionary-taxes/holding-charges-on-money), such as national infrastructure, defence and the courts. Which services the national budget covers depends on how the nation and its regions divide their responsibilities.
+
+Consider a national flood warning service. One household receiving the alert leaves it just as useful to everyone else, and it would be hard to exclude people who had not paid. The warning is both an essential public service and a public good. A rescue crew can reach only so many people at once. Its work is just as essential. Fund both before considering wider projects.
+
+Suppose the warning service and rescue crews cost 5,000 units a year. If the charge brings in 4,000 after collection costs, the budget must provide the other 1,000 from elsewhere. If it brings in 6,000, the remaining 1,000 can help cover other essential services. Only once those costs are covered does it make sense to consider spending a surplus on wider public goods, such as research made freely available to everyone.
+
+## What should a Web3 network fund first?
+
+A nation can issue [its currency as a token on a Web3 network](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#which-treasury-receives-the-charge). The charge on that currency goes to the national budget. A separate charge on the network's own coin goes to the network treasury. Recording both balances on the same ledger gives neither treasury a claim on the other's receipts.
+
+People can rely on the coin only while the network can process and secure their payments. The treasury should spend the coins back into circulation in the following [order of priority](https://docs.web3treasuries.org/web3-treasuries/funding-responsibilities).
+
+1. **Keep the network running securely.** Pay node operators to validate transactions, store records and keep the service available.
+2. **Maintain the protocol and shared infrastructure.** Fund repairs, security reviews and upkeep of the software that operators and developers rely on.
+3. **Improve the network and its ecosystem.** Fund useful development, applications, tools and support for people building on the network.
+4. **Consider wider public goods.** Once the earlier commitments are covered, the community can authorise work that benefits people beyond the network, such as open scientific research.
+
+Suppose automation saves £4,000 a year in operating costs. If maintenance and planned improvements still need £3,500 of that saving, only [£500 is available for wider purposes](../superintelligence-and-money/adjusting-holding-charges.md#what-happens-when-the-cost-of-maintaining-the-network-falls).
+
+Budget in the units suppliers need. Suppose a treasury receives 10,000 coins. It can sell 2,000 at £1 and the other 8,000 at 80p. The proceeds are £8,400 before fees. If operation, maintenance and approved improvements cost £9,000, the network is at least £600 short even though the first quote suggested £1,000 to spare. Secure other funding or revise the work. A higher charge can itself change demand for the coin. [Check whose control survives the spending](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage) even when every bill is paid.
+
+## Who receives the money for the work?
+
+Paying for a useful service can still leave more money in the hands of the largest holder. Take the flood warning and rescue service. Suppose the [100 people who hold 100,000 units](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-every-payment-is-on-time) fund the full cost of 5,000 units with a 5% charge. Alice, the largest holder, pays 2,000. Ignore collection costs and assume suppliers retain all receipts until the next day.
+
+| Share of contracts paid to Alice | Alice receives | Her balance after payment | Her share of all money |
+| --- | ---: | ---: | ---: |
+| None | 0 | 38,000 | 38% |
+| One tenth | 500 | 38,500 | 38.5% |
+| Two fifths | 2,000 | 40,000 | 40% |
+| All | 5,000 | 43,000 | 43% |
+
+In every row the valley gets the same warnings and rescue cover. Alice supplies work or equipment in return for the payment. Her receipts are neither pure profit nor necessarily hers to keep. Check where money goes when she pays staff and suppliers. If one firm repeatedly receives the contracts and retains most of the money, a valuable service can coexist with growing monetary concentration.
+
+Publish the budget, invite competing bids where possible and report payments to related suppliers together. Compare the cost of buying the same service through other revenue. Count the value of the service once, allowing for the work and materials used. If a surplus remains after meeting commitments, compare the benefits of a wider project with other uses, including [sharing the surplus](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md). Review the [rate](exemptions-thresholds-and-reduced-rates.md#how-should-the-rate-change) against the reasons for charging balances even when the budget is in surplus.
+
+Retiring the proceeds would forgo the service or require another source of funding. It would also leave everyone with the same proportion of the money. Decide separately whether the currency needs to contract.
 
 ## Follow all £50
 
-Suppose these are the only two private holders, prices have yet to change and nobody can anticipate the deduction. For now the issuer starts with nothing and the money is its own currency. Consider the moment after the action in each row, before anyone spends again.
+Take a smaller example. Alice holds £800 and Bob holds £200. They are the only two holders. Deduct 5% from each. The issuer now has £50, Alice has £760 and Bob has £190. If the issuer destroys the £50, Alice still owns 80% of the money. If it spends all £50 with Alice, her share rises to 81%.
+
+Suppose nobody could anticipate the deduction and prices have yet to change. The issuer starts with nothing and the money is its own currency. Consider the moment after the action in each row, before anyone spends again.
 
 | What happens to the £50? | Alice | Bob | Issuer holds | Total outstanding | Alice's share of total |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -49,7 +89,7 @@ The reverse also matters. Suppose the £300 was rent due on the first day under 
 
 ## Who gains from an equal payment?
 
-With one rate on a fixed stock, everyone included once and all proceeds shared, the average holder breaks even. For 100 people holding £100,000 between them throughout the year, a 5% charge on average balances collects £5,000. The payment is £50 each. A person holding £100 gains £45, one holding £1,000 breaks even and one holding £2,000 pays £50 net.
+Suppose essential services are fully funded from other sources. With one rate on a fixed stock, everyone included once and all proceeds shared, the average holder breaks even. For 100 people holding £100,000 between them throughout the year, a 5% charge on average balances collects £5,000. The payment is £50 each. A person holding £100 gains £45, one holding £1,000 breaks even and one holding £2,000 pays £50 net.
 
 A £500 collection cost leaves £45 each. The break-even balance falls to £45 ÷ 0.05 = £900. The household keeping £1,000 loses £5. Someone with most of their wealth in land and £100 available still gains £40. Compare [money ownership with control over other assets](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md) before judging the distribution.
 

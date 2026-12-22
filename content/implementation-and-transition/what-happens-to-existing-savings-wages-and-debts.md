@@ -41,6 +41,14 @@ Publish the authoritative rate at full precision, the direction of conversion, t
 
 Changing a provider can also affect who guarantees a balance, which records are available and what happens on insolvency even at a one-to-one rate. Review the terms with people responsible for each affected jurisdiction before promising continuity.
 
+## What if the unit stays the same?
+
+Changing the holding rule, the backing of accounts or the intended price path need never involve changing the name or scale of the currency. A family owes £1,000 in a year. If it sets aside £1,000 and a 5% holding charge applies for the full year, only £950 remains. Paying in full would require £1,000 ÷ 0.95, about £1,052.63, at the outset before rounding. At penny precision, allow £1,052.64 to cover rounding. Show the date and cost before collection begins. Arrange time or funded help for commitments already made.
+
+A 3% fall in prices would make the original basket cheaper. It leaves the £1,000 debt due. A £200 instalment takes 20% of £1,000 in earnings and about 22.22% of £900. Keep existing promises unless the parties lawfully agree changes. For new loans compare fixed payments, [a lower sum agreed in advance](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend) and payments that vary with prices or receipts. Name the index, adjustment dates and who bears a surprise.
+
+When moving the account to full backing, reconcile its value and the last charge date before and after transfer. The old and new providers cannot both assess the same day. Preserve the records needed to correct mistakes after the old account closes.
+
 ## What if the other party still expects foreign money?
 
 Take a separate household with 550 new units left after domestic commitments. It owes 100 foreign units each month. At two new units per foreign unit it pays 200 and has 350 left. At three it pays 300 and has 250. An exporter receiving 100 foreign units each month has a natural offset. A worker paid entirely in the new currency does not.

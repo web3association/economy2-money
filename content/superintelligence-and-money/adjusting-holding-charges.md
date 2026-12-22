@@ -50,19 +50,27 @@ A £20 check on each of the 29 alerts would cost £580. If it confirmed all nine
 
 [A 5% fall in basket prices and a 5% deduction](../money/demurrage-inflation-and-monetary-issuance.md) leave a money holder able to buy the same number of baskets before any rebate. The [household with a fixed debt](what-happens-when-prices-continually-fall.md) can still be worse off after a wage cut. A gain in what money can buy also need not increase the holder's share of all money.
 
-The original case for charging balances combines several aims. Improve access to exchange, reduce the advantage of waiting and limit concentration. A community may also want to finance public goods. Identify the problem in each case before asking a model to choose a rate.
+Charging balances can improve access to exchange, reduce the advantage of waiting and limit concentration. A nation can put the receipts towards [essential public services](../money/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first). A shortfall in that budget alone tells us little about what rate will serve the currency best.
 
 * If sellers lose orders while [balances sit idle](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md#what-the-dormancy-evidence-means-for-the-argument), compare a charge with earlier settlement, credit and [the same transfers without a continuing charge](../money/what-should-happen-to-the-proceeds.md).
-* If rewards more than cover the charge, inspect overlapping discounts and whether the service is worth buying directly. If households struggle to maintain a minimum balance, investigate the requirement itself.
+* If the units left after rewards and charges repeatedly [buy more at little risk](../money/exemptions-thresholds-and-reduced-rates.md#what-if-the-unit-buys-more), inspect the price path, guarantees and overlapping discounts. Compare paying for the service directly. If households struggle to maintain a minimum balance, investigate the requirement itself.
 * If agents trade more often, check useful sales, borrowing terms, dealer costs and [balances people choose to keep](will-people-still-want-to-hold-money.md). Follow [the agent and the dealer](automated-asset-switching.md) through a failed conversion. A model rewarded for counting transfers can succeed while real exchange deteriorates.
 
 Keep an experimental rate predictable during a comparison. Declare the review date, maximum exposure, conditions for stopping and arrangements for reimbursing errors. An automatic increase during the experiment changes the treatment being tested. Publish forecasts and compare them with results before considering another rate. If the community later allows automatic changes, specify the range, the maximum step, the interval between decisions and an expiry date. Require suspension when data sources disagree materially, payment failures cross a published limit or the responsible officer cannot verify the outcome. Reverting to the previous rate must leave an audit trail and a route to redress.
 
 ## What happens when the cost of maintaining the network falls?
 
-Imagine a separate network with one million coins, all charged once at 1% on opening balances. The treasury collects 10,000 coins whether or not they changed hands. At £1 per coin that covers a £10,000 operating budget before conversion costs. Automation cuts costs to £6,000. At the same price 0.6% would suffice. At 50p even the original 1% yields only £5,000.
+Imagine a Web3 network with one million coins, all charged once at 1% on opening balances. The treasury collects 10,000 coins whether or not they changed hands. At £1 per coin that covers £10,000 of essential operating and security costs before conversion costs. Automation cuts those costs to £6,000. At the same price 0.6% would cover operations alone. At 50p even the original 1% yields only £5,000.
 
-At £1, retaining the original charge would leave £4,000 for other work, perhaps open computing facilities for research. Compare the benefit with leaving £4,000 with holders and with another source of funding. Test executable sale prices, possible departures and the rights of those paying. Compare the stages of network development and the conditions for ending a trial. The network's needs and a country's monetary objectives can differ even when payments use the same infrastructure.
+How much does that leave for [wider public goods](../money/what-should-happen-to-the-proceeds.md#what-should-a-web3-network-fund-first)? Suppose maintenance and independent security reviews cost £2,000 and agreed improvements to the network and its ecosystem cost £1,500. Assume no other income or conversion costs.
+
+| Coin price and charge | Receipts | After £6,000 of operations | After maintenance and improvements |
+| --- | ---: | ---: | ---: |
+| £1 at 1% | £10,000 | £4,000 | £500 |
+| £1 at 0.6% | £6,000 | £0 | −£3,500 |
+| 50p at 1% | £5,000 | −£1,000 | −£4,500 |
+
+At £1 and 1%, the community could authorise up to £500 for open computing facilities for research. Compare that use with reducing the charge or funding the research another way. At 50p there is already a gap before the first maintenance bill. Check what the treasury could actually get for its coins, which commitments can wait and how to keep the network running if holders leave.
 
 ## Could demurrage itself concentrate ownership?
 

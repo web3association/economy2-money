@@ -4,13 +4,27 @@ description: "How to separate a dividend, its funding and the incentive to spend
 
 # How should monetary dividends and demurrage be tested?
 
-A town pays every member ten units. More bread is sold. Was it the payment, the way it was financed, an incentive to order earlier or simply the organisers introducing people to local shops? A useful trial should be able to produce a result that favours keeping the transfer and dropping the holding charge. It should also give the charge a fair chance to show a benefit of its own.
+A town pays every member ten units. More bread is sold. Was it the payment, the way it was financed, an incentive to order earlier or simply the organisers introducing people to local shops? Now suppose sales stayed the same but the largest idle balances fell. What would count as success?
+
+## Can a large holding still grow at little risk?
+
+Start with [the same distribution of money](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-every-payment-is-on-time) under each rule. Keep prices, credit and payment dates the same. Calculate what happens to an untouched balance, its share of the supply and what it can buy. Repeat with earnings, new lending and repayment. Keep [essential public services](../money/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first) the same under each rule. Record who pays for them, who receives the payments and how much is left for other uses.
+
+Give a holder access to every permitted combination of [discounts, staking and collateralised loans](../money/exemptions-thresholds-and-reduced-rates.md#who-bears-the-loss). Deduct costs, trace who bears losses after guarantees and include what happens when a borrower fails or a withdrawal is delayed. A lasting surplus for a passive holder with negligible risk calls for changing the rule even if more bread is sold.
+
+Compare zero and several positive rates over the same price paths. Follow continuing use, switching costs, reserves relative to income and missed essential payments through ordinary months and a disruption. Compare an announced rate with [scheduled reviews](../money/exemptions-thresholds-and-reduced-rates.md#how-should-the-rate-change) using only the information then available. Count both the costs of leaving a problem in place and the costs of changing a rate in response to a temporary fluctuation.
+
+## Which effects depend on the banking and price rules?
+
+Run the [same funding schedule](how-can-access-to-credit-be-maintained.md#would-demurrage-close-the-gap) with and without a charge under both deposit creation and full backing. Keep the loans, borrower information, lender capital and public support on comparable terms. First hold offers fixed. Then obtain new offers for each duration and ask borrowers which they would accept. Compare total costs including credit losses and the guarantees needed to protect payments.
+
+Repeat with stable prices, a productivity gain and lost orders. Match the price fall in the last two cases, letting sales and earnings differ. Test an existing fixed loan alongside [a declining repayment agreed in advance](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend). Record how many additional projects can meet every payment. A voluntary comparison can reveal switching or settlement problems. It cannot establish a national price response or reproduce a whole credit cycle.
 
 ## What exactly is being compared?
 
-For a holding charge, establish that one side can repeatedly use delay to secure better terms at another's expense or prevent a worthwhile order. Try earlier settlement, a competing offer or finance for the first order. If a simpler remedy removes the harm, stop there. Protect essential funds and agree a voluntary, reversible test only for the loss that remains. A dividend can be assessed separately.
+To study bread sales, separate the effect of receiving ten units from the incentive to order earlier. Compare earlier settlement or credit for the first order too. Agree the terms with volunteers, protect essential funds and provide a funded way out. This comparison can answer a question about trading behaviour even if it is too short to tell us much about long-term ownership.
 
-Consider three comparable groups with 100 participants each. Each starts with an unequal distribution of 100,000 units. Every unit stays in a participating account throughout a common period, including money held by businesses. Use one rate of 1% **for the whole period** to make the arithmetic clear. All bills and payments are settled at the end. Announce the rules before trading, with opening balances recorded already.
+For the dividend comparison, assume essential services are already funded in full. Consider three comparable groups with 100 participants each. Each starts with an unequal distribution of 100,000 units. Every unit stays in a participating account throughout a common period, including money held by businesses. Use one rate of 1% **for the whole period** to make the arithmetic clear. All bills and payments are settled at the end. Announce the rules before trading, with opening balances recorded already.
 
 | Rule | Bill for each participant | Total collected | Equal payment to each |
 | --- | --- | ---: | ---: |
@@ -77,8 +91,8 @@ Suppose instead that groups each contribute 50 requests and the correlation betw
 
 Set the minimum useful gain and unacceptable harms before recruiting. For the original 1,000 needs, a £500 additional cost and £25 of loss avoided per additional timely delivery require 20 extra timely orders just to break even. Compare costs separately with each alternative. Include harm to people whose essential payments are delayed even if they never submit a production order.
 
-Decide in advance whether the case depends on better terms, more timely deliveries or both. Require the result chosen, even if another measure looks more favourable afterwards. Extend a voluntary trial only when that improvement persists after temporary support ends, clears the agreed margin after costs against both the fixed assessment and the best practical alternative, and stays within the agreed limits on harm. Stop if people lose access to essentials or cannot leave safely.
+For this study of trade, decide in advance whether success depends on better terms, more timely deliveries or both. Require the result chosen, even if another measure looks more favourable afterwards. Extend a voluntary trial only when that improvement persists after temporary support ends, clears the agreed margin after costs against both the fixed assessment and the best practical alternative, and stays within the agreed limits on harm. Stop if people lose access to essentials or cannot leave safely.
 
-If the transfer alone works, retain the best funding route for it. If earlier settlement matches the gain, prefer it. If the comparison remains uncertain, let the charge expire unless a narrower, adequately protected test is justified. [A grower can gain without selling any more fruit](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-expand-change-or-stop). The question is which change the trial set out to achieve.
+If the transfer alone accounts for the extra sales, compare ways to fund it. If earlier settlement matches that gain more cheaply, prefer it for getting the bread delivered. [A grower can gain without selling any more fruit](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-expand-change-or-stop). Report the separate results for bargaining power, concentration and the cost of keeping a reserve.
 
-Give an independent reviewer power to [pause collection and compensate errors](how-should-monetary-reforms-respond-to-failure.md). Honour earned payments, settle valid outstanding claims, publish adverse as well as favourable results and revisit trade after the scheme has stopped. The [case for a charge](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) depends on what people can do and the terms they can get.
+Give an independent reviewer power to [pause collection and compensate errors](how-should-monetary-reforms-respond-to-failure.md). Honour earned payments, settle valid outstanding claims, publish adverse as well as favourable results and revisit trade after the scheme has stopped. For a [wider change](a-practical-sequence-for-monetary-reform.md), account for people and contracts that a voluntary comparison leaves out.

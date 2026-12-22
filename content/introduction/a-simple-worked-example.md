@@ -44,10 +44,13 @@ Suppose instead he can sell only 30 extra loaves each week for all ten years. Th
 
 ## Who else could finance the oven?
 
-* **A bank** can [create a new £1,000 deposit](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) for Bob when it makes a loan. Alice keeps her account. The bank must settle the payment to the maker and bears the risk that Bob cannot repay it.
+* **A bank** can raise £1,000 from several savers who agree to wait and pay the maker from those funds. With [full backing](../choosing-a-monetary-system/who-should-create-money.md), it must leave the money set aside for other customers' bills alone.
+* **A bank allowed to create deposits** can [credit Bob with £1,000](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) when it lends. Alice keeps her account. The bank must settle the payment to the maker and bears the risk that Bob cannot repay it.
 * **The oven maker** could [accept instalments](../alternative-systems-of-exchange/trade-credit-and-transferable-promises.md). The maker would need to pay its own workers and suppliers while waiting for Bob.
 * **Customers** could pay for bread in advance. Twenty customers paying £50 each would provide £1,000 today. When they collect their bread Bob must meet the baking costs, and cannot count the same sales again as new cash.
 
 A charge on money could make Alice [more willing to lend](../money/demurrage.md#what-would-a-saver-accept). A 5% charge on £1,000 held for one year would cost her £50. If lending avoided the whole charge, that saving could affect the terms she offers. Even a completely interest-free one-year loan would still leave Bob £820 short.
+
+Now change the repayment terms. Suppose Alice accepts [£970 after a year](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend). That is £20 more than keeping £950, before costs and losses. Even if the bakery still earns £180, Bob is £790 short. If we also allow the cost of Alice's basket to fall by 3%, the promised £970 would buy what £1,000 bought originally. She needs Bob to be able to pay it. A reason to lend can improve the price of a loan while leaving its term too short.
 
 The first question for Bob is how much the bakery can pay on each date. The first question for Alice is [how long she can do without her money](../saving-liquidity-and-interest/why-do-people-hold-money.md). When their answers differ, a longer commitment from someone else may matter more than a cheaper loan.

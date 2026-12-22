@@ -51,6 +51,8 @@ A one-off rise in the cost of imports can raise the price level. Continuing infl
 
 ## When production expands or borrowing surges
 
+With demurrage, cheaper goods can partly offset the cost of keeping a reserve. Let that gain reach buyers where orders, pay and debt service remain sound. If new orders fail despite ample offers to lend, check expected sales before extending more credit. If demand for working capital rises without any increase in desired money balances, match lenders to borrowers before changing the currency supply.
+
 A new oven raises output to 1,100 loaves at the same total cost. With £1,000 of spending the average price can fall to about 91p. A lower price here distributes a productivity gain. If households can still service debts and firms remain viable, restoring the old bread price has little justification on its own.
 
 Now suppose lending instead raises bids for existing sites while the bread price barely changes. A general rate rise could impede an efficient oven purchase. Tighter loan terms against speculative collateral or larger loss buffers may reach the exposed lenders more directly. Check whether lending simply moves to another institution. If spending is rising broadly beyond capacity, narrow lending limits alone may achieve little.

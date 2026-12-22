@@ -52,11 +52,21 @@ An issuer that buys goods directly can command resources at issue. Counting the 
 
 ## How can money leave circulation?
 
-Repayment of principal on [a loan still held by a deposit-taking bank](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) reduces the loan and deposits. Paying a non-bank lender moves a deposit to the lender instead. If a central bank sells a bond to a household, customer deposits and reserves fall while the household acquires the bond. A sale to a bank can reduce reserves alone. Tax can remove deposits until the public authority spends again.
+Repayment of principal on [a loan still held by the deposit-creating bank](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) reduces the loan and deposits. Paying a non-bank lender moves a deposit to the lender instead. If a central bank sells a bond to a household, customer deposits and reserves fall while the household acquires the bond. A sale to a bank can reduce reserves alone. Tax can remove deposits until the public authority spends again.
 
 A customer redeeming a private token can receive an ordinary deposit as the token is cancelled. Spendable value can remain exactly the same. A provider retiring 100 charged units reduces that issue by 100. Transferring 100 to a treasury and distributing them to residents changes ownership instead. Even a transfer to an inactive account can interrupt spending for a time.
 
-A grant carries no repayment date. Withdrawing £100 later requires someone willing to buy an asset, someone liable for a payment or another explicit rule. Recipients may already have [used the grant to repay a bank](../choosing-a-monetary-system/should-everyone-receive-a-dividend.md#should-the-issuer-pay-everyone-when-more-money-is-wanted), reducing deposits before any withdrawal. Test the withdrawal with different people holding the money and with the issuer's assets worth less than expected.
+A grant carries no repayment date. Withdrawing £100 later requires someone willing to buy an asset, someone liable for a payment or another explicit rule. Recipients may already have [used the grant to repay a deposit-creating bank](../choosing-a-monetary-system/should-everyone-receive-a-dividend.md#should-the-issuer-pay-everyone-when-more-money-is-wanted), reducing deposits before any withdrawal. Test the withdrawal with different people holding the money and with the issuer's assets worth less than expected.
+
+## Which operations change a fully backed currency?
+
+Count each unit once. A customer moves £100 of currency to a wallet provider and receives a £100 spendable balance. The provider holds the £100 for that customer. Counting both entries would suggest a £100 expansion when spending power has stayed the same.
+
+* **Private loan.** A saver commits £100 and the borrower receives £100. Repayment returns existing units to the lender. The stock can stay constant through both payments.
+* **Public advance.** The issuer creates £100 and lends it to a lender, which pays a borrower. Repaying the lender moves the money. Repaying the issuer and cancelling the units withdraws it.
+* **Demurrage.** Transferring £5 from holders to the treasury leaves the number of units unchanged. Until the treasury spends, the public has £5 less available. Spending on essential services restores the £5 to other accounts. A decision to contract the stock needs its own justification.
+
+Record money in the hands of households, firms, lenders and the treasury separately. A temporary shortage at the bank can call for a transfer or short advance. A sustained increase in desired balances across the economy can warrant [additional issue](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) even when borrowers want no new loans.
 
 ## When is a direct payment preferable?
 

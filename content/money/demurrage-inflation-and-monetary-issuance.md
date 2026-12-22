@@ -108,12 +108,24 @@ Consider a different question. Alice holds £100 for one year, receives no inter
 | 5% holding charge, unchanged prices | £95 | £1 | 95 |
 | No charge, 5% inflation | £100 | £1.05 | 95.24 |
 | No charge, prices rise by 100 ÷ 95 − 1 | £100 | £1.05263… | 95 |
+| 5% holding charge, 2% inflation | £95 | £1.02 | 93.14 |
+| 5% holding charge, 3% deflation | £95 | £0.97 | 97.94 |
+| 5% holding charge, 5% deflation | £95 | £0.95 | 100 |
+| 5% holding charge, 6% deflation | £95 | £0.94 | 101.06 |
 
 A 5% charge therefore has the same effect on this particular balance as inflation of about 5.263% with no charge. The comparison assumes a single effective deduction over the year. A quoted annual rate applied daily might produce a different deduction.
 
 Now let the basket price **fall** by 5% while the balance is charged 5%. Alice finishes with £95 and each basket costs 95p. She can still buy 100 baskets. Each remaining pound buys about 5.263% more. At that point the extra purchasing power of each remaining pound exactly offsets the deduction. If prices fall further, the holder can gain by waiting.
 
 Call the fraction deducted d and the increase in what each remaining pound can buy g. The holder breaks even when (1 − d) × (1 + g) = 1. For d = 0.05, g must be 1 ÷ 0.95 − 1, about 5.263%. A 5% fall in the price and a 5.263% rise in the amount bought per pound describe the same change from opposite directions.
+
+## Would falling prices make the charge pointless?
+
+The answer depends on the benefit being measured. After equal falls in the balance and the price of goods, Alice can buy as much as before. If the issuer spends the £5 on work done by Bob and nobody else pays or receives anything, Alice's balance has still fallen from £100 to £95 and Bob has received £5. With £100 outstanding, her share has fallen from 100% to 95%. Retiring the £5 instead would leave her with all the money.
+
+With a 3% price fall, keeping the money costs Alice about 2.06% in purchasing power. A [loan repaying £97 for every £100 lent](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend) preserves it before costs and default. Lending beats holding by £2 in either price environment if the terms are unchanged. The price path changes what both choices buy. The gap in pounds depends on the charge and the contract.
+
+This is why [allowing productivity gains to lower prices](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) can help make a charged currency attractive for everyday use. Test actual demand alongside alternatives. A person facing a 5% deduction and rising prices may still prefer this currency if conversion is expensive or other currencies lose value faster.
 
 ## Does a charge make people spend sooner?
 
@@ -133,4 +145,4 @@ To change shares at a single point in time, the matching issue can reproduce the
 
 If the purpose is to change bargaining power, the relevant result is whether people facing costly delays obtain better terms. If the purpose is to fund services, it is how much work and material the revenue buys. If the purpose is to disperse wealth, include the assets people acquire when they leave money behind.
 
-Those differences determine [when a trial of a holding charge would be informative](other-ways-to-improve-peoples-ability-to-wait.md).
+A standing charge separates the cost of keeping a balance from how many units the issuer needs to supply. It can continue when the supply is unchanged, expanding or contracting. Its intended benefit for exchange is [steadier spending through changing conditions](monetary-demand-velocity-and-avoidance.md#what-would-stabilise-exchange). The rule can make the deduction predictable. It cannot guarantee a particular level or stability of spending.

@@ -35,7 +35,10 @@ Agree redemption terms and lawful intervention powers in advance. A delay can pr
 | Incident | Immediate authority and response | Protection and condition for reopening |
 | --- | --- | --- |
 | Payments stop across providers | Operations lead opens an independent route and checks pending instructions | Reconcile both sides, test a small live transfer and resolve duplicate attempts before full resumption |
+| All copies agree but authority is disputed | A separate officer can hold a change of payee and arrange emergency access without the usual login | Compare independent evidence, settle or reserve competing claims, test withdrawal of agent permissions and fund any interim payments |
 | Several borrowers fail together | Credit manager stops new exposure to the common risk and values recoveries | Owners and agreed risk bearers absorb losses. Resume against independently assessed capital and funding |
+| A custodian cannot match balances to settlement money | Supervisor protects the remaining backing, stops new claims and checks transfers and deductions | Fund interim access separately. Reconcile each claim and recover or allocate any loss before reopening |
+| A provider charges both a wallet and its backing | Collection authority suspends the duplicate assessment and preserves dated entries | Reimburse holders and reconcile the treasury, provider and customer records before resuming |
 | Fraud or a compromised agent | Provider revokes the affected authority and calls recipients through an independent channel | Re-establish control, check earlier transactions and compensate according to the agreed liability rule |
 | False restrictions or political capture | Independent reviewer hears urgent appeals and can suspend the disputed power | Restore lawful access, reverse improper charges and replace the decision maker if necessary |
 | Members stop accepting a local claim | Group suspends new promises and publishes remaining obligations | Complete or compensate deliveries. Restart only with demonstrated demand and credible limits |
@@ -43,6 +46,10 @@ Agree redemption terms and lawful intervention powers in advance. A delay can pr
 | A dividend is unfunded or a charge misapplied | Payment authority stops new deductions or commitments under its mandate | Repay errors from committed funds, protect essential income and publish revised affordability |
 
 A [payment rehearsal](how-can-new-payment-systems-be-introduced.md) should combine events. If the reserve is held at the failed provider, the independent operator may have instructions and no money. If everyone converts through the same dealer, a second wallet can give little protection. Involve users who rely on assisted access and a reviewer who can refuse permission to reopen.
+
+A general move out of the currency needs its own diagnosis. Check conversion costs, quoted prices, viable loan offers, tax dates and any simultaneous price shock. If holders are escaping a protected competitor's exemption, correct the rule. If ordinary reserves have become unaffordable, fund urgent bills and reconsider the rate. If the unit is losing purchasing power rapidly, examine [the supply decision](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md). Each diagnosis calls for a different remedy.
+
+The [Bank of England's retail payments exercise](https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/letter/2023/thematic-findings-2022-cyber-stress-test.pdf#page=4) examined how to reroute payments, provide emergency cash or credit and reconcile records. Give the exercise a deadline and a volume. Can the alternative service pay the entire wage run on time, and can people who cannot use it reach someone with funds and authority? Check [what happens to holding charges](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) for the period of lost access.
 
 ## Which transfers can be reversed?
 

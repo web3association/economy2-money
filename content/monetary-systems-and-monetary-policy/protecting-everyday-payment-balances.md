@@ -53,7 +53,7 @@ Agree who can pause a disputed transfer, how quickly someone can obtain emergenc
 
 ## Which protection should come first?
 
-Where insured deposits, rapid transfer and independent fallbacks already work, improve gaps in eligibility, switching and access before rebuilding the system. Where a service promises pure custody, insist on demonstrable separation, matched assets available on demand and funding for operations. Where providers can collectively deny access or protection depends on an unreliable bank, compare [a public payment option](public-payment-infrastructure-and-central-bank-digital-currencies.md).
+Move towards [fully backed payment accounts](full-reserve-banking-and-sovereign-money.md). Keep insurance, rapid transfer and independent fallbacks working during conversion. Require each custodian to reconcile the settlement money it holds for customers with the balances due, protect it from other creditors and fund operations separately. Where providers can collectively deny access, compare [a public payment option](public-payment-infrastructure-and-central-bank-digital-currencies.md).
 
 Test the household's Friday rent, a firm's payroll above the insurance limit and a failure affecting several institutions at once. Count the resources needed to keep people paying while claims are sorted out. The [choice of who finances new loans](full-reserve-banking-and-sovereign-money.md) requires a further comparison.
 

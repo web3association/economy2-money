@@ -34,11 +34,26 @@ For [a change in who issues money](modelling-alternative-monetary-systems.md), b
 
 Evidence that household debt precedes crises [raises a further question](money-creation-credit-and-financial-instability.md). Does the reform reduce speculative leverage across all lenders or move it into less visible claims? Do not remove an existing source of working capital while essential orders depend on an uncommitted replacement.
 
+## Which combinations could overturn the choice?
+
+Give both bank systems the same payment safeguards and the same holding charge. Compare matched loans under stable prices and under productivity gains that reduce prices. Repeat with prices falling because orders have disappeared. Separate applications, terms, take-up and defaults. [The same £920 in customer accounts](modelling-alternative-monetary-systems.md#when-will-savers-close-the-funding-gap) can accompany too few offers of finance, enough finance or too few willing borrowers.
+
+* **Design.** Reconsider full backing if recurring shortages persist after arranging committed finance, or if a few refinancing decisions exclude capable borrowers more severely than deposit-creating banks would. Include the guarantees and severity of failures under both arrangements.
+* **Price objective.** Prefer stability where falling prices repeatedly strain debts or delay useful production. Reassess a positive inflation margin where wage adjustment or the limits on cutting rates have demonstrable costs. Compare voluntary currency use and protection of reserves under each path.
+* **Settings.** Compare [net returns in units and goods](../money/exemptions-thresholds-and-reduced-rates.md#what-if-the-unit-buys-more), including the same owner using several discounts. Vary expected losses and the cost of conversion. A persistent surplus confined to one guarantee calls for a review of that guarantee.
+* **Timing.** A temporary shortage on [the Wednesday payroll](../implementation-and-transition/how-can-access-to-credit-be-maintained.md#would-demurrage-close-the-gap) can change the conversion schedule even if the long-run comparison is unchanged.
+
 ## Is the charge doing useful work?
 
-A local currency can test this before a wider public adopts it. Compare [the same transfers with and without a charge](what-have-experiments-with-demurrage-achieved.md), holding membership support, redemption, public acceptance and credit facilities as constant as possible. Add a cheaper way to address the particular constraint, such as financing the first order. If debtors gain only because the transfer arrived, keep the transfer under consideration independently.
+Start with a holder who has no reason to spend today. The [rules for retaining a balance](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#is-a-charge-necessary) determine what happens if that person does nothing. Three further questions call for different information.
 
-Before recruitment, choose the outcome the proposal needs to improve. Set a minimum worthwhile gain in bargaining terms, timely deliveries or both, and limits on hardship and other losses. Include enforcement, volunteer time, foregone interest and the cost of changing suppliers. Keep the ability to obtain essentials outside the trial. Obtain consent, offer a route out and provide a way to correct a deduction and compensate losses. Do not expose households to a serious loss just to learn their tolerance for it.
+* **Would another design work better?** Follow large holdings through deposits, cash and claims redeemable on demand. Compare the costs of keeping today's rules with the cost of applying a charge, including access, privacy and the risk that a protected substitute restores the same advantage.
+* **What rate should apply?** Compare several [rates and reductions](../money/exemptions-thresholds-and-reduced-rates.md#how-should-the-rate-change), including zero. Measure returns after costs and losses, the time money stays in each account, the cost of keeping an emergency reserve relative to disposable income and the reliability of payments through a bad year.
+* **How should the rule begin?** Distinguish first use from continued use after introductory support ends. Trace exits, outstanding debts and the cost of conversion during a rush to withdraw. A voluntary scheme can lose precisely the largest holders whose response matters most.
+
+For a separate question about the terms of trade, a local currency can provide useful evidence. Compare [the same transfers with and without a charge](what-have-experiments-with-demurrage-achieved.md), holding membership support, redemption, public acceptance and credit facilities as constant as possible. Add a cheaper way to address the particular constraint, such as financing the first order. If debtors gain only because the transfer arrived, keep the transfer under consideration independently.
+
+Before recruiting for that comparison, choose the outcome the proposal needs to improve. Set a minimum worthwhile gain in bargaining terms, timely deliveries or both, and limits on hardship and other losses. Include enforcement, volunteer time, foregone interest and the cost of changing suppliers. Keep the ability to obtain essentials outside the trial. Obtain consent, offer a route out and provide a way to correct a deduction and compensate losses. Do not expose households to a serious loss just to learn their tolerance for it.
 
 Keep the group of people who need deliveries in view even if some never submit an order. With [100 fewer requests](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#who-never-placed-an-order), a fall in the reported failure rate from 20% to 17% can mean 53 fewer timely deliveries. Find out who obtained the goods elsewhere. A larger sample cannot correct a count that leaves those people out.
 
@@ -53,6 +68,8 @@ A household can pay every bill in a currency without choosing to keep much of it
 If holders move out, follow the cost. Dealers may recover charges in their prices. Wealthier holders may reach alternatives unavailable to ordinary users. A charge can be collected in full while its receipts buy too little to maintain a service. For a network coin, compare the value of receipts after conversion with the cost of a defined maintenance programme and with the same service funded by transaction fees. Check whether reduced-rate lending or trading facilities are actually used by independent borrowers and customers. Do not count trades among a holder's own accounts as additional market depth.
 
 Stop an exemption that rewards activity without providing the promised service. Suspend new deductions if they interrupt essential payments or expose participants to unagreed losses. If revenue falls short, reduce the commitment or use a proven funding route before raising the rate. A network trial needs a credible exit even if every ledger entry is correct.
+
+Compare a coin used only to pay an operator with one used as [shared money](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage). Even if fees cover every bill, can a few owners keep influence indefinitely and earn a protected real return? Trace delegated stakes, lending claims and payments to suppliers. A voluntary test with an uncharged version of the same coin available gives little information about ownership under a common rule.
 
 ## Who can obtain what production makes possible?
 

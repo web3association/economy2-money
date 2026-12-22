@@ -32,7 +32,7 @@ A joint household account, a sole trader's payroll account and funds held on beh
 
 **When the band applies** also matters. A worker has £1,000 for half a year and nothing for the other half. The yearly average is £500. Exempting the first £500 of that average leaves nothing to pay. Exempting the first £500 at every instant leaves £500 exposed for half a year, costing £12.50. The second rule charges more for irregular income even when the annual average is identical.
 
-A household facing an unusually large medical or repair bill may need more than a standard allowance. A temporary waiver or direct grant can meet that need. Requiring proof of every intended purchase can delay help and expose private information. Where ordinary payments cannot be protected without repeated intrusive checks, leave them outside the trial.
+A household facing an unusually large medical or repair bill may need more than a standard allowance. A temporary waiver or direct grant can meet that need. Requiring proof of every intended purchase can delay help and expose private information. Where ordinary payments would require repeated intrusive checks, favour an allowance or a payment everyone can claim.
 
 ## Can a discount pay for itself?
 
@@ -69,7 +69,66 @@ Two companies with the same owner could lend to each other solely to qualify. Wi
 
 A single balance might support lending and be pledged against a second obligation. Count the balance once in the budget. Test whether both services can be performed on the same day. If a £100 approved claim falls due against a position from which only £80 can be withdrawn, name who supplies the other £20, when they pay and who bears the loss if the position never recovers. [Collateral and guarantees](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md) allocate that risk.
 
-Where a separate provider earns 4% after ordinary costs and pays 3% on a qualifying balance, it can earn 1% before any loss. That could be compensation for genuine availability or risk. A positive return alone gives no estimate of the extra service bought. Compare actual costs, access and losses before changing the rate for everyone.
+## Can a useful service still reward passive ownership?
+
+Suppose a provider commits 10,000 units for a year. After paying for the work, insurance and ordinary expenses, the owner receives 400 units in fees. The standard charge is 5%. Lending or supplying liquidity earns a reduction of two percentage points. Calculate both amounts on the same 10,000 for this example. Assume constant prices and no losses this year.
+
+| Arrangement | Net service income before the charge | Charge | Change for the owner |
+| --- | ---: | ---: | ---: |
+| Idle balance at 5% | 0 | 500 | −500 |
+| Service at 5% | 400 | 500 | −100 |
+| Service at 4% | 400 | 400 | 0 |
+| Service at 3% | 400 | 300 | +100 |
+
+Even at the full rate the service saves the owner 400 relative to leaving the money idle. The two-point discount turns that advantage into a positive return. At 4% the owner can preserve the balance indefinitely on these terms. At 3%, repeating the arrangement and reinvesting at the same rate grows 10,000 to about 12,202 in 20 years. Follow who pays those fees and whether the same opportunity can continue as more people enter.
+
+**A persistent positive net return from ownership with negligible exposure to loss is a design failure.** A year without a loss is insufficient to establish that condition. Separate payment for work, the cost of giving up access and the possibility of losing principal. Compare the remaining return with the cost of holding the money directly. Aim to retain a small net cost on low-risk positions that give owners substantially the same access as money. A zero return stops compounding but can leave a large balance intact.
+
+The service can still be worth rewarding. If a provider needs 150 units to keep an additional lending facility open, invite competing offers for that work. A discount of 200 on a balance the owner would have kept anyway costs the community 50 more and could still leave the facility unavailable when borrowers need it. Pay for the capacity actually provided and check the return left to the owner after paying the operator.
+
+## What if the unit buys more?
+
+Take the 10,000 units again. A basket costs one unit today and 0.97 next year. With no service income, a 5% charge leaves 9,500 units, enough for about 9,794 baskets. With 400 in service income and the same charge, the owner ends with 9,900. That buys about 10,206 baskets. **Losing units can still mean gaining purchasing power.**
+
+For a passive owner to break even in goods at those prices, the position must end at 9,700. With the full 500 charge that allows 200 of net income. At the discounted 3% rate it allows none. These limits assume pay and charges calculated on the opening position and no other gains, costs or losses. At stable prices the limits would be 500 and 300.
+
+Check three results separately. How many units does the owner have? What share of the supply is that? What can those units buy? A gain from cheaper production can reach everyone holding money. A protected premium paid only to large holders can increase their share as well. Examine persistent gains after costs, bad years and changes in prices. Avoid building either kind of gain into a standing low-risk offer.
+
+First challenge a protected reward, overlapping discounts or a guarantee priced too cheaply. In this example, ending a discount alone leaves a real gain even at the full rate. Cutting the passive payment to 200 removes that gain at the assumed prices. Pay separately for genuine work and loss exposure. Applying a higher rate to every household to offset one provider's subsidy could make ordinary reserves unaffordable.
+
+## Who bears the loss?
+
+**Staking.** An operator can earn a fee for checking transactions. A holder who delegates the work may receive part of the rewards and a transferable claim, as in [pooled staking on Ethereum](https://ethereum.org/staking/pools/). Deduct the operator's fee and any insurance premium. If the operator breaks the rules, whose balance falls? If a guarantor makes the holder whole, check how much it can pay when several operators fail. A payment for running equipment and a protected return to its passive financier have different justifications.
+
+**Fully collateralised lending.** Suppose a borrower pledges assets worth 12,000 against a loan of 10,000. If a sale nets 9,500 when repayment fails, someone must absorb 500. [Aave's liquidation rules](https://aave.com/help/borrowing/liquidations) illustrate why relative prices and the timing of a sale matter. If the collateral instead consists of 10,000 units of the same currency, readily available to the lender, check whether it will still cover the debt after charges. A guarantee can move a loss to others even when the lender faces little risk.
+
+Follow the [actual coins and the loan claim](who-creates-money.md#where-does-a-loan-leave-the-charge). Once the borrower spends the coins the next holder pays the charge on them. Any reduction of the amount owed to the lender is a contract term. It produces no second receipt for the treasury. A contractual reduction that makes lending just as costly as keeping the money can remove the incentive to lend.
+
+**Combined reductions.** Suppose a stake earns a one-point reduction and using its receipt as collateral earns another. Together they turn 5% into 3%. If the same owner still earns 4% after costs and can exit at face value, the last row of the table applies. Check the owner's combined position across contracts, including the cost of financing and the loss if both commitments are called. Cap the total reduction on the underlying balance. Paying for a verified service directly can be simpler than classifying every combination.
+
+## What if the safest return lies outside the currency?
+
+Suppose a public savings scheme promises to accept any sum for a year, repay it in full and renew the same terms indefinitely. Prices fall 3% a year. A holder who rolls over £1,000 for five years can then buy about £1,164.50 worth of the original goods. Even with perfect coverage of every payment balance, this promise can offer a lasting real gain if prices follow that path and the guarantee holds. Raising the charge on current accounts alone makes the offer more attractive by comparison.
+
+First check what the owner has given up. An enforceable year's wait can finance a project. The ability to retrieve the whole sum at any moment through a guaranteed buyer would instead recreate a spending balance. Apply [the same backing and charge](who-creates-money.md#which-balances-should-the-rule-cover) to the second promise. For the first, ask lenders to compete on the amount they require at maturity and state who pays for any guarantee. At the assumed prices, £970 after a year would protect purchasing power. A separate payment for work, risk or a commitment that the project really needs should be visible.
+
+Avoid offering a standing publicly guaranteed real premium for passive ownership. Where competition still leaves a persistent gain at little risk, examine guarantees, preferential access and who can enter the market before increasing the general charge. A privately agreed return outside those protections can survive. Demurrage alone cannot guarantee the disappearance of every low-risk return across all assets.
+
+## How should the rate change?
+
+Set a predictable base rate per year and accrue it [over time](stamped-money-holding-charges-and-transaction-fees.md). Choose the lowest rate that makes indefinite retention costly enough to meet the community's stated aim while preserving practical payment reserves. The 5% used here illustrates the arithmetic. There is no established universal rate.
+
+A community can work backwards from a proposed outcome. If an untouched balance should halve in 20 years, with no receipts, interest or refunds, the annual effective deduction is about 3.41%. Keeping 96.59% of the previous balance each year leaves roughly half after 20 years. For ten years it is about 6.70%. These are choices about pace. Neither tells us what savers can afford, what prices will do or how quickly a holder's share will fall once receipts are spent.
+
+Halving what money can buy is a different objective. With prices falling 3% each year, halving purchasing power over 20 years would require the annual fraction retained to be 0.97 × the twentieth root of 0.5. That implies a charge of about 6.30%, compared with 3.41% to halve the units. At 5% the same untouched balance retains about 66% of its original buying power after 20 years. Choose the objective openly. Reducing large holders' share depends on who receives the proceeds as well as the rate.
+
+Publish the review dates, evidence, limits on changes and who can challenge them. Compare a stable rule with changing it under the following conditions.
+
+* **One use persistently pays a low-risk surplus.** If a discount contributes to the surplus, narrow it first and account for any overlapping reductions. At constant prices in the example, moving from 3% to 4% removes the surplus. Going above 4% leaves a cost. If the surplus survives at the full rate, check guarantees and the source of rewards before charging every household more.
+* **Large balances persist across uses.** Separate new income, price changes and compulsory balances from the reward for waiting. Compare the gain from a higher rate with the cost to payroll, emergency reserves and voluntary acceptance. A fall in turnover alone cannot decide this question.
+* **The cost of holding becomes disruptive.** If people repeatedly miss essential bills, incur high conversion costs or stop accepting the money, examine a lower rate, a payment to households or simpler coverage. Protect urgent payments immediately. A larger treasury budget cannot compensate someone who loses access to essentials.
+
+Measure returns over several periods, including adverse conditions, and publish how a different choice of period changes the result. An isolated surge in fees may end as new providers arrive. [Evidence on actual use](../evidence-and-open-questions/what-questions-remain-unresolved.md) is needed to choose review intervals and decide how much adjustment is justified.
 
 ## Should public services require a balance?
 
@@ -79,6 +138,6 @@ For a real risk, such as failure to return rented equipment, estimate the loss a
 
 Keep access to essential services independent of supporting demand for a currency. A need for revenue gives the issuer no special claim to a household's emergency reserve. The [Tax documentation](https://tax.economy2.org/non-distortionary-taxes/public-services-and-collateral-in-the-currency) considers a wider deposit proposal. Test the currency with voluntary balances alone.
 
-For a first trial, use one predictable rate on a small voluntary balance, cap losses and keep essential funds safe outside it. Check that [savings for an emergency](../saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md#what-will-alice-need-to-buy-in-five-years) are available when the bill falls due. Compare hardship protection with a simple allowance before adding categories. Introduce a concession for a service only if the additional benefit justifies what it costs, including checking claims and the risk of tying up funds when most needed.
+[Check a household's ability to save for a future bill](../saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md#what-will-alice-need-to-buy-in-five-years) under the proposed rate. Compare a simple allowance and a funded payment before adding categories. Offer a reduction for a service only where its additional value justifies the cost, including verifying claims and tying up funds.
 
 [Follow a claim for 100 when only 80 can be withdrawn](../choosing-a-monetary-system/should-people-be-required-to-hold-money.md). The priority of competing claims and a guarantee determine whether the claimant, the holder or someone else must cover the remaining 20.

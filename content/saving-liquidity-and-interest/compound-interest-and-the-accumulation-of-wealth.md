@@ -39,6 +39,16 @@ For a separate illustration, suppose Alice owns £1,000 of net wealth and everyo
 
 With everyone else growing at 2%, their wealth reaches about £19,872. Alice's share becomes £7,040 ÷ (£7,040 + £19,872), about 26.2%. If everyone earns and retains the same proportion, the initial shares persist even as the gap in pounds grows. For someone starting with no wealth, the ability to save out of wages or receive a share of new assets matters especially.
 
+## Can money grow simply by being held?
+
+Change Alice's contract. She keeps £1,000 available to spend at any moment. A provider guarantees the balance and credits 5% each year. She performs no work and, for this example, faces no risk of loss. After 40 years the same calculation gives £7,039.99, even though she has never had to find a borrower or commit to a project.
+
+Who makes this possible? If fees paid by other users fund the reward, trace the transfer from their balances. If the issuer creates units for the reward, compare Alice's growth with growth in the total stock. If every balance grows by 5% and nobody spends, everyone's share stays the same. If Alice's balance grows by 5% and the total by 2%, her share after one year is her opening share multiplied by 1.05 ÷ 1.02. That pattern cannot continue once there is no share left to transfer.
+
+The same £1,000 could also grow in purchasing power while the number of pounds stays fixed. [Changes in prices](../money/demurrage-inflation-and-monetary-issuance.md) affect what a balance buys. A guarantee, a fee paid by other people and cheaper production have different sources and call for different responses.
+
+To prevent a lasting reward for ownership alone, examine what the owner keeps after [charges, concessions and service costs](../money/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership). A bank may have financed productive work. The question for its depositor is what the depositor supplied, for how long, and whose wealth was actually at risk.
+
 ## Who ultimately pays?
 
 A productive oven might generate enough extra sales to pay interest, improve wages and leave Bob better off. A bakery with little competition might raise prices. A heavily indebted one might cut staff, negotiate lower rent or default. A household can receive interest through a pension fund while paying more on a mortgage. Counting the interest on only one side can reverse the answer about who gains.

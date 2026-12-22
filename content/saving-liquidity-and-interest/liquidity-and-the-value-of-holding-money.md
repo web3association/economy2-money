@@ -30,7 +30,7 @@ This is central to [Keynes's assessment of Gesell](https://www.marxists.org/refe
 
 ## What will Alice need to buy in five years?
 
-Alice has £1,000 today. Suppose she owes exactly £1,000 in five years. An account she can use immediately, paying no interest, will cover the bill if she leaves it alone. Now suppose she needs to replace a machine that costs £1,000 today. At 6% annual price growth the replacement will cost £1,000 × 1.06⁵, or £1,338.23.
+Alice has £1,000 today. Suppose she owes exactly £1,000 in five years. An account she can use immediately, with no charge or interest, will cover the bill if she leaves it alone. Now suppose she needs to replace a machine that costs £1,000 today. At 6% annual price growth the replacement will cost £1,000 × 1.06⁵, or £1,338.23.
 
 Compare three illustrative contracts. The second pays a fixed 3% a year and the third follows a broad price index rising by 4% a year. All payments are honoured. Ignore tax and fees, compound annually and round only the final results.
 
@@ -50,6 +50,12 @@ Real contracts can also lag behind prices. The [UK Debt Management Office](https
 
 Even an up-to-date index can miss the costs a particular household faces. In the year to September 2026, the [Office for National Statistics](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/householdcostsindicesforukhouseholdgroups/julytoseptember2026) estimated household cost increases of 4.1% for households in the second income decile and 3.7% for those in the ninth. These groups are the second lowest and second highest tenths of households ranked by income. These figures are averages for groups of households. Alice still needs an estimate for the machine itself.
 
+## How much must Alice set aside under demurrage?
+
+Keep the fixed £1,000 bill. With a 5% effective annual charge and no other changes, £1,000 falls to £1,000 × 0.95⁵ = £773.78 after five years. Alice could set aside £1,000 ÷ 0.95⁵, about £1,292.36, at the start or add money as she earns it. If she already owes the bill and has just £1,000, she needs [notice and a way to meet the shortfall](../implementation-and-transition/what-happens-to-existing-savings-wages-and-debts.md#what-if-the-unit-stays-the-same).
+
+Suppose instead that the machine gets 3% cheaper each year. It now costs £1,000 × 0.97⁵ = £858.73. The £773.78 buys about 90.1% of it. Lending £1,000 for £970 back after one year and renewing on the same terms each year would match the machine price if every borrower repaid and there were no fees. She might still be unable to obtain £400 in an emergency. Keep a liquid reserve distinct from what she can afford to commit.
+
 ## Should ready money be cheaper to hold?
 
 There is a case for moving in the opposite direction. Suppose maintaining another £100 in payment balances costs the issuer almost nothing. To earn the market return elsewhere, a business repeatedly transfers money between accounts, spends staff time forecasting daily receipts and risks missing payments. Those efforts can cost society more than supplying the extra balance.
@@ -63,3 +69,5 @@ The argument weakens if extra balances impose substantial costs on others. Insta
 Compare an emergency reserve with money held back to force a supplier to accept a low price. Lowering the cost of the first can prevent disruption. Raising the cost of the second could help suppliers, but only if the buyer changes the offer.
 
 A practical comparison would track failed payments, time spent moving funds, loan terms, supplier prices and additional production. If cheaper access reduces disruption and extra balances cause little harm, the case favours inexpensive payment balances. If the [ability to withhold payment](gesells-theory-of-basic-interest.md) persistently reduces investment or weakens sellers, the case for charging rises. The direction of the change in average balances cannot settle the choice.
+
+There is a further test even if every supplier obtains good terms. Would a provider matching the safest available investment let a large holder compound a claim on everyone else's work indefinitely without taking the risk? Prefer [affordable reserves with a continuing cost to idle balances](../money/exemptions-thresholds-and-reduced-rates.md). Compare a payment or an allowance for necessary reserves with making large balances profitable to hold.

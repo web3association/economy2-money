@@ -12,6 +12,8 @@ How much money will disappear? The answer depends on who owns the loan, who rece
 
 If Alice lent her own £1,000 and Bob sends it back to her, his deposit falls by £1,000 and hers rises by £1,000. The debt disappears. Total customer deposits stay the same. Paying Alice interest transfers more deposits to her.
 
+The same distinction matters for [fully backed banking](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md). A lending business that advanced existing currency receives it back. It may pay a term saver, lend again or keep it and pay demurrage. If it repays the currency issuer and the issuer cancels the units, the stock falls at that later step. Customer balances alone can fall while the lender holds the money.
+
 Now suppose the bank itself owns the loan and Bob pays from an account at that bank. The bank gives up its £1,000 claim on Bob in return for owing him £1,000 less. That part of Bob's deposit is cancelled. No saver receives a new £1,000 deposit in its place.
 
 If the bank sold the loan to a pension fund, the bank might still collect the payment. Follow the proceeds to their owner. If the fund receives £1,000 in its own bank account, the result for deposits looks like repayment to Alice. The name on the collection notice is insufficient to settle the question.

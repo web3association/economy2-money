@@ -10,6 +10,8 @@ A country could move everyday accounts to its public issuer without cancelling a
 
 A transaction deposit gives its holder a claim on a bank. A bank can hold an equal amount at the public issuer and still be the customer's debtor. Under the version of sovereign money considered here, customers acquire direct claims on the public issuer. A commercial provider may continue to handle instructions. Lenders can make loans, but must transfer existing public money or draw on authorised advances to do so.
 
+The [recommended destination](../choosing-a-monetary-system/who-should-create-money.md) is one-for-one backing of payment balances. Both routes below can achieve it. A nation can leave account management and the customer claim with competing custodians. It can decide separately whether direct public claims would improve access or recovery.
+
 First identify transaction money, time deposits, investment accounts, joint and client accounts, overdrafts, unsettled transfers and short-term claims outside banks that people treat as money. State which are converted, which retain risk and what happens when an old deposit matures. Giving every private investment an immediate public guarantee would change the allocation of losses as well as the issuer.
 
 ## Convert one bank
@@ -46,6 +48,14 @@ A voluntary option lets people test service quality and gives lenders time to re
 
 An immediate change can avoid a long interval with two kinds of transaction money and unequal protection. It also concentrates record, funding and legal risks on one date. Use it only if there is authority to transfer claims, independently reconciled records, ready replacement providers, sufficient funds and a demonstrated reason the overlap would be more dangerous.
 
+## How is demurrage collected during the change?
+
+Take the case where £300 has moved and the bank has £50 of settlement money. For a separate illustration assume these balances persist for a year, with customer charges settled at the end. At 5% the £300 costs £15 and the remaining £700 of deposits costs £35. Customers pay £50 in all. If the issuer has already charged £2.50 on £50 held solely as backing for those deposits, credit that amount, leaving £32.50 of the £35 to remit. If the £50 is the bank's own unrestricted money, the bank owes its own charge and gets no such credit.
+
+In operation, assign each interval to the provider responsible then. If £300 moves halfway through a year at a simple annual rate of 5%, the old provider accounts for £7.50 on it and the new one £7.50. Agree how to reconcile pending transfers, accrued charges and refunds on the transfer date. Show the customer both periods. Release backing only when the old claim has been discharged.
+
+Publish the amount still covered by fractional reserves, committed replacement finance and the next conversion date. Keep the remaining accounts protected. Delay a step if its funding would displace urgent payments. End the exception as the commitments can be met. For a new currency, start with full backing and no legacy advance.
+
 ## Who sets the terms of the public advance?
 
 Agree the interest rate, eligible assets, maximum exposure, maturity, priority, review and consequences of missed payments. Require a credible valuation and disclose the subsidy if the rate is below the full cost of comparable risk. On £900, a two percentage point difference for one year on an unchanged balance is £18. A lender paying £18 less may offer cheaper finance, retain the saving or survive despite poor loans. Check which occurred.
@@ -64,6 +74,6 @@ If the loss was known before conversion, recognise it first. Moving sound balanc
 
 ## What would make the transition acceptable?
 
-Compare a protected mixed system, full backing for selected accounts and direct public money through the same recession, run and operational outage. Include lending to entrants, financing costs, public exposure, replacement credit outside the system and the ability to challenge refusals. Test how a different operator would take over without changing the unit again.
+Compare a protected mixed system, full backing for all spending accounts through competing providers and direct public money through the same recession, run and operational outage. Include lending to entrants, financing costs, public exposure, replacement credit outside the system and the ability to challenge refusals. Test how a different operator would take over without changing the unit again.
 
 Do not commit the whole stock if the conversion needs unpriced permanent credit, unavailable security or a hurried transfer of losses. Retain the useful payment option if that works independently. Returning to private deposits later would require new funded promises and [a further migration](how-can-new-payment-systems-be-introduced.md). It cannot be accomplished safely by restoring yesterday's files.

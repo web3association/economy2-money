@@ -34,6 +34,14 @@ Check that the bridge is still available when the lender's other customers draw 
 
 In [a conversion to sovereign money](how-could-a-transition-to-sovereign-money-work.md), delaying the £80 repayment can remove the Monday need and reduce the Wednesday peak to £60. If it falls due immediately after Friday's £100 arrives, the final £40 gap remains. Extending a due date buys time without supplying permanent capital.
 
+## Would demurrage close the gap?
+
+Suppose savers [offer £80 instead of £40](../evidence-and-open-questions/modelling-alternative-monetary-systems.md#when-will-savers-close-the-funding-gap) because keeping their money idle now costs more. If the full £80 arrives on Tuesday, Monday still needs £80. Tuesday's shortfall disappears. Wednesday needs £100 and Friday closes level. If the extra £40 arrives on Thursday, Wednesday still needs £140. An incentive to commit funds can solve a continuing shortage while leaving a payment deadline exposed.
+
+Obtain offers stating amount, duration, earliest withdrawal and who takes losses. Exclude the money set aside to back payment accounts. Keep fractional-reserve lending during conversion where committed replacements cannot yet meet the schedule. Record the exact gap and reassess it as contracts mature.
+
+Repeat the exercise with fewer applicants. If suppliers expect falling revenue, even a cheaper loan may leave them unable to repay. Offer staged drawdowns, payments linked to sales or investment that shares the loss. If customers have lost income, investigate [the missing demand](../monetary-systems-and-monetary-policy/responding-to-changes-in-supply-and-demand.md) before increasing the supply of loans.
+
 ## What does a guarantee change?
 
 A baker needs £1,000 and owns no property. Verified orders support repayment, but a lender fears a new business could fail. A fund offers to cover half of any loss after recoveries, up to £300. If the bakery fails and the equipment and receipts together recover £400, the loss is £600. The fund pays £300 and the lender loses £300. With only £100 recovered, the fund still pays £300 and the lender loses £600.

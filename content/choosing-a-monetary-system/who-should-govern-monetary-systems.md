@@ -16,10 +16,15 @@ Delegate routine policy decisions within that mandate to people able to assess c
 | --- | --- | --- |
 | Change the unit or the rules for existing contracts | Representative institutions with the necessary authority | Public terms, independent review and remedies for affected parties |
 | Adjust interest rates or settlement liquidity | Monetary authority within its mandate | Evidence, forecast, alternatives and date of reassessment |
+| Set the holding charge and terms for discounts | Representatives set its purpose and limits. The authorised body publishes the schedule. | Projected costs for ordinary reserves, combined returns after losses and prices, notice and redress |
+| Certify backing and approve conversion | Supervisors independent of the lender | Reconcile claims to segregated money, test access on failure and publish remaining gaps |
+| Provide temporary refinancing | Issuer under published eligibility and loss limits | Show who bears losses, which applicants qualify, how funds are withdrawn and who can appeal |
 | Guarantee loans or allocate new receipts | Body accountable for expenditure | A loss limit, funding and publication of beneficiaries in a form that protects privacy |
 | Restrict a payment | Authorised provider under defined rules | Reasons, prompt independent appeal, essential access where possible and compensation for error |
 | Resolve a failed institution | Authority able to transfer claims and recognise losses | Independent valuation, recorded priorities and review of distributions |
 | Change a local pool's acceptance rules | Members under agreed terms | Notice, protection of outstanding promises and a workable withdrawal route |
+
+Keep the decision about [how much money to supply](how-should-the-supply-and-purchasing-power-of-money-be-managed.md) separate from approving a particular loan or meeting a budget shortfall. Give applicants competing lenders and an appeal against unfair exclusion from public facilities. An issuer that renews every loan automatically hands control of issuance back to lenders. One that picks every project can exclude whole lines of work. Publish aggregate advances by lender and purpose, losses, refusals and conflicts of interest.
 
 ## Why not fix every rule in advance?
 

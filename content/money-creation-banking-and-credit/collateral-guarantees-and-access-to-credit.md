@@ -62,6 +62,8 @@ The charge removes 30 coins from the pledged balance. In the third row a separat
 
 On the pledged balance the holding charge produced one transfer of 30 coins to the issuer. The contractual reduction in debt produced no second payment to the issuer. The 1,000 coins advanced to the baker and then paid to the oven maker are a different balance. A charge may also fall on whoever holds those coins over the year. If the lender is promised the full 1,000, somebody still has to find the difference between the debt and the remaining collateral.
 
+If idle coins instead lose 5% and collateral loses 3%, a lender receiving 970 beats holding 950 by 20 coins before costs. If prices also fall 3%, the 970 buys as much as the original 1,000. Compare [other repayment terms](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend). Full coverage of a particular loan concerns what the lender can recover. [Full backing of payment accounts](../choosing-a-monetary-system/who-should-create-money.md) protects customers' money regardless of what collateral the baker owns.
+
 Keeping a particular balance locked could still preserve a membership right, fulfil a separate commitment or avoid costly conversion of another asset. Price that benefit explicitly. If the same coins also secure another obligation, check whether both creditors are counting on being paid first.
 
 ## Can two promises rely on the same security?

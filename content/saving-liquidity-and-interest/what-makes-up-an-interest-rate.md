@@ -18,6 +18,8 @@ If a basket costing £100 now costs £103 next year, £1,080 will buy about 10.4
 
 A lender expecting 3% inflation can use that calculation as a forecast conditional on repayment and that price change. If prices actually rise 10%, the realised return is about −1.82%. If prices fall 2%, it is about 10.20%. A fixed contract leaves the parties exposed to unexpected changes in [purchasing power](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md). A rate that resets each month moves some uncertainty to Bob's payment schedule.
 
+Even zero nominal interest gives a real gain of 1 ÷ 0.97 − 1, about 3.09%, when prices fall 3%. A saver facing a 5% holding charge can [lend at a negative rate](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend) and still come out ahead of keeping the money. The advantage depends on what the saver gives up and whether the borrower repays.
+
 ## Follow the £80
 
 Return to the original loan without fees. Suppose 95 out of 100 similar borrowers pay £1,080 and five pay only £680 each after recoveries. Each shortfall is £400, including any unpaid interest. Across the loans the expected shortfall is £20 per £1,000 advanced.

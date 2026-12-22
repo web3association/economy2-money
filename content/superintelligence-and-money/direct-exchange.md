@@ -64,3 +64,17 @@ A transferable ticket to one home for one week remains a particular claim even i
 Prefer direct access where entitlements are clear, supply can be organised reliably and charging each user adds little. Use priority or fair rotation for specific scarce opportunities where wealth should carry little weight. Keep voluntary exchange available where people disagree about their needs, want to try different combinations or trade outside the plan.
 
 A stronger case for dispensing with money across an economy would require sustained evidence that participants can get essentials, pursue unusual projects, resolve shortages and leave without needing transferable purchasing power. Compare the same resources, privacy protections and rights of appeal. An impressive solution to the timetable is only one part of that test.
+
+## What if only the town still uses money?
+
+Suppose a town makes its library, transport and workshops available to everyone. A practical improvement following P = NP might make it much cheaper to arrange those services together. Ask three people to show what they still have to buy.
+
+* **A resident** walks into the workshop without paying. A busy machine is booked by need, then by lottery among equal claims.
+* **The workshop** draws power from a shared connection. It keeps a record of hours to plan the next expansion. Nobody can spend those hours elsewhere.
+* **The town** still buys a replacement motor from abroad. It can pay with earnings from exports or offer work the supplier needs. A promise of machine time in the town may be worthless to a distant supplier.
+
+The US [civil GPS service](https://www.gps.gov/program-funding) illustrates one part of this arrangement. Users can receive the service without a direct fee, while general taxation funds the system. Free use tells us little about how cheaply the next satellite can be replaced.
+
+Now suppose the town can also supply its own replacements. If someone can try an unusual project, set up an alternative workshop and move away with a fair claim on what they helped finance, the town could manage most activity without money. Test that freedom for a resident who has fallen out with the committee. Where it fails, compare enforceable access to equipment with a portable budget other suppliers accept. Keep whichever restores real choice at lower cost, including the time people spend seeking permission.
+
+When deciding [which exchanges to keep outside a common plan](../choosing-a-monetary-system/when-should-alternatives-to-money-be-preferred.md), include the value of trying a different supplier. Someone who seldom spends money might depend on the ability to leave tomorrow.

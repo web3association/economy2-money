@@ -1,12 +1,12 @@
 ---
-description: "Who should issue the common unit, who can promise payment in it and what would justify reserving transaction money to a public issuer."
+description: "Why back spendable balances one for one, how competing lenders can finance borrowers and when to phase out deposit creation."
 ---
 
 # Who should create money?
 
-Keep public responsibility for the unit and final settlement in an integrated economy. Allow supervised banks to create deposits when they lend, with capital at risk, enforceable payment obligations and a way to move protected accounts if they fail. Offer safer ways to hold money independently of the decision to replace bank deposit creation.
+In an integrated economy, give an accountable public issuer responsibility for the unit, its supply and final settlement. **Back every balance spendable or withdrawable on demand at face value with an equal amount of the currency, set aside for its holders.** People can hold the currency directly or through competing providers. Let banks compete to find worthwhile borrowers using funds committed to lending. Require a bank to secure those funds before it pays the borrower.
 
-The strongest objection is that a bank can choose whose spending power expands while others guarantee the balances it creates. If those guarantees repeatedly protect privileged lenders or channel credit towards existing owners, preserving today's division of powers may be more costly than changing it.
+A new currency can start this way. Where banks already create deposits as they lend, allow that practice during a [funded transition](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md) for as long as necessary to protect payments and worthwhile lending. Apply [demurrage once](../money/who-creates-money.md#which-balances-should-the-rule-cover) to equivalent balances from the outset.
 
 ## Who gains when a loan creates a deposit?
 
@@ -26,22 +26,40 @@ For this discipline to protect a wage earner, someone must monitor banks before 
 
 A fully backed payment institution can leave the entire £1,000 in settlement balances. A lender could instead obtain term saving, issue investment shares or borrow from a public facility. A failure of the baker would then affect investors or the facility. Customers' spending balances need never have funded the oven.
 
+A bank can provide both services. If Alice has £1,000 available for bills, the bank sets aside £1,000 beyond the reach of its other creditors. If she commits £400 for a year, her payment balance falls to £600 and she acquires a claim on the lender. When the lender pays the baker £400, the two customers can spend £1,000 between them. Alice takes the agreed risk on the £400. If the baker pays a supplier, that supplier can put the same £400 to use again.
+
+Backing concerns what the bank owes its payment customers. It says nothing about how much property the baker must pledge. [A firm with orders and no property](how-should-lending-and-investment-be-financed.md) can qualify for credit under either system.
+
 A system of **sovereign money** can go further. Give the public a direct claim on the issuer, reserve creation of official money to it and let private lenders assess projects. Advocates can allow public advances during a downturn, competitive lending and a monetary authority separate from the government that spends. It would be unfair to assume that all credit must wait for a household to save first.
 
 [Benes and Kumhof's Chicago Plan model](https://www.imf.org/external/pubs/ft/wp/2012/wp12202.pdf#page=8) combines backing with public credit and changes to existing debts. The attraction is substantial if the change removes runs on transaction money and reduces debt-driven cycles. Requiring reserves alone does not cancel any debt. Such cancellation needs a further transfer or write-down, with a decision about existing savers and borrowers. A public credit line can also reproduce a subsidy formerly attached to deposits.
+
+## Why favour full backing if both systems charge for holding money?
+
+Give a supervised bank deposit insurance, owners who bear losses first, prompt transfer of protected accounts and the same charge on deposits as on currency. It can collect the full amount. It can fund a new oven quickly. What advantage remains for full backing?
+
+* **People can rely on the money already earned.** If the bakery fails, the segregated money for Alice's bills is still there. Insurance can achieve the same payout but someone must replace missing assets and arrange access. Under either system, fraud or an outage can still interrupt a payment.
+* **A lending decision need not change the supply of money.** A profitable loan to bid more for an existing site is a reason one bank might expand deposits. It gives the issuer little reason to expand everyone's means of payment. Requiring committed finance separates the decisions in both directions. A lender declining to renew the loan need not remove money from circulation.
+* **The source of a lender's advantage is easier to challenge.** A new lender can compete for funds without first obtaining the privilege of issuing guaranteed payment balances. Make any public credit support equally accessible on published terms. An incumbent with exclusive access to refinancing could recover the same advantage.
+
+Demurrage strengthens the case by giving holders a continuing reason to offer spare money on terms borrowers can afford. It also applies under the competing system. The difference is what a bank must do when the offers fall short. Full backing makes the cost of securing funds explicit. It can mean a missed investment if no one will commit them in time.
 
 ## What would happen to the next borrower?
 
 Suppose £100 of loans are repaid after [conversion to public money](../evidence-and-open-questions/modelling-alternative-monetary-systems.md). The lender must return £80 to the issuer and can raise £40 from savers. It can make a new loan of £60. Requiring only £40 back today leaves enough to lend £100. That is a decision about the duration of public funding even if a private banker chooses the customer.
 
+Keep the £80 due and let savers offer £80 instead. The lender can again lend £100. Either change closes the gap. Only the first delays repayment to the issuer. [Calculate how an offer changes](../evidence-and-open-questions/modelling-alternative-monetary-systems.md#when-will-savers-close-the-funding-gap) when a saver faces a charge and the borrower may be reluctant to borrow.
+
 A system with many small private lenders can diversify credit decisions while a single refinancing rule still excludes every business lacking standard collateral. Conversely, predictable access to a public facility against diversified, independently assessed loans could give a capable new lender a chance to compete with established banks. Compare actual eligibility and losses, including who can change the rules.
 
 A short-term fund promising instant withdrawal at a fixed price could recreate a fragile substitute for deposits. Treat promises according to what people can demand under pressure. A genuinely loss-bearing investment with notice differs from an account the issuer routinely redeems on demand. A ban broad enough to prevent every substitute could also suppress useful [trade credit](../alternative-systems-of-exchange/trade-credit-and-transferable-promises.md).
 
-## Why retain a mixed system initially?
+## When is deposit creation worth keeping?
 
-Deposits allow lending to respond to good opportunities without prior approval from one issuer. That advantage depends on banks having capital, access to settlement and reasons to fund production. It disappears where lenders all favour the same collateral. Require owners to absorb losses, price guarantees, permit new providers and constrain [concentrated credit risks](how-should-lending-and-investment-be-financed.md). Separate emergency support for viable lenders from rescue of their owners.
+The strongest continuing case is a sudden need for working capital. Several farms may need seed on the same day while savers want access to their money until the harvest. A bank that can [create deposits](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy) can approve sound applications immediately subject to capital, risk and settlement constraints. It may need little extra settlement money if incoming and outgoing payments offset one another. This advantage could recur every season.
+
+Compare prearranged lines funded by a lending pool, advances against orders and temporary finance from the issuer on the same farms and dates. Require lenders to absorb initial losses, publish the price of guarantees and test a bad harvest across every farm at once. If the issuer routinely finances any loan a bank chooses, private lending again determines how much money is issued. If its rules admit only owners of land, credit can become more concentrated than before.
 
 The [Bank of England's illustrative migration scenario](https://www.bankofengland.co.uk/paper/2021/new-forms-of-digital-money) assumes roughly a fifth of household and non-financial company deposits move to new forms of digital money. Modest modelled changes in credit depend in part on banks replacing funds and other lenders responding. That assumption needs testing even for partial migration. It is weak support for extrapolating to complete conversion.
 
-Prefer full backing for particular balances where ordinary protection proves inadequate and the cost is acceptable. Reconsider exclusive public issuance if [a funded transition](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md) preserves worthwhile lending through stress, reduces overall losses and concentration, contains substitutes and leaves less scope for political or private capture than the best mixed alternative. An issuer unable to publish reliable accounts or withstand political pressure is a poor candidate for exclusive control.
+Phase out fractional-reserve deposit creation as replacement funding becomes dependable. Publish which obligations still require it, who receives protection and what would remove the need. Keep stronger supervision and [limits on concentrated risks](how-should-lending-and-investment-be-financed.md) throughout. Reconsider the destination if even a well-funded alternative repeatedly denies viable borrowers finance or concentrates decisions in fewer hands, and those losses outweigh the protection and independence gained. Test the mixed system through the same failures, including the public cost of its guarantees.

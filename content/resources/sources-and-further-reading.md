@@ -116,6 +116,9 @@ Compares tokens that change hands directly with claims settled between banks in 
 
 Tests a version of full-reserve banking in a model of the US economy. Changing the funding of outstanding debts helps drive the result. Compare [Positive Money's case for recycling repayments](https://positivemoney.org/uk/archive/enough-credit-sovereign-money-system/), [other advocates of monetary reform](https://monreform.org/) and [Thomas Jordan's objections to the Swiss proposal](https://www.snb.ch/public/asset/en/www-snb-ch/publications/communication/speeches/2018/ref_20180503_tjn/publications0_en/ref_20180503_tjn.en.pdf#page=2). The [2018 Swiss vote](https://swissvotes.ch/vote/618.00/kurzbeschreibung-de.pdf#page=3) records support for that proposal, leaving its economic effects untested. The [conversion accounts](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md) show which changes require a further decision about debts or funding.
 
+[**Two per cent inflation target**](https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.en.html), **European Central Bank**
+Explains why room to cut rates, difficulties in reducing money wages and differences within a currency union can favour a positive inflation margin. [Compare these arguments under demurrage](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#why-pair-demurrage-with-stable-or-gently-falling-prices) where the cost of keeping a balance changes but existing debts remain due.
+
 [**Monetary Policy Framework Renewal**](https://www.bankofcanada.ca/wp-content/uploads/2021/12/Monetary-Policy-Framework-Renewal-December-2021.pdf#page=36) **(2021), Bank of Canada**
 
 Compares objectives for prices, employment and nominal income. [Garín, Lester and Sims](https://www.nber.org/papers/w21420) test how alternative rules perform in a model with slow price and wage adjustment. Compare [the policy objectives in the same report](https://www.bankofcanada.ca/wp-content/uploads/2021/12/Monetary-Policy-Framework-Renewal-December-2021.pdf#page=34) on [a common shock](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) before applying the Canadian judgement elsewhere. Use the [missed target example](../monetary-systems-and-monetary-policy/price-stability-inflation-and-nominal-spending-targets.md) to compare the paths each rule would ask policymakers to pursue.
@@ -220,11 +223,27 @@ The paper that introduced Bitcoin. It describes a shared ledger kept by independ
 
 Proposes a network on which anyone can write smart contracts and create tokens. Background for the difference between network coins and tokens, and for how token money can have its own rules without changing the network.
 
+[**Pooled staking**](https://ethereum.org/staking/pools/), **ethereum.org**
+
+Explains how people can participate through a pool and what a token representing their stake can do. [Separate the operator's work from the owner's return](../money/exemptions-thresholds-and-reduced-rates.md#who-bears-the-loss) and check whose funds are at risk.
+
+[**Liquidations**](https://aave.com/help/borrowing/liquidations), **Aave**
+
+Explains when a position can be liquidated and how the debt and collateral change hands. Compare the [value available to repay a lender](../money/exemptions-thresholds-and-reduced-rates.md#who-bears-the-loss) before and after a price fall.
+
 [**In the Shadow of Bank Runs**](https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html) **(2025), Chuan Du, Ria Sonawane and Cy Watsky**
 
 Traces the disruption to USDC and the separate exposure of Dai through exchange facilities. Use the [events of March 2023](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md#could-another-currency-lose-value-as-well) to test whether a second token actually gives its holder an independent way to pay. The episode cannot tell us how every issuer would fare without public intervention.
 
 ## Superintelligence and the future of money
+
+[**The next-generation monetary and financial system**](https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system) **(2025), Bank for International Settlements**
+
+Explains why people can accept payments at face value across different banks. [The farmer's repair](../superintelligence-and-money/what-if-digital-money-loses-trust.md) distinguishes a discount on a disputed claim from a lasting split between ways of paying.
+
+[**Thematic findings from the 2022 cyber stress test**](https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/letter/2023/thematic-findings-2022-cyber-stress-test.pdf#page=4) **(2023), Bank of England**
+
+Examines how firms could provide emergency access to money and reconcile payments. The exercise concerns recovery from disruption. The costs of maintaining independent routes indefinitely remain open.
 
 [**Generative AI at Work**](https://academic.oup.com/qje/article/140/2/889/7990658) **(2025), Erik Brynjolfsson, Danielle Li and Lindsey R. Raymond**
 

@@ -6,7 +6,7 @@ description: "Short answers about paying, saving, borrowing, prices, income, aut
 
 ## Do we need money to exchange what we make?
 
-Sometimes a promise is enough. A neighbour lends you a ladder and you return it. Two firms can [offset bills they owe one another](../alternative-systems-of-exchange/clearing-obligations-between-participants.md). A shop serving strangers usually wants something it can spend with its own suppliers. When people accept something because they expect to pass it on, it is already performing [one of the functions of money](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md).
+Sometimes a promise is enough. A neighbour lends you a ladder and you return it. Two firms can [offset bills they owe one another](../alternative-systems-of-exchange/clearing-obligations-between-participants.md). A shop serving strangers usually wants something it can spend with its own suppliers. When people accept something because they expect to pass it on, it is already performing [one of the functions of money](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md). A whole town could [share workshops without individual payments](../superintelligence-and-money/direct-exchange.md) and still need money for imports. Reconsider [what a holding charge achieves](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#should-the-charge-shrink-as-money-disappears-from-everyday-life) as that changes.
 
 ## Why would someone accept money with little value of its own?
 
@@ -20,13 +20,21 @@ Often it can start without one. In [mutual credit](../alternative-systems-of-exc
 
 You might recover every pound on Monday and still miss Friday's rent. Ask [who owes the balance](../monetary-systems-and-monetary-policy/protecting-everyday-payment-balances.md), what happens if the provider fails and how quickly you can use the money. Two cards that rely on the same account can fail together. [Cash and an independent payment service](../choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md) can protect against different interruptions. Rising prices pose a further risk even if the account works.
 
+## Could P = NP make my money unusable?
+
+A proof alone would tell a shop too little to decide whether to accept a particular payment. If providers could no longer establish who authorised a transfer, a balance might still be owed in full while a shop refused to take it. [Compare a farmer's repair bill in four scenarios](../superintelligence-and-money/what-if-digital-money-loses-trust.md). Even a large fall in the price of repairs helps only if the farmer can obtain a form of payment the mechanic accepts. If a cryptocurrency network splits, [what the invoice promised](../implementation-and-transition/how-can-new-payment-systems-be-introduced.md#what-if-nobody-owes-the-coins-face-value) can decide who bears the loss.
+
 ## Would a faster payment system require a new currency?
 
 No. A [payment service linking banks](../monetary-systems-and-monetary-policy/public-payment-infrastructure-and-central-bank-digital-currencies.md) can move the same pounds faster. If the customer has yet to authorise payment, a faster transfer may change nothing. If the customer has already paid, [follow the payment](../exchange-and-the-nature-of-money/how-does-a-payment-work.md) to see where it stopped. A digital account with the central bank changes who owes the balance, a separate decision.
 
 ## Can a bank lend money that nobody has saved?
 
-A bank can [credit Bob's account](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) with £1,000 when he signs a loan. Bob now has a £1,000 deposit and a £1,000 debt. A £1,000 loan from Alice instead reduces her available balance by £1,000 as his rises. When Bob pays someone at another bank, his bank must [settle with that bank](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md). Expected losses, funding costs, regulation and demand for loans all [limit what it will offer](../money-creation-banking-and-credit/what-limits-money-creation-and-lending.md).
+Where deposit creation is permitted, a bank can [credit Bob's account](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) with £1,000 when he signs a loan. Bob now has a £1,000 deposit and a £1,000 debt. A £1,000 loan from Alice instead reduces her available balance by £1,000 as his rises. When Bob pays someone at another bank, his bank must [settle with that bank](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md). Expected losses, funding costs, regulation and demand for loans all [limit what it will offer](../money-creation-banking-and-credit/what-limits-money-creation-and-lending.md).
+
+## Why favour fully backed accounts?
+
+Set aside one pound for each pound people can spend on demand. If a bank loses money on a bakery loan, the baker's suppliers can still claim the money set aside for them. Banks can compete to lend committed savings and their own funds. Whoever issues the currency can [judge how much is needed](../choosing-a-monetary-system/who-should-create-money.md) independently of those lending decisions. Keep supervised deposit creation where needed while [replacing the funding for existing loans](../implementation-and-transition/how-can-access-to-credit-be-maintained.md).
 
 ## Would putting everyone's money at the central bank end bank failures?
 
@@ -51,6 +59,14 @@ No. Someone can leave a larger balance in an account. If spending rises, a baker
 ## Why worry about falling prices?
 
 When cheaper production cuts the price of a loaf, a family on the same income can buy more. When cancelled orders force the bakery to cut prices and dismiss staff, a family losing its wage can afford less. Debts fixed in pounds can become harder to pay. Compare [the causes of falling prices](../prices-debt-and-monetary-stability/what-causes-deflation.md) before choosing [a monetary response](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md).
+
+## Why combine demurrage with stable or gently falling prices?
+
+A 5% charge leaves £950 from £1,000 after a year. With 2% inflation that buys about £931 worth of the original goods. With 3% deflation it buys about £979. [Gradually falling prices](../money/demurrage-inflation-and-monetary-issuance.md#which-inflation-rate-costs-a-saver-as-much-as-a-charge) can keep the currency attractive while leaving some cost to waiting. A 5% fall offsets that cost completely. These rates illustrate the choice. Aim for stability where falling receipts would make debts harder to pay.
+
+## Why lend if the borrower will pay back less?
+
+At those illustrative rates, [receiving £970 after a year](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend) beats holding £950 if the cost of waiting, administration and losses comes to less than £20 and there is no better use. With prices down 3%, the lender preserves purchasing power. Receiving the whole £1,000 would give a real gain of about 3.09%. Check whether someone can secure that gain repeatedly at little risk. A business expecting too few customers may decline either offer.
 
 ## Can there be enough money and still too little demand?
 
@@ -78,7 +94,7 @@ An operator can sometimes refuse a transfer or restrict where a balance can be s
 
 ## Should ordinary money carry a charge?
 
-[Keep ordinary money free of a general charge for now](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md). First [test what prevents the sale](../money/other-ways-to-improve-peoples-ability-to-wait.md). A voluntary, reversible trial may be worthwhile where sellers repeatedly lose out because buyers can wait and simpler remedies fail. [Compare the result](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md) with both the best practical remedy and the same distribution funded by bills fixed in advance. Decide before starting which improvement would justify continuing. Protect essential balances and stop if access deteriorates.
+Yes, where the charge can reach large holders while preserving privacy and [access to emergency reserves](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-only-small-holders-still-pay). Someone holding 40% of a fixed supply can keep that share indefinitely if money costs nothing to hold and their income covers their spending. A guaranteed return paid by others can increase it. [Charge for the amount and time held](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) even when every bill is paid promptly. [Compare rates](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md) by what people can still afford to keep available, where the money goes and whether ownership alone still brings a lasting low-risk gain.
 
 ## Isn't demurrage just inflation by another name?
 
@@ -86,19 +102,29 @@ Both can reduce what a saved balance buys. A 5% deduction at stable prices leave
 
 ## Would a holding charge stop people saving?
 
-No. It makes keeping the savings in money more expensive. Someone with several options could choose another asset. Someone who needs ready money for a medical bill might still keep it and pay the charge. [Following the next holder](../money/monetary-demand-velocity-and-avoidance.md) shows why selling a balance can shift the cost to someone else even when every unit stays in circulation.
+No. At an illustrative 5% a year, a £1,000 balance kept for a year costs £50 and the same amount kept for a month costs about £4.17. The value of having money ready for an emergency can justify that cost. Someone with more time could repay a debt, invest in a business or buy an existing asset. [Following the next holder](../money/monetary-demand-velocity-and-avoidance.md) shows who now holds the money and whether the exchange has financed new production.
 
 ## Would a holding charge remove interest?
 
 It could reduce what some lenders demand, especially if keeping money is their best alternative. Expected losses, the cost of arranging a loan and other opportunities to invest would remain. [Gesell's basic interest](../saving-liquidity-and-interest/gesells-theory-of-basic-interest.md) is one explanation for part of the return. A safe market rate cannot tell us how much is due to that mechanism.
 
+## Where should the money collected go?
+
+A nation should use the receipts [first for essential public services](../money/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first). Flood warnings are also a public good. Rescue crews can help only a limited number of people at a time, yet their work is just as essential. Consider wider public goods once those services are funded.
+
+A [Web3 network charging holders of its own coin](../money/what-should-happen-to-the-proceeds.md#what-should-a-web3-network-fund-first) pays first for secure operation, maintenance and improvements to the network and its ecosystem. Wider public goods come after those commitments.
+
+## Does a network need its own money?
+
+No. A network can record payments in another currency. If its coin becomes [shared money](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage), check whether large holders can dictate terms or earn a lasting low-risk return even when fees cover the bills. Continue a holding charge only while it limits that advantage at an acceptable cost to users. An operator's security deposit alone raises a different question about the loss it needs to cover.
+
 ## Would a holding charge make wealth less concentrated?
 
-A uniform percentage deduction from every balance leaves each person's share unchanged if the issuer retires the units. [What happens to the proceeds](../money/what-should-happen-to-the-proceeds.md) can reverse the result. Even an equal payment that spreads money more widely can leave [control of land and businesses](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md) unchanged.
+It depends on [who receives the proceeds](../money/what-should-happen-to-the-proceeds.md). Deducting the same percentage from everyone and retiring the money leaves each person's share unchanged. If the nation spends the proceeds on flood warnings and rescue crews, someone who pays 40% of the charge and earns 10% of the payments for that work ends up with a smaller share, assuming other receipts and spending balance. [Control of land and businesses](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md) can still be concentrated.
 
 ## Does the charge apply to money in a bank account?
 
-Only if the rules reach that balance. A 5% charge on a bank's £100 of reserves collects £5 even if customers have £1,000 of deposits. A direct assessment on those deposits could collect the remaining £45 after crediting the £5. [Matching every deposit with reserves](../money/who-creates-money.md) could cover the same amount through the ledger. The two methods change the bank's funding needs in different ways.
+Yes, once. [Match spendable balances with settlement money](../money/who-creates-money.md) and pass on the charge collected there. During conversion, a 5% charge on £100 held against £1,000 of deposits collects only £5. Assess the deposits at £50 and credit the £5 already paid, leaving £45 to collect.
 
 ## Should someone have to hold money to use a public service?
 
@@ -106,11 +132,11 @@ Access to essentials should remain open to people without savings. A [deposit](.
 
 ## Would a holding charge on a network coin apply to money on the same network?
 
-Only if the rules for that money include it. A merchant can hold both a [network coin to pay fees and tokens redeemable for pounds](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md). A network can use coin charges to pay operators through a treasury. The cost to holders, the value of the receipts and the alternatives available to people who can switch all matter. The issuer of a token has a separate decision about balances in that token.
+Only if the rules for that money include it. A merchant can hold both a [network coin to pay fees and tokens redeemable for pounds](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md). If a nation issues its currency on the network and both charges apply, the [receipts go to separate treasuries](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#which-treasury-receives-the-charge). The cost to holders, the value of the receipts and the alternatives available to people who can switch all matter. The issuer of a token has a separate decision about balances in that token.
 
 ## Should money used for lending or collateral cost less to hold?
 
-Only if the discount obtains a worthwhile service at a reasonable cost. [A lower rate](../money/exemptions-thresholds-and-reduced-rates.md) might reward a useful commitment or pay people to change the label on the same balance. If Bob has to lock up 1,000 spendable coins to borrow 1,000, he can buy the same oven by [spending his own coins](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md). Someone with no savings still needs a lender willing to take a risk.
+Only if the discount obtains a worthwhile service at a reasonable cost and avoids [a lasting low-risk gain for the owner](../money/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership). [A lower rate](../money/exemptions-thresholds-and-reduced-rates.md) might reward a useful commitment or pay people to change the label on the same balance. If Bob has to lock up 1,000 spendable coins to borrow 1,000, he can buy the same oven by [spending his own coins](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md). Someone with no savings still needs a lender willing to take a risk.
 
 ## Has demurrage been tried?
 
@@ -118,4 +144,4 @@ Yes. [Dated scrip in Wörgl](https://userpage.fu-berlin.de/~roehrigw/fisher/stam
 
 ## What would change the recommendations?
 
-Suppose people start receiving payment earlier when a local currency appears. Would a change in invoice terms do as much at lower cost? If the new currency still gives people better terms after a fair comparison, and they can use it safely when a large member leaves, there is a stronger case for [expanding it](../implementation-and-transition/how-should-alternative-exchange-systems-be-introduced.md). A [comparison of whole systems](../choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md) asks the same question about banking, public money, dividends and holding charges.
+Compare [complete systems](../choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md) under the same conditions. Reconsider full backing if it repeatedly prevents sound investments even with funds arranged in advance. Reconsider the price path if borrowers lose income faster than debts adjust. Change the holding rule if it protects passive returns for the largest holders while others cannot afford a reserve. Check which problems concern the design, which concern rates and which arise only during conversion.

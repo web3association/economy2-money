@@ -6,6 +6,8 @@ description: "How to identify the first failure worth fixing, compare remedies a
 
 Begin with a transaction that should have worked. Establish what the parties had agreed, what each could actually supply and the last moment at which delivery would still have been useful. Follow the first broken promise back to its cause. Often the least disruptive repair also provides the most useful test of the case for a larger change.
 
+Also examine a year in which every transaction succeeds. Who can keep a dominant balance without cost, obtain a protected real return or decide whose borrowing creates new spending power? [Compare the monetary rules](../choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md) on those outcomes alongside urgent repairs. A currency can adopt demurrage and change the backing of accounts without changing its unit.
+
 ## Reconstruct the missed season
 
 A farmer needs a £1,000 tractor part by Thursday. The mill has accepted grain worth £1,000 and owes payment on Tuesday. An instruction sent on Tuesday appears in the farmer's account on Friday. The part is still on the shelf. An investigator might conclude that settlement is too slow.
