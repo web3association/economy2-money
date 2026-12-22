@@ -4,7 +4,9 @@ description: "When cheaper credit reaches a borrower, when a ceiling removes an 
 
 # Bargaining power, interest limits and access to credit
 
-Bob needs £1,000 for an oven. The only lender in town offers 12% for a year. A law limits the rate to 8%. Will Bob get the oven for £40 less, face a new fee or lose the offer altogether?
+A limit on interest helps where lenders charge well above their costs and borrowers have nowhere else to go. Where the rate reflects costs or risk, the same limit can end the loan. Find out which applies before setting one, and improve access to competing offers either way.
+
+Bob needs £1,000 for an oven. The only lender in town offers 12% for a year. A law limits the rate to 8%. Bob might get the oven for £40 less, face a new fee or lose the offer altogether.
 
 ## How far could another lender cut the price?
 
@@ -48,4 +50,4 @@ Both findings could hold in the same market. Those who still qualify pay less wh
 
 Where lenders can charge well above costs and borrowers cannot switch, improve access to competing offers and consider an enforceable limit on total cost. Include compulsory fees, renewals and linked purchases. Where fixed costs or risk explain rejection, shared assessment, a guarantee or finance that absorbs losses may reach borrowers a cap would exclude. Where the borrower has no credible route to repayment, a grant, direct provision or debt relief may be cheaper than another loan.
 
-Follow comparable applicants through approval, refusal and the next year of payments. Include people who turned to informal credit, went without essentials or avoided a debt spiral. A fall in the average rate among successful applicants is compatible with any of those outcomes.
+The regulator should follow comparable applicants through approval, refusal and the next year of payments. Include people who turned to informal credit, went without essentials or avoided a debt spiral. A fall in the average rate among successful applicants is compatible with any of those outcomes.

@@ -4,13 +4,13 @@ description: "How people can exchange promises of future goods and services, who
 
 # Commitment pooling
 
+**Commitment pooling** lets people place promises of future goods and services in a shared pool and take out other people's promises under agreed rules. It works best for a group with spare capacity that is hard to match directly. Each promise is only as good as the person who has to keep it.
+
 Bob can bake bread tomorrow if someone repairs his oven today. A mechanic has a spare hour and wants flour. The miller wants bread and can supply flour next week.
 
-The three could agree to an exchange. If the miller has yet to come forward, must the mechanic and baker wait?
+The three could agree to an exchange. If the miller has yet to come forward, the mechanic and the baker need not wait, provided their promises can be transferred. The mechanic offers an hour of work. The baker can take up that offer by making a promise of his own. A miller who joins later can acquire the baker's promise without needing to renegotiate the repair.
 
-One possibility is to make a promise transferable. The mechanic offers an hour of work. The baker can take up that offer by making a promise of his own. A miller who joins later can acquire the baker's promise without needing to renegotiate the repair.
-
-**Commitment pooling** lets people place promises of future contributions in a shared pool and exchange them under agreed rules. The central question for anyone taking a promise is who will fulfil it, on what terms and by when.
+Anyone taking a promise needs to know who will fulfil it, on what terms and by when.
 
 ## A promise has an issuer
 
@@ -145,6 +145,6 @@ A voucher can change hands five times before anyone eats a loaf. A repair that s
 
 The strongest case for a pool is a group with useful spare capacity, unmet needs and credible commitments that are difficult to match directly. Where the missing input is scarce, the promises unreliable or the outside bills unavoidable, pooling alone leaves the main problem unresolved.
 
-Measure the share of requests met and the share of promises kept. [A pool can improve the first and worsen the second](../evidence-and-open-questions/alternative-systems-of-exchange-in-practice.md) by offering rides it cannot reliably arrange.
+Organisers should measure the share of requests met and the share of promises kept. [A pool can improve the first and worsen the second](../evidence-and-open-questions/alternative-systems-of-exchange-in-practice.md) by offering rides it cannot reliably arrange.
 
 Compare a gift to the pool with [an agreement allowing Maya to withdraw a replacement](../implementation-and-transition/how-should-alternative-exchange-systems-be-introduced.md). In the second case the pool can be empty before anyone has fulfilled a promise.

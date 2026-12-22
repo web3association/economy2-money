@@ -4,9 +4,11 @@ description: "Follow a £2 payment in cash, by card and with a token, from the b
 
 # How does a payment work?
 
-Alice buys a loaf from Bob for £2. A message on his till says "Approved". Can he hand over the bread? Can he use the £2 to buy flour now? Could the money be taken back?
+Approval, receipt of the money and the point at which nobody can take it back can come at three different times. Cash combines them. Cards and tokens often separate them, and somebody carries the risk in between.
 
-A sensible answer to the first question can be yes even while the next two remain open. Bob may trust a promise that he will be paid later. How much that trust costs him depends on the route Alice uses to pay.
+Alice buys a loaf from Bob for £2. A message on his till says "Approved".
+
+He can reasonably hand over the bread even if he cannot spend the £2 yet and the payment could still be reversed. He may trust a promise that he will be paid later. How much that trust costs him depends on the route Alice uses to pay.
 
 ## What has to happen?
 

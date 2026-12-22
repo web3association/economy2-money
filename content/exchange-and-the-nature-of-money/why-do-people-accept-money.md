@@ -4,9 +4,11 @@ description: "Why people take money from strangers and what can make them refuse
 
 # Why do people accept money?
 
+People accept money because they expect to use it again, to buy goods, pay a tax or settle a debt. They refuse it, or ask for more of it, when they doubt that the next person will take it on good terms.
+
 A farmer who has delivered grain needs a spare part before sowing. The wholesaler offers 100 local credits immediately or £100 next week. The part costs £100 and cannot wait.
 
-If the supplier accepts 100 credits today, the farmer can fix the tractor. If the supplier refuses, a balance showing 100 may be of little use. Why would the supplier accept a claim from a farmer they have never met?
+If the supplier accepts 100 credits today, the farmer can fix the tractor. If the supplier refuses, a balance showing 100 may be of little use. The supplier has never met the farmer. What matters is where the supplier can spend the credits next.
 
 ## Who will take it next?
 

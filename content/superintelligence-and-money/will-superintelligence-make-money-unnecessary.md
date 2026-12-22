@@ -4,7 +4,9 @@ description: "How free goods, automated production and shared services change th
 
 # Will superintelligence make money unnecessary?
 
-A household gets a textbook for free. A machine bakes its bread. The family still has to find £800 for rent by Friday. Which part of its need for money has disappeared?
+Only in part. Superintelligence can make many goods free and remove some reasons to earn and spend. People still need a way to share what stays scarce, such as land and other people's time. Until essentials are secure without a wage, losing one can make money matter more.
+
+A household gets a textbook for free. A machine bakes its bread. The family still has to find £800 for rent by Friday.
 
 The textbook bill has gone. The bread bill depends on who controls the bakery and what they charge. If a family member used to earn £500 a week baking, the need to find money elsewhere may have become more urgent.
 

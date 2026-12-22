@@ -4,9 +4,11 @@ description: "Who makes money useful, when keeping a balance affects other peopl
 
 # Money as a shared resource
 
-A village shop takes a local currency because the mill accepts it. The mill accepts it because the farmer does. The farmer can pay the mechanic, who shops in the village. Each participant makes the currency more useful to the others. Who, if anyone, owes the village something for keeping a balance?
+Money is useful because other people accept it, so each holder benefits from something everyone maintains. That supports asking holders to help pay for running it. A charge meant to stop people holding back trade needs a separate argument, and evidence that they do.
 
-There are two different reasons to ask for a contribution. It costs something to provide reliable payments. Keeping money out of use might also make it harder for others to trade. A community could agree on the first point and still disagree about the second.
+A village shop takes a local currency because the mill accepts it. The mill accepts it because the farmer does. The farmer can pay the mechanic, who shops in the village. Each participant makes the currency more useful to the others.
+
+There are two different reasons to ask someone who keeps a balance for a contribution. It costs something to provide reliable payments. Keeping money out of use might also make it harder for others to trade. A community could agree on the first point and still disagree about the second.
 
 ## What is shared?
 

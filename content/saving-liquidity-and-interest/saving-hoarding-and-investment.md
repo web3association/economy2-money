@@ -4,9 +4,11 @@ description: "Follow a household's saving through a bank account, a land sale, a
 
 # Saving, idle balances and investment
 
-Alice earns £2,000 this month after tax and spends £1,600 on goods and services. She saves £400. A month later she still has the £400 in her account. Has that money helped anyone produce more?
+Saving is the part of income left after consumption. It helps pay for new production only when somebody uses it that way. Keeping money, lending it and buying something that already exists have different effects on everyone else.
 
-Saving measures the part of income left after consumption over a period. A bank balance records how much someone holds at a particular moment. Alice could also have £400 left from selling a bicycle or taking out a loan. Neither receipt would establish that she had saved £400 out of this month's income.
+Alice earns £2,000 this month after tax and spends £1,600 on goods and services. She saves £400. A month later she still has the £400 in her account. The balance alone does not show whether the money has helped anyone produce more.
+
+Saving is measured over a period. A bank balance records how much someone holds at a particular moment. Alice could also have £400 left from selling a bicycle or taking out a loan. Neither receipt would establish that she had saved £400 out of this month's income.
 
 ## Where could the £400 go?
 

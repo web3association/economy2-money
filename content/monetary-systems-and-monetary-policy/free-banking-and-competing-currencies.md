@@ -4,9 +4,11 @@ description: "How competition between banks differs from competition between uni
 
 # Free banking and competing currencies
 
-Two bakeries take payments through different banks. Both sell a loaf for two crowns. Now imagine that one charges two blue units and the other charges three green units. Which loaf is cheaper?
+Several banks can compete using one unit, or several units can compete with one another. The first gives people a choice of provider while prices stay easy to compare. The second adds an exchange rate to every purchase and protects people only if they can really switch.
 
-Changing banks in the first market can leave every price, wage and debt unchanged. In the second market a customer needs an exchange rate. Deciding who may issue money and deciding which unit people use are separate choices.
+Two bakeries take payments through different banks. Both sell a loaf for two crowns. Now imagine that one charges two blue units and the other charges three green units. Nobody can say which loaf is cheaper without an exchange rate.
+
+Changing banks in the first market can leave every price, wage and debt unchanged. Deciding who may issue money and deciding which unit people use are separate choices.
 
 ## Competing promises in one unit
 
@@ -44,8 +46,8 @@ An automatic wallet can reduce the task of comparing prices. It still needs a de
 
 ## Who can actually leave?
 
-Competition constrains a provider most effectively when customers can see the consequences before accepting a promise, transfer small balances cheaply and keep receiving wages and paying bills elsewhere. Require a test transaction through an independent provider, a published exchange quote for the entire balance and a route to recover disputed funds. Check the same things during a run.
+Competition constrains a provider most effectively when customers can see the consequences before accepting a promise, transfer small balances cheaply and keep receiving wages and paying bills elsewhere. The regulator should require a test transaction through an independent provider, a published exchange quote for the entire balance and a route to recover disputed funds. It should check the same things during a run.
 
-A public guarantee can protect customers who cannot evaluate a bank. It also weakens their incentive to investigate. Charge providers for the risk they impose, put owners' capital at risk and test whether a failing member can be replaced while payments continue. [Protecting everyday balances](protecting-everyday-payment-balances.md) compares the costs.
+A public guarantee can protect customers who cannot evaluate a bank. It also weakens their incentive to investigate. The guarantor should charge providers for the risk they impose, put owners' capital at risk and test whether a failing member can be replaced while payments continue. [Protecting everyday balances](protecting-everyday-payment-balances.md) compares the costs.
 
 In an integrated economy with dependable settlement, start with a common unit, several providers and practical freedom to offer alternatives. Keep access to clearing open on terms justified by the risk each member creates. If officials repeatedly debase or restrict the common unit and people can genuinely switch, the case for competing units strengthens. If a platform controls wages, prices and the only exit, multiplying the number of currencies listed on it achieves very little.

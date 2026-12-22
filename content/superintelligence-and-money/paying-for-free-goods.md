@@ -4,7 +4,9 @@ description: "What people pay for when copies are free and how voluntary support
 
 # Why would people pay for something that costs nothing to produce?
 
-Anyone can display a football club's crest for free. At the end of the season the club offers an official digital badge for £10. It can issue an unlimited number at no cost. Why would anyone pay?
+When copies are free, people pay for what is still scarce: recognition, access, a relationship or the chance to support whoever made something. Keep the copies open and charge openly for the scarce part.
+
+Anyone can display a football club's crest for free. At the end of the season the club offers an official digital badge for £10. It can issue an unlimited number at no cost. People still have reasons to pay.
 
 One supporter wants a record of having backed the team for twenty seasons. Another wants to thank the people who made this season memorable. A third would pay only if the badge came with a seat at the final. These supporters are asking for three different things.
 

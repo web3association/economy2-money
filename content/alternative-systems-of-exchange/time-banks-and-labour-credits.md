@@ -4,9 +4,11 @@ description: "What an hour of work can buy, why equal hours appeal to communitie
 
 # Time banks and labour credits
 
+A **time bank** counts every hour of help as equal, so a person can contribute to one member and receive help from another later. This makes it easy for people to take part. It does not ensure that enough members offer the work others need most.
+
 Jo spends an hour reading with a neighbour who has lost much of her sight. On Saturday someone else spends an hour fixing Jo's bicycle. Each gives an hour and each recipient decides whether the help is worth having.
 
-A **time bank** records help so a person can contribute to one member and receive help from another later. Valuing every hour equally lets Jo take part without having to persuade anyone that reading aloud commands the same wage as repairing bicycles. It also leaves the group with a practical question. What happens if six people need repairs and only two hours of repair work are offered?
+Valuing every hour equally lets Jo take part without having to persuade anyone that reading aloud commands the same wage as repairing bicycles. It also leaves the group with a practical problem when six people need repairs and only two hours of repair work are offered.
 
 ## What is an hour worth?
 
@@ -65,4 +67,4 @@ Where interruption would cause serious harm, arrange a dependable [service with 
 
 A [systematic review by Lee and colleagues](https://pubmed.ncbi.nlm.nih.gov/31887608/) found encouraging reports on health and social connections across community exchange schemes. Overall study quality was low, objective health measures were uncommon and the studies reported no costs. Someone making friends through a time bank may value it highly even if an ordinary volunteer scheme could have achieved the same result.
 
-Compare groups offered the same introductions and co-ordinator time, with and without transferable time credits. Follow requests filled, time spent waiting, help refused, repeat participation, reliability and expenses. Ask people who leave whether they could ever use what they earned. Keep equal hours where reciprocity and broad participation are the main gains. Change the rate or the way work is organised where specific needs repeatedly go unmet, and check what help disappears elsewhere.
+Organisers should compare groups offered the same introductions and co-ordinator time, with and without transferable time credits. Follow requests filled, time spent waiting, help refused, repeat participation, reliability and expenses. Ask people who leave whether they could ever use what they earned. Keep equal hours where reciprocity and broad participation are the main gains. Change the rate or the way work is organised where specific needs repeatedly go unmet, and check what help disappears elsewhere.

@@ -4,7 +4,9 @@ description: "What policy should try to stabilise, which past misses it should c
 
 # Price stability, inflation and nominal spending targets
 
-A household budgeted £102 for a basket that cost £100 last year. It now costs £106. If the monetary authority succeeds next year, should the basket cost £108.12, £104.04 or something else?
+A target should say whether past misses will be made up. A path for the price level helps people with long contracts, while a path for total income protects jobs and debts better when supply is disrupted. With demurrage, prefer stable prices or gentle falls that come from better production.
+
+A household budgeted £102 for a basket that cost £100 last year. It now costs £106. If the monetary authority succeeds next year, the basket might cost £108.12 or £104.04.
 
 Both figures can follow from a 2% objective. The difference is whether people can count on the authority trying to undo the earlier miss.
 
@@ -62,7 +64,7 @@ A flexible inflation target can allow a temporary price shock to pass while prot
 
 A currency with [demurrage](../demurrage/demurrage-and-inflation.md) already imposes a cost on unused balances. A sustained rise in prices adds to that cost. Prefer stable purchasing power per unit or gradual gains from higher productivity where earnings and debt service permit. A moderate price decline can offset part of the deduction. A decline faster than the charge can reward waiting. In the 110-loaf case, a £1 balance reduced by 5% still buys just over one loaf at £104 ÷ 110. With a £104 spending target, output must exceed £104 ÷ £0.95, about 109.47 loaves, before waiting increases what that balance can buy. The improvement comes from more output. Whether the holder gains a larger share of it depends on how other people's balances and incomes change. The case for a positive target is stronger where wages cannot adjust and cheap substitutes for the currency limit how far borrowing rates can fall.
 
-Give an explicit level path more weight where accumulated misses repeatedly undermine long contracts. Give a nominal income path more weight where supply shocks dominate and fixed debts or slow wage adjustment amplify losses of income. Report the price path, nominal income, employment and debt service together.
+Give an explicit level path more weight where accumulated misses repeatedly undermine long contracts. Give a nominal income path more weight where supply shocks dominate and fixed debts or slow wage adjustment amplify losses of income. The authority should report the price path, nominal income, employment and debt service together.
 
 Before switching, compare the alternative using the data available on each decision date, including mistaken early estimates. Announce how old misses will be treated. Forcing a return to a path nobody expected when signing their contracts can injure the very people a clearer promise was meant to protect.
 

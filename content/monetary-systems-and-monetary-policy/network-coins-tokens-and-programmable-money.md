@@ -4,9 +4,9 @@ description: "Follow a £2 sale through a network fee, a token transfer and rede
 
 # Network coins, tokens and programmable money
 
-Alice buys bread from Bob for £2. His wallet shows ten network coins and 1,000 local trading tokens. Which balance will change, who can reverse the payment and how much will Bob have for flour?
+The coin that pays for a network and the money people use on it can be separate, and often should be. That lets people pay in familiar money while the network covers its costs another way. A holding charge belongs on whichever one people use as shared money, and only where holding it brings a lasting advantage.
 
-The answer depends on four agreements. They set the price of the bread, identify what Alice delivers, pay for recording the transfer and determine what Bob can do afterwards. One system can perform all four jobs. There is no requirement for it to do so.
+Alice buys bread from Bob for £2. His wallet shows ten network coins and 1,000 local trading tokens. Which balance changes, who can reverse the payment and how much Bob will have for flour depend on four agreements. They set the price of the bread, identify what Alice delivers, pay for recording the transfer and determine what Bob can do afterwards. One system can perform all four jobs. There is no requirement for it to do so.
 
 ## A payment in two balances
 

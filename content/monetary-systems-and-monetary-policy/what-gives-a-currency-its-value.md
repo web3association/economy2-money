@@ -4,7 +4,9 @@ description: "Why people will take a currency, how much they will give for it an
 
 # What gives a currency its value?
 
-The supplier will take local credits for a £100 tractor part. Will 100 credits buy it, or will the farmer need 125? [Finding someone willing to accept money](../exchange-and-the-nature-of-money/why-do-people-accept-money.md) still leaves the price to agree.
+A currency keeps its value when people have lasting reasons to want it and its issuer keeps the supply in line with that demand. Scarcity alone is not enough.
+
+The supplier will take local credits for a £100 tractor part. The supplier might ask for 100 credits or for 125. [Finding someone willing to accept money](../exchange-and-the-nature-of-money/why-do-people-accept-money.md) still leaves the price to agree.
 
 Three values can move separately. A credit might repay one credit of debt, exchange for 80p and buy half a loaf. If bread becomes scarce it could buy less bread tomorrow while the first two values stay exactly the same.
 

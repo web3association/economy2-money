@@ -4,9 +4,11 @@ description: "What a promise of electricity or computing work buys, when it can 
 
 # Could energy or computing capacity serve as money?
 
-A bakery accepts 100 electricity credits for bread. Each entitles the holder to one kilowatt-hour. The ovens need 100 kilowatt-hours tomorrow morning. Has the bakery secured its power?
+Credits for electricity or computing are useful to people who expect to buy that service. They make poor general money. Their value falls as the service gets cheaper, and power here and now is not the same as power somewhere else tomorrow.
 
-It has if the issuer can deliver on the right connection, at the right time and fast enough to operate the ovens. A claim on power available at noon on another grid may be valuable to somebody else. The bakery still needs a way to make the exchange.
+A bakery accepts 100 electricity credits for bread. Each entitles the holder to one kilowatt-hour. The ovens need 100 kilowatt-hours tomorrow morning.
+
+The bakery has secured its power only if the issuer can deliver on the right connection, at the right time and fast enough to operate the ovens. A claim on power available at noon on another grid may be valuable to somebody else. The bakery still needs a way to make the exchange.
 
 ## Why energy and computing capacity are attractive forms of money
 

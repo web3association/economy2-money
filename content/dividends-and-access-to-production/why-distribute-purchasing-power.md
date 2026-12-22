@@ -4,9 +4,11 @@ description: "A slump, a family going hungry and a shared invention each give a 
 
 # Why distribute purchasing power?
 
-A town can bake enough bread for everyone. By closing time twenty loaves remain and five families have gone home short. The baker plans to make fewer tomorrow. Should the town give everyone a dividend?
+There are three good reasons to pay people money: to restore spending in a slump, to guarantee a minimum and to share what belongs to everyone. Each calls for a different amount, source and group of people, so settle the reason first.
 
-Ask what would count as success. The baker might sell the remaining twenty loaves to a hotel. That would save tomorrow's shift. The families would still go hungry. Now suppose the hotel cancels and the town reserves bread for the families. Both problems might be solved while a third question remains. Who should benefit from the new oven that allows the baker to feed the town in half the time?
+A town can bake enough bread for everyone. By closing time twenty loaves remain and five families have gone home short. The baker plans to make fewer tomorrow. A dividend for everyone is one possible response.
+
+Whether it is the right one depends on what the town wants to achieve. The baker might sell the remaining twenty loaves to a hotel. That would save tomorrow's shift. The families would still go hungry. Now suppose the hotel cancels and the town reserves bread for the families. Both problems might be solved while a third question remains: who should benefit from the new oven that lets the baker feed the town in half the time.
 
 ## Three reasons to pay
 
@@ -56,7 +58,7 @@ Publish the reason for the boundary, the rules for joining and leaving and a rou
 
 ## Where to start
 
-Secure a dependable minimum through continuing public funding, timely income support and provision of essentials where money alone cannot secure them. Test [a general payment with recovery through tax](other-ways-to-secure-essentials.md#must-a-universal-payment-cost-more) where deciding eligibility first would leave people without help. Compare that with a well-run guarantee that reaches people promptly and directs more of the same budget towards greater need.
+Governments should secure a dependable minimum through continuing public funding, timely income support and provision of essentials where money alone cannot secure them. They should test [a general payment with recovery through tax](other-ways-to-secure-essentials.md#must-a-universal-payment-cost-more) where deciding eligibility first would leave people without help. Compare that with a well-run guarantee that reaches people promptly and directs more of the same budget towards greater need.
 
 Decide separately whether a community should distribute a common return and whether [more money should enter circulation](dividends-from-monetary-issuance-and-demurrage.md). A dividend may serve both purposes for a time. The strongest test comes when one reason disappears. If spending has recovered and the fund has no earnings, what will the family take to the bakery tomorrow?
 

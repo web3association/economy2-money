@@ -4,9 +4,11 @@ description: "How promises of future income can encourage expansion, and when ex
 
 # Financial obligations, growth and environmental limits
 
+Fixed debts can push firms to expand even when nobody needs more of what they make. Longer loans, lower fixed payments and shared risk reduce that pressure. Pollution and extraction need their own limits, because easier debts alone will not protect the environment.
+
 A bakery breaks even making 10,000 loaves a year. Its lender raises the annual interest bill by £1,000 when the loan resets. Each extra loaf would contribute 50p after ingredients, labour and other extra costs. If nothing else changes, the bakery needs to sell 2,000 more loaves to cover the increase.
 
-That is a strong incentive to expand. If the town already has enough bread, the baker may win customers from another shop. Its rival then has a harder time paying its own debts. What would make the pressure extend to the whole economy?
+That is a strong incentive to expand. If the town already has enough bread, the baker may win customers from another shop. Its rival then has a harder time paying its own debts. This is one way the pressure can spread beyond a single firm.
 
 ## Which promises depend on growth?
 
@@ -48,7 +50,7 @@ The [IPCC's assessment of emissions trends and drivers](https://www.ipcc.ch/repo
 
 ## What would reduce dependence on expansion?
 
-Test loans and public commitments against flat sales, stable prices and explicit limits on resource use. Where payments fail under those conditions, compare longer maturities, lower fixed claims, earlier loss recognition and sharing gains and losses with investors. Extending a loan helps with timing. It can worsen an enduring gap if unpaid interest keeps accumulating.
+Lenders and the treasury should test loans and public commitments against flat sales, stable prices and explicit limits on resource use. Where payments fail under those conditions, compare longer maturities, lower fixed claims, earlier loss recognition and sharing gains and losses with investors. Extending a loan helps with timing. It can worsen an enduring gap if unpaid interest keeps accumulating.
 
 A holding charge might lower the return some lenders demand and help fund long-lived investment. It could also redirect money into land speculation or bring forward purchases of resource-intensive goods. Compare financing costs, refinancing failures and the physical effects of the projects actually funded. Where the problem is pollution or extraction, enforce limits or price the harm directly as well.
 

@@ -4,7 +4,9 @@ description: "What changed in Wörgl, Chiemgauer, Sarafu and Circles, how the pu
 
 # What have experiments with demurrage achieved?
 
-Imagine two towns. Each hires people to repair a bridge and issues 10,000 one-unit notes that shops accept and residents can use to pay local taxes. Only the second town requires a monthly stamp. If both finish a bridge, the extra question for the second town is what the stamp bought. Did workers find customers sooner, did local firms produce more, did the town raise useful revenue or did people simply spend time avoiding stamp day?
+No experiment so far shows what a holding charge achieves by itself. The best-known local currencies combined it with new spending, a subsidy, local tax payments or the ability to convert. A fair trial would compare groups that differ only in the charge.
+
+Imagine two towns. Each hires people to repair a bridge and issues 10,000 one-unit notes that shops accept and residents can use to pay local taxes. Only the second town requires a monthly stamp. If both finish a bridge, the extra question for the second town is what the stamp bought. Workers may have found customers sooner, local firms may have produced more or the town may have raised useful revenue. People may simply have spent time avoiding stamp day.
 
 The historical cases give us parts of this comparison. They also reveal outcomes a new trial should measure before anyone calls it a success.
 
@@ -70,6 +72,6 @@ This experience matters to a network considering a charge. A declining balance a
 
 Compare three similar groups with the same acceptance network, starting resources and support. Keep ordinary settlement for the first. Give the second group a transfer funded by a contribution fixed in advance. Give the third the same transfer, collecting from actual balances. Base the fixed contribution on holdings recorded before anyone knows which rule will apply. This makes the expected cost similar while changing the reward for moving a balance. Reconcile any shortfall in collections against a stated reserve and count that cost.
 
-If the two funded groups improve equally relative to the first, the transfer or its financing deserves attention. If only the third improves, check whether activity moved in from neighbouring groups, whether households ran down emergency balances and whether dealers raised charges. Compare whole trading areas where members trade with one another. Record refusals and exits in the groups originally offered each rule.
+If the two funded groups improve equally relative to the first, the transfer or its financing deserves attention. If only the third improves, check whether activity moved in from neighbouring groups, whether households ran down emergency balances and whether dealers raised charges. Whoever runs the trial should compare whole trading areas where members trade with one another. Record refusals and exits in the groups originally offered each rule.
 
 Measure useful deliveries, unmet needs, costs, credit terms and the ability to wait through a disruption. Follow the next few payment cycles to see whether an early sale replaced a later one. Compare the winning package with [faster payment or an advance](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md) costing the same. An extra advantage that survives those comparisons would justify a larger test. Higher velocity alone would leave the case undecided.

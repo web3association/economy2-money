@@ -4,9 +4,11 @@ description: "How Douglas proposed to share productive gains, lower the price pa
 
 # Douglas's national dividend and compensated prices
 
-A new oven lets five people do the work of ten. Bread can be cheaper. The five people who lose their wages might still have to buy less. C. H. Douglas proposed giving people an income of their own and reducing what they had to pay for goods. Why do both?
+C. H. Douglas proposed two payments. A **national dividend** gives people money to spend as they choose. A **compensated price** charges buyers less and refunds the seller. The dividend helps people who have no money at all, and sharing a real common gain is a good reason to pay one. His claim that industry always pays out too little is not.
 
-A **national dividend** puts spending power in someone's hands before they decide what to buy. A **compensated price** lets a supplier recover an agreed price while the customer bears only part of it. The distinction matters most for someone with no money at all.
+A new oven lets five people do the work of ten. Bread can be cheaper. The five people who lose their wages might still have to buy less. Douglas wanted people to have an income of their own and to pay less for goods.
+
+A dividend puts spending power in someone's hands before they decide what to buy. A compensated price lets a supplier recover an agreed price while the customer bears only part of it. The distinction matters most for someone with no money at all.
 
 ## Why Douglas wanted a dividend
 

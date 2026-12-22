@@ -4,9 +4,11 @@ description: "Ready money can command a premium. The same flexibility can also s
 
 # Liquidity and the value of holding money
 
-Alice can leave £1,000 in a payment account or buy a promise of £1,030 in a year. Assume repayment is certain and prices are stable. She has already decided to postpone £1,000 of consumption. Why might she still refuse the extra £30?
+People accept a lower return on money because they can use it at once. That protects them when bills are uncertain. It can also give those with large balances an advantage over people who cannot wait, so any charge on money has to weigh one against the other.
 
-She might need to change her plans. A car repair, an unexpectedly good offer on equipment or a delayed wage payment could make immediate access worth more than £30. A safe claim due in a year can be a poor way to meet a bill today.
+Alice can leave £1,000 in a payment account or buy a promise of £1,030 in a year. Assume repayment is certain and prices are stable. She has already decided to postpone £1,000 of consumption. She might still refuse the extra £30.
+
+Her plans could change. A car repair, an unexpectedly good offer on equipment or a delayed wage payment could make immediate access worth more than £30. A safe claim due in a year can be a poor way to meet a bill today.
 
 ## What determines the price of liquidity?
 

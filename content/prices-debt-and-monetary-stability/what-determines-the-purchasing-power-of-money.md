@@ -4,9 +4,11 @@ description: "A pound buys different amounts as prices change. Which prices matt
 
 # What determines the purchasing power of money?
 
-A loaf falls from £2 to £1.80 while the cost of heating a home rises from £40 to £50 a week. A pound buys more bread and less heat. Has money gained or lost purchasing power?
+The purchasing power of money is what it buys. Prices move differently, so the answer depends on whose purchases are counted. A national average can be stable while some households fall behind.
 
-To answer for a household, start with the things it buys. To answer for a country, decide whose purchases to include and how much weight to give each one.
+A loaf falls from £2 to £1.80 while the cost of heating a home rises from £40 to £50 a week. A pound buys more bread and less heat.
+
+To judge whether money has lost purchasing power for one household, start with the things it buys. For a country, decide whose purchases to include and how much weight to give each one.
 
 ## How much does the same basket cost?
 
@@ -43,4 +45,4 @@ Domestic purchasing power depends on how much of the basket is affected, whether
 
 For a baker promising wages over the coming year, predictability over that year matters. For a household saving for retirement, a modest annual increase in prices compounds across decades. At 2% a year, unchanged money buys about 55% of the same basket after 30 years. Rising wages or interest income could offset that loss for some holders. [The price of the particular thing they need](../saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md#what-will-alice-need-to-buy-in-five-years) can move quite differently from the basket.
 
-Any promise of stability should identify the basket, population and time horizon. Track large departures for necessities and for groups particularly exposed to them. A stable average can coexist with hardship. A [holding charge](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md) introduces a further question even if the basket price is perfectly stable. How much of the original balance remains available to spend?
+Any promise of stability should identify the basket, population and time horizon. The statistics agency should track large departures for necessities and for groups particularly exposed to them. A stable average can coexist with hardship. A [holding charge](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md) introduces a further question even if the basket price is perfectly stable. How much of the original balance remains available to spend?

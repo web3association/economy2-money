@@ -4,7 +4,9 @@ description: "Ten households have enough money for all the bread. Compare a tran
 
 # Who can afford the available bread?
 
-There are 100 loaves on the counter at £1 each and £100 in customers' pockets. Every household wants ten loaves and will buy at most ten. Five households have £14 each and five have £6 each. How much bread sells?
+There can be enough money in total and still too little demand. The people who want more bread may have spent everything while others have money left and want nothing more. Getting money or bread to the first group closes the gap. Paying everyone the same spends part of the budget on people who already have enough.
+
+There are 100 loaves on the counter at £1 each and £100 in customers' pockets. Every household wants ten loaves and will buy at most ten. Five households have £14 each and five have £6 each.
 
 The first five buy 50 loaves between them. The other five buy 30. Twenty loaves go unsold and £20 stays in the pockets of people who have enough. The families still short of bread have spent everything.
 

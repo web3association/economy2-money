@@ -4,9 +4,11 @@ description: "How paying down a bank loan affects deposits, interest income and 
 
 # What happens when a loan is repaid?
 
+Repaying principal to the bank that made the loan removes the same amount of deposits. Interest and fees also leave the customer's account, but they become the bank's income and return to circulation when the bank spends them.
+
 Bob borrowed £1,000 to buy an oven. He owes the bank £1,000 of principal, £50 of interest and a £10 administration fee. He has earned enough to pay all £1,060.
 
-How much money will disappear? The answer depends on who owns the loan, who receives the other payments and when we count the balances. At the moment a deposit-taking bank accepts payment on its own loan, the £1,000 principal and the £60 of income have different effects on the bank's accounts.
+How much money disappears depends on who owns the loan, who receives the other payments and when we count the balances. At the moment a deposit-taking bank accepts payment on its own loan, the £1,000 principal and the £60 of income have different effects on the bank's accounts.
 
 ## Start with the creditor
 

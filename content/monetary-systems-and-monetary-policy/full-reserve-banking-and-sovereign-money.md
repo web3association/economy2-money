@@ -4,9 +4,9 @@ description: "How fully backing payment accounts, separating lending and giving 
 
 # Full-reserve banking and sovereign money
 
-A household wants its £1,000 to be available on demand. A bakery wants £1,000 to buy an oven that will last ten years. Can the payment account be made safe without losing the loan?
+Full backing can make payment accounts safe without ending lending, provided someone else is willing to fund the loans. Whether it is worthwhile depends on what that funding costs, who bears the risk and where the next borrower will find money in a bad year.
 
-Yes, if someone else is willing to fund the loan on suitable terms. The difficult questions are what that funding costs, who bears the risk and where the next borrower will find money in a bad year.
+A household wants its £1,000 to be available on demand. A bakery wants £1,000 to buy an oven that will last ten years. If the bank sets the household's £1,000 aside, the money for the oven has to come from somewhere else.
 
 ## Which rule is changing?
 
@@ -91,7 +91,7 @@ Those arrangements can match revenue before behaviour changes. The lender's fund
 
 Prefer [one-for-one backing of spendable balances](../choosing-a-monetary-system/who-should-create-money.md) in the settlement currency, segregated for customers. A new provider needs access to settlement money and a way for customers to reach it if the provider fails. For an existing bank, convert in stages as replacement funding becomes available. Where a holding charge is justified, apply it to outstanding fractional-reserve deposits too, crediting charges on their backing. Protect those accounts and keep owners exposed to loan losses during the transition.
 
-The case for ending deposit creation rests on insulating payment balances from credit losses and allowing the issuer to judge the need for money separately from lenders' demand for funds. [Demurrage changes what savers may offer](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend). Measure rejected sound applications, rates, losses, concentration of lending decisions and migration to cash-like substitutes. Make any public advance and its repayment schedule explicit before converting the first account. If a well-supervised bank with a funded transfer plan keeps payments working just as reliably while viable borrowers repeatedly lose access under full backing, [retain the mixed system](../choosing-a-monetary-system/who-should-create-money.md) where the cost of lost activity outweighs the remaining benefit of separating issuance from credit. Direct accounts at the issuer remain a separate choice.
+The case for ending deposit creation rests on insulating payment balances from credit losses and allowing the issuer to judge the need for money separately from lenders' demand for funds. [Demurrage changes what savers may offer](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend). The issuer and the bank regulator should measure rejected sound applications, rates, losses, concentration of lending decisions and migration to cash-like substitutes. They should make any public advance and its repayment schedule explicit before converting the first account. If a well-supervised bank with a funded transfer plan keeps payments working just as reliably while viable borrowers repeatedly lose access under full backing, [retain the mixed system](../choosing-a-monetary-system/who-should-create-money.md) where the cost of lost activity outweighs the remaining benefit of separating issuance from credit. Direct accounts at the issuer remain a separate choice.
 
 [Two ways of funding the next loan](../evidence-and-open-questions/modelling-alternative-monetary-systems.md) leave customers with the same £920 to spend. In one case borrowers obtain £60 and in the other £100. Check the credit offers as well as the money stock.
 

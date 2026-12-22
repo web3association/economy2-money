@@ -4,7 +4,9 @@ description: "When falling prices spread the gains from productivity and when th
 
 # What causes deflation?
 
-A bakery cuts its price from £2 to £1.80. In one town a new oven uses less energy. In another, families have lost work and the baker is trying to sell bread before it spoils. Would preventing the price cut help either town?
+Falling prices help when goods become cheaper to make and incomes hold up. They do harm when they come from falling sales, because wages and jobs shrink while debts stay fixed. The cause matters more than the fall.
+
+A bakery cuts its price from £2 to £1.80. In one town a new oven uses less energy. In another, families have lost work and the baker is trying to sell bread before it spoils. The price cut shares a gain in the first town. In the second it is a sign of trouble.
 
 A fall in the price of bread alone changes what it costs relative to other goods. **Deflation** is a fall in a broader price level. Imagine similar changes across many industries and follow what happens to incomes and debts.
 

@@ -4,9 +4,11 @@ description: "What determines the terms of a seed loan in a community without du
 
 # Waiting, productivity and time preference
 
+Interest can arise without money. A lender gives up something useful now, and the borrower may gain enough from it to pay back more. Changing how money works can affect only the part of interest that comes from money itself.
+
 A farmer needs 100 measures of seed before planting. A neighbour can spare them until harvest. They agree on repayment of 105 measures. There are no banknotes, coins or accounts in this community. The same quality of seed comes back, with five extra measures for the use of the original hundred.
 
-How could both agree to this? And would either still agree if a second neighbour arrived with seed to spare?
+Both can gain from this. The terms might change if a second neighbour arrived with seed to spare.
 
 ## What does the lender give up?
 

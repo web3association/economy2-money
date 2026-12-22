@@ -4,9 +4,11 @@ description: "Track the same £100 through a loan, purchase, grant, tax and rede
 
 # Issuing money and withdrawing it from circulation
 
+The same £100 can reach someone as a loan, a purchase, payment for work or a grant. Each has a different effect on who is richer, who owes what and how the money can later be withdrawn.
+
 A baker opens an account and finds an extra £100. It might be a new loan, the sale of a government bond, payment for school meals or a grant. Each entry lets the baker place a £100 order. Only some increase the financial wealth of the private sector.
 
-To compare ways of issuing money, keep three records. How much can households and firms spend? What financial claims do they have after subtracting debts? What goods, income or risk did the issuer obtain in exchange?
+To compare ways of issuing money, keep three records: how much households and firms can spend, what financial claims they have after subtracting debts and what goods, income or risk the issuer obtained in exchange.
 
 ## Where is the boundary?
 
@@ -74,4 +76,4 @@ Record money in the hands of households, firms, lenders and the treasury separat
 
 Where creditworthy firms need temporary finance, a loan can reach them and unwind as they repay. Where a market has stopped trading, an asset purchase can restore a route to cash. Where unwanted debt already weighs on households and suppliers have spare capacity, a grant may reach buyers a further loan would miss. If only some households lack access and others can easily pay, compare [a transfer of existing money](../the-distribution-of-purchasing-power/who-can-afford-the-available-bread.md) first.
 
-Decide whether additional spending is warranted, which people should gain and whether the public wants a claim in return. Give the distribution decision public authorisation and specify the route back if demand outruns supply. [A dividend from new money](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md) can fall to zero just as people need help most. An ongoing income guarantee needs funding even in years when the monetary authority wants to withdraw money.
+The monetary authority should decide whether additional spending is warranted and how to withdraw it if demand outruns supply. Elected representatives should decide which people gain and whether the public wants a claim in return. [A dividend from new money](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md) can fall to zero just as people need help most. An ongoing income guarantee needs funding even in years when the monetary authority wants to withdraw money.

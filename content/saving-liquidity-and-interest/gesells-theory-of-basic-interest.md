@@ -4,9 +4,11 @@ description: "Why Gesell traced interest to the power to postpone exchange and w
 
 # Gesell's theory of basic interest
 
-A grower can sell a crop today or risk it spoiling. A merchant can keep the money and look for another crop tomorrow. Can the merchant earn a return simply because waiting is cheaper on one side of the exchange?
+Silvio Gesell argued that people with money can afford to wait while people with goods cannot, and that this lets the owners of money demand a return. He called it **basic interest**. The advantage is easy to show in a single sale. Whether it sets a minimum rate of interest for a whole economy remains unproven.
 
-Silvio Gesell thought this difference could explain a return to the possession of money even before anyone made a loan. He called it **basic interest**. His most consequential claim was that it could also limit how many homes, workshops and machines people would build.
+A grower can sell a crop today or risk it spoiling. A merchant can keep the money and look for another crop tomorrow. The merchant can gain simply because waiting is cheaper on one side of the exchange, before anyone has made a loan.
+
+Gesell's most consequential claim was that this could also limit how many homes, workshops and machines people would build.
 
 There are several steps between a grower taking a poor offer and an economy producing too few homes. Which of them hold determines what a charge on money could achieve.
 

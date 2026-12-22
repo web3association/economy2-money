@@ -4,7 +4,9 @@ description: "Work from a borrower's promised payments to a lender's expected re
 
 # What makes up an interest rate?
 
-Bob borrows £1,000 for a bakery oven. He promises £1,080 in a year. Alice can earn 3% on a very safe one-year claim in the same currency. Why does Bob pay 8%, and how much of the difference could competition remove?
+An interest rate can cover the return on a very safe loan, the losses the lender expects, the cost of arranging the loan, compensation for uncertainty and extra profit. Competition can squeeze the profit. It cannot remove expected losses or necessary costs.
+
+Bob borrows £1,000 for a bakery oven. He promises £1,080 in a year. Alice can earn 3% on a very safe one-year claim in the same currency. The rest of Bob's 8% pays for several different things.
 
 ## Start with the contract
 

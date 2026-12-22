@@ -4,9 +4,11 @@ description: "Test Douglas's A+B argument by following two batches of flour and 
 
 # A mill, a bakery and the timing of payments
 
-A bakery sells a week's bread for £100. It pays £60 to its workers and £40 to a flour mill. The workers have received £60. Where can the other £40 come from?
+One firm's accounts cannot show whether customers can afford what it sells. If other producers keep paying people this week, their customers can buy all the bread. If orders stop, a shortfall can appear even though nothing changed at the bakery.
 
-One possible answer is the mill's workers. But they made the flour last week and may already have spent their wages. Counting the same wages again would give a misleading impression of what people can afford today.
+A bakery sells a week's bread for £100. It pays £60 to its workers and £40 to a flour mill. The workers have received £60.
+
+It is tempting to look to the mill's workers for the other £40. But they made the flour last week and may already have spent their wages. Counting the same wages again would give a misleading impression of what people can afford today.
 
 The answer depends on what the mill and other producers are doing **this week**. Following the payments shows how the whole £100 can be available, how a £40 shortfall can arise and why neither result follows from the bakery's accounts alone.
 
@@ -176,6 +178,6 @@ The timing objection has real force. It takes evidence about the distribution an
 
 A recurring B payment can coexist with sufficient household income. A disruption can also leave people unable to buy available goods at prices producers need to cover their costs. The amount of B alone gives no dependable measure of a dividend that would close the gap.
 
-To judge a real case, follow income, available savings, replacement orders, new lending, repayments, public spending and trade over the same periods. Compare the prices of goods offered with [actual sales, unsold stock, unused capacity](can-production-outgrow-purchasing-power.md) and what households would choose to purchase. A sale that never takes place will be missing from recorded expenditure.
+To judge a real case, the statistics agency would need to follow income, available savings, replacement orders, new lending, repayments, public spending and trade over the same periods. Compare the prices of goods offered with [actual sales, unsold stock, unused capacity](can-production-outgrow-purchasing-power.md) and what households would choose to purchase. A sale that never takes place will be missing from recorded expenditure.
 
 If a mill has temporarily stopped hiring, income support may keep families fed and help a bakery through the interruption. If the mill has become permanently able to make flour with less work, a further question arises. [Who should gain from the newly available productive capacity?](who-should-benefit-from-inherited-knowledge-and-productive-capacity.md) The case for sharing those gains can stand even where all the bread already sells.

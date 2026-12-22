@@ -4,11 +4,13 @@ description: "What changes when people pay with a commodity, a redeemable claim,
 
 # What forms can money take?
 
-A grain merchant offers a miller a sack of wheat. A second merchant offers a receipt entitling its holder to collect a sack. A third sends a digital record that says "one sack". Which offer would the miller take?
+Money can be a useful good, a claim on someone who must deliver something or a unit people accept because others will. To tell them apart, ask what the holder can do with it, who owes them something and how they can transfer it.
+
+A grain merchant offers a miller a sack of wheat. A second merchant offers a receipt entitling its holder to collect a sack. A third sends a digital record that says "one sack". The offers sound alike and protect the miller very differently.
 
 With the wheat, the miller can inspect it and start milling. With the receipt, the miller needs to know where the wheat is and whether the warehouse will release it. With the digital record, the same questions arise. It could be a transferable warehouse receipt, proof that someone else owns the wheat or simply a unit called a sack.
 
-Three questions help identify what changed hands. What can the holder do with it? Who, if anyone, owes them something? How can they transfer it? An instrument can belong to several familiar categories because the categories answer different questions.
+An instrument can belong to several familiar categories because the categories answer different questions.
 
 ## When the thing itself is useful
 

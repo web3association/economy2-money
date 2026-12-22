@@ -4,9 +4,11 @@ description: "How a public obligation creates demand for a currency and which li
 
 # Fiat money, taxation and public authority
 
+A public authority that issues its own money can keep making payments in it, if the law allows. It cannot create the workers and materials it wants to pay for. What limits useful public spending is how much the economy can supply without raising prices or displacing more important work.
+
 A council needs a bridge repaired. It offers the builders 1,000 crowns and says it will accept crowns for local taxes. A neighbouring council makes exactly the same offer. The first issues crowns. The second has to obtain them. Both need steel.
 
-That difference matters twice. Who can make the promised payment? What can that payment persuade someone to supply?
+The difference decides who can be sure of making the payment. It does not decide whether the payment will bring in the steel.
 
 ## Why would the builders want crowns?
 
@@ -56,4 +58,4 @@ Authorising 200 more crowns covers the difference only if someone will exchange 
 
 If the crew and steel would otherwise sit idle, the extra demand can yield a bridge with little displacement. If the same crew is repairing a hospital, the government must decide which job to postpone, attract other workers or reduce competing demand. Raising a tax on money that would have stayed in an account may do little to free the crew. Raising rates may delay an unrelated housing project long before it makes a specialist welder available.
 
-The strongest reason for giving an issuer room to expand is the damage of leaving useful capacity idle for lack of payment. The strongest reason to constrain that discretion is the difficulty of detecting scarcity in time and withdrawing popular spending once prices rise. Require an account of the labour, inputs, external commitments and purchasing power displaced, alongside the [financial entries](issuing-money-and-withdrawing-it-from-circulation.md). Agree in advance who can change the programme if either account turns out to be wrong.
+The strongest reason for giving an issuer room to expand is the damage of leaving useful capacity idle for lack of payment. The strongest reason to constrain that discretion is the difficulty of detecting scarcity in time and withdrawing popular spending once prices rise. The legislature should require an account of the labour, inputs, external commitments and purchasing power displaced, alongside the [financial entries](issuing-money-and-withdrawing-it-from-circulation.md). It should agree in advance who can change the programme if either account turns out to be wrong.

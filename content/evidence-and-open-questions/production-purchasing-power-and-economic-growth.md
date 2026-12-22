@@ -4,9 +4,11 @@ description: "How to reconcile what firms produce, what people can buy and what 
 
 # Production, purchasing power and economic growth
 
-A mill produces £40 of flour. A bakery turns it into £100 of bread. Workers receive £100 between them. Industry has recorded £140 of output. Has it created £40 more in prices than people can pay?
+Recorded sales can exceed household income without any shortage, because sales between firms count some goods twice. A lasting shortage shows up as unmet needs alongside suitable goods that stay unsold, over several rounds of production and payment.
 
-There are two questions here. Which payments would count the same flour twice? Even after removing any duplication, will the people with the money buy the bread in time? C. H. Douglas's challenge to the distribution of purchasing power is most interesting where the answer to the second question is uncertain.
+A mill produces £40 of flour. A bakery turns it into £100 of bread. Workers receive £100 between them. Industry has recorded £140 of output. That does not leave people £40 short, because the flour has been counted twice.
+
+A harder question remains once the duplication is removed: whether the people with the money will buy the bread in time. C. H. Douglas's challenge to the distribution of purchasing power is most interesting where that is uncertain.
 
 ## Which prices must households meet?
 

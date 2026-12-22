@@ -4,9 +4,11 @@ description: "What a promise to deliver a fixed weight of metal protects, what i
 
 # Commodity money and commodity standards
 
-A farmer can pay for a component with ten grams of silver. Carrying the metal is inconvenient. A local store weighs it, checks its purity and issues ten receipts, each redeemable for a gram. The supplier accepts those instead. Has the town changed its money?
+Tying money to a commodity limits how much can be issued. It also ties prices and debts to the supply of that commodity. The limit lasts only as long as the issuer keeps its promise to redeem.
 
-It has changed what moves between buyers and sellers. The price is still measured in silver. Whether ten receipts remain as good as ten grams now depends on the store.
+A farmer can pay for a component with ten grams of silver. Carrying the metal is inconvenient. A local store weighs it, checks its purity and issues ten receipts, each redeemable for a gram. The supplier accepts those instead.
+
+The town has changed what moves between buyers and sellers. The price is still measured in silver. Whether ten receipts remain as good as ten grams now depends on the store.
 
 ## What does the physical good contribute?
 

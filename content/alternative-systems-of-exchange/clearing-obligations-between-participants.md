@@ -4,11 +4,13 @@ description: "How £400 can settle £2,200 of invoices, when seven payments can 
 
 # Clearing obligations between participants
 
+Businesses that owe one another money can cancel matching debts and pay only the difference. They need far less cash to do so. It does not help a business that owes more than it is owed.
+
 A bakery owes an oven maker £1,000. The maker owes an inn £600 for putting up the installation team. The inn owes the bakery £600 for bread. The firms have delivered everything and agreed the bills. All three invoices fall due today.
 
-The bakery has £400. The other two have no available cash. Nobody can borrow. Can they settle all £2,200 today?
+The bakery has £400. The other two have no available cash. Nobody can borrow.
 
-They can, if each accepts part payments and can use receipts immediately. They can also settle with one payment if they can make a binding agreement to cancel the matching debts. The two solutions use the same £400.
+They can still settle all £2,200 today if each accepts part payments and can use receipts immediately. They can also settle with one payment if they can make a binding agreement to cancel the matching debts. The two solutions use the same £400.
 
 ## Find the part that goes round in a circle
 

@@ -4,9 +4,11 @@ description: "What remains worth holding when an agent can buy money just before
 
 # Will people still want to hold money?
 
-A shop takes 500 local units every morning and sells them for pounds one minute later. Its customers buy the units just before paying. Thousands of payments clear. Who wants to hold this currency overnight?
+Someone always holds the money between payments, even if everyone can obtain it seconds before paying. Many people will also want some ready for emergencies. A large number of fast payments does not show that anyone wants to keep a currency.
 
-The answer could be a dealer, a supplier with local bills, someone expecting the price to rise or nobody at today's exchange rate. If nobody wants the stock on offer, a seller must accept different terms, wait or ask an issuer to redeem it. The speed of the payment cannot answer the question.
+A shop takes 500 local units every morning and sells them for pounds one minute later. Its customers buy the units just before paying. Thousands of payments clear.
+
+The overnight holder could be a dealer, a supplier with local bills or someone expecting the price to rise. There may be nobody willing at today's exchange rate. If nobody wants the stock on offer, a seller must accept different terms, wait or ask an issuer to redeem it. The speed of the payments does not show which.
 
 ## How much money does the shop need?
 
@@ -66,6 +68,6 @@ If avoiding the full charge is the main reason to classify more positions as pro
 
 A **demurrage** charge makes a covered balance costly to hold over time. Separate what the issuer collects from what holders do differently. A uniformly charged fixed supply yields the same units regardless of turnover. Those units can buy less if the price falls. A redeemable currency can lose chargeable balances as people leave. Repeated conversions can increase payment counts without enabling another purchase.
 
-Publish voluntary household and business holdings, dealer inventories, pledged amounts and compulsory balances without overlap. Compare renewals when restrictions end, actual exchange costs, credit reaching new borrowers, failed payments and who receives the proceeds. Include the people who leave and those unable to pay an agent to switch.
+The issuer should publish voluntary household and business holdings, dealer inventories, pledged amounts and compulsory balances without overlap. It should compare renewals when restrictions end, actual exchange costs, credit reaching new borrowers, failed payments and who receives the proceeds. Include the people who leave and those unable to pay an agent to switch.
 
 If everyone pays on time but one dealer holds most of the stock, ask who controls conversion and earns the spread. A wallet that places idle funds in a protected claim can restore the very return the charge was meant to prevent. Check the [combined return](../demurrage/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership) and the effect on the next holder. Keep [help with particular payment delays](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md) available independently.

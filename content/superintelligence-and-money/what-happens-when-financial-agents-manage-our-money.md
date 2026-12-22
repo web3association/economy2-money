@@ -4,7 +4,9 @@ description: "What an automated wallet may do, who holds the money after a trade
 
 # What happens when financial agents manage our money?
 
-A shop has 500 local units and owes a supplier exactly 500 in one month. Its wallet can leave the money where it is, convert it into pounds or lend it until the day before payment. The shopkeeper asks the wallet to save money. How much risk may it take with the delivery of next month's flour?
+Let an agent compare options and make routine payments within limits you set, and keep control of any decision whose loss you could not afford. When many agents react to the same signal they can all want the same money at once, so cheap switching does not remove the need for reserves.
+
+A shop has 500 local units and owes a supplier exactly 500 in one month. Its wallet can leave the money where it is, convert it into pounds or lend it until the day before payment. The shopkeeper asks the wallet to save money. Each choice carries a different risk to next month's flour.
 
 An agent acts on a person's behalf within powers they grant. Predicting the cheapest route, recommending it, reserving a quote and moving money are different powers. A service can be good at the first task while the shopkeeper has a strong reason to keep the last decision.
 

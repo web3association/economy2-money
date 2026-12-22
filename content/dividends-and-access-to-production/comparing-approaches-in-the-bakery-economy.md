@@ -4,7 +4,9 @@ description: "Compare who pays, how many loaves reach each family and what chang
 
 # Comparing approaches in the bakery economy
 
-A town can change who has money, how much bread costs, who gets served first or how much bread is made. Which change lets everyone eat today and still leaves a bakery able to open tomorrow?
+If there is bread to spare, get money quickly to the families who are short. If bread is scarce, agree how to share it. If the bakery could make more, place an order that pays for the extra. The same £20 goes furthest when it matches the cause.
+
+A town can change who has money, how much bread costs, who gets served first or how much bread is made. The best choice lets everyone eat today and still leaves a bakery able to open tomorrow.
 
 Start with the [ten households](../the-distribution-of-purchasing-power/who-can-afford-the-available-bread.md). Use one shopping day. Five households have £14 each for bread and five have £6. Every household wants ten whole loaves at £1 each and buys as many as it can up to ten. Nobody can borrow, pool change or spend next week's money unless stated. Set other essential bills aside. For the equal payment assume one eligible person per household.
 
@@ -85,4 +87,4 @@ Give the households free access to a spare oven instead. Keep the same £16 real
 
 For a known shortfall with stock to spare, prompt, accurately directed help makes the best use of the £20 for bread. Pay more broadly when the cost of a missed household or a delay outweighs the saving. With scarce stock, combine an allocation rule with enough purchasing power to use it. With feasible extra production, a credible order that finances its own delivery can do more than either a grant or a production loan alone.
 
-Ask the bakery and the households again next week. Record actual meals, the least served, who gave up other purchases, hours worked, debts, unused food and whether another batch can be financed. A town can solve today's distribution problem without having secured a continuing income, a fair share of future gains or the next delivery.
+The town should ask the bakery and the households again next week and record actual meals, the least served, who gave up other purchases, hours worked, debts, unused food and whether another batch can be financed. A town can solve today's distribution problem without having secured a continuing income, a fair share of future gains or the next delivery.

@@ -4,9 +4,11 @@ description: "How to separate the unit used to set a price, the means of payment
 
 # What functions does money perform?
 
+Money can do four jobs. It can state a price, pay for something, carry purchasing power into the future and set the amount of a later payment. One thing can do all four, or several things can share them.
+
 A baker quotes £2 for a loaf. A visitor pays €2.40 at an agreed exchange rate. The baker exchanges the euros for a claim on a flour warehouse and agrees to pay the miller next month for ten more sacks at whatever a sack costs then.
 
-What counts as money in that exchange? Pounds tell the visitor the price. Euros change hands. A different asset carries the proceeds into next month. The price of flour determines what the baker will owe. In a simpler transaction, the baker could use pounds for all four purposes.
+Pounds tell the visitor the price. Euros change hands. A different asset carries the proceeds into next month. The price of flour determines what the baker will owe. In a simpler transaction, the baker could use pounds for all four purposes.
 
 ## A common measure of prices
 

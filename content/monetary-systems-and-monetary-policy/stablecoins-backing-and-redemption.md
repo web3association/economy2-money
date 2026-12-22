@@ -4,9 +4,11 @@ description: "Why a token can trade below £1 with £1 of assets behind it, and 
 
 # Stablecoins, backing and redemption
 
-A shop accepts 500 tokens because each is supposed to be worth £1. Its supplier wants pounds this afternoon. The issuer publishes a statement showing £1,000 of reserves against 1,000 tokens. Can the shop get its £500?
+A token is as good as a pound only if its holder can get a pound for it when it is needed. That depends on what backs it, who has the right to redeem it, how quickly and what happens if the issuer fails.
 
-A **stablecoin** aims to track a reference value. A reserve statement answers only part of the question. Which assets belong to the holders, when can they be sold, who has a right to redeem and when will the money reach the shop?
+A shop accepts 500 tokens because each is supposed to be worth £1. Its supplier wants pounds this afternoon. The issuer publishes a statement showing £1,000 of reserves against 1,000 tokens. The statement alone does not show that the shop can get its £500 in time.
+
+A **stablecoin** aims to track a reference value. The shop also needs to know which assets belong to the holders, when they can be sold, who has a right to redeem and when the money will arrive.
 
 ## Follow the claim to the bank account
 

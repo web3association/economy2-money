@@ -4,7 +4,9 @@ description: "How to measure circulation, why the same purchases can give differ
 
 # Money balances, payment flows and velocity
 
-A town sells £1,200 of newly produced final goods and services in a month. People hold £300 in payment balances on average. Dividing £1,200 by £300 gives a monthly income velocity of four. Did every pound change hands four times?
+Velocity is spending over a period divided by the money people hold. It is an average. It cannot show how often a particular pound moved, who received it or whether faster spending did any good.
+
+A town sells £1,200 of newly produced final goods and services in a month. People hold £300 in payment balances on average. Dividing £1,200 by £300 gives a monthly income velocity of four. That does not mean every pound changed hands four times.
 
 Some balances might have stayed untouched. Others could have moved dozens of times through suppliers, wages and shops. The ratio describes how much final production was bought relative to the stock of money people held.
 
@@ -49,4 +51,4 @@ The [US M2 velocity series](https://fred.stlouisfed.org/series/M2V) uses nominal
 
 Two towns have constant balances of £300. One has velocities of four and four in consecutive months. The other has two and six. Both average four, yet the second bakery faces £600 of orders followed by £1,800. Flour can be stored. Yesterday's unused shift cannot be recovered and tomorrow's oven may be full.
 
-A predictable cost of waiting could discourage a large build-up of reserves ahead of a sudden spending surge. It could also encourage purchases just before a deduction, rapid switching into exempt assets or earlier withdrawal when confidence falls. Measure how much orders, hours worked, prices and failed payments vary through a shock. Compare with similar users facing the same shock without the charge. A higher average velocity would settle none of those questions.
+A predictable cost of waiting could discourage a large build-up of reserves ahead of a sudden spending surge. It could also encourage purchases just before a deduction, rapid switching into exempt assets or earlier withdrawal when confidence falls. A trial should measure how much orders, hours worked, prices and failed payments vary through a shock, and compare the result with similar users facing the same shock without the charge. A higher average velocity would settle none of those questions.

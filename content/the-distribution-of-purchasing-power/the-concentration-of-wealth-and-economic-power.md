@@ -4,9 +4,11 @@ description: "How balances, ownership, collateral and decision rights can concen
 
 # The concentration of wealth and economic power
 
-Every person in a town has £100 in a payment account. One person also owns the only mill, the site beside the railway and the right to decide who can use the grain store. How equally is economic power shared?
+Money can be shared equally while power is not. Whoever controls the land, the only mill or the network others depend on can set terms for everyone else. Spreading money more evenly helps, but it may not reach that control.
 
-The answer changes again if the owner must serve every customer on published terms, if another site is available or if residents can replace the mill's operator. A census of balances would give the same answer in each town.
+Every person in a town has £100 in a payment account. One person also owns the only mill, the site beside the railway and the right to decide who can use the grain store. The balances are equal and the power is not.
+
+The owner has less power if they must serve every customer on published terms, if another site is available or if residents can replace the mill's operator. A census of balances would give the same answer in each town.
 
 ## What is concentrated?
 
@@ -70,7 +72,7 @@ A [review of 25 studies of political responsiveness](https://www.cambridge.org/c
 
 ## Which change reaches the source of power?
 
-Where the obstacle is a shortage of acceptable security, test ways to finance entrants. Where it is control over an essential site or network, test open access, competing provision and a right to challenge a refusal. Where the concern is a claim to income or votes long after a contribution ended, examine [how long those rights should last](who-should-benefit-from-inherited-knowledge-and-productive-capacity.md).
+Where the obstacle is a shortage of acceptable security, public lenders can test ways to finance entrants. Where it is control over an essential site or network, the competition authority can test open access, competing provision and a right to challenge a refusal. Where the concern is a claim to income or votes long after a contribution ended, examine [how long those rights should last](who-should-benefit-from-inherited-knowledge-and-productive-capacity.md).
 
 A charge with broadly distributed proceeds can reduce concentration of the charged balances. [Repeated rent receipts can restore the largest balance every round](../demurrage/what-should-happen-to-the-proceeds.md#does-the-largest-balance-keep-falling). Judge its wider effect by following control and income after people adjust. Can a new bakery open, can households change supplier and can contributors influence decisions without first buying a large stake? These questions remain important even when the money is evenly divided.
 

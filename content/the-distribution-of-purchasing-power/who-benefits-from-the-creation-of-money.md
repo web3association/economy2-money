@@ -4,7 +4,9 @@ description: "Compare four ways £100 reaches an account and follow the gains, o
 
 # Who benefits from the creation of money?
 
-Four people each receive £100 in a bank account. One borrows it, one sells a bond, one repairs a public oven and one receives a grant. The entries on their bank statements look much the same. Which of them is £100 better off?
+The first person to receive new money is not always richer for it. A borrower owes it back, a seller has given something up and a worker has worked for it. Only a grant asks for nothing in return. Other people can gain or lose as prices change.
+
+Four people each receive £100 in a bank account. One borrows it, one sells a bond, one repairs a public oven and one receives a grant. The entries on their bank statements look much the same. Their positions do not.
 
 ## What changed hands?
 

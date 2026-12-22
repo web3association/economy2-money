@@ -4,9 +4,11 @@ description: "Why a pound in a bank account usually exchanges for a pound in not
 
 # Cash, reserves and central bank money
 
+A pound in a bank account usually exchanges for a pound in notes because customers can withdraw notes at face value and banks settle with one another in money issued by the central bank.
+
 Alice deposits a £20 note at her bank. A minute later she sends £20 to Bob at another bank. Bob withdraws a different £20 note.
 
-The two notes can remain in different towns. How did Bob's bank get paid? To follow the transaction we need to distinguish the money people carry, the money banks owe their customers and the money banks use to settle with one another.
+The two notes can remain in different towns. To see how Bob's bank was paid, separate the money people carry, the money banks owe their customers and the money banks use to settle with one another.
 
 ## Three forms of the same unit
 

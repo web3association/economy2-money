@@ -4,7 +4,9 @@ description: "Why Douglas thought industry could generate prices faster than hou
 
 # Douglas Social Credit and the A+B theorem
 
-A bakery pays £60 to its workers, owes £40 for flour and offers bread for £100. If it paid households only £60, where will customers get the other £40?
+C. H. Douglas argued that industry always pays out less than the prices it charges, because payments between firms are not income for households. That does not prove a permanent gap, since those payments can become other people's incomes as production continues. A shortage can still arise when orders stop or income is saved.
+
+A bakery pays £60 to its workers, owes £40 for flour and offers bread for £100. If it paid households only £60, customers seem to be £40 short.
 
 Clifford Hugh Douglas thought a problem of this kind persisted across an industrial economy. A society could have the knowledge, machines and workers to supply what people needed, yet leave them without the means to claim it. His proposed reforms, known as **Social Credit**, aimed to bring financial arrangements into line with that physical ability.
 

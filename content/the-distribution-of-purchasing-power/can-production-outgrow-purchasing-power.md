@@ -4,7 +4,9 @@ description: "How unsold goods, idle equipment and unmet needs can coexist even 
 
 # Can production outgrow purchasing power?
 
-A bakery can make 1,200 loaves a day. It plans to sell 1,000 at £1, bakes 900 after seeing the orders and sells 800. How large is the shortage of purchasing power?
+Yes, at least for a time. Production can exceed what people are willing and able to buy. Unsold goods alone do not show how large the shortage is or what caused it, and each cause needs a different response.
+
+A bakery can make 1,200 loaves a day. It plans to sell 1,000 at £1, bakes 900 after seeing the orders and sells 800.
 
 One hundred loaves are left. Sales are £200 below the original plan. Four hundred potential loaves never reach a buyer, including 300 that were never made. Each figure answers a different question. None tells us how much more bread people wanted.
 

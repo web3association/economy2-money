@@ -4,7 +4,9 @@ description: "When a direct swap is enough, what changes when someone has to wai
 
 # Barter and delayed exchange
 
-A neighbour has more milk than the household can use and wants six apples. Alice has six apples and wants a litre of milk. They agree on those quantities, inspect the goods and swap them at the gate. What would they gain by each selling to a shop and then buying the other person's produce?
+A direct swap is enough when two people want what each other has, can inspect it and can both deliver now. Once one of them has to wait, the swap becomes a promise and somebody bears the risk that it is not kept.
+
+A neighbour has more milk than the household can use and wants six apples. Alice has six apples and wants a litre of milk. They agree on those quantities, inspect the goods and swap them at the gate. Selling to a shop and then buying each other's produce would only add work.
 
 **Barter** is an exchange of goods or services for other goods or services. Here it takes one conversation and leaves no debt. They can even check the local prices in pounds before agreeing. They have used money to compare values without using it to pay.
 

@@ -4,9 +4,11 @@ description: "What a household can afford depends on which resources it can use,
 
 # Income, wealth and purchasing power
 
-The market closes on Saturday. A household needs £60 of food. It earns £500 a week after tax, owns part of its home and has £100 in the bank. Can it afford the food?
+What people can buy this week depends on the money they can use now. A household can have a good income and own valuable things and still be unable to pay. Look at all three before deciding who needs help and what kind.
 
-A lender will collect £70 on Friday. The next payday is Monday. Unless the household can change a payment date, borrow or get help, it has £30 to spend. Selling the home by Saturday is hardly an answer.
+The market closes on Saturday. A household needs £60 of food. It earns £500 a week after tax, owns part of its home and has £100 in the bank.
+
+A lender will collect £70 on Friday. The next payday is Monday. Unless the household can change a payment date, borrow or get help, it has only £30 to spend. Selling the home by Saturday is hardly an answer.
 
 ## Which figure tells us what people can buy?
 
@@ -44,7 +46,7 @@ If the first household in the middle row can move £30 of Friday's repayment to 
 
 ## What would show that access had improved?
 
-Record who obtained the food on time, who had to go without something else and who borrowed against next week. Include provision outside shops. A school meal can improve access without increasing a family's balance or its spending on food.
+Whoever runs the support should record who obtained the food on time, who had to go without something else and who borrowed against next week. Include provision outside shops. A school meal can improve access without increasing a family's balance or its spending on food.
 
 The [UK Family Resources Survey for 2023–24](https://www.gov.uk/government/statistics/family-resources-survey-financial-year-2023-to-2024/family-resources-survey-financial-year-2023-to-2024) found high food security in 70% of households with gross weekly income below £200 and 93% of those with at least £1,000. These are household income bands before allowing for differences in family size. The survey counts both high and marginal food security as food secure. Including the 9% and 4% respectively reporting marginal security gives about 79% and 97% on that broader measure. The remaining households reported low or very low security. The figures describe a gradient and cannot tell us which bill, price or interruption caused hardship.
 

@@ -4,7 +4,9 @@ description: "How floating rates, fixed rates and restrictions on capital flows 
 
 # Exchange rates and the movement of capital
 
-A bakery borrowed in foreign money because the interest rate was lower. It sells in crowns. The amount due to the lender has stayed exactly the same. Why might the bakery now be unable to pay?
+A fall in the exchange rate makes foreign debts harder to pay for anyone who earns local money. The most direct protection is to borrow in the currency you earn. A fixed rate can help too, but only while the authority has the reserves to defend it.
+
+A bakery borrowed in foreign money because the interest rate was lower. It sells in crowns. The amount due to the lender has stayed exactly the same. The bakery may still be unable to pay if the crown has fallen.
 
 Write the exchange rate as the number of crowns needed to buy one foreign dollar. A rise from two to three means dollars cost 50% more. In the opposite direction a crown falls from 50 cents to about 33 cents, a fall of one third. Both describe the same movement.
 
@@ -50,6 +52,6 @@ This is the **monetary trilemma**. A country cannot reliably combine a rigid exc
 
 Limits on short-term foreign borrowing, additional reserves against it or rules matching foreign debts and receipts can reduce exposure before a crisis. A temporary restriction on outflows can buy time to recognise losses or arrange financing. It can also trap household savings, delay imports and give officials valuable discretion over who gets dollars first. People may move funds in anticipation or disguise capital movements as trade payments.
 
-The [IMF's 2022 review of capital flow management](https://www.imf.org/en/Topics/Capital-Flows) allows for pre-emptive measures on inflows where existing exposures threaten financial stability. Many firms could face the bakery's problem together if they owe dollars and have neither dollar income nor protection against a fall in the exchange rate. Investigate which obligation creates the risk, whether a narrower rule reaches it and when the rule should expire. Publish allocation decisions and an appeal route if access to foreign currency is rationed.
+The [IMF's 2022 review of capital flow management](https://www.imf.org/en/Topics/Capital-Flows) allows for pre-emptive measures on inflows where existing exposures threaten financial stability. Many firms could face the bakery's problem together if they owe dollars and have neither dollar income nor protection against a fall in the exchange rate. The financial regulator should investigate which obligation creates the risk, whether a narrower rule reaches it and when the rule should expire. The authority should publish its allocation decisions and an appeal route if access to foreign currency is rationed.
 
 Letting people use several currencies gives an exporter a way to pay foreign suppliers directly. It can also leave a worker earning crowns facing a dollar rent. Prefer matching and transparent exposure limits where the risk comes from a specific debt. A peg has a stronger case where trade and contracts already use the outside unit and credible reserves are available. A float has a stronger case where shocks differ and domestic debts can remain in local money. Test the worst month for borrowers and the authority together before choosing.

@@ -4,9 +4,11 @@ description: "Why the same promise is an asset to one person and a liability to 
 
 # Assets, liabilities and promises to pay
 
+Every promise to pay is an asset for the person owed and a liability for the person who owes it. What a business is worth, what it has earned and what it can pay today are three separate things.
+
 Bob's bakery owns an oven worth £700 and has £100 in the bank. A school owes it £200 for bread delivered yesterday. The bakery owes a lender £300, including £150 due today. The school will pay next week.
 
-The bakery owns more than it owes. It has earned money from a sale. It still cannot make today's payment in full. Three different questions are involved. What is the bakery worth? What did it earn? What can it pay now?
+The bakery owns more than it owes. It has earned money from a sale. It still cannot make today's payment in full.
 
 ## A picture at one moment
 

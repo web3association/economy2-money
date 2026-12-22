@@ -4,9 +4,11 @@ description: "How a community can combine ordinary money, shared equipment and l
 
 # Combining different systems of exchange
 
-Ten small businesses need repairs this week. The mechanics are free, the parts are in stock and the businesses can cover the cost from next month's sales. The businesses have £400 available between them today. Can they get all ten repairs done?
+Use a second system only where it solves a problem the first leaves behind. Sharing equipment and agreeing a payment date often achieve as much as a local currency, so try them first.
 
-A group might share tools, pay for parts in pounds and use local promises for the labour. It might achieve just as much by agreeing a payment date with the mechanics. To choose, follow the money, the work and the obligations that remain after the repairs.
+Ten small businesses need repairs this week. The mechanics are free, the parts are in stock and the businesses can cover the cost from next month's sales. The businesses have £400 available between them today.
+
+The group might share tools, pay for parts in pounds and use local promises for the labour. It might achieve just as much by agreeing a payment date with the mechanics. To choose, follow the money, the work and the obligations that remain after the repairs.
 
 ## What has to be supplied?
 
@@ -86,6 +88,6 @@ Charging £4 per repair would raise £40 over ten jobs. That covers one such fai
 
 Keep the shared hire if the schedule works. Ask suppliers about payment dates and customers about advances. Try a list of offers with expiry dates and clear authority to accept a match. Add a pool or shared credit only if it solves an observed problem the simpler arrangements leave behind, or offers a service people value enough to pay for.
 
-For a trial, give comparable groups the same access to tools, customers, initial finance and help finding matches. Record jobs completed by the deadline, goods eventually supplied, unpaid claims, outside money required, hours of organising and who gave up income or choice. Include firms that declined the terms and those that left. Recheck the results after the original organisers stop donating time.
+Organisers of a trial should give comparable groups the same access to tools, customers, initial finance and help finding matches. Record jobs completed by the deadline, goods eventually supplied, unpaid claims, outside money required, hours of organising and who gave up income or choice. Include firms that declined the terms and those that left. Recheck the results after the original organisers stop donating time.
 
 Expand only if the gain survives those costs and ordinary failures. If promises regularly go unfulfilled or a few people accumulate claims they cannot use, pause new commitments, identify who holds outstanding claims and settle or agree replacements before closing. Someone who preferred to be paid in pounds should be able to keep trading with neighbours without joining.

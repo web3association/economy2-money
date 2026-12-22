@@ -4,7 +4,9 @@ description: "What a planner can settle by finding a better match, what requires
 
 # Could superintelligence coordinate an economy without money?
 
-Ten households want the same beachfront home. There are nine vacant houses inland. A system that knows the buildings, travel times and family circumstances can find a place for everyone. Can it work out who should get the view?
+Superintelligence can remove many payments by finding better matches and planning shared services. It cannot decide who deserves something scarce that several people want. A community still needs a fair rule for that and a way for people to leave, and a budget people can spend elsewhere is often the simplest.
+
+Ten households want the same beachfront home. There are nine vacant houses inland. A system that knows the buildings, travel times and family circumstances can find a place for everyone. It cannot work out who deserves the view.
 
 Suppose nine families would happily take a larger home inland. The tenth needs to be near a neighbour they care for. Finding out about the other homes and obtaining agreement could settle the problem without a payment. Now suppose all ten insist on the beachfront home. Knowing every preference leaves the same nine incompatible requests.
 

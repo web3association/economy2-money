@@ -4,7 +4,9 @@ description: "The same unspent balance can secure a payment, protect a household
 
 # Why do people hold money?
 
-Alice has kept £1,000 in her account for three months. Bob wants to borrow it for a bakery oven. If she has no immediate purchase in mind, what could she lose by lending it to him?
+People keep money to pay bills they expect, to cope with bills they do not expect and sometimes to wait for a better price. The first two protect them. The third can leave a seller without a customer. The size of a balance does not show which reason applies.
+
+Alice has kept £1,000 in her account for three months. Bob wants to borrow it for a bakery oven. She has no immediate purchase in mind, but lending it could still leave her short.
 
 Start with the date Bob can repay. A promise to return £1,000 in a year is little help with a bill due tomorrow unless Alice can borrow against the promise, sell it or meet the bill another way.
 
@@ -40,4 +42,4 @@ These motives overlap. An emergency fund gives Alice room to reject poor terms o
 
 The [Bank of England's study of cash during the pandemic](https://www.bankofengland.co.uk/quarterly-bulletin/2022/2022-q3/knocked-down-during-lockdown-the-return-of-cash) describes how the value of notes in circulation rose even as people used cash less for purchases. The gap is consistent with holding notes in reserve. Some notes were held abroad or outside ordinary household use. The total gives little guidance on which holders could safely give up access.
 
-Look for what happens when the need for a buffer falls. If faster settlement reduces balances while missed payments stay low, a timing problem was tying up funds. If a charge cuts balances but increases overdrafts, late wages or forced sales, the cost of liquidity has moved to someone else. If sellers receive better offers because buyers finally compete for their goods, the change has reached the terms of exchange. These outcomes have [different implications for a policy on holding money](saving-hoarding-and-investment.md).
+Whoever sets a charge should watch what happens when the need for a buffer falls. If faster settlement reduces balances while missed payments stay low, a timing problem was tying up funds. If a charge cuts balances but increases overdrafts, late wages or forced sales, the cost of liquidity has moved to someone else. If sellers receive better offers because buyers finally compete for their goods, the change has reached the terms of exchange. These outcomes have [different implications for a policy on holding money](saving-hoarding-and-investment.md).

@@ -4,7 +4,9 @@ description: "How to tell an expansion of credit from a rise in demand, identify
 
 # Money creation, credit and financial instability
 
-A bank lends £100,000 towards the purchase of a house. The buyer owes £100,000 more. The seller might now have £100,000 more in the bank. Did the loan help build a house, push up the price of an existing one or simply replace another buyer's loan? The accounts of the first bank alone cannot tell us.
+Fast growth in household debt has often been followed by weaker growth and higher unemployment, and heavy repayments can warn of a banking crisis. A rise in lending alone does not show whether banks offered more credit or people wanted more. Changing who creates money would not by itself prevent dangerous loans.
+
+A bank lends £100,000 towards the purchase of a house. The buyer owes £100,000 more. The seller might now have £100,000 more in the bank. The loan might have helped build a house, pushed up the price of an existing one or simply replaced another buyer's loan. The accounts of the first bank alone cannot tell us.
 
 ## What does the balance sheet establish?
 

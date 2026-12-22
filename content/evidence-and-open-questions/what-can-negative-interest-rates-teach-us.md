@@ -4,7 +4,9 @@ description: "Which savers actually faced a loss on deposits, where the money we
 
 # What can negative interest rates teach us?
 
-A central bank charges a commercial bank for part of its balance. A household sees zero interest on its current account. Has the household shown that it is willing to pay to keep its money there?
+Most ordinary savers never faced negative rates, so they are limited evidence about a charge on everyone's money. Where depositors did pay, money left for other banks and assets, and spending also appears to have risen. That supports testing a charge. It cannot set the rate.
+
+A central bank charges a commercial bank for part of its balance. A household sees zero interest on its current account. The household has not shown that it would pay to keep its money there.
 
 The bank can absorb the charge, change mortgage terms, raise account fees or charge some customers on the portion of deposits above a threshold. Only the last policy gives those customers a direct saving each time they reduce the amount above the threshold. Following that incentive takes us much closer to the question raised by demurrage.
 

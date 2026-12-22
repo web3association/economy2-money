@@ -4,13 +4,13 @@ description: "Why dividing work can save time, create dependence and make the ti
 
 # From self-sufficiency to specialisation
 
+Dividing work lets people make more in the same time. It also makes each of them depend on others delivering, and paying, while it still matters.
+
 A farmer delivers grain to a wholesaler. A week later the tractor breaks down. The supplier has the spare part on the shelf, but the farmer needs the proceeds of the grain sale to pay for it. By the time the wholesaler pays, the ground is too wet to sow the next crop.
 
 The grain was there, the part was there and the farmer had done the work. What failed was the arrangement that was supposed to give the farmer access to someone else's work in return.
 
-Why take that risk in the first place?
-
-People can often make more in the same time by dividing the work. A **division of labour** describes who does which tasks. **Specialisation** means concentrating on a narrower range of them. A farmer who grows grain and relies on a mechanic for repairs can spend more time farming. The mechanic can invest in tools it would make little sense for each farmer to own.
+People accept that risk because dividing the work can save so much time. A **division of labour** describes who does which tasks. **Specialisation** means concentrating on a narrower range of them. A farmer who grows grain and relies on a mechanic for repairs can spend more time farming. The mechanic can invest in tools it would make little sense for each farmer to own.
 
 ## How much work could two households save?
 
@@ -97,4 +97,4 @@ Return to the farmer waiting for the wholesaler. The right response depends on w
 
 Even a perfectly reliable payment cannot produce a second part in time. Equally, making more parts will do little for a farmer who cannot obtain one already sitting on the shelf.
 
-What can people produce together? Who gets to decide how it is shared? Can people obtain what they need while it is still useful? Consider [three people who each want what someone else has](what-makes-exchange-possible.md). Between them they have everything they need, yet no pair can agree on a simple swap.
+Any system of exchange has to settle what people produce together, how it is shared and whether it arrives while it is still useful. Consider [three people who each want what someone else has](what-makes-exchange-possible.md). Between them they have everything they need, yet no pair can agree on a simple swap.

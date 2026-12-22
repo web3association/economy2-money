@@ -4,9 +4,11 @@ description: "A one-bank economy pays interest on both loans and deposits. Follo
 
 # Does interest require economic growth?
 
-Suppose a bank creates £100 when it makes a loan. At 10% interest the borrower owes £110 after a year. Where does the other £10 come from?
+No. Interest can be paid year after year with no growth in output, prices or debt, provided the people who receive it spend enough of it back into the economy. Pressure to grow comes when they keep it, or when borrowers cannot renew loans that fall due.
 
-If the whole debt must be paid at once, the borrower has access to only £100 and nothing else can change, the payment is impossible. Most arguments about growth concern something more demanding. Can an economy go on paying interest year after year while the amount of money, outstanding debt, prices and production all stay the same?
+Suppose a bank creates £100 when it makes a loan. At 10% interest the borrower owes £110 after a year. The other £10 has to come from somewhere.
+
+If the whole debt must be paid at once, the borrower has access to only £100 and nothing else can change, the payment is impossible. Most arguments about growth concern something more demanding: whether an economy can go on paying interest while the amount of money, outstanding debt, prices and production all stay the same. The accounts below show how it can.
 
 ## Can the same £10 pay twice?
 

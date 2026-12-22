@@ -4,9 +4,9 @@ description: "When the gains from a common currency justify sharing decisions ab
 
 # National currencies, currency unions and foreign money
 
-Two valleys trade every day. Workers live in one and commute to the other. A single unit makes wages and prices easier to compare. Then the main employer in one valley loses its export market while the other valley has more orders than it can fill. Whose circumstances should determine the interest rate?
+Sharing a currency works best between regions that trade heavily and will help one another through different shocks. Without that help, one region can be left with an interest rate and an exchange rate that suit the other. Try cheaper cross-border payments first.
 
-The best area for sharing a currency depends partly on how its members cope when they need different things.
+Two valleys trade every day. Workers live in one and commute to the other. A single unit makes wages and prices easier to compare. Then the main employer in one valley loses its export market while the other valley has more orders than it can fill. One interest rate cannot suit both.
 
 ## What does sharing save?
 

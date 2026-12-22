@@ -4,9 +4,11 @@ description: "How a loan can finance more production, raise the price of an exis
 
 # Credit creation, asset prices and speculation
 
-A bank approves a £160,000 loan. The borrower adds £40,000 of savings. How much extra housing will the £200,000 buy the town?
+Bank lending adds to production when it pays for something new. When it pays for something that already exists, such as a building site, it can raise the price and the debt together. The size of the loan does not show which has happened.
 
-It could pay a builder to create another home. It could win a bidding contest for the only empty site near the station. The loan is the same size in both cases. Follow the order, the seller's next decision and what can be built.
+A bank approves a £160,000 loan. The borrower adds £40,000 of savings.
+
+The £200,000 could pay a builder to create another home. It could win a bidding contest for the only empty site near the station. The loan is the same size in both cases. Follow the order, the seller's next decision and what can be built.
 
 ## What changes when the bank lends?
 
@@ -48,4 +50,4 @@ A household trying to avoid a charge may bid for land. The seller then holds the
 
 With [one-for-one backing](../choosing-a-monetary-system/who-should-create-money.md), advancing an existing £200,000 shifts the ability to pay from the lender to the buyer. Once the seller receives it, that seller can finance another purchase. Outstanding debt and bids for existing sites can rise even with a fixed stock of currency. Check the loans of investment funds and the collateral promised to each lender as well as bank deposits.
 
-If repayment relies on rising valuations, assess borrowers against income and lower resale prices, and limit dependence on short-term refinancing. If restrictions on construction are binding, identify which restrictions protect residents and which unnecessarily exclude new homes. If waiting on unused sites is profitable, [the terms of land ownership](https://land.economy2.org/) matter directly. Judge a monetary change against those alternatives using completed homes, rents, access for new buyers and losses through a downturn.
+Where repayment relies on rising valuations, bank regulators should require lenders to assess borrowers against income and lower resale prices, and limit dependence on short-term refinancing. Where restrictions on construction are binding, planning authorities should identify which protect residents and which unnecessarily exclude new homes. If waiting on unused sites is profitable, [the terms of land ownership](https://land.economy2.org/) matter directly. Judge a monetary change against those alternatives using completed homes, rents, access for new buyers and losses through a downturn.

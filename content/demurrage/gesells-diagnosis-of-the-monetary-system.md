@@ -4,9 +4,11 @@ description: "How the ability to wait could affect prices, interest, wages and i
 
 # Gesell's diagnosis of the monetary system
 
-A buyer can wait for the price of fruit to fall. The grower can wait too, but only until the fruit spoils. Silvio Gesell asked what would happen if the people on one side of millions of exchanges could regularly afford to wait longer than the people on the other.
+Silvio Gesell argued that owners of money can wait at no cost while people with goods to sell often cannot. He thought this let money command a return, held back investment and made slumps worse. His remedy was **demurrage**, a recurring cost of holding money. His case is strongest where sellers cannot wait and have no other source of finance.
 
-His proposed remedy was **demurrage**, a recurring cost of holding money. Anyone could still keep a balance. The longer they kept it, the more it would cost. Would that improve the grower's offer, make it easier to start a business and leave fewer people dependent on the owners of existing businesses?
+A buyer can wait for the price of fruit to fall. The grower can wait too, but only until the fruit spoils. Gesell asked what would happen if the people on one side of millions of exchanges could regularly afford to wait longer than the people on the other.
+
+Under demurrage, anyone could still keep a balance. The longer they kept it, the more it would cost. Gesell expected growers to receive better offers, new businesses to start more easily and fewer people to depend on the owners of existing ones.
 
 ## How a bargain could become a source of income
 
@@ -78,7 +80,7 @@ A persistent protected gain deserves attention even when [no order is delayed](.
 
 The case for improving terms of trade is strongest in markets where many otherwise worthwhile offers fail because holders can wait cheaply, sellers cannot and access to competing finance is poor. A common incentive might reach decisions that no invoice law can reach, including the decision to place the first order.
 
-Look for improvements in the prices sellers receive after costs, the credit available to previously excluded borrowers and the capacity actually added. Compare those gains with [giving producers better ways to wait](other-ways-to-improve-peoples-ability-to-wait.md). If suppliers gain the freedom to refuse bad offers, some may wait **longer**. A successful reform could slow those sales.
+A trial should look for improvements in the prices sellers receive after costs, the credit available to previously excluded borrowers and the capacity actually added. It should compare those gains with [giving producers better ways to wait](other-ways-to-improve-peoples-ability-to-wait.md). If suppliers gain the freedom to refuse bad offers, some may wait **longer**. A successful reform could slow those sales.
 
 There is also an argument that does not depend on a merchant changing an offer. The right to spend money rests on a [shared willingness to accept it](money-as-a-shared-resource.md). A predictable charge makes it costly to retain a large share for years, and [paying for essential public services](what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first) returns the receipts to circulation. Even where bargaining terms improve, check whether a protected claim lets some holders continue to compound their share with little risk.
 

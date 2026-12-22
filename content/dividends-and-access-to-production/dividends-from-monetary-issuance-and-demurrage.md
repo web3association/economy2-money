@@ -4,9 +4,11 @@ description: "Calculate what each person could receive if demand for money grows
 
 # Dividends from monetary issuance and demurrage
 
-A town of 100 people uses 100,000 units of money. A 1% charge on balances could collect 1,000 units a year. Can the town promise everyone ten units a year for food?
+A dividend is only as dependable as the money behind it. New money can pay for one only when people want to hold more of it. Receipts from a holding charge can do so only after essential services are paid for, and only if that money does not need to be withdrawn.
 
-The town can make that first payment if all 1,000 units are available. It needs a dependable source for every future payment too. Suppose the town needs 800 to run an essential rescue service and wants to keep the same amount of money in circulation. Paying the crews puts 800 back into circulation. That leaves 200 for a dividend, or two units each before collection costs. Paying ten each as well would require another 800.
+A town of 100 people uses 100,000 units of money. A 1% charge on balances could collect 1,000 units a year. That looks like enough to promise everyone ten units a year for food.
+
+The town can make the first payment if all 1,000 units are available. It needs a dependable source for every future payment too. Suppose the town needs 800 to run an essential rescue service and wants to keep the same amount of money in circulation. Paying the crews puts 800 back into circulation. That leaves 200 for a dividend, or two units each before collection costs. Paying ten each as well would require another 800.
 
 ## How much money should stay in circulation?
 
@@ -66,6 +68,6 @@ The initial 3,000 is the same only for routes that actually create that amount. 
 
 ## What to promise
 
-Consider a direct dividend where expansion is warranted, a broad payment is the best way to reach people and an authorised means of [withdrawing money later](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) exists. Publish who decides the amount, who qualifies, who can challenge a missed payment and what happens if prices or demand depart from expectations. Separate the power to determine monetary conditions from the political choice of beneficiaries.
+Consider a direct dividend where expansion is warranted, a broad payment is the best way to reach people and an authorised means of [withdrawing money later](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) exists. The issuer should publish who decides the amount, who qualifies, who can challenge a missed payment and what happens if prices or demand depart from expectations. Separate the power to determine monetary conditions from the political choice of beneficiaries.
 
 Use the proceeds of a national holding charge [first for essential public services](../demurrage/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first). If a surplus remains, compare a dividend with funding wider public goods. A useful dividend alone cannot establish [why holding money should carry a charge](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md). Budget for the [minimum income](other-ways-to-secure-essentials.md#must-a-universal-payment-cost-more) to continue even when neither new issue nor charge receipts provide a dividend.

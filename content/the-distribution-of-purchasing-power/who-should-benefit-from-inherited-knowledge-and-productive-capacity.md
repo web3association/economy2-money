@@ -4,9 +4,11 @@ description: "How to recognise shared inheritance, reward present contributions 
 
 # Who should benefit from inherited knowledge and productive capacity?
 
+Every advance relies on knowledge nobody alive created. That supports broad access to it and a share of its gains for everyone, alongside real rewards for the people who add to it. Nobody can calculate each contributor's exact share.
+
 A team develops an oven that uses half the energy of the old one. The design combines generations of work on insulation, public research into materials, a technician's new control system and years of trials paid for by a local investor. Bakers find a way to use it without spoiling the bread.
 
-Who should benefit? Remove any one contribution and there might be no saving. Giving each contributor the full saving would promise the same gain several times over.
+Remove any one contribution and there might be no saving. Giving each contributor the full saving would promise the same gain several times over.
 
 ## What has each generation inherited?
 

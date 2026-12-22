@@ -4,9 +4,11 @@ description: "Why the same fall in prices can leave households better or worse o
 
 # What happens when prices continually fall?
 
-A family earns £1,000 a month and pays £200 towards a fixed debt. Its usual basket of goods costs £100. After the debt payment it can buy eight baskets. A year later the basket costs £95. Is the family better off?
+It depends on why prices fall. A family gains if its income holds, and loses if its wage falls while its debts stay fixed. If prices keep falling faster than any holding charge, idle money buys more each year and the charge may need to rise.
 
-It depends on what happened to the £1,000. It also depends on whether the debt was agreed before or after people expected prices to fall.
+A family earns £1,000 a month and pays £200 towards a fixed debt. Its usual basket of goods costs £100. After the debt payment it can buy eight baskets. A year later the basket costs £95.
+
+Whether the family is better off depends on what happened to the £1,000. It also depends on whether the debt was agreed before or after people expected prices to fall.
 
 ## Three ways to arrive at £95
 
