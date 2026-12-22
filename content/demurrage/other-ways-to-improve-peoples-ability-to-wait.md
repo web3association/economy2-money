@@ -75,7 +75,7 @@ When the last spare part is already in use, records of available stock, shared m
 
 The smaller individual gain is informative. When many sellers can wait, buyers may have to offer more immediately. The gap between selling now and selling later narrows. Some farmers who never borrow may benefit. People who need to buy grain just after harvest can face higher prices. The effect depends on local storage, demand and trading links with other markets.
 
-[Barrot and Nanda's study of US federal Quickpay](https://onlinelibrary.wiley.com/doi/10.1111/jofi.12955) found stronger employment growth among small contractors paid sooner. Some of that gain came at the expense of other local firms. In tight labour markets the estimated net employment effect was close to zero. A programme can improve the position of particular suppliers without creating a comparable number of additional jobs.
+[Barrot and Nanda's study of US federal Quickpay](https://onlinelibrary.wiley.com/doi/10.1111/jofi.12955) found stronger employment growth among small contractors paid sooner. Some of that gain came at the expense of other local firms. In tight labour markets the estimated net employment effect was close to zero. A programme can improve the position of particular suppliers without creating a comparable number of additional jobs. The same can happen to the farmer. If the mechanic would otherwise have repaired another grower's tractor, paying this farmer sooner decides which field gets sown. If the mechanic would have been idle, both can gain.
 
 Both findings support examining the alternatives seriously. Neither study compared its intervention directly with demurrage.
 

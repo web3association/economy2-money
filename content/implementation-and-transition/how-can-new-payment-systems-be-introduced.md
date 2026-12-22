@@ -45,7 +45,7 @@ Practise moving a provider with its main office closed. Take away the shared ide
 
 An offline shop accepting up to £30 from each of 40 customers can accumulate £1,200 of transactions before submitting them. If two disconnected shops each allow the same group £30, the exposure can reach £2,400 even if users were intended to have one £30 allowance. Decide whether the limit travels with a reliable instrument, is divided across shops or is guaranteed up to the combined exposure. A loss ceiling based on one terminal can be badly misleading.
 
-Rehearse [withdrawals and payroll falling due together](../choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md#can-the-bank-meet-both-promises-on-wednesday). Add an emergency payment and delay the arrival of funds against collateral. Include customers who respond to a conversion limit by moving to another bank. Identify exactly who waits and how they pay for essentials in the meantime.
+Rehearse [withdrawals and payroll falling due together](how-can-access-to-credit-be-maintained.md#can-the-bank-meet-both-promises-on-wednesday). Add an emergency payment and delay the arrival of funds against collateral. Include customers who respond to a conversion limit by moving to another bank. Identify exactly who waits and how they pay for essentials in the meantime.
 
 [Bank of England Court minutes from December 2022](https://www.bankofengland.co.uk/minutes/2022/december/court-december-2022) describe a rehearsal for a settlement system change that tested communication and decision making. Require the people who would actually authorise a pause, release funds and answer users to participate.
 

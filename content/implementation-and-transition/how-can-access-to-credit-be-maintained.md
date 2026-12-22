@@ -23,9 +23,28 @@ Friday's £40 gap hides a peak financing need of £140. If the principal arrives
 
 A £100 bridge available from Monday and £40 of longer funding available by Wednesday could cover the schedule. Draw £80 on Monday, receive £40 from savers on Tuesday, draw the remaining £20 and the longer £40 on Wednesday and pay the customer £100. Repay the bridge on Friday. If savers withdraw their offer, a further £40 is needed by Wednesday. Add interest, operational cash and security requirements before sizing a real facility.
 
-Check that the bridge is still available when the lender's other customers draw their own lines. [Put all payments due before the next receipt on one schedule](../choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md#can-the-bank-meet-both-promises-on-wednesday). Mark any collateral already pledged and count each payment only once, including wages already covered by a customer withdrawal.
+Check that the bridge is still available when the lender's other customers draw their own lines. [Put all payments due before the next receipt on one schedule](#can-the-bank-meet-both-promises-on-wednesday). Mark any collateral already pledged and count each payment only once, including wages already covered by a customer withdrawal.
 
 Suppose the provider lends 80% against £125 of claims. That appears to cover the £100 bridge. If £50 of those claims is already pledged elsewhere, the remaining £75 supports only £60. With the extra £40 of longer funding arriving on Wednesday, the lender would still be £20 short on Monday and £40 short by Wednesday. A release of the earlier pledge on Friday comes too late for payroll.
+
+## Can the bank meet both promises on Wednesday?
+
+Take [the bank facing £300 of withdrawals](../choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md). It starts with £1,000 of sound loans and £100 of settlement balances, funded by £1,000 of deposits and £100 of equity. By closing time it can borrow £120 against its loans. That gives it £220 to pay out. A limit of £150 on transfers to new public accounts looks manageable.
+
+Now add a separate £100 payroll due to workers at another bank the same afternoon. There are no incoming payments before closing. Each row starts again with the same £220 available. Assume customers can leave any delayed transfers in their original accounts unless they choose another route.
+
+| Payments to make before closing | Transfers to public accounts | Other withdrawals | Payroll | Total due | Shortfall |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Capped transfers alone | £150 | £0 | £0 | £150 | £0 |
+| Capped transfers and payroll | £150 | £0 | £100 | £250 | £30 |
+| Reserve the payroll first | £120 | £0 | £100 | £220 | £0 |
+| Capped transfers, with all other withdrawals sent to another bank | £150 | £150 | £100 | £400 | £180 |
+
+Reserving the payroll leaves £180 of requested transfers waiting. If people can move that money elsewhere, a limit on one destination may buy no time at all. Check who actually waits. If the original £300 already included the wage payments, counting them again would overstate the demand for funds by £100.
+
+Could funding the public accounts yesterday solve the problem? Moving £150 then, using the £100 on hand and £50 of the same borrowing facility, secures the public balances. Only £70 of borrowing remains for the £100 payroll. The bank still needs £30. A separate £30 of longer-term funding secured in time could close that gap. Give both arrangements the same opportunity to raise it. Compare its cost, lending forgone and whose payments are protected if the collateral cannot be used until Thursday.
+
+List every payment due before the next receipt and count each source of funds once. Where they fall short, arrange credible funding or change the promise before people rely on it.
 
 ## Who should provide the funds?
 

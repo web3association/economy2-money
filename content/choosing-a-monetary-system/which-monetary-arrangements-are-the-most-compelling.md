@@ -4,13 +4,29 @@ description: "Which combination to adopt in an integrated economy, a country wit
 
 # Which monetary arrangements are the most compelling?
 
-For an integrated economy with accountable institutions, prefer [fully backed payment balances](who-should-create-money.md) and competing lenders where committed funds can sustain worthwhile lending without centralising credit. Add a predictable [holding charge](should-holding-money-carry-a-charge.md) where a lasting advantage from passive ownership survives simpler remedies and the rule can reach equivalent claims fairly while protecting privacy and essential reserves. Aim for [stable or gradually rising purchasing power](how-should-the-supply-and-purchasing-power-of-money-be-managed.md) as production improves. Protect access to cash and essentials. Use national receipts [first for essential public services](../demurrage/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first), then consider wider public goods.
+For an integrated economy with accountable institutions, prefer [fully backed payment balances](who-should-create-money.md) and competing lenders where committed funds can sustain worthwhile lending without centralising credit. Add a predictable [holding charge](should-holding-money-carry-a-charge.md) if passive owners would still gain a growing share of wealth once protected returns have ended, or if a dominant balance gives its owner lasting power over others. The rule must reach equivalent claims fairly and protect privacy and essential reserves. Aim for [stable or gradually rising purchasing power](how-should-the-supply-and-purchasing-power-of-money-be-managed.md) as production improves. Protect access to cash and essentials. Use national receipts [first for essential public services](../demurrage/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first), then consider wider public goods.
 
 Keep issuance separate from individual loan approvals. Give providers time to [replace the funding of existing loans](../implementation-and-transition/how-can-access-to-credit-be-maintained.md). Permit supervised deposit creation where needed during conversion and cover those balances under the same holding rule. Keep local credit, clearing and direct provision available.
 
 Paying a supplier earlier can save a harvest this week. It leaves open who can retain a large share of the money for decades and on what terms. A monetary system needs an answer to both questions.
 
 If [payments at the same face value cease to be interchangeable](../superintelligence-and-money/what-if-digital-money-loses-trust.md), settle that question before converting the country's accounts. Test whether a buyer can pay a stranger, a worker can obtain cash and a new borrower can establish a claim to collateral through independent channels. Prefer a mixed system with local remedies while it passes those tests more often than the common register. Defer a general holding charge if only those unable to leave that register would reliably pay it.
+
+## Where should the answer differ?
+
+In a country with a failing issuer, protect contracts, allow trusted outside means of payment and consider an outside unit if local restraint cannot be made credible. Provide for [foreign liquidity and conversion losses](../implementation-and-transition/what-happens-to-existing-savings-wages-and-debts.md). An issuer without effective oversight should have fewer powers over people's balances. A union of regions sharing risks willingly can use common services and a common unit. Where regional shocks diverge and risk sharing is unacceptable, separate units may serve people better.
+
+For a trading association, begin with [clearing and bounded credit](when-should-alternatives-to-money-be-preferred.md). For a community facing a shortage of essential goods, first secure production and fair access. An online network can price services in a familiar unit and buy network capacity separately. Introduce a transferable local claim only when its additional function survives an exit test.
+
+Where a [network coin serves as shared money](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage), apply the same test even if fees pay every bill. For a coin used only to secure a service, address the terms of entry, rewards and control of the service directly. Direct coin receipts to secure operation, maintenance and improvement of the network and its ecosystem before wider public goods. A network carrying another currency can apply that currency's rules without issuing a second one.
+
+Existing contracts, public budgets, competition, ordinary taxes and voluntary agreements can support these choices. Reforms to land ownership, taxation or the distribution of business income could change the concentration of wealth and the need for support. None is required to start. [A practical sequence](../implementation-and-transition/a-practical-sequence-for-monetary-reform.md) shows how much can be done before a community has to decide whether to change its currency at all.
+
+## Does the case for a holding charge apply today?
+
+Only partly, on UK figures from late 2026. Inflation of 3.6% already shrinks the purchasing power of idle sterling. The [clearest low-risk gain](../demurrage/where-can-people-earn-a-low-risk-return-today.md) is in long-term inflation-linked government bonds, and the first remedy is to change what the state sells. The system recommended here aims for stable or gently falling prices. That ends the cost inflation now imposes on large holders, so a holding charge belongs in the combination even though a charge on today's sterling would add little.
+
+Demurrage reaches a small part of wealth. Property accounted for about 40% of [household wealth in Great Britain](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md#how-much-wealth-is-held-outside-money) in 2020 to 2022, private pensions 35% and net financial wealth 14%, of which money is only a part. A charge can stop money being a low-risk route to a larger share. It cannot spread the ownership of land, businesses or pensions. No monetary arrangement on this page can do that alone.
 
 ## Compare whole arrangements
 
@@ -34,9 +50,9 @@ Give two communities equally reliable banks, the same access to credit and the s
 
 In the [example with 100 people](should-holding-money-carry-a-charge.md#what-if-every-payment-is-on-time), someone who owns 40% of the money pays 40% of a uniform charge on opening balances. If that person earns a tenth of the payments for the work, their share falls to 38.5% at the illustrative 5% rate. Fixed bills based on the same opening holdings could achieve that division once. Repeating the assessment on current holdings each year would itself be a form of demurrage.
 
-Suppose the fixed bills already meet the whole budget. Remove any guaranteed bonus and give sellers the same access to alternative buyers and finance. If Alice can no longer dictate terms or acquire [a growing share of wealth](../demurrage/exemptions-thresholds-and-reduced-rates.md#does-the-owners-share-of-wealth-grow) through cheap storage and protected returns, the mere persistence of her balance is a weak reason to charge everyone. Use zero if the remaining benefit does not justify collection. If the advantage persists, keep the lowest rate that addresses it even when all the services are paid for. Put any surplus towards other worthwhile public goods or services.
+Suppose the fixed bills already meet the whole budget. Remove any guaranteed bonus and give sellers the same access to alternative buyers and finance. Two questions then decide the rate. Can Alice still acquire [a growing share of wealth](../demurrage/how-should-the-rate-be-set.md#what-is-the-test) through cheap storage and low-risk returns? If so, set the smallest charge that stops it, even when all the services are paid for. Can she dictate terms because of the balance she already holds? If so, a higher rate may be justified for as long as that power lasts. If neither is true, the mere persistence of her balance is a weak reason to charge everyone. Use zero. Put any surplus towards other worthwhile public goods or services.
 
-Where that case holds, prefer the continuing incentive because it leaves people free to keep a reserve of any size while making indefinite retention costly. A [discount for a useful service](../demurrage/exemptions-thresholds-and-reduced-rates.md) that restores a persistent low-risk surplus to a passive holder would defeat this choice. Reconsider it if equivalent liquid claims routinely escape the rule, if necessary reserves become unaffordable or if another design achieves the same protection at lower cost.
+Where that case holds, prefer the continuing incentive because it leaves people free to keep a reserve of any size while making indefinite retention costly. A [discount for a useful service](../demurrage/exemptions-thresholds-and-reduced-rates.md) that lets a passive holder's share start growing again would defeat this choice. Reconsider it if equivalent liquid claims routinely escape the rule, if necessary reserves become unaffordable or if another design achieves the same protection at lower cost.
 
 ## Why change banking and the price objective too?
 
@@ -95,7 +111,7 @@ That comparison prices one benefit of exclusive public accounts. Full backing wi
 * Without [competing sources of finance](how-should-lending-and-investment-be-financed.md), a solvent applicant may still have to accept one provider's terms. A mutual credit group can help with local inputs. It cannot supply foreign currency on demand.
 * Without a credible [anchor for purchasing power](how-should-the-supply-and-purchasing-power-of-money-be-managed.md), long contracts become harder to price. Without room to respond to a supply shock, the attempt to keep a price promise can destroy income.
 * Without a [dependable minimum](should-everyone-receive-a-dividend.md), a household with no earnings may have no way to use a cheaper service. Remove the equal dividend and the minimum can still be provided. Remove the minimum and a variable dividend may fall to zero just when needed.
-* Without a [cost for retaining money](should-holding-money-carry-a-charge.md#is-a-charge-necessary), a holder can preserve a dominant share of a fixed supply without doing anything. Ending interest on balances alone leaves that share intact.
+* Without a [cost for retaining money](should-holding-money-carry-a-charge.md#is-a-charge-necessary), falling prices reward idle balances and a holder can keep a dominant share of a fixed supply without doing anything. Ending protected returns stops the first only while prices are steady or rising. It leaves the second intact.
 * Without [appeal and exit](who-should-govern-monetary-systems.md), an efficient service can leave a single operator able to exclude a rival. Competition helps only when another provider can actually take the customer.
 
 The core arrangement keeps these functions. It can work through different institutions. Omit an extra instrument where an existing one performs the function as well.
@@ -106,31 +122,3 @@ A direct public account can make payments dependable during a bank failure. If i
 
 Compare [ways to fund the same services](../demurrage/what-should-happen-to-the-proceeds.md) while keeping payment protections constant. Test [security requirements](should-people-be-required-to-hold-money.md) against the actual exposure. Test new issue against [changes in the demand for money and the units already available](should-everyone-receive-a-dividend.md#should-the-issuer-pay-everyone-when-more-money-is-wanted). A combination can win even where no single part works alone, as with a credit line that enables earlier settlement. Such a claim requires testing the combination, its parts and the strongest simpler alternative under the same conditions. The numerical example establishes how to compare them. The national combination remains untested as a whole.
 
-## Can the bank meet both promises on Wednesday?
-
-Take [the bank facing £300 of withdrawals](how-should-people-hold-and-exchange-money-safely.md). It starts with £1,000 of sound loans and £100 of settlement balances, funded by £1,000 of deposits and £100 of equity. By closing time it can borrow £120 against its loans. That gives it £220 to pay out. A limit of £150 on transfers to new public accounts looks manageable.
-
-Now add a separate £100 payroll due to workers at another bank the same afternoon. There are no incoming payments before closing. Each row starts again with the same £220 available. Assume customers can leave any delayed transfers in their original accounts unless they choose another route.
-
-| Payments to make before closing | Transfers to public accounts | Other withdrawals | Payroll | Total due | Shortfall |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Capped transfers alone | £150 | £0 | £0 | £150 | £0 |
-| Capped transfers and payroll | £150 | £0 | £100 | £250 | £30 |
-| Reserve the payroll first | £120 | £0 | £100 | £220 | £0 |
-| Capped transfers, with all other withdrawals sent to another bank | £150 | £150 | £100 | £400 | £180 |
-
-Reserving the payroll leaves £180 of requested transfers waiting. If people can move that money elsewhere, a limit on one destination may buy no time at all. Check who actually waits. If the original £300 already included the wage payments, counting them again would overstate the demand for funds by £100.
-
-Could funding the public accounts yesterday solve the problem? Moving £150 then, using the £100 on hand and £50 of the same borrowing facility, secures the public balances. Only £70 of borrowing remains for the £100 payroll. The bank still needs £30. A separate £30 of longer-term funding secured in time could close that gap. Give both arrangements the same opportunity to raise it. Compare its cost, lending forgone and whose payments are protected if the collateral cannot be used until Thursday.
-
-List every payment due before the next receipt and count each source of funds once. Where they fall short, arrange credible funding or change the promise before people rely on it.
-
-## Where should the answer differ?
-
-In a country with a failing issuer, protect contracts, allow trusted outside means of payment and consider an outside unit if local restraint cannot be made credible. Provide for [foreign liquidity and conversion losses](../implementation-and-transition/what-happens-to-existing-savings-wages-and-debts.md). An issuer without effective oversight should have fewer powers over people's balances. A union of regions sharing risks willingly can use common services and a common unit. Where regional shocks diverge and risk sharing is unacceptable, separate units may serve people better.
-
-For a trading association, begin with [clearing and bounded credit](when-should-alternatives-to-money-be-preferred.md). For a community facing a shortage of essential goods, first secure production and fair access. An online network can price services in a familiar unit and buy network capacity separately. Introduce a transferable local claim only when its additional function survives an exit test.
-
-Where a [network coin serves as shared money](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage), apply the same test even if fees pay every bill. For a coin used only to secure a service, address the terms of entry, rewards and control of the service directly. Direct coin receipts to secure operation, maintenance and improvement of the network and its ecosystem before wider public goods. A network carrying another currency can apply that currency's rules without issuing a second one.
-
-Existing contracts, public budgets, competition, ordinary taxes and voluntary agreements can support these choices. Reforms to land ownership, taxation or the distribution of business income could change the concentration of wealth and the need for support. None is required to start. [A practical sequence](../implementation-and-transition/a-practical-sequence-for-monetary-reform.md) shows how much can be done before a community has to decide whether to change its currency at all.

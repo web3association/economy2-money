@@ -8,13 +8,27 @@ description: "What a nation and a Web3 network should fund first, and how spendi
 
 ## What should a nation fund first?
 
-People make their currency useful by accepting it from one another. Using the receipts to meet shared costs returns some of that value to the people who sustain it. Start with the [services the nation is responsible for](https://tax.economy2.org/non-distortionary-taxes/holding-charges-on-money), such as national infrastructure, defence and the courts. Which services the national budget covers depends on how the nation and its regions divide their responsibilities.
+**Services come first because everyone relies on them, including people with little or no money, and because the receipts are too uncertain to promise anyone an income.** People make their currency useful by accepting it from one another. Services, an equal dividend and tax cuts would each return some of that value. They differ in who gains and what happens when receipts change.
+
+| Test | Essential public services | Equal dividend | Tax cuts |
+| --- | --- | --- | --- |
+| Who gains? | Everyone who relies on the service, whatever their balance | Everyone entitled, by the same amount | Taxpayers, often most those who paid most |
+| Effect on the largest balance | Depends on who wins the contracts | Falls furthest. A 40% share falls to 37.13% in the [ten-round example](#does-the-largest-balance-keep-falling) | Smallest fall if large holders pay much of the tax |
+| If receipts fall | The budget must cover the gap | The payment falls or stops | Taxes rise again or borrowing increases |
+| Main risk | Contracts concentrate the money, or receipts replace existing spending | People need the service more than the cash | The benefit bypasses people who pay little tax |
+| Strongest when | A necessary service is underfunded | Services are secure and concentrated balances are the main problem | A harmful tax can be cut and the loss of revenue is lasting |
+
+The dividend is the better tool for spreading money. If dispersing large balances is the main reason for the charge and essential services are already secure, share the proceeds equally. Services come first where people still go without them, because £50 in cash cannot buy one household a flood defence or a court system. A tax cut deserves priority only when the tax does more harm than the unmet need.
+
+**Earmarking the receipts guarantees nothing by itself.** Suppose a service costs 5,000 units and the charge raises 4,000 for it. If the government moves 4,000 of its existing funding elsewhere, the service is no better off. The charge has paid for whatever received the money instead. Publish the service's total budget before and after the charge, and compare it with what was planned.
+
+Start with the [services the nation is responsible for](https://tax.economy2.org/non-distortionary-taxes/holding-charges-on-money), such as national infrastructure, defence and the courts. Which services the national budget covers depends on how the nation and its regions divide their responsibilities.
 
 Consider a national flood warning service. One household receiving the alert leaves it just as useful to everyone else, and it would be hard to exclude people who had not paid. The warning is both an essential public service and a public good. A rescue crew can reach only so many people at once. Its work is just as essential. Fund both before considering wider projects.
 
 Suppose the warning service and rescue crews cost 5,000 units a year. If the charge brings in 4,000 after collection costs, the budget must provide the other 1,000 from elsewhere. If it brings in 6,000, the remaining 1,000 can help cover other essential services. Only once those costs are covered does it make sense to consider spending a surplus on wider public goods, such as research made freely available to everyone.
 
-Suppose the existing budget already pays every bill. Would a lower rate still prevent a protected advantage from building up? If so, lower it. If the advantage would return, retain the [lowest rate justified on that ground](exemptions-thresholds-and-reduced-rates.md#does-the-owners-share-of-wealth-grow) and direct the surplus to other worthwhile public goods or services. If removing an unnecessary guarantee solves the problem and no other benefit justifies collection, the rate can fall to zero. A useful project deserves comparison with other ways of financing it even when receipts are available.
+Suppose the existing budget already pays every bill. The need for revenue then gives no reason to charge. Keep the [smallest rate that stops passive owners gaining share](how-should-the-rate-be-set.md#what-is-the-test) and direct the surplus to other worthwhile public goods, services or a dividend. If removing an unnecessary guarantee solves the problem and no other benefit justifies collection, the rate can fall to zero. A useful project deserves comparison with other ways of financing it even when receipts are available.
 
 ## What should a Web3 network fund first?
 
@@ -44,7 +58,7 @@ Paying for a useful service can still leave more money in the hands of the large
 
 In every row the valley gets the same warnings and rescue cover. Alice supplies work or equipment in return for the payment. Her receipts are neither pure profit nor necessarily hers to keep. Check where money goes when she pays staff and suppliers. If one firm repeatedly receives the contracts and retains most of the money, a valuable service can coexist with growing monetary concentration.
 
-Publish the budget, invite competing bids where possible and report payments to related suppliers together. Compare the cost of buying the same service through other revenue. Count the value of the service once, allowing for the work and materials used. If a surplus remains after meeting commitments, compare the benefits of a wider project with other uses, including [sharing the surplus](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md). Review the [rate](exemptions-thresholds-and-reduced-rates.md#how-should-the-rate-change) against the reasons for charging balances even when the budget is in surplus.
+Publish the budget, invite competing bids where possible and report payments to related suppliers together. Compare the cost of buying the same service through other revenue. Count the value of the service once, allowing for the work and materials used. If a surplus remains after meeting commitments, compare the benefits of a wider project with other uses, including [sharing the surplus](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md). Review the [rate](how-should-the-rate-be-set.md#when-should-the-rate-change) against the reasons for charging balances even when the budget is in surplus.
 
 Retiring the proceeds would forgo the service or require another source of funding. It would also leave everyone with the same proportion of the money. Decide separately whether the currency needs to contract.
 
@@ -69,7 +83,7 @@ Here the treasury is a separate account able to spend units. An issuer cancellin
 
 Retiring units can make sense when the aim is to reduce the amount outstanding. Suppose 1,000 units are redeemable for goods the issuer can supply only to the value of 950. A uniform deduction of 5% could close the gap if the contract permits it and all claims fall together. Holders give up 50 of the goods they expected. If the promise was repayment in full, imposing this change after issue would break the promise. Compare an issuer contribution or a claim against the party responsible for the loss.
 
-When sales are already falling because customers lack funds, retiring money can deepen the shortage. If every price falls by 5% as well, the smaller balances buy the same goods. Existing debts may remain unchanged. [The comparison with new issuance](demurrage-and-inflation.md) shows why both the date and the terms of the contract matter.
+When sales are already falling because customers lack funds, retiring money can deepen the shortage. If every price falls by 5% as well, the smaller balances buy the same goods. Existing debts may remain unchanged. A borrower owing £100 on a fixed date still needs £100, so the date and the terms of the contract both matter.
 
 Leaving the proceeds in a treasury can have the same immediate effect on private balances. It also gives the decision-maker a future purchasing budget. A reserve can cover emergencies. An unreviewed accumulation can leave the community with the very concentration of spending power the charge was supposed to reduce. Publish who can release it, for what purpose, up to what limit and when the balance will be reviewed.
 

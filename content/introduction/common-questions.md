@@ -102,7 +102,7 @@ Yes, where simpler reforms leave holders with a lasting advantage and the charge
 
 ## Isn't demurrage just inflation by another name?
 
-Both can reduce what a saved balance buys. A 5% deduction at stable prices leaves enough for 95 of the original 100 baskets. With the balance untouched, it takes a price rise of about 5.263% to do that. Inflation also reduces what a future fixed payment will buy. [Compare a £25 bill under three rules](../demurrage/demurrage-and-inflation.md).
+Both can reduce what a saved balance buys. A 5% deduction at stable prices leaves enough for 95 of the original 100 baskets. With the balance untouched, it takes a price rise of about 5.263% to do that. Inflation also reduces what a future fixed payment will buy. [The two treat wages and debts differently](../demurrage/demurrage-and-inflation.md).
 
 ## Would a holding charge stop people saving?
 

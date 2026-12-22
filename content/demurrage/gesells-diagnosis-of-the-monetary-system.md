@@ -72,7 +72,7 @@ The effect on workers can run both ways. A more efficient oven may let a bakery 
 
 Here the [preferred price path](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) also allows gradual gains in purchasing power when production improves. Inflation adds to the cost of holding a reserve. Moderate deflation can offset part of that cost and leave the currency attractive to accept. A 5% deduction with a 5% fall in prices leaves £95 buying what £100 bought before. A 10% price fall gives a real gain despite the charge.
 
-A persistent protected gain deserves attention even when [no order is delayed](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-every-payment-is-on-time). Check the cause of falling prices, the [terms on competing claims](exemptions-thresholds-and-reduced-rates.md#what-if-the-unit-buys-more) and the cost to ordinary reserves before raising the general rate. Where earnings fall while debts stay fixed, [supporting demand or changing repayment terms](../monetary-systems-and-monetary-policy/responding-to-changes-in-supply-and-demand.md) may matter more.
+A persistent protected gain deserves attention even when [no order is delayed](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-every-payment-is-on-time). Check the cause of falling prices, the [terms on competing claims](how-should-the-rate-be-set.md#what-if-prices-change) and the cost to ordinary reserves before raising the general rate. Where earnings fall while debts stay fixed, [supporting demand or changing repayment terms](../monetary-systems-and-monetary-policy/responding-to-changes-in-supply-and-demand.md) may matter more.
 
 ## Where the argument is strongest
 

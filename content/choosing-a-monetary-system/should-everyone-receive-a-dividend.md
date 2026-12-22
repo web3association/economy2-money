@@ -60,7 +60,7 @@ Suppose the public issuer sells a £600 bond to a household and leaves the proce
 
 The example assumes we know how much people want to hold. In practice, check what people are trying to buy, what suppliers can deliver and how prices respond. Specify which balance needs to change. Compare the cost of paying interest on reserves with the cost of issuing debt. Reducing next year's issue helps only if another issue would otherwise have been warranted.
 
-Prefer a broad distribution where a persistent need for more currency remains after accounting for other changes in supply, the distribution is authorised, supply can respond to spending, withdrawal is feasible and the comparison with [other ways of issuing money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) favours it. Use a temporary instrument for temporary demand. Where the intention is redistribution, compare a funded transfer openly. [A levy and new issue](../demurrage/demurrage-and-inflation.md) can produce the same shares under special conditions while leaving different sums available to pay fixed debts.
+Prefer a broad distribution where a persistent need for more currency remains after accounting for other changes in supply, the distribution is authorised, supply can respond to spending, withdrawal is feasible and the comparison with [other ways of issuing money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) favours it. Use a temporary instrument for temporary demand. Where the intention is redistribution, fund the transfer openly.
 
 ## What if paid work becomes less important?
 

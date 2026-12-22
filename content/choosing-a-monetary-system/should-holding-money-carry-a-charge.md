@@ -1,14 +1,34 @@
 ---
-description: "Why charge for keeping money, how to prevent low-risk compounding and what could make another rule preferable."
+description: "Why charge for keeping money, whether the advantage it targets exists today, who would pay and what could make another rule preferable."
 ---
 
 # Should holding money carry a charge?
 
-Suppose every bill is paid on time, every grower has several buyers and every sound business can borrow. One person holds 40% of the money. What would induce that person to release any of it? Could their share actually grow while they leave the work and the risk to others?
+**Charge for holding money where a passive owner's share of wealth would otherwise keep growing, or where a dominant balance gives its owner lasting power over others.** First remove any protected return that creates the advantage. Keep emergency reserves affordable and cover equivalent balances fairly. If those steps leave no such advantage, a zero rate is best.
 
-**Apply demurrage where it limits the advantage of passive ownership at reasonable cost, coverage is fair and emergency reserves remain accessible.** Make the cost of retaining a balance predictable and proportional to the amount and the time held. Use the [proceeds of a national charge](../demurrage/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first) to fund essential public services first. Consider wider public goods once those costs are covered. Reduce the charge for useful commitments where the benefit justifies it, while preventing a [lasting low-risk return from ownership alone](../demurrage/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership).
+In the UK in late 2026, inflation of 3.6% already costs holders of idle sterling more than this test requires. The clearest low-risk gain is in [long-term inflation-linked government bonds](../demurrage/where-can-people-earn-a-low-risk-return-today.md), which a charge on sterling would miss. Demurrage becomes more useful as part of the [proposed system](which-monetary-arrangements-are-the-most-compelling.md), which aims for stable or gently falling prices. Those would end the cost that inflation now imposes. A Web3 network whose own coin rewards passive holders can have reason to act sooner.
 
-People who accept money in exchange for their work give it much of its usefulness. They have good reason to protect one another's ability to save for emergencies. They also have reason to resist a rule under which a large holder can keep a claim on their future production indefinitely at no cost, or enlarge it just by keeping it available. A charge lets each person decide how much ready money is worth keeping. Nobody has to decide whether a particular family has saved too much.
+Where a national charge is justified, fund [essential public services](../demurrage/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first) from it first and consider wider public goods once those costs are covered.
+
+## What problem would the charge solve?
+
+People who accept money in exchange for their work give it much of its usefulness. They have good reason to protect one another's ability to save for emergencies. They also have reason to resist a rule that lets a large holder keep or enlarge a claim on their future work at no cost. Two problems need separating.
+
+* **A growing share.** An owner earns a low-risk return, reinvests it and holds an ever larger part of everyone's wealth without doing the work or bearing the risk. Stopping this sets the [smallest justified charge](../demurrage/how-should-the-rate-be-set.md).
+* **A dominant share.** An owner already holds enough to dictate terms by waiting. The share may be constant. Reducing it needs a higher rate and evidence that the balance itself gives the owner power over others.
+
+**Demurrage** charges people for the money they hold over time. It leaves each person free to decide how much ready money is worth keeping. Nobody has to decide whether a particular family has saved too much.
+
+A charge might bring other benefits. They would strengthen the case, but none is needed for it. Test each against its best alternative.
+
+| Possible benefit | What success would look like | A useful comparison |
+| --- | --- | --- |
+| Better bargaining terms | Sellers obtain better terms and fewer viable orders fail through lack of timely payment. | Prompt payment, storage, working capital or another route to buyers. |
+| Cheaper finance | Savers compete to lend, as in [Gesell's theory of basic interest](../saving-liquidity-and-interest/gesells-theory-of-basic-interest.md), and more worthwhile projects go ahead. | More competition between lenders or better information about borrowers. |
+| Steadier spending | Useful purchases and investment hold up during a contraction without destabilising normal spending. | Existing stabilisation policies or temporary transfers under the same shock. |
+| Funding for public services | People can count on the service even when receipts fall short. | The same costs met from other revenue, with who pays and what they give up. |
+
+A [Web3 network charging for holding its own coin](../demurrage/what-should-happen-to-the-proceeds.md#what-should-a-web3-network-fund-first) has its own priorities, starting with secure operation, maintenance and improvements to the network and its ecosystem. A successful network charge would leave the national question open.
 
 ## What if every payment is on time?
 
@@ -30,37 +50,28 @@ With equal payments, each person gets 50. Each year Alice keeps 95% of her previ
 
 ## Is a charge necessary?
 
-Keep the stock fixed, allow holdings of any size and let Alice decline every offer. If her existing entitlement never falls, she can retain 40% for life without ever asking a high price or rejecting a loan application. Stopping the bonus prevents automatic growth. It leaves this ability intact. To reduce what she retains **through inaction alone** under these conditions, some rule must reduce her entitlement over time. Demurrage does that directly.
+It depends which of the two problems remains.
 
-Why require that reduction? Suppose Alice cannot deny anyone credit, influence a vote or earn a protected premium. Other producers have independent ways to finance orders and no one needs her money to meet a deadline. In that case an unchanged 40% is weak evidence of harm. Ending a preferential reward may be enough. If Alice can repeatedly wait out a seller or buy a growing share of essential assets from the protected proceeds, there is a stronger reason to intervene. Check [what she can reinvest relative to everyone else's wealth](../demurrage/exemptions-thresholds-and-reduced-rates.md#does-the-owners-share-of-wealth-grow) and [whether the worker can still refuse a poor offer](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md#what-if-waiting-means-losing-everything) under the same rules.
+**Stopping a share from growing may need no charge.** Ending the 3% reward returns Alice to a constant 40%. Demurrage is needed where the advantage survives without a protected reward. Falling prices can produce it, because idle money then buys more every year. So can low-risk returns that no single issuer controls.
 
-Change a condition and other options become possible.
+**Reducing an existing share needs a rule that lowers what Alice keeps.** With a fixed stock she can retain 40% for life without ever asking a high price or rejecting a loan application. Demurrage reduces her entitlement directly.
 
+That second step requires a reason. Suppose Alice cannot deny anyone credit, influence a vote or earn a protected premium. Other producers have independent ways to finance orders and no one needs her money to meet a deadline. An unchanged 40% is then weak evidence of harm. If she can repeatedly wait out a seller or buy up essential assets, the reason to intervene is stronger. Check [whether a worker can still refuse a poor offer](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md#what-if-waiting-means-losing-everything) under the same rules.
+
+Other rules can address one problem or the other.
+
+* **End protected returns.** This acts on the source and costs small savers nothing. The state can stop offering unlimited inflation-proof returns and price its guarantees properly. It leaves an existing share intact.
 * **Limit balances.** A ceiling of 10,000 per person could end Alice's 40% holding sooner. It requires a rule for the excess and for a farmer receiving a year's income in one sale. Enforcing it across accounts requires knowing which holdings belong together. Prefer a charge where large temporary receipts are useful and there is no defensible maximum balance.
-* **Issue new money to everyone.** [Matching the change in shares](../demurrage/demurrage-and-inflation.md) requires issuing 100,000 × 0.05 ÷ 0.95, about 5,263.16 units. Alice receives about 52.63. Her share falls to 38.05% even though her balance rises. This can suit a currency that needs to expand. Repeating it to disperse ownership commits the issuer to expanding even when demand for balances is flat. A charge can keep working when no additional units are wanted.
-* **Rely on inflation.** Rising prices can make waiting costly, but affect future fixed wages and debts too. Interest can offset the loss. Falling prices can reverse it. A charge sets the cost in units independently of the decision about supply. [Purchasing power can still rise](../demurrage/demurrage-and-inflation.md#which-inflation-rate-costs-a-saver-as-much-as-a-charge) if prices fall fast enough.
+* **Rely on inflation.** Rising prices make waiting costly, as they do in the UK today, but they also affect fixed wages and debts. Interest can offset the loss and falling prices can reverse it. A charge sets the cost separately from the decision about supply. [Purchasing power can still rise](../demurrage/demurrage-and-inflation.md#which-inflation-rate-costs-a-saver-as-much-as-a-charge) if prices fall fast enough.
 * **Create deposits or clear obligations.** A bank can [finance a repair without Alice's consent](../demurrage/money-as-a-shared-resource.md#what-if-the-supply-can-expand). The borrower takes on a debt. Clearing can avoid the need to borrow altogether. Both weaken Alice's control over that trade. Neither changes the reward for retaining her balance.
 
-A standing charge earns its place where a lasting advantage survives the simpler remedies and limiting it is worth the cost to holders. Whether it also improves the terms sellers can get depends on how holders respond.
+## What can demurrage achieve alone?
 
-## What problem would the charge solve?
+Money is a small part of wealth. In Great Britain in 2020 to 2022, property made up about 40% of household wealth, private pensions 35%, net financial wealth 14% and physical possessions 10%. Even the 14% covers [much more than spendable balances](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md#how-much-wealth-is-held-outside-money).
 
-A grower has ripe fruit to sell. A buyer who can wait another day may get a lower price. If sellers throughout a market are in this position and too few competing buyers can step in, the advantage can be repeated across harvests. **Demurrage** charges people for the money they hold over time. It makes waiting with money in hand more expensive.
+A charge on money can therefore work exactly as intended while land, shares and pensions become more concentrated. It can stop money and equivalent claims from being the low-risk route to a larger share. It can remove the option of waiting indefinitely at no cost, and it can raise revenue. It cannot spread the ownership of land or businesses. An owner who moves from money into land may even gain control over something people need.
 
-[Gesell's theory of basic interest](../saving-liquidity-and-interest/gesells-theory-of-basic-interest.md) goes further. The terms on which holders make money available could influence which investments go ahead. If a recurring charge made it less attractive to keep money available, holders might compete to lend, buy or invest. More competing offers might improve the terms producers receive. As investment grows, the returns to owning scarce productive assets could fall.
-
-That would be a substantial gain if it held across the economy. It depends on where people put their wealth instead, whether buyers and lenders compete, whether viable producers get finance and whether additional capacity actually appears.
-
-Consider what else a change in the holding rule could achieve.
-
-| Aim | What success would look like | A useful comparison |
-| --- | --- | --- |
-| Improve bargaining power | Sellers obtain better terms and fewer viable orders fail through lack of timely payment. | Prompt payment, storage, working capital or another route to buyers. |
-| Stabilise exchange | Useful purchases and investment hold up during a contraction without destabilising normal spending. | Existing stabilisation policies or temporary transfers under the same shock. |
-| Disperse economic power | Dominant balances decline without equally concentrated control over access, finance or productive assets emerging elsewhere. | The same distribution financed without a continuing incentive to move money. |
-| Help fund essential public services | People can count on the service even when receipts fall short. | Cover the same costs from other revenue and compare who pays and what they give up. |
-
-A charge could succeed on one test and fail on the others. A [Web3 network charging for holding its own coin](../demurrage/what-should-happen-to-the-proceeds.md#what-should-a-web3-network-fund-first) has its own priorities, starting with secure operation, maintenance and improvements to the network and its ecosystem. Even a successful network charge would leave the national monetary question open.
+Treat demurrage as one part of a wider answer. [Land](https://land.economy2.org), [taxation](https://tax.economy2.org) and the ownership of organisations need their own reforms. The case for a charge rests on what it does to money, so it should not wait for those reforms or claim their benefits.
 
 ## When could a charge lower the cost of finance?
 
@@ -94,19 +105,13 @@ A standing incentive that brings 40 of those orders forward could help. One that
 
 ## Could prompt payment do the same job?
 
-Give the grower [a choice of buyers, access to short-term credit on reasonable terms and a dependable payment date](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md). If the crop has already been delivered and the buyer is overdue, enforce the agreed terms. If a week's storage would let the grower refuse an exceptionally low offer, compare the cost of providing storage with collecting a charge from every holder of money.
+Often it can, for the problem of late payment. Give the grower [a choice of buyers, short-term credit on reasonable terms and a dependable payment date](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md). If the crop has been delivered and the buyer is overdue, enforce the agreed terms.
 
-Among the [274 respondents with business customers in a UK survey](https://assets.publishing.service.gov.uk/media/66eb01e7ba4b4b3f945016c8/late-payments-research-understanding-variations-in-payment-performance-and-practices-across-business-sectors-and-sizes.pdf#page=28), 24% cited administrative problems and 18% deliberate delay to obtain free finance. They were asked about late payments or long terms in their sector and could give more than one reason. These are perceptions. Charging a customer does little to locate a missing invoice.
+Consider a £1,000 invoice. At a simple 5% annual rate, a buyer who keeps the money for another four weeks pays about £3.84. That cancels a £2 gain from delay and leaves most of a £10 gain. If the buyer has no cash and is waiting for a customer to pay, there is no balance to charge. A grower who must then hold the £1,000 for payroll pays the £3.84 instead. A prompt-payment rule could achieve the same result without that cost.
 
-Consider a £1,000 invoice. At a simple 5% annual rate a buyer who retains the money for another four weeks pays £1,000 × 0.05 × 28 ÷ 365, about £3.84. That could affect the timing of an otherwise arbitrary payment. If the buyer has no cash and is waiting for a customer to pay, there is no £1,000 balance to charge. If paying promptly transfers the money to a grower who must hold it for four weeks to meet payroll, the grower bears the £3.84 instead.
+A successful payment reform may settle the case for speeding up invoices. The ownership test still applies even if no sales are lost.
 
-For a buyer able to pay, compare £3.84 with the **extra** benefit of waiting. A £2 saving from delay would disappear. A £10 saving would still leave £6.16. This assumes early payment really reduces the buyer's balance for the full 28 days and neither party renegotiates the price.
-
-Now suppose the grower must place £1,000 in a payroll reserve today. Without either reform the grower would borrow the money, pay £15 for the loan and repay it when the customer pays. If the charge induces immediate payment, the grower saves the £15 and pays £3.84 on the reserve, gaining £11.16. A prompt-payment rule that achieves the same result without the charge would save the whole £15. The comparison turns on whether the buyer can pay, which rule changes the date and what it costs to make that rule work.
-
-If growers and buyers also owe money to one another, clearing the obligations they can offset may leave a much smaller amount to finance. Give both groups the same access to clearing and short-term finance. Then ask how many further sales a charge saves, what buyers and sellers receive and who has to carry the remaining balances. A successful payment reform may settle the case for speeding up invoices. The ownership test still applies even if no sales are lost.
-
-There is a real cost to making ready money expensive. People value balances because those balances save them from continually arranging finance, converting assets or risking a missed payment. The economic argument behind the [Friedman rule](https://www.columbia.edu/~mu2166/Handbook/paper.pdf#page=8) asks why people should incur costs economising on a service that can be cheap to provide. That objection carries most weight for the family trying to keep enough for an emergency. The case for a charge rests on the continuing advantage of retaining a dominant balance at no cost. Compare what a household must pay or give up with the cost of allowing that advantage to persist.
+There is a real cost to making ready money expensive. People value balances because those balances save them from continually arranging finance, converting assets or risking a missed payment. The economic argument behind the [Friedman rule](https://www.columbia.edu/~mu2166/Handbook/paper.pdf#page=8) asks why people should incur costs economising on a service that can be cheap to provide. That objection carries most weight for the family trying to keep enough for an emergency. It is a strong reason to choose the lowest rate that passes the test.
 
 ## Who would actually pay?
 
@@ -168,42 +173,15 @@ Work out how the workshop will pay for replacements before changing the scheme. 
 
 ## What would change the recommendation?
 
-The arithmetic establishes the cost of keeping a covered balance. It leaves open how widely people will accept the currency, how much they will hold and what they will buy. Prefer another arrangement if it keeps exchange dependable and prevents passive concentration at lower overall cost. A currency that people have to abandon to protect the rent, or that only the wealthiest can use through uncharged substitutes, would fail that comparison.
+The arithmetic establishes the cost of keeping a covered balance. It leaves open how widely people will accept the currency, how much they will hold and what they will buy.
 
-For an existing currency, work out how to cover equivalent payment claims, protect essential reserves and honour existing contracts. For a new currency, publish the rule before balances are issued. [Choosing a rate and revising it](../demurrage/exemptions-thresholds-and-reduced-rates.md#how-should-the-rate-change) requires information about use, costs and losses. A community can assess those questions without waiting for evidence of a particular late payment.
+| What we might find | What to do |
+| --- | --- |
+| Ending protected returns stops passive shares growing and no balance confers lasting power. | Charge nothing. |
+| Prices stabilise or fall and passive owners begin to gain share. | Introduce the smallest charge that stops it. |
+| Large holders escape through uncharged substitutes. | Cover the substitutes. If that proves impossible, suspend the charge. |
+| Households give up reserves they need. | Increase the protection for households or lower the rate. |
+| Collecting the charge requires tracking private payments. | Prefer another arrangement. |
+| Another design prevents the same concentration at lower cost. | Adopt it. |
 
-## What could a trial establish?
-
-Suppose three comparable trading communities each have 100 participants and a fixed 100,000 units of money, distributed unequally. All units stay within the participating accounts for the calculation. The period is the same in each community. Assess and settle all charges and distributions at its end. Announce the rules before trading begins, with opening balances already recorded.
-
-| Group | Amount owed by each participant | Amount each receives |
-| --- | --- | ---: |
-| Ordinary exchange | Nothing | 0 |
-| Fixed assessment | 1% of their opening balance regardless of later choices | 10 units |
-| Holding charge | 1% of their average balance over the period, weighted by time | 10 units |
-
-The last two groups each pay 1,000 units in total. The fixed assessment costs a participant with 2,000 opening units 20 units even if they reduce their average balance to 500. In the holding-charge group the same change reduces their bill to five. After the equal distribution, that person's net position from the programme changes from paying ten to receiving five. Someone else has carried the remaining balance.
-
-It would be tempting to attribute that 15-unit difference to an incentive to spend. Suppose the participant always pays 1,500 units in rent at the start of the period, just after the opening balances are recorded. Their balance then stays at 500 throughout the period. They owe 20 under the fixed rule and five under the time-based rule even if their landlord requires exactly the same payment on exactly the same day under both. If the landlord keeps those units throughout, their bill rises by 15.
-
-[The same distinction arises when comparing a charge with new issuance](../demurrage/demurrage-and-inflation.md). Equal collections and equal dividends leave room for a change in who pays before anyone adapts.
-
-Use [the same orders under each rule](../evidence-and-open-questions/modelling-alternative-monetary-systems.md) to see who pays before any change of behaviour. With the original queue at the bakery, the second early order lets the last family buy a seventh loaf. It leaves the baker with less cash than accepting only the first order. The apparent benefit depends on the baker agreeing to lose money on the second batch. Reserving seven per family can secure that minimum from the original 80 if earlier buyers take less. If the aim is also to increase output, [changing who funds the transfer](../evidence-and-open-questions/modelling-alternative-monetary-systems.md#can-a-simpler-arrangement-match-the-benefit) can make the second batch worth baking.
-
-[Compare groups and test the funding separately](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md). A single community per rule illustrates the accounts. It gives little protection against differences in local conditions or a single large buyer changing its plans. Retain a route to essentials outside the trial and count any outside support. The [minimum worthwhile improvement](../evidence-and-open-questions/what-questions-remain-unresolved.md) depends on real costs and who bears them.
-
-## When to expand, change or stop
-
-Suppose 100 growers already sell every harvest on time. A change in the offers they receive leaves each grower £2 better off after costs. If buyers bear the full difference, £200 has changed hands. Better bargaining terms may be worth pursuing in their own right. Check what the buyers give up, whether the growers can refuse a poor offer next season and what resources the new rule uses. Counting only extra sales would miss the gain to growers. Counting the £200 as extra output would overstate it.
-
-Before recruiting for a trial of trading terms, name the main outcome and the smallest gain worth the cost. A trial about bargaining power must improve the terms sellers or borrowers can obtain, including the offers open to them if they walk away. A trial about missed trades must enable more worthwhile deliveries by the deadline. If the case rests on both, require both. Set limits on harm to other people and a date when the charge will expire. Publish the outcome for each group.
-
-- **Expand cautiously** only if the [agreed improvement](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#what-result-should-change-the-rule) persists after temporary support ends, clears the agreed margin after costs against both the fixed assessment and the best simpler remedy, and stays within the limits on harm. Check that people can still refuse a trade and leave the scheme safely.
-- **Change the approach** if benefits come mainly from the distribution, or from resolving a particular payment delay. Keep the useful part and test it on its own. This establishes what the grower needed. Assess retention and ownership separately.
-- **Pause or stop** if people lose access to essentials, reliable payment becomes harder, avoidance shifts the burden towards those least able to bear it or dealers and asset owners capture the gains. Stop as well if the improvement is too small to justify continuing.
-
-A serious objection to local trials is that they make avoidance especially easy. In a larger system more bills may require the same money, and investment can take years to respond. A weak local result therefore leaves some economy-wide effects open. A successful local test may also rely on uncharged outside savings that would disappear under a national rule. Compare participants with different shares of unavoidable bills, track the providers holding their balances and test whether the result survives a change in the ease of conversion. Neither outcome warrants assuming a general charge will do better simply by covering more people.
-
-Track failed trades, prices, credit terms, new productive investment, late bills, voluntary holdings, conversion costs, ownership outside the currency and the cost of administration. Compare results for people with different incomes, reserves and access to alternatives. Protect individual privacy when collecting and reporting them.
-
-A rise in turnover alone would leave the main question unanswered. A grower who can finally afford to wait for a fair offer might sell a little later. By the standard that matters to that grower, the reform could have succeeded.
+For an existing currency, work out how to cover equivalent payment claims, protect essential reserves and honour existing contracts. For a new currency, publish the rule before balances are issued. A [voluntary trial](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md) can show how people respond and what collection costs. It can reveal little about lasting concentration across a country.
