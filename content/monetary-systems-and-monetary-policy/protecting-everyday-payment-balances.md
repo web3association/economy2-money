@@ -49,7 +49,7 @@ A direct claim on the public issuer could survive the service provider's failure
 
 Suppose a fraudster redirects £800 to a different account. The reserve may still match every balance perfectly. The problem is whose instruction counted. An impostor using stolen credentials, a customer deceived into authorising payment and a seller failing to deliver involve different evidence and different opportunities to prevent loss.
 
-Agree who can pause a disputed transfer, how quickly someone can obtain emergency funds, who bears an unrecoverable loss and how an innocent recipient can object. A rule placing all risk on customers weakens provider incentives to prevent fraud. A rule reimbursing every allegation immediately without review can be exploited against merchants. Compare time to resolution, false refusals and uncompensated loss together.
+Agree who can pause a disputed transfer, how quickly someone can obtain emergency funds, who bears an unrecoverable loss and how an innocent recipient can object. A rule placing all risk on customers weakens provider incentives to prevent fraud. A rule reimbursing every allegation immediately without review can be exploited against merchants. Compare time to resolution, false refusals and uncompensated loss together. [How to verify a payer, delay unusual payments and share the loss](../superintelligence-and-money/how-can-people-protect-payments-from-fraud.md) becomes more important as superintelligence makes deception cheaper.
 
 ## Which protection should come first?
 

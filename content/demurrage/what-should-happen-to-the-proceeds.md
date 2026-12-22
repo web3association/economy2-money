@@ -41,9 +41,23 @@ People can rely on the coin only while the network can process and secure their 
 3. **Improve the network and its ecosystem.** Fund useful development, applications, tools and support for people building on the network.
 4. **Consider wider public goods.** Once the earlier commitments are covered, the community can authorise work that benefits people beyond the network, such as open scientific research.
 
-Suppose automation saves £4,000 a year in operating costs. If maintenance and planned improvements still need £3,500 of that saving, only [£500 is available for wider purposes](../superintelligence-and-money/how-should-superintelligence-help-manage-monetary-systems.md#what-happens-when-the-cost-of-maintaining-the-network-falls).
-
 Budget in the units suppliers need. Suppose a treasury receives 10,000 coins. It can sell 2,000 at £1 and the other 8,000 at 80p. The proceeds are £8,400 before fees. If operation, maintenance and approved improvements cost £9,000, the network is at least £600 short even though the first quote suggested £1,000 to spare. Secure other funding or revise the work. A higher charge can itself change demand for the coin. [Check whose control survives the spending](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage) even when every bill is paid.
+
+## What if the network becomes cheaper to run?
+
+Imagine a Web3 network with one million coins, all charged once at 1% on opening balances. The treasury collects 10,000 coins whether or not they changed hands. At £1 per coin that covers £10,000 of essential operating and security costs before conversion costs. Automation cuts those costs to £6,000. At the same price 0.6% would cover operations alone. At 50p even the original 1% yields only £5,000.
+
+Only part of the £4,000 saving is available for wider public goods. Suppose maintenance and independent security reviews cost £2,000 and agreed improvements to the network and its ecosystem cost £1,500. Assume no other income or conversion costs.
+
+| Coin price and charge | Receipts | After £6,000 of operations | After maintenance and improvements |
+| --- | ---: | ---: | ---: |
+| £1 at 1% | £10,000 | £4,000 | £500 |
+| £1 at 0.6% | £6,000 | £0 | −£3,500 |
+| 50p at 1% | £5,000 | −£1,000 | −£4,500 |
+
+At £1 and 1%, the community could authorise up to £500 for open computing facilities for research. Compare that use with reducing the charge or funding the research another way. At 50p there is already a gap before the first maintenance bill. Check what the treasury could actually get for its coins, which commitments can wait and how to keep the network running if holders leave.
+
+With £9,500 of commitments, no other receipts and a million coins covered all year, the budget requires 0.95% at £1 or 1.9% at 50p. Those are funding calculations. A subscription could meet the same bills. Decide separately [whether retaining money confers an advantage that still warrants a charge](how-should-the-rate-be-set.md#what-is-the-test). If the coin merely secures an operator's promise, examine entry requirements and who receives the reward for that work.
 
 ## Who receives the money for the work?
 
@@ -56,7 +70,7 @@ Paying for a useful service can still leave more money in the hands of the large
 | Two fifths | 2,000 | 40,000 | 40% |
 | All | 5,000 | 43,000 | 43% |
 
-In every row the valley gets the same warnings and rescue cover. Alice supplies work or equipment in return for the payment. Her receipts are neither pure profit nor necessarily hers to keep. Check where money goes when she pays staff and suppliers. If one firm repeatedly receives the contracts and retains most of the money, a valuable service can coexist with growing monetary concentration.
+In every row the valley gets the same warnings and rescue cover. Alice supplies work or equipment in return for the payment. Her receipts are neither pure profit nor necessarily hers to keep. Check where money goes when she pays staff and suppliers. If one firm repeatedly receives the contracts and retains most of the money, a valuable service can coexist with growing monetary concentration. Test other suppliers and the terms of access before raising the rate in response.
 
 Publish the budget, invite competing bids where possible and report payments to related suppliers together. Compare the cost of buying the same service through other revenue. Count the value of the service once, allowing for the work and materials used. If a surplus remains after meeting commitments, compare the benefits of a wider project with other uses, including [sharing the surplus](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md). Review the [rate](how-should-the-rate-be-set.md#when-should-the-rate-change) against the reasons for charging balances even when the budget is in surplus.
 

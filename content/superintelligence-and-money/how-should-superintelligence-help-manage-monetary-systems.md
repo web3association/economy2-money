@@ -4,9 +4,9 @@ description: "How people can use better forecasts and faster responses while kee
 
 # How should superintelligence help manage monetary systems?
 
-A monitoring service reports a 20% fall in payments. It recommends distributing new money before shops start closing. A second service reports normal deliveries and suspects a failed reporting connection. The monetary authority has an hour to act before the next settlement deadline. What should it allow either system to do?
+**Let superintelligence advise and carry out instructions already approved. Keep decisions about objectives, rates and who gains or loses with people who have a public mandate and a duty to explain them.** It can find causes, estimate losses and prepare options faster than any committee. A decision to increase everyone's balances also determines who gains, what risks others carry and who must reverse the change if the diagnosis is wrong.
 
-Superintelligence can help find the cause, estimate losses and prepare options. A decision to increase everyone's balances also determines who gains, what risks others carry and who must reverse the change if the diagnosis is wrong. Give those decisions to people with a public mandate and a duty to explain them.
+A monitoring service reports a 20% fall in payments and recommends distributing new money before shops start closing. A second service reports normal deliveries and suspects a failed reporting connection. The monetary authority has an hour to act before the next settlement deadline.
 
 ## What did the system observe?
 
@@ -48,37 +48,17 @@ A £20 check on each of the 29 alerts would cost £580. If it confirmed all nine
 
 ## Does increasing purchasing power justify higher demurrage?
 
+Only if passive owners are gaining a larger share of everyone's wealth. The [rate-setting method](../demurrage/how-should-the-rate-be-set.md) can be run by an automated system. The decision to change the rate should stay with the public authority.
+
 [A 5% fall in basket prices and a 5% deduction](../demurrage/demurrage-and-inflation.md) leave a money holder able to buy the same number of baskets before any rebate. The [household with a fixed debt](what-happens-when-prices-continually-fall.md) can still be worse off after a wage cut. A gain in what money can buy also need not increase the holder's share of all money.
 
-Charging balances can improve access to exchange, reduce the advantage of waiting and limit concentration. A nation can put the receipts towards [essential public services](../demurrage/what-should-happen-to-the-proceeds.md#what-should-a-nation-fund-first). A shortfall in that budget alone tells us little about what rate will serve the currency best.
+A shortfall in the public budget tells us little about what rate will serve the currency best. A treasury or contractor that depends on the proceeds should have no power to increase the charge alone.
 
 * If sellers lose orders while [balances sit idle](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md#what-the-dormancy-evidence-means-for-the-argument), compare a charge with earlier settlement, credit and [the same transfers without a continuing charge](../demurrage/what-should-happen-to-the-proceeds.md).
 * If the units left after rewards and charges repeatedly [buy more at little risk](../demurrage/how-should-the-rate-be-set.md#what-if-prices-change), inspect the price path, guarantees and overlapping discounts. Compare paying for the service directly. If households struggle to maintain a minimum balance, investigate the requirement itself.
 * If agents trade more often, check useful sales, borrowing terms, dealer costs and [balances people choose to keep](will-people-still-want-to-hold-money.md). Follow [the agent and the dealer](what-happens-when-financial-agents-manage-our-money.md) through a failed conversion. A model rewarded for counting transfers can succeed while real exchange deteriorates.
 
 Keep an experimental rate predictable during a comparison. Declare the review date, maximum exposure, conditions for stopping and arrangements for reimbursing errors. An automatic increase during the experiment changes the treatment being tested. Publish forecasts and compare them with results before considering another rate. If the community later allows automatic changes, specify the range, the maximum step, the interval between decisions and an expiry date. Require suspension when data sources disagree materially, payment failures cross a published limit or the responsible officer cannot verify the outcome. Reverting to the previous rate must leave an audit trail and a route to redress.
-
-## What happens when the cost of maintaining the network falls?
-
-Imagine a Web3 network with one million coins, all charged once at 1% on opening balances. The treasury collects 10,000 coins whether or not they changed hands. At £1 per coin that covers £10,000 of essential operating and security costs before conversion costs. Automation cuts those costs to £6,000. At the same price 0.6% would cover operations alone. At 50p even the original 1% yields only £5,000.
-
-How much does that leave for [wider public goods](../demurrage/what-should-happen-to-the-proceeds.md#what-should-a-web3-network-fund-first)? Suppose maintenance and independent security reviews cost £2,000 and agreed improvements to the network and its ecosystem cost £1,500. Assume no other income or conversion costs.
-
-| Coin price and charge | Receipts | After £6,000 of operations | After maintenance and improvements |
-| --- | ---: | ---: | ---: |
-| £1 at 1% | £10,000 | £4,000 | £500 |
-| £1 at 0.6% | £6,000 | £0 | −£3,500 |
-| 50p at 1% | £5,000 | −£1,000 | −£4,500 |
-
-At £1 and 1%, the community could authorise up to £500 for open computing facilities for research. Compare that use with reducing the charge or funding the research another way. At 50p there is already a gap before the first maintenance bill. Check what the treasury could actually get for its coins, which commitments can wait and how to keep the network running if holders leave.
-
-With £9,500 of commitments, no other receipts and a million coins covered all year, the budget requires 0.95% at £1 or 1.9% at 50p. Those are funding calculations. A subscription could meet the same bills. Decide separately [whether retaining money confers an advantage that still warrants a charge](../demurrage/how-should-the-rate-be-set.md#what-is-the-test). If the coin merely secures an operator's promise, examine entry requirements and who receives the reward for that work.
-
-## Could demurrage itself concentrate ownership?
-
-A treasury retaining its receipts can accumulate a large balance. Paying the same few suppliers repeatedly can concentrate ownership elsewhere. If a supplier already holds 100,000 of the million coins, loses 1,000 to the charge and receives all 10,000 for services, it ends with 109,000. Its share rises from 10% to 10.9% before further trades. The supplier also delivered work. Compare the price and value of that work with competing offers.
-
-If concentration comes from procurement, test alternative suppliers and the terms of access before raising the rate. A treasury or contractor dependent on the proceeds should have no unilateral power to increase the charge. The case for network funding cannot decide how a national currency should be managed.
 
 ## How can people stop a mistaken action?
 

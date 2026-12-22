@@ -1,24 +1,35 @@
 ---
-description: "A cheaper repair, a disputed balance and a choice about who should bear the cost of keeping money usable."
+description: "How to keep paying, borrowing and settling debts if people stop trusting digital approvals, whether through a breakthrough such as P = NP or a long failure."
 ---
 
-# What could P = NP change about money?
+# What if digital money loses trust?
 
-A farmer sells grain to a mill. The mill pays on time and both can see the £100 credit. The mechanic needs £100 for a tractor repair today. The mechanic's bank will accept the farmer's instruction only if someone can independently confirm who can spend the balance. Nobody can do that before sowing starts. Has the farmer been paid?
+**Keep a way to pay, hold money and prove a debt that does not depend on digital approvals.** If people could no longer rely on them, balances might still be recorded and prices still be in pounds, but a pound in one place would no longer be as good as a pound in another. Cash, records that can be checked in person and local agreements would carry urgent payments while the system was repaired.
 
-The price, the debt and the balance can all be expressed in pounds while only some people can use them. The answer matters even if a new method of planning makes the repair much cheaper.
+A farmer sells grain to a mill. The mill pays on time and both can see the £100 credit. The mechanic needs £100 for a tractor repair today. The mechanic's bank will accept the farmer's instruction only if someone can independently confirm who can spend the balance, and nobody can do that before sowing starts.
 
 First check the agreement. If a final credit settles the mill's debt, the farmer may now have a claim against the provider while the mill owes nothing further. If the agreement requires usable funds and the credit is provisional, the mill may still owe the farmer. Record who must make good the payment before asking the mill to send it twice.
 
-## What would a proof change?
+## What could cause it?
 
-The [P versus NP question](https://www.claymath.org/millennium/p-vs-np/) asks whether every yes-or-no problem with short, efficiently checkable evidence for a yes answer can also be decided efficiently. P = NP would mean it can. Here efficiency means the time required grows at most as a polynomial in the size of the input. A proof of equality would change the mathematical basis for trusting many digital protections. The definition of efficiency allows running times too long for any practical use. A proof alone gives no date for cheaper repairs or unreliable payments. [Stephen Cook explains the distinction](https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf#page=91).
+| Cause | What fails | How it might appear |
+| --- | --- | --- |
+| A practical way to break widely used digital signatures | Evidence of who approved a payment | Disputed payments that pass every normal check |
+| [Fraud](how-can-people-protect-payments-from-fraud.md) too common and convincing to filter | Confidence that a request is real | Banks delay or refuse ordinary payments |
+| A long failure or attack at a shared provider | Access to records and approvals | Whole districts cannot pay |
+| A dispute over who controls the records | Agreement on which balances count | Two versions of the same account |
 
-Consider two developments separately. A practical advance lets mechanics schedule work and share spare parts at very little cost. A loss of confidence in widely used digital approvals leaves banks, shops and currency networks unable to rely on their usual evidence of consent. Either could matter without a resolution of the mathematical question. Treat the four cases below as scenarios. Before restricting payments, look for independent evidence of disputed approvals or failed settlement and test whether the proposed remedy restores access.
+## Would P = NP break digital money?
+
+It could, but the proof alone might change nothing in practice. The [P versus NP question](https://www.claymath.org/millennium/p-vs-np/) asks whether every yes-or-no problem with short, efficiently checkable evidence for a yes answer can also be decided efficiently. P = NP would mean it can. That would remove the mathematical basis for trusting many digital protections. "Efficiently" allows running times too long for any practical use, so a proof gives no date for cheaper repairs or unreliable payments. [Stephen Cook explains the distinction](https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf#page=91).
+
+A practical method would pull in two directions. It could let mechanics schedule work and share spare parts at very little cost. It could also leave banks, shops and currency networks unable to rely on their usual evidence of consent. Either can happen without a resolution of the mathematical question.
+
+Before restricting payments, look for independent evidence of disputed approvals or failed settlement and test whether the proposed remedy restores access.
 
 ## Can the farmer afford the repair?
 
-Suppose the mechanic passes on the full £20 saving from better planning. When the payment is disputed, a local buyer will pay £85 in cash for the farmer's entire £100 claim. The buyer can establish the assignment in person, afford to wait and bear the risk of receiving less. Assume the farmer has no other ready money. All figures are illustrative.
+Suppose better planning cuts the cost of the repair by £20 and the mechanic passes on all of it. When the payment is disputed, a local buyer will pay £85 in cash for the farmer's entire £100 claim. The buyer can establish the assignment in person, afford to wait and bear the risk of receiving less. Assume the farmer has no other ready money. All figures are illustrative.
 
 | Scenario | Money available today | Repair quote | After allowing for the repair |
 | --- | ---: | ---: | --- |
