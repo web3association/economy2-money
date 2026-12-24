@@ -66,7 +66,13 @@ Give operators a tested way to suspend automation without suspending ordinary pa
 
 A rule can be restored after an error. A settled payment, missed delivery or disclosure of personal data may be impossible to undo. Provide notice, a human appeal outside the original decision chain, interim access to essentials, a source of compensation and a record of the resolution. Collect the least information that supports the decision. Publish aggregate results and allow authorised independent inspection of sensitive cases.
 
-If a rate change wrongly reaches every account with an allowance, identify the whole affected group from the rule applied. Restore missed allowances and cover avoidable late charges without waiting for each person to notice. Check a sample independently, including accounts closed since the error, and leave a route for people the search missed.
+If a rate change wrongly reaches every account with a [charge-free allowance](../demurrage/exemptions-thresholds-and-reduced-rates.md), identify the whole affected group from the rule applied. Restore missed allowances and cover avoidable late charges without waiting for each person to notice. Check a sample independently, including accounts closed since the error, and leave a route for people the search missed.
+
+Three further governance hazards arise when superintelligence operates inside a monetary authority.
+
+* **Adversarial gaming by private agents.** The alert example above assumes passive shortages. Once private firms deploy superintelligence too, an automated liquidity trigger or spending indicator becomes an adversarial target: private agents can spoof payment dips, stage wash transactions or probe announced thresholds to trigger cheap refinancing or grants. Stress-test models against strategic manipulation, not just historical noise.
+* **Black-box opacity.** A committee that rubber-stamps a forecast whose causal reasoning it cannot inspect cannot give the public an honest explanation or hear a meaningful appeal. Require interpretable, auditable models—or explicit causal cross-checks—before a model guides rate, liquidity or access decisions.
+* **Supplier lock-in.** Depending on a single private frontier supplier's proprietary model for national monetary operations creates concentration, auditability and geopolitical switching risks. Maintain independent fallback models and contractual rights to switch suppliers without interrupting essential monetary operations.
 
 The [BIS report on governing AI adoption in central banks](https://www.bis.org/publications/governance-ai-adoption-central-banks) examines model, confidentiality and operational risks. Treat the proposed safeguards as design choices to test. A system that predicts more accurately but cannot be challenged, replaced or safely stopped can leave the public worse off.
 

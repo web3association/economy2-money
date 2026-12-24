@@ -31,6 +31,8 @@ The second kind is hardest, because every technical check on the customer succee
 
 People who are ill, frightened or under pressure from someone they know may be unable to follow these steps. Protection that depends on every customer being alert will fail those who need it most.
 
+Two newer attack paths defeat even cautious habits. First, **business email compromise and SIM-swap attacks** can hijack the very phone number or email address saved earlier, requiring a genuinely independent out-of-band confirmation or pre-registered cryptographic keys. Second, **indirect prompt injection** hides payment instructions inside invoices, web pages or emails read by an automated agent—making deterministic account-level spending caps and payee allowlists essential, especially since human-victim scam-reimbursement rules rarely cover an agent tricked within its delegated authority. And when superintelligence automates targeted spear-phishing at near-zero cost, human verification queues can themselves be overwhelmed unless triage is designed for surge volume.
+
 ## When should a payment wait?
 
 Instant payment helps an honest seller and a fraudster equally. Delay only what is unusual: a first payment to a new payee, a sum far above the customer's normal pattern or a transfer following a change of security details.
@@ -49,7 +51,7 @@ These figures are illustrative. Give people a quick way to release an honest pay
 
 Put a share of the loss on whoever can do most to prevent it. The bank sending the payment can spot unusual behaviour. The bank receiving it opened the account the fraudster uses. If customers bear everything, neither has much reason to improve.
 
-Since October 2024, UK payment providers have had to refund eligible victims who were deceived into making a bank transfer, up to £85,000 a claim. The sending and receiving providers split the cost equally. An [independent evaluation](https://www.frontier-economics.com/media/2ctd3jq2/app-fraud-evaluation-final-summary-report-26-06-26.pdf) covering the first year found that:
+Since October 2024, UK payment providers have had to refund eligible victims who were deceived into making a domestic UK bank transfer (via Faster Payments or CHAPS), up to £85,000 a claim with an optional £100 excess—leaving international transfers, card payments and crypto transfers outside those specific rules. The sending and receiving providers split the cost equally. An [independent evaluation](https://www.frontier-economics.com/media/2ctd3jq2/app-fraud-evaluation-final-summary-report-26-06-26.pdf) covering the first year found that:
 
 * the value of these scams was about 21% a month lower than in 2023, measured by when the scam happened
 * the share of losses refunded rose from 54% to 65%

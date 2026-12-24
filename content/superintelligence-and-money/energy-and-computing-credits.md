@@ -14,7 +14,7 @@ The bakery has secured its power only if the issuer can deliver on the right con
 
 If machines do more of the work, a claim on what keeps them running could interest many producers. A generator could finance construction by selling future electricity. A household expecting to use it could secure part of its future supply. A transferable promise would let the household pass unused power to someone else.
 
-[Shann Turnbull proposed a currency redeemable in renewable electricity](https://hetecon.net/wp-content/uploads/2019/11/Turmbull1.pdf), including a charge for holding it. The idea is strongest where many people share a grid, expect to use the power and trust a redemption arrangement more than the local currency. A group of researchers could have similar reasons to exchange claims on a computing facility.
+[Shann Turnbull proposed a currency redeemable in renewable electricity](https://hetecon.net/wp-content/uploads/2019/11/Turmbull1.pdf), including a charge for holding it. The idea is strongest where many people share a grid, expect to use the power and trust a redemption arrangement more than the local currency. A group of researchers could have similar reasons to exchange claims on a computing facility. Distinguish these **redeemable claims on future energy** from proof-of-work cryptocurrencies such as Bitcoin: electricity spent to mine a coin is a sunk production cost that cannot be redeemed back into power, so mining energy does not back the coin's purchasing power.
 
 Before comparing the proposals, establish what the holder can demand.
 
@@ -59,6 +59,8 @@ A worker agrees to receive the value of 1,000 kilowatt-hours each month. Another
 The indexed contract covers more power than the worker needs. It also changes the budget for rent and food. Indexing just 200 kilowatt-hours and fixing the rest at £160 would leave £160 after the bill in each case, provided the reference price matches the bill. The employer now bears the power price risk on that portion.
 
 A borrower owing 1,000 kilowatt-hours and earning pounds faces the reverse exposure. A doubling of the price doubles the pounds needed to settle. A generator able to deliver the promised output may prefer that debt because its production matches the obligation.
+
+Computing credits face an even steeper structural trend than volatile electricity prices: **rapid hardware obsolescence and falling inference costs**. Because computing cost per unit of capability has historically fallen by orders of magnitude every few years, a credit denominated in a fixed computing task or an hour on a named chip steadily loses general purchasing power against housing, food and human care—making it even less suitable as a long-term store of value or general unit of account.
 
 ## Unequal access and dependence on providers
 

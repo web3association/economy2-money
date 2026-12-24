@@ -20,6 +20,8 @@ A system can make that choice easier to examine. Show what each feasible option 
 
 The same system can help independent workshops [match offers or clear obligations](../alternative-systems-of-exchange/combining-different-systems-of-exchange.md) without bringing them under one owner. A supplier outside the arrangement may still want payment. A town can dispense with money internally and maintain currency reserves for imports.
 
+Modern advocates of automated planning point to **price-free coordination inside large firms**—retailers, cloud platforms and supply chains allocating millions of items without internal market prices. That analogy is genuinely informative, and it also reveals where the boundary sits: a firm optimises a single agreed objective, anchors its internal shadow prices on external market prices for labour, energy and equipment, and faces customers who can walk away to rivals. An economy-wide moneyless plan removes both the external price anchor and the customer's exit unless independent alternatives are deliberately preserved.
+
 ## Who gets the beachfront home?
 
 Give the successful applicant the right to occupy the home for one year. Assume the homes inland remain available. Compare rules before the town knows who will benefit.
@@ -44,6 +46,8 @@ One alternative gives each home a published order of priority. Families apply fo
 Under [applicant-proposing deferred acceptance](https://economics.mit.edu/sites/default/files/publications/Mechanisms.pdf#page=6) with fixed strict priorities, strict preferences, complete freedom to rank acceptable homes and one place per applicant, families can rank homes in their true order without gaining from a false ranking. [Boston's change of school assignment procedure](https://www.nber.org/papers/w11965) illustrates the reason to change the rules people face. Linked applications, couples seeking neighbouring homes and priorities based on facts people can misreport need separate treatment. The procedure cannot decide whether caring for a neighbour deserves priority in the first place.
 
 Take two homes and three applicants. Sam and Jo prefer the coast. Priya prefers the inland home. The coastal home gives Jo priority over Sam. The inland home gives Sam priority over Priya. In the first round Jo and Priya hold places. Sam then applies inland and displaces Priya. If Priya has lower priority than Jo at the coast, Priya gets neither home. Sam could safely ask for the coast first. The town still owes Priya an explanation of its priorities and, if it promises a home to everyone, another place.
+
+Two further information problems sit beyond fixed rankings. First, people rarely hold a complete, articulable preference list across thousands of unfamiliar goods and trade-offs until relative prices compress opportunity costs into a concrete choice (Friedrich Hayek's tacit-knowledge objection). Second, strategic reporting operates on the **supply side** too: in a moneyless plan, workshops and maintenance teams have incentives to pad resource requests, conceal spare capacity and avoid risky changes so targets stay easy to hit. Even when superintelligence monitors machines directly, human care, maintenance and novel local effort remain exposed unless independent incentives or exit counter that drift.
 
 ## How do people discover a better alternative?
 
@@ -71,7 +75,7 @@ A stronger case for dispensing with money across an economy would require sustai
 
 ## What if only the town still uses money?
 
-Suppose a town makes its library, transport and workshops available to everyone. A practical improvement following P = NP might make it much cheaper to arrange those services together. Ask three people to show what they still have to buy.
+Suppose a town makes its library, transport and workshops available to everyone. A major breakthrough in computational optimisation (for instance, [a practical method behind P = NP](what-if-digital-money-loses-trust.md#could-quantum-computing-or-p--np-break-digital-money)) might make it much cheaper to arrange those services together. Ask three people to show what they still have to buy.
 
 * **A resident** walks into the workshop without paying. A busy machine is booked by need, then by lottery among equal claims.
 * **The workshop** draws power from a shared connection. It keeps a record of hours to plan the next expansion. Nobody can spend those hours elsewhere.

@@ -14,7 +14,17 @@ One supporter wants a record of having backed the team for twenty seasons. Anoth
 
 A musician spends six months making a recording. The first listener can pass a copy to the next at negligible cost. Keeping the recording available, answering questions and making the next album can still use time and equipment.
 
-Suppose the first recording costs £10,000 and copies cost nothing. A price of £1 covers the original cost if 10,000 listeners pay. Charging can exclude another 5,000 people who would enjoy a free copy without diminishing anyone else's enjoyment. A commission, subscriptions paid in advance, voluntary contributions or a public grant could finance the original work while allowing all 15,000 to listen.
+Suppose the first recording costs £10,000 and copies cost nothing. A price of £1 covers the original cost if 10,000 listeners pay. Charging can exclude another 5,000 people who would enjoy a free copy without diminishing anyone else's enjoyment. Separate **zero-marginal-cost static copies** (a recording, blueprint or software download) from **automated superintelligence services** (such as tutoring, medical advice or robotic work): even when software weights copy freely, running inference and delivery still faces real bottlenecks in computing capacity, electricity, memory and physical sites.
+
+Several mechanisms can fund high fixed costs while keeping copies open to everyone.
+
+| Mechanism | How it funds the £10,000 work | Main strength | Main limit |
+| --- | --- | --- | --- |
+| Assurance contract (threshold crowdfunding) | Supporters pledge in advance; pledges collect only if the £10,000 target is met (refunded otherwise) | Solves free-riding risk of paying into an underfunded project | Coordination friction and still under-serves people with low incomes |
+| Prizes and patent buyouts | A public or philanthropic buyer pays the creator £10,000 and releases the work freely | Rewards verified results while keeping copies free for all | Hard to set prize size in advance; winners bear upfront development risk |
+| Quadratic or matched funding | A common pool matches small individual donations, weighting broad support more than one large donor | Amplifies widely valued goods over single-patron tastes | Vulnerable to account splitting (Sybil attacks) and collusion without identity checks |
+| Public commissioning or subscriptions | Ongoing budget or member dues fund creation and maintenance | Predictable funding for maintenance and unpopular essentials | Risk of bureaucratic capture or favouring incumbents |
+| Voluntary giving and recognition | Supporters pay after release for thanks, status or access | Zero exclusion and low upfront coordination | Unreliable for unglamorous maintenance or high upfront costs |
 
 Compare what happens if only 2,000 listeners pay. The creator could be left £8,000 short. A sponsor could make up the difference and influence what is recorded. A public fund could support unfamiliar work or repeatedly pay established performers. Cheap reproduction alone tells us little about which funding terms leave creators and audiences most freedom.
 

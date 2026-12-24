@@ -1,5 +1,5 @@
 ---
-description: "How to keep paying, borrowing and settling debts if people stop trusting digital approvals, whether through a breakthrough such as P = NP or a long failure."
+description: "How to keep paying, borrowing and settling debts if people stop trusting digital approvals, whether through quantum computing, P = NP or a long failure."
 ---
 
 # What if digital money loses trust?
@@ -19,11 +19,14 @@ First check the agreement. If a final credit settles the mill's debt, the farmer
 | A long failure or attack at a shared provider | Access to records and approvals | Whole districts cannot pay |
 | A dispute over who controls the records | Agreement on which balances count | Two versions of the same account |
 
-## Would P = NP break digital money?
+## Could quantum computing or P = NP break digital money?
 
-It could, but the proof alone might change nothing in practice. The [P versus NP question](https://www.claymath.org/millennium/p-vs-np/) asks whether every yes-or-no problem with short, efficiently checkable evidence for a yes answer can also be decided efficiently. P = NP would mean it can. That would remove the mathematical basis for trusting many digital protections. "Efficiently" allows running times too long for any practical use, so a proof gives no date for cheaper repairs or unreliable payments. [Stephen Cook explains the distinction](https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf#page=91).
+Two distinct cryptographic threats require very different defences.
 
-A practical method would pull in two directions. It could let mechanics schedule work and share spare parts at very little cost. It could also leave banks, shops and currency networks unable to rely on their usual evidence of consent. Either can happen without a resolution of the mathematical question.
+* **Algorithm-specific breaks, especially quantum computing.** A large, fault-tolerant quantum computer running Shor's algorithm would break the public-key signatures (RSA, ECDSA and EdDSA) that currently secure most bank messaging, payment certificates and Web3 wallets, without resolving any deeper mathematical question. Against this threat, **digital money can remain digital**: systems can migrate in advance to **post-quantum cryptography (PQC)** (such as standardised lattice-based and hash-based signatures) and rely on symmetric authentication with larger key sizes, provided operators build **crypto-agility** into payment rails. The acute transition hazards are dormant accounts and Web3 addresses whose public keys are already exposed before migration, alongside "harvest now, decrypt later" collection of encrypted payment histories.
+* **A general collapse of computational cryptography (practical P = NP).** The [P versus NP question](https://www.claymath.org/millennium/p-vs-np/) asks whether every yes-or-no problem with short, efficiently checkable evidence for a yes answer can also be decided efficiently. P = NP would mean it can, removing the mathematical basis for trusting one-way functions—including post-quantum and standard symmetric schemes—altogether. "Efficiently" still allows running times too long for any practical use, so a proof alone gives no date for cheaper repairs or unreliable payments; [Stephen Cook explains the distinction](https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf#page=91). If a practical method did emerge, software patches would not suffice: payments would have to fall back on **information-theoretic, pre-shared-secret, physical or institutional** verification (cash, in-person witnesses, physical security devices and local ledgers).
+
+A practical computational breakthrough would pull in two directions. It could let mechanics schedule work and share spare parts at very little cost. It could also leave banks, shops and currency networks unable to rely on their usual evidence of consent. Either can happen without a resolution of the mathematical question.
 
 Before restricting payments, look for independent evidence of disputed approvals or failed settlement and test whether the proposed remedy restores access.
 

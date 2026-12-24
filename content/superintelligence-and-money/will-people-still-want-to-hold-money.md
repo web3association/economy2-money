@@ -24,6 +24,10 @@ One minute gives 500 × 1 ÷ 1,440. The shop still takes 182,500 units over a 36
 
 Suppose the same 500 pass from a dealer to the customer, immediately to the shop and back to the dealer one minute later. Ignoring the instant in the customer's hands, the dealer averages about 499.65. The total charge on the shop and dealer together is still five units. Fast conversion changes who receives the bill. The dealer can recover it through a [spread between buying and selling prices](../demurrage/monetary-demand-velocity-and-avoidance.md).
 
+Now ask the macro question: why would dealers voluntarily hold 499.65 units overnight at an unchanged £1 rate while absorbing both the holding charge and price risk? If automated agents let most households and businesses cut desired real money balances by 90% (raising payment velocity tenfold), either the currency's price level rises (or its exchange rate falls) until smaller real balances match reduced demand, or the issuer contracts the money supply sharply to defend prices. Contraction shrinks the demurrage base in proportion and leaves a razor-thin stock of money supporting huge daily payment flows—amplifying [intraday liquidity crunches](what-happens-when-financial-agents-manage-our-money.md#what-if-all-the-wallets-choose-friday-afternoon).
+
+The same squeeze intensifies when agents swap directly out of **tokenised non-monetary assets** (shares, short-term government debt or money market fund tokens) milliseconds before payment and back immediately afterwards. That makes the legal boundary between spendable money and [near-money substitutes](../demurrage/which-balances-are-charged-and-who-pays.md#can-a-claim-escape-its-backings-charge) central to both full-reserve backing and demurrage.
+
 ## Temporary and persistent demand for money
 
 | Reason to hold money | When can an agent reduce the balance? | What might keep it in place? |

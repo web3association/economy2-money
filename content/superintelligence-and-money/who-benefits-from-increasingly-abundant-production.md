@@ -74,11 +74,11 @@ A cheaper loaf can leave people with less. Take ten other households with £100 
 
 In the last row the price has halved and the poorer households' budgets have fallen by two thirds. They end up with four loaves each instead of six, although every pound buys twice as much.
 
-Timing matters as well. A baker who finds an equally good job after twelve weeks has still lost £6,000 in wages. With £900 in savings and £300 a week of essential bills, the gap is £2,700. Support of £225 a week from the start covers it. The same £2,700 paid after four weeks leaves a bill unpaid in week four.
+Timing matters as well. A baker who finds an equally good job after twelve weeks has still lost £6,000 in wages. With £900 in savings and £300 a week of essential bills, the gap is £2,700. Support of £225 a week from the start covers it. The same £2,700 paid after four weeks leaves a bill unpaid in week four, since £900 in savings covers only the first three weeks.
 
 ## Is less work a gain?
 
-It depends on who decides and what people can afford afterwards. Sharing the last 40 hours between ten bakers gives each £50 a week and 36 more free hours. Keeping everyone on £500 for four hours would require a price of £7.50 a loaf just to cover costs.
+It depends on who decides and what people can afford afterwards. Sharing the last 40 hours between ten bakers gives each £50 a week and 36 more free hours. Keeping everyone on £500 for four hours would require a price of £7.50 a loaf just to cover costs (£5,000 in wages plus £2,500 in other costs across 1,000 loaves, above the original £6 price).
 
 Someone with a secure income may welcome time to care for family or start a project. Someone facing eviction has lost a choice. An income that covers essentials, another employer or the right to use an oven gives people time to refuse a bad offer. A payment that stops when someone turns down the only available shift gives much less protection.
 
@@ -100,7 +100,8 @@ Money can carry the gain to people but cannot decide who is owed it.
 
 * **Keep issuance separate from support.** Where bread is available and households lack a claim to it, start with income, shared returns or direct access. Issue more money only where spending across the economy is too low or people want to hold more.
 * **Pay a minimum from continuing funding.** It cannot depend on how much new money is prudent to issue this year or on [people keeping balances that carry a charge](will-people-still-want-to-hold-money.md).
-* **Watch who gains from falling prices.** They reward everyone holding money, in proportion to their balance. That strengthens the case for a [holding charge](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) when superintelligence makes production cheaper.
+* **Watch who gains from falling prices.** They reward everyone holding money, in proportion to their balance. That strengthens the case for a [holding charge](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) when falling prices push the real return on idle balances persistently above growth in total real net wealth (or let passive balances dictate access to non-reproducible assets such as land), as tested in [how the rate is set](../demurrage/how-should-the-rate-be-set.md#what-if-prices-change).
+* **Rethink wage-backed credit and existing household debt.** Most mortgages, personal loans and small-business guarantees rely on predictable future wages. If superintelligence makes wage income volatile or scarce before dependable non-wage incomes exist, household creditworthiness contracts and legacy wage-backed loans face widespread arrears—requiring [lending rules](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md) that do not rely solely on salaries or property and orderly debt restructuring when incomes shift structurally.
 * **Check the timing.** [When a wage disappears](../the-distribution-of-purchasing-power/a-mill-a-bakery-and-the-timing-of-payments.md), an income that arrives a month later may be too late.
 
 The [studies of automation so far](../evidence-and-open-questions/dividends-income-support-and-automation.md#what-has-automation-done-to-work) measure output, pay, hours and recruitment separately. A firm can keep its experienced staff on unchanged pay while taking on fewer beginners. Follow the same people over several years, including those who never got a first job.
