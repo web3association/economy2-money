@@ -116,4 +116,16 @@ Under the balance rule the second lot reduces cash at close by £80.60 − £78.
 
 A model has done useful work when it reveals what to measure. Here the important observations are the dates at which funding can be withdrawn, the orders the charge actually brings forward, the supplier's minimum batch and the value of any leftovers. [A trial can compare those mechanisms](what-questions-remain-unresolved.md) without assuming the charge works or that existing arrangements are adequate.
 
+## What do full macroeconomic and agent-based models show?
+
+Single-period accounting checks verify feasibility and expose timing mismatches, but they cannot simulate multi-year price adjustments, investment cycles, expectations or asset substitution. Three broader modelling traditions test alternative monetary systems dynamically, and their diverging conclusions usually trace back to their starting assumptions.
+
+| Modelling tradition | What it represents well | Notable monetary-reform findings | Decisive assumptions to check |
+| --- | --- | --- | --- |
+| Dynamic stochastic general equilibrium (DSGE) | Intertemporal optimisation, price stickiness and policy rules across an aggregate economy | [Benes and Kumhof (2012)](https://www.imf.org/en/publications/wp/issues/2016/12/31/the-chicago-plan-revisited-26178) project large output gains and lower volatility under the Chicago Plan | Representative agents, frictionless debt-buyback transitions and absence of shadow-bank near-monies |
+| Stock-flow consistent (SFC) models | Exact balance-sheet and transaction reconciliation across households, firms, banks and government over many periods | Wynne Godley and Marc Lavoie's framework—extended by [Richters and Siemoneit](https://www.econstor.eu/bitstream/10419/144750/1/863731139.pdf#page=2) and Jackson and Victor—shows positive interest does not mathematically force perpetual growth when bank profits are distributed, while sovereign-money SFC studies highlight credit-supply constraints if investment funds fail to step in | Fixed behavioural ratios (propensities to save and hold cash) and limited endogenous institutional innovation |
+| Agent-based models (ABMs) | Heterogeneous households, banks, network topologies, bank runs, threshold tipping points and local-currency switching | Simulate cascading defaults, regional-currency clustering and how uneven liquidity buffers amplify small shocks | Sensitive to calibration choices and behavioural rules; harder to validate out of sample |
+
+Read any macroeconomic simulation alongside the accounting checks above: ask whether the claimed gain comes from the monetary rule itself or from an assumed debt cancellation, whether private near-monies are allowed to emerge outside the regulated perimeter, and whether individual households or small firms still run short of cash while aggregate balances look healthy.
+
 [Change the order of the payments](../implementation-and-transition/how-can-access-to-credit-be-maintained.md). The lender can finish Friday only £40 short while needing £140 on Wednesday. [Partial conversion](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md) also changes how much cash remains for settlement.

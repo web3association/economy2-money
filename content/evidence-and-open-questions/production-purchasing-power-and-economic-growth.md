@@ -66,6 +66,8 @@ In the [September 2025 US estimates, table 2, line 40](https://www.bea.gov/sites
 
 [Mian and Sufi's US county study](https://www.nber.org/papers/w17830) asks a different question. If indebted households cut purchases after losing wealth, local restaurants and shops should lose more work in the places hardest hit. Producers serving a national market should be less tied to local customers. The authors found that pattern during 2007–09. It supports a demand explanation for part of that downturn. Local credit conditions and exposure to the housing bust can also vary with debt. The comparison cannot establish a fixed shortfall in every production cycle.
 
+A wider empirical literature on **indebted demand** (such as Atif Mian, Ludwig Straub and Amir Sufi, 2020–2021) examines the longer-run distributional channel: because top-income households save a far larger share of additional income than lower- and middle-income households, rising top-end income concentration increases desired saving relative to spending, depressing equilibrium interest rates and encouraging household debt accumulation to keep aggregate demand near capacity. Together with industrial capacity-utilisation and output-gap indicators, this work confirms that unequal income distribution can create recurring demand weakness—without reviving Douglas's accounting claim that intermediate business payments mechanically create a permanent gap.
+
 ## Which response fits?
 
 * Where orders are sound and payment arrives too late, compare an advance, trade credit and faster settlement. Check whether borrowing is repaid from sales.
