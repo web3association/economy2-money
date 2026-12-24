@@ -31,19 +31,19 @@ Return to the town. Assume it sells only loaves at £2 and that every final purc
 | Month | Average balances | Spending | Monthly income velocity |
 | --- | ---: | ---: | ---: |
 | Starting position | £300 | £1,200 | 4 |
-| More frequent paydays | £200 | £1,200 | 6 |
+| More frequent paydays, with spare cash moved out of payment accounts | £200 | £1,200 | 6 |
 | Larger precautionary reserves | £400 | £1,200 | 3 |
 | Extra orders and extra baking | £300 | £1,500 | 5 |
 
-Each row changes the starting position independently. The first three rows all represent 600 loaves at £2. The last represents 750. In the second row people arrange to hold less payment money, perhaps moving the rest into accounts outside the measure. [Splitting a payday](../saving-liquidity-and-interest/why-do-people-hold-money.md) would do nothing to the ratio if the employer simply held the difference in another payment account. Transfers between residents cannot reduce the total outstanding by themselves. Someone else receives what the payer gives up. For the third row the extra measured balances must likewise come from somewhere, such as conversion out of a savings account.
+Each row changes the starting position independently. The first three rows all represent 600 loaves at £2. The last represents 750. In the second row people arrange to hold less payment money, moving the rest into accounts outside the measure or [repaying bank loans](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) that extinguish deposits. [Splitting a payday](../saving-liquidity-and-interest/why-do-people-hold-money.md) would do nothing to the ratio if the employer simply held the difference in another payment account. Transfers between residents cannot reduce the total outstanding by themselves. Someone else receives what the payer gives up. For the third row the extra measured balances must likewise come from somewhere, such as conversion out of a savings account or new bank lending.
 
 A holding charge that moves balances into an exempt fund could produce the second row with no extra sales. If the charge goes to a treasury that spends it on meals previously going unprovided, it might produce the last row. In both cases velocity rose. Only one added bread.
 
 ## What does the equation explain?
 
-Write **M × V = P × Y**, where M is average money, V its income velocity for the period, Y real output and P the matching price index. With V defined by division, the two sides must agree. For the first row, £300 × 4 = £2 × 600.
+The **equation of exchange** writes **M × V = P × Y**, where M is average money, V its income velocity for the period, Y real final output and P the matching price index. An older version writes **M × V = P × T**, counting all transactions T including intermediate supplies and financial trades. With V defined by division, both sides must agree by accounting identity. For the first row, £300 × 4 = £2 × 600.
 
-If money rises 25% to £375 while velocity falls to 3.2, spending is unchanged. With velocity still four, spending reaches £1,500. That buys 750 loaves at £2 if the bakery can expand, or 600 at £2.50 if output is fixed and prices adjust. In practice higher prices can prompt requests for larger loans, and income can change how much money people wish to hold. Direction of cause needs a separate argument.
+If money rises 25% to £375 while velocity falls to 3.2, spending is unchanged. With velocity still four, spending reaches £1,500. That buys 750 loaves at £2 if the bakery can expand, or 600 at £2.50 if output is fixed and prices adjust. In practice velocity is rarely constant. It shifts sharply when interest rates change the cost of holding money, when recessions raise precautionary saving, when faster payment tools or sweeps let people hold smaller working balances or when financial-asset trading absorbs balances outside final output. Higher prices can also prompt requests for larger loans, and income can change how much money people wish to hold. Direction of cause needs a separate argument.
 
 The [US M2 velocity series](https://fred.stlouisfed.org/series/M2V) uses nominal gross domestic product at an annual rate divided by the quarterly average of a broad money measure. Compare like periods and definitions. Moving a deposit between two accounts inside M2 can alter payment-account turnover while leaving M2 unchanged.
 

@@ -31,13 +31,13 @@ Start again from £14 and £6. A fund outside the ten households has £20 availa
 
 An equal dividend costs £20. Half goes to customers who would already have bought ten loaves. They can use it for something else. Targeting gets ten more loaves to the people short of bread for the same money if the fund correctly identifies them. With one mistake, four households reach ten loaves and the fifth stays at six. With two mistaken payments, three extra purchases of four loaves bring sales to 92, still ahead of the equal payment. With three mistakes, sales reach only 88. Even the 92-loaf outcome leaves two households on six, against a minimum of eight with the equal payment. A fund giving priority to the worst shortfall could choose differently from one seeking the most extra meals.
 
-A universal payment also avoids a decision about who qualifies, can reach someone whose circumstances changed yesterday and gives everyone the same claim. Those may be reasons to accept fewer extra bread purchases. For a narrow emergency food programme, count how many families still go short, how quickly errors can be corrected and what finding the right recipients costs.
+A universal payment also avoids a decision about who qualifies, can reach someone whose circumstances changed yesterday and gives everyone the same claim. Means-tested transfers carry opposite frictions: withdrawing support steeply as earnings rise creates a **poverty trap** (a high effective marginal tax on extra work), while complex eligibility checks and stigma leave some eligible households unclaimed. Those may be reasons to accept fewer extra bread purchases. For a narrow emergency food programme, count how many families still go short, how quickly errors can be corrected and what finding the right recipients costs.
 
 ## When does a discount reach the customer?
 
 Instead offer 25% off the first eight loaves per household. The bakery charges 75p for each of those loaves and £1 for each further loaf. The fund pays the remaining 25p on eligible sales. The maximum public cost is ten households × eight loaves × 25p = £20.
 
-Each household with £14 pays £6 for eight and another £2 for two more. Each household with £6 buys eight. The first five spend £40 and the other five £30. The fund pays £20, bringing the bakery's receipts to £90 for 90 loaves.
+Each household with £14 pays £6 for eight and another £2 for two more. Each household with £6 buys eight. The first five spend £40 and the other five £30. The fund pays £20, bringing the bakery's receipts to £90 for 90 loaves. Notice that this capped checkout discount produces the exact same 90-loaf total—and the exact same £10 spillover to the better-off five—as the £2 universal cash grant, while restricting the subsidy to bread rather than letting families choose what they need most.
 
 Now require customers to pay full price and claim the same amount next week. They cannot borrow or spend a promised refund today.
 
