@@ -98,7 +98,7 @@ Basic interest is Gesell's proposed explanation for a source of returns. A measu
 [Keynes's assessment of Gesell](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm) takes the cost of carrying money seriously while exposing the decisive analytical gap. In Keynes's framework (Chapter 17), any asset's own-rate of return reflects its yield minus carrying cost plus its liquidity premium (q − c + l). For cash, zero carrying cost (c ≈ 0) creates a **0% nominal interest floor** (the **zero or effective lower bound**), *not* Gesell's permanent +3% to +5% real floor:
 
 * Under positive inflation (say 2% to 3%), 0% nominal cash loses purchasing power every year, so costless storage cannot explain positive real interest rates at all—those come from real productivity, time preference, risk or central bank policy.
-* Under **falling prices**—which Economy2 allows where productivity rises—0% nominal cash *does* become a positive real floor equal to the deflation rate (blocking negative nominal rates in a slump and letting passive balances compound in real terms).
+* Under **falling prices**—which a productivity-driven price path allows—0% nominal cash *does* become a positive real floor equal to the deflation rate (blocking negative nominal rates in a slump and letting passive balances compound in real terms).
 * Even then, Keynes emphasised **asset substitution**: raising carrying cost c on one form of money leaves liquidity preferences intact if holders can switch cheaply into uncharged substitutes (foreign currencies, short Treasury bills, money market funds or gold) that combine low carrying cost with high liquidity.
 
 ## Would a charge change the grower's offer?

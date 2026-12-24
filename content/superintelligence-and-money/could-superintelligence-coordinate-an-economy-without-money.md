@@ -75,7 +75,7 @@ A stronger case for dispensing with money across an economy would require sustai
 
 ## What if only the town still uses money?
 
-Suppose a town makes its library, transport and workshops available to everyone. A major breakthrough in computational optimisation (for instance, [a practical method behind P = NP](what-if-digital-money-loses-trust.md#could-quantum-computing-or-p--np-break-digital-money)) might make it much cheaper to arrange those services together. Ask three people to show what they still have to buy.
+Suppose a town makes its library, transport and workshops available to everyone. A major breakthrough in computational optimisation (for instance, [a practical method behind P = NP](what-if-digital-money-loses-trust.md#could-quantum-computing-or-p-np-break-digital-money)) might make it much cheaper to arrange those services together. Ask three people to show what they still have to buy.
 
 * **A resident** walks into the workshop without paying. A busy machine is booked by need, then by lottery among equal claims.
 * **The workshop** draws power from a shared connection. It keeps a record of hours to plan the next expansion. Nobody can spend those hours elsewhere.
