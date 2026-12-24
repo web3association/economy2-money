@@ -20,7 +20,7 @@ description: "What a nation and a Web3 network should fund first, and how spendi
 
 The dividend is the better tool for spreading money. If dispersing large balances is the main reason for the charge and essential services are already secure, share the proceeds equally. Services come first where people still go without them, because £50 in cash cannot buy one household a flood defence or a court system. A tax cut deserves priority only when the tax does more harm than the unmet need.
 
-**Earmarking the receipts guarantees nothing by itself.** Suppose a service costs 5,000 units and the charge raises 4,000 for it. If the government moves 4,000 of its existing funding elsewhere, the service is no better off. The charge has paid for whatever received the money instead. Publish the service's total budget before and after the charge, and compare it with what was planned.
+**Earmarking the receipts guarantees nothing by itself.** Suppose a service costs 5,000 units and the charge raises 4,000 for it. If the government moves 4,000 of its existing funding elsewhere, the service is no better off. The charge has paid for whatever received the money instead. Publish the service's total budget before and after the charge, and compare it with what was planned. For a nation-state with a broad tax base, "essential services first" therefore means paying receipts into the consolidated budget covering core services before creating new discretionary programmes or dividends—never leaving core services exposed to demurrage volatility. For a Web3 network with no general tax base, the spending priority below is genuinely binding.
 
 Start with the [services the nation is responsible for](https://tax.economy2.org/non-distortionary-taxes/holding-charges-on-money), such as national infrastructure, defence and the courts. Which services the national budget covers depends on how the nation and its regions divide their responsibilities.
 
@@ -74,7 +74,7 @@ In every row the valley gets the same warnings and rescue cover. Alice supplies 
 
 Publish the budget, invite competing bids where possible and report payments to related suppliers together. Compare the cost of buying the same service through other revenue. Count the value of the service once, allowing for the work and materials used. If a surplus remains after meeting commitments, compare the benefits of a wider project with other uses, including [sharing the surplus](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md). Review the [rate](how-should-the-rate-be-set.md#when-should-the-rate-change) against the reasons for charging balances even when the budget is in surplus.
 
-Retiring the proceeds would forgo the service or require another source of funding. It would also leave everyone with the same proportion of the money. Decide separately whether the currency needs to contract.
+Retiring the proceeds would forgo the service or require another source of funding. It would also leave everyone with the same proportion of the money. Decide separately whether the currency needs to contract. Even when the total money supply stays unchanged, collecting from idle large balances (whose owners spend little of each extra pound) and spending on public services or equal payments (whose recipients spend promptly) raises active aggregate demand. In a downturn that shift can support orders; at full employment it adds inflationary pressure unless part of the proceeds is retired or offset elsewhere in the budget.
 
 ## Follow all £50
 
@@ -157,15 +157,6 @@ The case for charging actual balances depends on what those differences achieve.
 
 ## Which part caused an improvement?
 
-Start with the same participants, balances, trading opportunities, dates and access to borrowing. For the first comparison keep the stock fixed, all balances covered at one rate and costs separately recorded.
+Any trial or policy review must separate three distinct mechanisms: the **transfer** (who pays and who receives), the **holding incentive** (charging live time-weighted balances rather than fixed historical assessments) and the **service purchased** (what the receipts buy compared with funding the same work from an existing budget). Fix comparison bills in advance so participants cannot game opening dates, publish any outside top-up funding separately and verify that a successful repair actually establishes [how best to finance it](money-as-a-shared-resource.md).
 
-1. Leave the payment arrangements unchanged.
-2. Fix each bill using balances recorded before the choice to pay or wait. Divide the proceeds equally. Participants now experience a transfer, with no further saving from reducing the time they hold money.
-3. Charge on the balances actually held over time and divide the same total equally. Compare payment dates, offers, completed orders and financial distress with the second arrangement.
-4. Change only the use of the proceeds. For instance, commission the bridge repair under both collection rules. Compare with financing the same repair through an existing budget and identify the work displaced there.
-
-For a recurring trial, a bill based on each new month's opening balance would itself reward moving funds before that date. Fix the comparison bills in advance for the trial and protect participants who cannot pay. Replay earlier payment histories with consent to identify how much the rules alone would have changed bills. That calculation cannot reveal what people would have chosen under a different rule.
-
-If holders leave, exemptions expand or the stock changes, the totals can diverge. Publish the difference. A sponsor topping up one group's dividend has supplied additional funds. Include that cost or compare what each arrangement can actually afford. Measure the benefit of the transfer, the incentive to move a balance and the quality of any service separately. A successful repair makes a case for fixing the bridge. It leaves open [how best to finance it](money-as-a-shared-resource.md).
-
-In [a comparison with fixed contributions](../evidence-and-open-questions/modelling-alternative-monetary-systems.md#does-a-charge-produce-another-loaf), the same £10 reaches households under both rules. Changing the incentive to order early matters only if someone will finance and accept the extra batch.
+The [trial design page](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md) works through the full four-arm comparison, and [the bakery model](../evidence-and-open-questions/modelling-alternative-monetary-systems.md#does-a-charge-produce-another-loaf) shows why identical £10 transfers can still yield different output depending on who finances extra production.

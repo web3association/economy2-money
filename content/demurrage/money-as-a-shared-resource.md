@@ -39,6 +39,12 @@ Change just the sequence. Alice buys ten of groceries from the shop after the re
 
 Could the same repair happen while Alice keeps all 80? Change the mechanic's requirement for full payment in advance. The mechanic and shop might accept [offsetting claims](../alternative-systems-of-exchange/clearing-obligations-between-participants.md). The mechanic owes the shop 30 for materials, the shop owes Bob 40 and Bob owes the mechanic 30. If all three can commit before delivery, set off 30 around the circle. The shop still owes Bob ten. If Bob needs ten of groceries, the shop could settle by providing them. Bob keeps his 20 and has the groceries instead of another ten in cash. Alice keeps her emergency reserve. The others have agreed to accept performance and bear the risk that a delivery fails.
 
+| Arrangement | Alice's final balance | Repair completed? | What had to work |
+| --- | ---: | --- | --- |
+| Loan of 10 from Alice alone | 70 (still owed 10) | Yes, but shop is 10 short for Bob's delivery | Shop needs another buyer or Bob must spend 10 at the shop first |
+| Loan of 10 plus Alice buys 10 of groceries | 70 plus groceries | Yes, and Bob repays Alice | Alice both lends and spends into the village |
+| Three-way clearing plus 10 in groceries | 80 untouched | Yes | All three accept offsetting delivery promises and bear non-delivery risk |
+
 ## Why the distinction matters for a holding charge
 
 A vehicle left across a narrow road can prevent every other vehicle from passing. Moving it removes the obstruction. In the village, the blockage depended on the minimum payment, its timing and the absence of other ways to settle. Alice spending ten with a stranger who keeps it outside the village could leave Bob exactly where he started.

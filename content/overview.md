@@ -4,7 +4,7 @@
 
 Money lets people trade without needing what the other person sells, save for later and make agreements that last for years. It can also give an advantage to those who already have it. Someone with a large balance can wait while others cannot, or earn a steady return while others do the work and bear the risk.
 
-The proposed system backs every pound in a payment account with a pound of public money, so losses on loans cannot reach money set aside for bills. Lenders compete to finance borrowers with funds people have agreed to commit. Money keeps its value or gains gently as production improves. A predictable charge for holding money, called **demurrage**, applies where passive owners would otherwise gain an ever larger share of wealth.
+The proposed system backs every pound in a payment account with a pound of public money, so losses on loans cannot reach money set aside for bills. Lenders compete to finance borrowers with funds people have agreed to commit. Money keeps its value or gains gently as production improves. A predictable charge for holding money, called **demurrage**, applies where passive owners would otherwise gain an ever larger share of wealth. The national combination remains untried as a whole, no empirical experiment has isolated demurrage on its own and a charge on money reaches only liquid balances rather than land, businesses or pensions.
 
 Superintelligence raises the stakes. It can manage payments, credit and investment faster than people can follow, and it changes who can earn a living from work. People need money they can trust, control over what is done in their name and a share in what is produced.
 
@@ -16,7 +16,7 @@ Superintelligence raises the stakes. It can manage payments, credit and investme
 * People can save for future needs without taking unsuitable risks.
 * Individuals and organisations can finance worthwhile activities on reasonable terms.
 * People can refuse unreasonable terms even when they have less time to wait than the other party.
-* Keeping money cheaply and earning a return at little risk gives no one a permanent advantage in acquiring a growing share of wealth.
+* Keeping money cheaply and reinvesting low-risk returns after costs and spending gives no one a permanent advantage in acquiring a growing share of wealth.
 * No small group gains lasting economic or political control through owning, issuing or managing money.
 * Payments and finance remain dependable through crises and changes in production, demand and technology.
 * People have financial privacy and can challenge decisions by issuers, lenders and payment providers.

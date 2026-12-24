@@ -46,6 +46,12 @@ Now let people move balances into exempt accounts in the same currency. If just 
 
 Switching to another currency can also reduce desired holdings of this one. The last row combines a smaller base with a fall in desired balances. An issuer trying to protect a fixed payment by raising the rate might induce [further switching](../demurrage/monetary-demand-velocity-and-avoidance.md). Required balances could support the base by denying people a choice. That cost belongs in the comparison.
 
+## How large and reliable could a monetary dividend be?
+
+A monetary dividend moves in opposite directions depending on the kind of shock. In a **demand slump**—where capacity is idle and households want to hold larger cash balances—issuing new money directly to residents can be **counter-cyclical**, expanding support right when private spending falls. In a **supply shock, inflation surge or bout of currency flight**, defending purchasing power requires withdrawing money just when households are squeezed—making an issuance or demurrage dividend **pro-cyclical**, shrinking to zero when living costs bite hardest.
+
+Scale matters too. In an advanced economy where broad spendable money is roughly 0.5× to 1.2× GDP (for illustration, around £25,000 to £45,000 per person in the UK), a 1% to 2% annual demurrage rate raises roughly **0.5% to 2.4% of GDP gross**—perhaps £250 to £900 per person a year *before* paying for essential public services, household allowances and avoidance. Trend money growth of 2% to 3% adds perhaps £500 to £1,350 per person a year when demand for money grows steadily. Those sums can be a useful supplement or fiscal contribution, but they are nowhere near a full subsistence income.
+
 ## Could the town guarantee ten anyway?
 
 With collections of 400 and a desired contraction of 600, paying 1,000 would leave 100,600 with the public. The intended stock was 99,400. The town must find a way to withdraw 1,200. It could collect another 1,200 under existing tax powers or sell assets for that amount and retain or cancel the proceeds. In the latter case it gives up the assets and their future income. If it has neither power nor assets, a promise to reverse the increase may have little value.

@@ -20,7 +20,7 @@ Money can deliver this support. It cannot decide who should receive it or supply
 
 A **basic income** is a regular payment to everyone in a defined group, whatever they earn. A **guaranteed minimum income** promises resources up to a set level. The two can produce the same result.
 
-Give four adults different weekly earnings. Under one scheme, people with no earnings receive £100, reduced by 50p for each pound earned, and earnings above £200 are taxed at 50%. Under the other, everyone receives £100 and all earnings are taxed at 50%.
+Give four adults different weekly earnings. Under a **full top-up** (100% withdrawal rate), anyone earning below £100 is topped up to £100, so earning £80 still leaves £100 overall. Under a **gradual withdrawal** (guaranteed minimum income), people with no earnings receive £100, reduced by 50p for each pound earned, and earnings above £200 are taxed at 50%. Under a **universal payment**, everyone receives £100 and all earnings are taxed at 50%.
 
 | Weekly earnings | Top-up received | Tax above £200 | Universal payment | Tax on all earnings | Income either way |
 | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -34,7 +34,7 @@ Give four adults different weekly earnings. Under one scheme, people with no ear
 
 The first scheme pays out £160 and the second £400. Each transfers the same £160. The difference is timing. If payments arrive on Monday and tax is collected on Friday, the universal scheme needs £240 more in temporary funding. In return, nobody has to prove a fall in earnings before being paid.
 
-Check what people keep when they earn more. Losing 50p of support per pound while paying 20% tax on the same pound leaves 30p. Travel or childcare can make the extra shift a loss.
+Check what people keep when they earn more. Losing 50p of support per pound while paying 20% tax on the same pound leaves 30p. Travel or childcare can make the extra shift a loss. Notice too that the exact algebraic equivalence in the table relies on a single flat 50% rate across all earnings. Under progressive taxation, a full-subsistence basic income requires higher marginal tax rates across middle and upper earners, whereas a means-tested guaranteed minimum concentrates steep withdrawal rates on lower earners while keeping rates lower higher up. That trade-off softens considerably when the floor is funded from non-labour bases such as land values, natural resources or automated capital rather than wages.
 
 ## What does better targeting gain and risk?
 
@@ -56,7 +56,7 @@ Five people each need an hour of care this morning and only three qualified hour
 
 Cash gives people choice and leaves them carrying the risk that prices rise. A voucher for four loaves moves the risk of a price rise to whoever issued it. Delivery also makes the provider responsible for finding the bread. If the town buys 20 of the 80 loaves already in the shop, it has reserved bread rather than added any. Bringing in 16 from another town raises the local supply to 96.
 
-Favour cash where supply can respond and people have several sellers to choose from. Prefer direct provision where the good is missing, time is critical or someone cannot arrange the purchase. Give people a way to refuse a poor service.
+Favour cash where supply can respond and people have several sellers to choose from. Prefer direct provision (**universal basic services**) where supply is missing, time is critical, someone cannot arrange the purchase, **economies of scale and collective purchasing** cut costs sharply (as in public transit, utilities or national healthcare), or **needs are highly uneven and lumpy**—an equal cash grant overpays a healthy adult while falling far short for someone needing intensive medical care or disability support. Weigh those gains against bureaucratic rigidity and narrower personal choice, and give people a way to challenge or exit a poor service.
 
 ## What would a job guarantee add?
 

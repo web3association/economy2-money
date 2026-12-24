@@ -10,11 +10,11 @@ description: "How to work out the smallest charge that stops a passive owner's s
 
 Take an owner who does no work for the return, bears negligible risk and reinvests everything. Their share of everyone's net wealth should not grow.
 
-**Smallest charge = low-risk return − costs − growth in total net wealth**
+**Smallest charge = after-tax low-risk return − costs − growth in total net wealth**
 
-Use zero if the result is negative. Express all three as annual rates, either all before inflation or all after it. Use the best low-risk return open to a large owner. The average saver's return can hide the terms available to the owner whose share matters most.
+Use zero if the result is negative. Express all three as annual **nominal** rates (before adjusting for inflation), because demurrage is deducted from nominal units. Working in real rates after inflation is a close approximation when price changes are small; for the exact nominal charge, multiply the real gap by `1 + inflation` (or `1 − deflation`). Use the best low-risk return open to a large owner after tax. The average saver's return can hide the terms available to the owner whose share matters most.
 
-Testing an owner who reinvests everything keeps personal spending out of the calculation. An owner who spends the whole return on food will see their share fall. The next owner may not.
+Testing an owner who reinvests everything keeps personal spending out of the calculation. For the largest fortunes, ordinary consumption is a tiny fraction of wealth, so a passive return that beats wealth growth still compounds their share. An owner who spends the whole return on food will see their share fall. The next owner may not.
 
 ## A worked example
 
@@ -23,7 +23,7 @@ A holder has £40,000, no debt and no other assets. Other customers' fees fund a
 1. **Measure the low-risk return.** The reward is £1,200 a year, or 3%.
 2. **Subtract the costs.** Keeping the account costs £200 a year, or 0.5%.
 3. **Subtract the growth in total net wealth.** It rises by 0.5% a year, to £402,000.
-4. **Set the smallest charge.** 3% − 0.5% − 0.5% = 2%. The charge is £800. The owner finishes with £40,200, still 10% of the total. At 1% they would finish with £40,600, or 10.1%. If they reinvested on the same terms, their share would reach about 11.1% after ten years.
+4. **Set the smallest charge.** 3% − 0.5% − 0.5% = 2%. The charge is £800. The owner finishes with £40,200, still 10% of the total. At 1% they would finish with £40,600, or 10.1%. If they reinvested on the same proportional terms, their share would reach about 11.0% after ten years (or about 11.1% if the £200 cost stayed fixed in pounds).
 5. **Try removing the reward first.** Cut it from 3% to 1% and the same calculation gives zero. The other customers keep their fees and nobody needs to be charged. Use demurrage for the advantage that remains after this step.
 6. **Check an emergency reserve.** A family keeping £1,000 with no reward pays £20 a year at 2%. If that makes its reserve unaffordable, provide [an allowance or an equal payment](exemptions-thresholds-and-reduced-rates.md) before the charge begins. Check too whether [a worker could still turn down a bad offer](other-ways-to-improve-peoples-ability-to-wait.md#what-if-waiting-means-losing-everything).
 7. **Set the review date.** Repeat the calculation after a year, using averages over several years for the return and the growth in wealth. Publish both figures with the decision.
@@ -34,7 +34,7 @@ The [comparison of UK assets](where-can-people-earn-a-low-risk-return-today.md) 
 
 ## What if prices change?
 
-Falling prices reward people for holding money. Suppose a basket costs one unit today and 0.97 next year. Ten thousand idle units then buy about 10,309 baskets, a gain of about 3.1%. If everyone's wealth grows by 1% after allowing for prices, the smallest charge is about 2.03%. The owner keeps 9,797 units, which buy about 10,100 baskets.
+Falling prices reward people for holding money. Suppose a basket costs one unit today and 0.97 next year (3% deflation). Ten thousand idle units then buy about 10,309 baskets, a real gain of about 3.09%. If everyone's wealth grows by 1% in real terms, the owner's share stays constant only if they finish able to buy 10,100 baskets. At 0.97 per basket, that takes 10,100 × 0.97 = 9,797 units, so the exact smallest charge is 203 units on 10,000, or **2.03%**. Subtracting the real rates directly (`3.09% − 1% = 2.09%`) overstates the nominal charge slightly; multiplying by 0.97 gives the exact 2.03% (matching the nominal formula, where nominal wealth grows by `1.01 × 0.97 − 1 = −2.03%`).
 
 **Losing units can still mean gaining purchasing power.** At a 5% charge the same owner keeps 9,500 units and can buy about 9,794 baskets. If a service pays them another 400 units, they finish with 9,900, enough for about 10,206.
 
@@ -49,6 +49,20 @@ Suppose a public savings scheme promises to accept any sum for a year, repay it 
 First check what the owner has given up. Waiting a year can finance a project. The ability to get the whole sum back at any moment through a guaranteed buyer recreates a spending balance. Apply [the same backing and charge](which-balances-are-charged-and-who-pays.md#which-balances-should-the-rule-cover) to the second promise. For the first, ask lenders to compete on the amount they require at maturity. At these prices, £970 after a year would protect purchasing power.
 
 Avoid a standing public guarantee of a real return for passive ownership. Where competition still leaves a persistent low-risk gain, examine guarantees, preferential access and who can enter the market before raising the general charge. A return agreed privately, without public protection, can survive. Demurrage cannot remove every low-risk return on every asset.
+
+## How does demurrage compare with a net wealth tax?
+
+A strong rival to demurrage for stopping passive accumulation is a **net wealth tax above a high threshold**, alongside land value and capital income taxation. A thresholded net wealth tax reaches property, shares, bonds and cash together—which makes it far harder to escape by moving money into land or money market funds—and exempts ordinary households automatically without balance-tracking per-person allowances.
+
+Demurrage has different strengths. It requires no periodic valuation of illiquid houses or private businesses, operates natively on currencies and Web3 networks that lack a national tax authority, and acts specifically on the liquidity advantage of holding money. The two are not mutually exclusive: in a nation-state where land and equities dominate top-end wealth, monetary demurrage deals only with money and close substitutes, while [land](https://land.economy2.org) and [taxation](https://tax.economy2.org) address broader wealth concentration.
+
+## How does the test adapt to a Web3 network coin?
+
+Where a [Web3 network coin](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage) serves as shared money or governs a network, replace "growth in total net wealth" with **growth in total coin supply** (for example, net issuance paid to validators or a treasury) when testing whether a passive holder's share of the coin supply grows:
+
+**Smallest coin charge = net passive holding or staking reward − operator and custody costs − growth in total coin supply**
+
+If new coins are issued at 3% a year and passive delegated stakers capture 3% after fees, their share of the coin supply stays flat (though non-stakers dilute); if passive stakers capture 4% after fees while supply grows 3%, a 1% gap compounds their share even before asking whether an unchanged dominant stake confers lasting governance control.
 
 ## When should the rate go further?
 
@@ -78,4 +92,4 @@ State the rate per year and accrue it [over time](stamped-money-holding-charges-
 * **The budget is short.** Find other revenue. A funding gap says nothing about whether passive owners are gaining.
 * **The advantage disappears.** Reduce the rate, to zero if no other benefit justifies the cost of collection.
 
-[Evidence on actual use](../evidence-and-open-questions/what-questions-remain-unresolved.md) is needed to choose the review interval and the limit on each change. Growth in total net wealth will be the hardest figure to measure, because it moves with property and share prices. Use a range, and say whether the rate would change across it.
+[Evidence on actual use](../evidence-and-open-questions/what-questions-remain-unresolved.md) is needed to choose the review interval and the limit on each change. Growth in total net wealth is the hardest figure to measure, because market-valued wealth swings sharply with property and share bubbles. Benchmarking mechanically against single-year market wealth would cut the charge to zero during a housing bubble (when wealth looks fast-growing) and raise it during a crash (when asset prices fall). Smooth the benchmark over several years and cross-check it against trend real output growth and net saving; publish the resulting range and state whether the rate would change across it.

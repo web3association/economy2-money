@@ -28,7 +28,7 @@ If qualifying sales at the original price total £80, compensation is £20. If s
 
 ## What his Scottish draft actually proposed
 
-In the appendix to [Social Credit, clauses 1 to 7](https://www.socred.org/images/douglas-archives/Social-Credit-by-Major-Clifford-Hugh-Douglas.pdf#page=86), Douglas set out one possible starting arrangement. Its details matter when comparing it with a modern basic income or a shop discount.
+In the appendix to [Social Credit, clauses 1 to 7](https://www.socred.org/images/douglas-archives/Social-Credit-by-Major-Clifford-Hugh-Douglas.pdf#page=86) (published in the 1933 revised edition), Douglas set out one possible starting arrangement. Its details matter when comparing it with a modern basic income or a shop discount.
 
 * **Dividend.** Estimate the country's capital value, including private assets and a valuation of the population. Start with an illustrative 1% of the total. Pay equal individual shares monthly, including to children. Eligibility depended on Scottish birth and a residence requirement. The draft excluded people whose other net income for personal use exceeded four times the dividend.
 * **Assisted price.** Start with a discount of at least 25%. Participating firms would disclose profit relative to turnover and agree margins. Customers would pay the seller, lodge the receipt with their bank and obtain a credit. The Scottish Treasury would reimburse banks. The scheme would record discounts against its capital account and add capital development to it.
@@ -41,7 +41,7 @@ Suppose the capital valuation doubles because existing land becomes dearer, with
 
 ## Who can afford to claim?
 
-A household has £6 for bread at £1 a loaf. It wants ten. Give it 25% relief on the first eight loaves. The limit is an illustrative way to contain the cost. The delay below is also an assumption. Douglas's proposal to credit a receipt does not require a week's wait.
+A household has £6 for bread at £1 a loaf. It wants ten. Give it 25% relief on the first eight loaves. The eight-loaf limit is an illustrative way to contain the cost; Douglas's actual economy-wide assisted price carried no per-person quantity cap, which makes an uncapped retail discount **regressive in absolute pounds** (a household spending £1,000 receives £250 while a household spending £100 receives £25). The delay below is also an assumption. Douglas's proposal to credit a receipt does not require a week's wait.
 
 | Arrangement | Cash needed at the shop for eight | Loaves bought today | Credit paid by the scheme |
 | --- | ---: | ---: | --- |
@@ -63,7 +63,7 @@ There are three limits.
 
 1. **What is being measured?** An oven and a loaf need a common valuation. Include the wear of old ovens, damaged stock and imports used up. Avoid counting flour in full alongside the bread made from it. A different asset life, valuation or accounting period changes the fraction. Building equipment can absorb workers and energy that would otherwise produce food today.
 2. **What would the seller have charged?** Raise a £1 price to £1.20. A 25% discount brings it to 90p. The customer saves 10p against the original price while compensation costs 30p. Margin rules may limit this, but a firm can raise recorded costs or reduce quality. Check comparable unassisted sales, entry, supply and waiting times.
-3. **Where does the saving go?** Even with bread at 75p the buyer can spend the saving on scarce housing. A lower price on the receipt can coexist with higher rents. If the ratio reaches one the simple rule offers no relief. Above one it implies a surcharge. A community running down stocks after a flood could need relief most urgently then.
+3. **Where does the saving go?** Even with bread at 75p the buyer can spend the saving on scarce housing. A lower price on the receipt can coexist with higher rents. In a mature or stationary economy where net capital accumulation is zero (`consumption = production`), the ratio equals one and delivers **zero price discount**—even if automation has eliminated most human wages. Above one it implies a surcharge. A community running down stocks after a flood could need relief most urgently then.
 
 ## What survives the challenge to A+B?
 

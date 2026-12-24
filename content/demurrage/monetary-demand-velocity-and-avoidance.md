@@ -10,7 +10,16 @@ How much a currency is used for payments, how much people choose to keep and how
 
 ## When is moving money the point?
 
-Paying a supplier, financing new equipment or committing funds to a lending pool can be the intended response to a charge. Buying an existing asset also passes money to its seller. Follow the seller's next decision and the buyer's new rights. The sale of an existing workshop can put it in more capable hands, but a bid for the only access road can leave others dependent on a new owner.
+Paying a supplier, financing new equipment or committing funds to a lending pool can be the intended response to a charge. Buying an existing asset also passes money to its seller, and the economic effect depends heavily on **which asset** absorbs the outflow:
+
+| Destination of funds leaving money | Intended or harmful? | What happens next |
+| --- | --- | --- |
+| New equipment, working capital or productive loans | Intended response | Expands real productive capacity and relieves credit bottlenecks |
+| Existing land and housing | Potentially harmful | Bids up land prices and worsens exclusion unless land rents are collected separately |
+| Listed equities and financial assets | Mixed | Raises asset valuations for existing owners without necessarily funding new investment (in the Danish negative-rate study below, roughly a third of deposit outflows went into shares) |
+| Foreign currencies, gold, uncharged stablecoins or crypto | Avoidance / flight | Drains domestic currency demand, weakens the exchange rate and can raise import prices |
+
+The boundary between higher circulation and currency flight turns on **Gresham's law versus Thiers' law**. Where taxes, rents and contracts require sellers to accept the charged currency at par, holders spend it first and hoard uncharged assets—raising velocity (Gresham's law). Where sellers are free to quote prices in an uncharged unit or refuse the charged currency, people abandon it altogether (Thiers' law).
 
 A different result arises if an intermediary gives the seller a transferable receipt that functions just like the currency, promises immediate redemption and absorbs the charge for selected customers. Ask what funds the promise, whether customers retain the same ability to pay and [which claim is charged](which-balances-are-charged-and-who-pays.md). The important distinction is what access and risk actually change.
 
@@ -24,7 +33,7 @@ Suppose a household normally keeps £1,000 available throughout the year. A 5% a
 | £45 | £50 | £0 |
 | £60 | £65 | −£15 |
 
-Change the holding period. An £8 round trip on £900 requires £8 ÷ (£900 × 0.05) of a year to break even at simple daily accrual, about 65 days. A ten-day gap saves only £1.23. A household making twelve separate £8 round trips spends £96. A large firm already paying for automatic cash management might face almost no additional cost.
+Change the holding period. An £8 round trip on £900 requires £8 ÷ (£900 × 0.05) of a year to break even at simple daily accrual, about 65 days. A ten-day gap saves only £1.23. A household making twelve separate £8 round trips spends £96. A large firm already paying for automatic cash management—or a household using [automated financial agents](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md)—can drive explicit switching fees close to zero, collapsing the 65-day breakeven unless market spreads, asset price risk or coverage rules close the gap.
 
 A household may also lose money by waiting for conversion. Suppose there is a one-in-twenty chance of missing a particular deadline and the penalty is £200. The expected cost is £10. A household facing eviction or the loss of a crucial supplier may prefer certainty even if switching still looks attractive on average. Compare returns, the risk of loss, time to convert and the value of immediate access. An [exemption for essential funds](exemptions-thresholds-and-reduced-rates.md) changes the amount saved by switching.
 
@@ -68,7 +77,7 @@ The level and the variability can also move independently. With constant balance
 
 ## What have holders done in practice?
 
-[Researchers studying Sarafu in Nairobi](https://allisonluedtke.github.io/wobsite/VelocityofMoneyAug2023.pdf#page=15) found no discernible spending response to an October 2020 operation removing 27% of the balances there, largely from inactive accounts. Those units may already have been out of reach of active users. The [recurring 2% monthly fee began in February 2021](https://www.nature.com/articles/s41597-022-01539-4). The earlier event cannot tell us how people respond to an expected charge next month.
+[Researchers studying Sarafu in Nairobi](https://allisonluedtke.github.io/wobsite/VelocityofMoneyAug2023.pdf#page=15) found no discernible spending response to an October 2020 operation removing 27% of the balances there, largely from inactive accounts. Those units may already have been out of reach of active users. The [recurring 2% monthly fee began in February 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC9298170/). The earlier event cannot tell us how people respond to an expected charge next month.
 
 In [the Berlin Circles study](https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2024.1362939/full), most participating businesses converted about 90% of the currency they received into euros under a subsidy arrangement. A shop obliged to pay suppliers in euros has a reason to convert even at a zero holding charge. That experience illustrates the difference between accepting a currency and wanting to keep it. It leaves the effect of the charge itself unresolved.
 

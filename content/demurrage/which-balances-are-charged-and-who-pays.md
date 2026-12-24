@@ -43,7 +43,7 @@ A custody provider promising to keep all £1,000 on hand should be able to show 
 
 An account fee costs the small holder a tenth of the balance and the large holder less than 1%. Once the account is open, it gives neither a reason to pay a supplier one day sooner. Passing on the full bill as a percentage preserves that incentive. Both methods raise exactly £50 here.
 
-A bank could also cut deposit interest, raise loan rates or withdraw services in less profitable places. A lender adding five percentage points to £1,000 of loans for a full year would recover £50 if everyone agreed, paid and kept borrowing. New borrowers could go elsewhere. Existing fixed-rate customers might owe the same amount for years. If only those least able to switch accept the new terms, look at which firms lose credit as well as the average rate among firms that still borrow.
+A bank could also cut deposit interest, raise loan rates or withdraw services in less profitable places. A lender adding five percentage points to £1,000 of loans for a full year would recover £50 if everyone agreed, paid and kept borrowing. New borrowers could go elsewhere. Existing fixed-rate customers might owe the same amount for years. Where physical cash or exempt substitutes prevent banks from passing a holding charge onto depositors, shifting the cost onto loan rates and account fees reverses the intended effect: it raises borrowing costs for active producers instead of lowering them, directly undermining [Gesell's credit-cheapening mechanism](gesells-diagnosis-of-the-monetary-system.md). Look at which firms lose credit as well as the average rate among firms that still borrow.
 
 [German research on negative policy rates](https://www.bundesbank.de/en/publications/research/research-brief/2023-56-negative-interest-rate-policy-665708) found banks more reliant on household deposits were more likely to charge negative rates on corporate deposits and increased their earnings from fees and commissions. That experience shows why examining the posted household rate alone can miss important adjustments. The study does not assign a specific share of a general currency charge to borrowers.
 
@@ -61,6 +61,8 @@ A second firm can issue receipts for the first firm's receipts. Count the final 
 
 Classifying every promise as money would also capture next year's wages and the farmer's unpaid invoice. Start with claims routinely usable for payments at face value or immediately convertible at a predictable price. Examine redemption delays, guarantees, transfers and actual use. A new name on an account need not change its availability. An investor who really accepts a year's wait and a risk of loss gives up a different service.
 
+In modern financial markets, the hardest boundary sits at **institutional near-moneys**: money market funds, short-dated Treasury bills, overnight repurchase agreements (repos), brokerage cash sweeps and short notice accounts. Corporate treasuries and [automated financial agents](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md) can sweep balances into these instruments overnight at negligible cost and sweep them back minutes before a bill is due. Exempting near-moneys lets the largest holders escape demurrage cleanly while ordinary households pay it; extending demurrage across every short-term debt instrument turns a currency charge into a broad tax on liquid financial assets, inviting further regulatory arbitrage. Any national demurrage design must test where that perimeter holds before relying on the charge.
+
 ## Where does a loan leave the charge?
 
 Alice lends Bob 1,000 existing coins for a year. Bob pays the oven maker immediately. Suppose the maker holds the coins for that year at 5%. The maker owes 50. Alice owns a claim on Bob, who still owes 1,000 unless the contract says otherwise.
@@ -69,7 +71,7 @@ Now let Bob also pledge 1,000 of his own coins, charged at 3%. They fall to 970.
 
 Bob could have spent his own 1,000 on the oven and ended with the same number of coins. The arrangement needs some other benefit to justify it. A baker with no coins to pledge needs someone willing to [bear a loss](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md). Test the effect on that baker separately.
 
-Finance can come from a bank, a saver, an investor sharing revenue or a public lender. [David Schweickart's proposal](https://thenextsystem.org/sites/default/files/2017-08/NewSystems_DavidSchweickart.pdf) allocates public investment funds to regions and uses public banks. Such lenders could serve neglected areas. They also have to screen projects and resist political favouritism. The [choice of funding for wages and equipment](../money-creation-banking-and-credit/financing-working-capital-and-investment.md) remains open under either charging rule.
+Finance can come from a bank, a saver, an investor sharing revenue or a public lender. The [choice of funding for wages and equipment](../money-creation-banking-and-credit/financing-working-capital-and-investment.md) remains open under either charging rule.
 
 ## Which routes remain outside the system?
 

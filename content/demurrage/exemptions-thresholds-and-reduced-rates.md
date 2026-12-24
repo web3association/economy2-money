@@ -26,9 +26,17 @@ A community promising £25 to everyone needs to fund it even if many people hold
 
 ## Does the protection follow the person or the account?
 
-A person keeping £1,000 in one account pays £25 with a £500 protected band. Two accounts of £500 each pay nothing if the band applies per account. Applying it once per person requires coordination between providers. Giving the allowance to one nominated account is simpler but can leave the wrong account protected during a switch, separation or outage.
+A person keeping £1,000 in one account pays £25 with a £500 protected band. Two accounts of £500 each pay nothing if the band applies per account. Choosing how to prevent splitting creates a sharp trade-off between **financial privacy**, **resistance to account splitting (Sybil attacks)** and **upfront funding**.
 
-A joint household account, a sole trader's payroll account and funds held on behalf of someone else present different claims. Paying by household can disadvantage unrelated adults sharing accommodation. Paying by company can encourage a business to create subsidiaries. A collector could verify entitlement to one allowance without routinely learning what the person buys. Even that requires decisions about identity, mistakes and exclusion. Offer an alternative for people without standard documents and an appeal with prompt temporary protection.
+| Design | Balance privacy | Account-splitting resistance | Switching and outage resilience | Upfront funding needed |
+| --- | --- | --- | --- | --- |
+| Cross-provider per-person exempt band | Poor: requires aggregating each person's balances across all providers | Strong if cross-provider identity linking is enforced | High once linked | None (forgone receipts only) |
+| Single nominated exempt account | Moderate: requires a uniqueness check without pooling all balances, though the nominated account is linked | Moderate: stops one person claiming twice, but invites splitting across family members or nominees | Weak: a switch, separation or provider outage can leave the wrong account protected | None (forgone receipts only) |
+| Flat charge on all accounts plus equal per-person payment | Strong: accounts can remain unlinked or pseudonymous; identity is checked only once to claim the payment | Complete: splitting money across ten accounts saves nothing | High: payment arrives regardless of which account holds bills | Requires budgeted funding even when average balances are small |
+
+That privacy and anti-splitting advantage is a decisive point in favour of a **flat charge paired with a universal per-person payment** wherever funding and timely delivery can be guaranteed. Where upfront funding is unavailable, a single nominated account backed by a privacy-preserving uniqueness credential avoids building a centralised wealth register, provided users can reassign it quickly during an outage or separation.
+
+Legal entities present a separate problem. Giving companies an exempt band encourages splitting one business into shell subsidiaries, while exempting nothing hits small labour-intensive firms and charities holding weekly payroll reserves. Do not grant entity-level allowances; instead, support small employers where needed through prompt-payment enforcement, short-term working capital or transparent, audited payroll rebates tied to verifiable payroll disbursements rather than entity count. Offer an alternative for people without standard documents and an appeal with prompt temporary protection.
 
 **When the band applies** also matters. A worker has £1,000 for half a year and nothing for the other half. The yearly average is £500. Exempting the first £500 of that average leaves nothing to pay. Exempting the first £500 at every instant leaves £500 exposed for half a year, costing £12.50. The second rule charges more for irregular income even when the annual average is identical.
 
