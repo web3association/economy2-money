@@ -4,7 +4,7 @@
   <rect width="660" height="482" rx="16" fill="#f3f6f3"/>
   <g font-family="Arial,Helvetica,sans-serif" fill="#163e39" text-anchor="middle">
     <text x="27" y="38" font-size="23" fill="#163e39" font-weight="bold" text-anchor="start">What happens to £1,000 over 40 years?</text>
-    <text x="27" y="66" font-size="17" fill="#324e49" text-anchor="start">Alice keeps a 5% return each year in both cases. Prices are stable.</text>
+    <text x="27" y="66" font-size="17" fill="#324e49" text-anchor="start">Alice's wealth grows 5% a year in both cases. Prices are stable.</text>
     <path d="M70 351H535" stroke="#bdd3ce" stroke-width="1"/>
     <text x="59" y="356" font-size="15" fill="#45665d" text-anchor="end">0%</text>
     <path d="M70 273H535" stroke="#bdd3ce" stroke-width="1"/>
@@ -25,8 +25,8 @@
     <polyline fill="none" stroke="#9b4b2f" stroke-width="4" points="70,273.00 81.6,270.94 93.2,268.83 104.8,266.68 116.4,264.47 128,262.22 139.6,259.91 151.2,257.55 162.8,255.14 174.39999999999998,252.68 186,250.16 197.6,247.59 209.2,244.96 220.79999999999998,242.28 232.4,239.54 244,236.74 255.6,233.88 267.2,230.97 278.79999999999995,227.99 290.4,224.96 302,221.87 313.6,218.71 325.2,215.50 336.8,212.22 348.4,208.89 360,205.49 371.59999999999997,202.02 383.2,198.50 394.8,194.91 406.4,191.26 418,187.55 429.59999999999997,183.77 441.2,179.93 452.8,176.03 464.4,172.06 476,168.03 487.59999999999997,163.94 499.2,159.79 510.8,155.57 522.4,151.30 534,146.96"/>
     <circle cx="534" cy="146.96014186947886" r="5.5" fill="#9b4b2f"/>
     <text x="550" y="152.96014186947886" font-size="19" fill="#9b4b2f" font-weight="bold" text-anchor="start">26.2%</text>
-    <text x="85" y="177" font-size="17" fill="#9b4b2f" font-weight="bold" text-anchor="start">Others earn 2% a year</text>
-    <text x="284" y="298" font-size="17" fill="#116e65" font-weight="bold">Others earn 5% a year</text>
+    <text x="85" y="177" font-size="17" fill="#9b4b2f" font-weight="bold" text-anchor="start">Others' wealth grows 2% a year</text>
+    <text x="284" y="298" font-size="17" fill="#116e65" font-weight="bold">Others' wealth grows 5% a year</text>
     <rect x="22" y="394" width="616" height="66" rx="10" fill="#fff" stroke="#cee1d9" stroke-width="1.3"/>
     <text x="43" y="421" font-size="16" fill="#163e39" font-weight="bold" text-anchor="start">Alice's own wealth</text>
     <text x="43" y="444" font-size="15" fill="#40655c" text-anchor="start">Rounded to the nearest pound</text>

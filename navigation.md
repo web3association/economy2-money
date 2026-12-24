@@ -47,7 +47,7 @@
 
 * [Storing value and the cost of storage](content/saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md)
 * [Why do people hold money?](content/saving-liquidity-and-interest/why-do-people-hold-money.md)
-* [Saving, idle balances and investment](content/saving-liquidity-and-interest/saving-hoarding-and-investment.md)
+* [Saving, idle balances and investment](content/saving-liquidity-and-interest/saving-idle-balances-and-investment.md)
 * [What makes up an interest rate?](content/saving-liquidity-and-interest/what-makes-up-an-interest-rate.md)
 * [Waiting, productivity and time preference](content/saving-liquidity-and-interest/waiting-productivity-and-time-preference.md)
 * [Liquidity and the value of holding money](content/saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md)

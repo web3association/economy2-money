@@ -37,7 +37,7 @@ For a separate illustration, suppose Alice owns £1,000 of net wealth and everyo
 
 ![Over 40 years Alice's £1,000 grows to £7,040 at 5% a year. Her 10% share stays at 10% if all wealth grows at 5%, but rises to 26.2% if everyone else's grows at 2%.](../../assets/images/wealth-shares.svg)
 
-With everyone else growing at 2%, their wealth reaches about £19,872. Alice's share becomes £7,040 ÷ (£7,040 + £19,872), about 26.2%. If everyone earns and retains the same proportion, the initial shares persist even as the gap in pounds grows. If everyone else's wealth grows at 6%, it reaches about £92,571. Alice still has £7,040 but her share falls to about 7.1%. These rates describe changes in net wealth. A rise in annual output of 6% would tell us too little about debts, spending and asset prices to make the same calculation. For someone starting with no wealth, the ability to save out of wages or receive a share of new assets matters especially.
+With everyone else growing at 2%, their wealth reaches about £19,872. Alice's share becomes £7,040 ÷ (£7,040 + £19,872), about 26.2%. If everyone earns and retains the same proportion, the initial shares persist even as the gap in pounds grows. Why do large passive holdings compound faster in practice even when **everyone earns the exact same safe percentage return**? Because essential living costs act as a floor. Someone with £10,000 earning a safe 3% (£300) spends nearly all income on living costs and reinvests little; someone with £10,000,000 earning the exact same 3% (£300,000) can spend £60,000 and reinvest £240,000 (2.4% net compounding perpetually without working or taking risk). That living-cost asymmetry is why Society2 tests what an owner can reinvest **after costs and spending**. If everyone else's wealth grows at 6%, it reaches about £92,571. Alice still has £7,040 but her share falls to about 7.1%. These rates describe changes in net wealth. A rise in annual output of 6% would tell us too little about debts, spending and asset prices to make the same calculation. For someone starting with no wealth, the ability to save out of wages or receive a share of new assets matters especially.
 
 ## Can money grow simply by being held?
 
@@ -47,7 +47,7 @@ Who makes this possible? If fees paid by other users fund the reward, trace the 
 
 The same £1,000 could also grow in purchasing power while the number of pounds stays fixed. [Changes in prices](../demurrage/demurrage-and-inflation.md) affect what a balance buys. A guarantee, a fee paid by other people and cheaper production have different sources and call for different responses.
 
-To prevent a lasting reward for ownership alone, examine what the owner keeps after [charges, concessions and service costs](../demurrage/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership). A bank may have financed productive work. The question for its depositor is what the depositor supplied, for how long, and whose wealth was actually at risk.
+To prevent a lasting reward for ownership alone, examine what the owner keeps after [charges, concessions and service costs](../demurrage/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership). A bank may have financed productive work. The question for its depositor is what the depositor supplied, for how long and whose wealth was actually at risk.
 
 ## Who ultimately pays?
 

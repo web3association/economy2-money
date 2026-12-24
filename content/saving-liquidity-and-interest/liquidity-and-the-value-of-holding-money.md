@@ -16,7 +16,7 @@ Her plans could change. A car repair, an unexpectedly good offer on equipment or
 
 Routine payments and emergencies account for some of the demand for money. Expectations about the prices of other assets matter too. Suppose a bond promises £100 in a year's time. At a market yield of 2% it costs about £98.04. If comparable yields rise immediately to 5%, its resale value falls to about £95.24. The £100 due at maturity is unchanged. A holder who might have to sell tomorrow has a reason to wait in cash if they expect the change.
 
-Suppose many people try to sell bonds and keep money. With unchanged quantities available, bids for the bonds can fall until the prospective return is high enough for someone to hold them. If the central bank stands ready to buy at a particular price, the adjustment can instead occur through the quantity of money it supplies. A market interest rate cannot be inferred from people's preferences in isolation.
+Suppose many people try to sell bonds and keep money. With unchanged quantities available, bids for the bonds can fall until the prospective return is high enough for someone to hold them. If the central bank stands ready to buy at a particular price, the adjustment can instead occur through the quantity of money it supplies. A market interest rate cannot be inferred from people's preferences in isolation. Note also that because holding physical cash earns 0% nominal interest, nominal market rates rarely fall far below zero—creating the **effective lower bound (ELB)** when central banks want negative real rates in a downturn.
 
 ## Can another asset do the same job?
 

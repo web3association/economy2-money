@@ -55,7 +55,7 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Fungible | Made up of interchangeable units, so one unit is equivalent to any other unit of the same asset. Money is normally fungible. |
 | Governance | Who can make, implement, review and change [the rules of a system](../choosing-a-monetary-system/who-should-govern-monetary-systems.md) and how those affected can challenge a decision. |
 | Guaranteed minimum income | An undertaking to bring the resources of those covered up to [a specified minimum](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#must-a-universal-payment-cost-more). |
-| Hoarding | Deliberately withholding money from circulation. An [idle balance](../saving-liquidity-and-interest/saving-hoarding-and-investment.md) alone cannot establish intent. |
+| Hoarding | Deliberately withholding money from circulation. An [idle balance](../saving-liquidity-and-interest/saving-idle-balances-and-investment.md) alone cannot establish intent. |
 | Holding charge | A charge for retaining a balance over time, also called demurrage. [Where the proceeds go](../demurrage/what-should-happen-to-the-proceeds.md) is a separate choice. |
 | Holding period | The time between receiving a balance and spending, transferring or redeeming it. Compare [who holds the balance next](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md). |
 | Idle balance | Money someone keeps available without spending or committing it over the period in question. It may be [a necessary reserve](../saving-liquidity-and-interest/why-do-people-hold-money.md). |

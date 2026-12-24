@@ -32,7 +32,7 @@ This would not end bank failures. A lender could still lose money and fail, and 
 
 ## Does saving take money out of circulation?
 
-Sometimes. A household saves when its income exceeds its consumption. It might use the difference to repay a debt, buy a share or build up [an emergency reserve](../saving-liquidity-and-interest/why-do-people-hold-money.md). The person selling the share now holds the money. Money kept for an emergency may stay in the account for months. The number of transfers tells us little about [saving or new investment](../saving-liquidity-and-interest/saving-hoarding-and-investment.md).
+Sometimes. A household saves when its income exceeds its consumption. It might use the difference to repay a debt, buy a share or build up [an emergency reserve](../saving-liquidity-and-interest/why-do-people-hold-money.md). The person selling the share now holds the money. Money kept for an emergency may stay in the account for months. The number of transfers tells us little about [saving or new investment](../saving-liquidity-and-interest/saving-idle-balances-and-investment.md).
 
 ## Does paying interest force the economy to grow?
 

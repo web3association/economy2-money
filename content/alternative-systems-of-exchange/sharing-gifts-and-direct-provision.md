@@ -60,6 +60,10 @@ Were households getting the same help? [The researchers estimated](https://facul
 
 Bringing goods in expanded local supply. Buying every food parcel from the same local shop could have a different effect. Lower prices help other buyers but can reduce the income of local producers. The price finding leaves open how recipients value choice, what transport costs and whether local supply will respond over time.
 
+## What changes when a good can be copied freely?
+
+A tractor is **rival**: two farms cannot use the same machine on the same morning, so sharing requires scheduling, queues or backup stock. **Non-rival goods**—open-source software, public research, agricultural designs and digital tools—behave differently: one farmer using a blueprint or weather model leaves it completely intact for everyone else at negligible marginal cost. Direct, open provision avoids both rationing clashes and per-use exclusion, shifting the practical challenge from allocating scarce slots to [funding creation and ongoing maintenance](../superintelligence-and-money/paying-for-free-goods.md).
+
 ## Which promises should people be able to rely on?
 
 For occasional help with room to refuse, gifts and lending can be enough. Where several people need the same costly asset at different times, compare a shared stock with a dependable rental offer. Where exclusion would be intolerable, define the service people can claim, fund it and assign responsibility for substitutions when the usual provider is unavailable.

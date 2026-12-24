@@ -95,19 +95,17 @@ Basic interest is Gesell's proposed explanation for a source of returns. A measu
 - The option of responding to an unforeseen need can be valuable even where buyers and sellers have similar bargaining power.
 - A few lenders, exclusive access to land or restrictions on new competitors can preserve returns independently of the monetary instrument.
 
-[Keynes's assessment of Gesell](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm) takes the cost of carrying money seriously. He also asks why a low cost of holding it should establish a positive interest rate, how the desire for liquidity enters the explanation and what happens when other assets can provide similar advantages.
+[Keynes's assessment of Gesell](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm) takes the cost of carrying money seriously while exposing the decisive analytical gap. In Keynes's framework (Chapter 17), any asset's own-rate of return reflects its yield minus carrying cost plus its liquidity premium (q − c + l). For cash, zero carrying cost (c ≈ 0) creates a **0% nominal interest floor** (the **zero or effective lower bound**), *not* Gesell's permanent +3% to +5% real floor:
+
+* Under positive inflation (say 2% to 3%), 0% nominal cash loses purchasing power every year, so costless storage cannot explain positive real interest rates at all—those come from real productivity, time preference, risk or central bank policy.
+* Under **falling prices**—which Economy2 allows where productivity rises—0% nominal cash *does* become a positive real floor equal to the deflation rate (blocking negative nominal rates in a slump and letting passive balances compound in real terms).
+* Even then, Keynes emphasised **asset substitution**: raising carrying cost c on one form of money leaves liquidity preferences intact if holders can switch cheaply into uncharged substitutes (foreign currencies, short Treasury bills, money market funds or gold) that combine low carrying cost with high liquidity.
 
 ## Would a charge change the grower's offer?
 
-A holding charge, or demurrage, makes retaining a balance costly. At a simple annual rate of 5%, waiting seven days with £1,000 costs £1,000 × 0.05 × 7 ÷ 365, about 96p. A day costs about 14p.
+A holding charge makes waiting costly, yet for a single overnight deal the direct pressure is tiny: at 5% a year, waiting one night on £960 costs roughly 13p, far smaller than a £10 expected drop in the grower's price—and if the merchant buys and resells the same day, trading leaves £1,040 overnight rather than £1,000, paying slightly *more*. The full worked comparison of day-to-day merchant trading against year-long lending sits in [Gesell's diagnosis of the monetary system](../demurrage/gesells-diagnosis-of-the-monetary-system.md#how-much-pressure-does-a-charge-put-on-this-buyer).
 
-The merchant can already earn £40 by buying today. The relevant gain from waiting is the improvement on that offer. If the grower's price falls from £960 to £950 tomorrow while the net resale proceeds fall from £1,000 to £990, the margin is still £40. If the proceeds stay at £1,000, waiting gains £10.
-
-Now compare the balances actually charged. Suppose both options start with £1,000. Buying today for £960 and receiving the resale proceeds tomorrow leaves £40 overnight. Waiting leaves £1,000. The extra overnight cost of waiting is about 13p on the £960 difference. With a £10 gain, the merchant still has reason to wait.
-
-But the original example allowed resale today. If the merchant takes £1,000 in net proceeds immediately and keeps them, the overnight balance after trading is £1,040. The merchant who waits holds £1,000. At this point the direct charge is slightly higher for the merchant who traded. A charge on the balance rewards parting with money for a time. An immediate round trip can leave the balance higher than before.
-
-There could be a wider effect. Many holders making different decisions over months could increase the number of competing bids, change financing costs or alter the amount invested. They could also [bid up existing assets](../prices-debt-and-monetary-stability/credit-creation-asset-prices-and-speculation.md) instead. The daily calculation cannot decide between those responses.
+Over months rather than a single night, many holders facing a charge could increase competing bids, lower financing costs or expand investment—or they could [bid up existing assets](../prices-debt-and-monetary-stability/credit-creation-asset-prices-and-speculation.md) instead. The single-transaction arithmetic cannot decide between those responses.
 
 ## What would distinguish the explanations?
 

@@ -12,7 +12,7 @@ Bob borrows £1,000 for a bakery oven. He promises £1,080 in a year. Alice can 
 
 The £1,000 Bob borrows is the **principal**. With a single payment at the end and no fees, the promised interest is £80. The nominal rate for the year is £80 ÷ £1,000 = 8%.
 
-If the lender withholds a £20 fee but still requires £1,080, Bob receives only £980. His cost for that year becomes £100 ÷ £980, about 10.20%. A loan repaid in monthly instalments needs another calculation. Bob has the use of less money after each payment. Compare offers by putting every receipt and payment on its actual date and finding the rate that gives them equal value at the start.
+If the lender withholds a £20 fee but still requires £1,080, Bob receives only £980. His cost for that year becomes £100 ÷ £980, about 10.20%. A loan repaid in monthly instalments needs another calculation. Bob has the use of less money after each payment. Compare offers by putting every receipt and payment on its actual date and finding the **effective annual rate** (or **APR** including compulsory fees) that gives them equal value at the start.
 
 ## How much is the repayment worth?
 
@@ -35,7 +35,7 @@ Return to the original loan without fees. Suppose 95 out of 100 similar borrower
 | Less what the same £1,000 could earn on the 3% benchmark | −£30 |
 | Expected advantage over the benchmark | £20 |
 
-All figures are illustrative. How low could a competing offer go? Hold the £20 expected shortfall and £10 cost fixed. Promising £1,060 would leave £1,030 on average, just matching the safe alternative. A lender who also needs compensation for risk would stop short of cutting the rate to 6%.
+All figures are illustrative. How low could a competing offer go? Holding the £20 shortfall and £10 cost fixed as a simple approximation, promising £1,060 leaves £1,030 on average, matching the safe alternative. Keeping recoveries on the five defaulting loans fixed at £680 instead lowers unpaid interest on default slightly too, putting the exact break-even promise at about **£1,058.95** (5.89%, since 95% × £1,058.95 + 5% × £680 − £10 = £1,030). A lender who also needs compensation for risk would stop short of cutting the rate that far.
 
 The £30 benchmark is already nominal. Deducting expected inflation from the £20 again would compare returns on different bases. To compare their purchasing power under a common 3% price increase, divide **both** expected payments after costs, £1,050 and £1,030, by 1.03. The difference is about £19.42 in today's money.
 
@@ -54,5 +54,7 @@ A **risk-free rate** describes the return on a promise treated as certain, in a 
 A sequence of one-day loans exposes Alice to tomorrow's rate. A fixed one-year loan removes that uncertainty if held to maturity but could be awkward to sell. Expectations of future policy rates, the value of easy resale and compensation for uncertainty can all affect the comparison.
 
 Even perfect measurement of that benchmark would leave its origin open. [Present needs and productive opportunities](waiting-productivity-and-time-preference.md), [the value of ready money](liquidity-and-the-value-of-holding-money.md) and [Gesell's account of bargaining in exchange](gesells-theory-of-basic-interest.md) make different predictions about what could bring it down. Calling the £30 basic interest would assume the answer.
+
+In modern fiat economies, Knut Wicksell's distinction between the **market (or policy) rate** and the **natural (or neutral) rate** bridges those views. The central bank sets the short-term nominal policy rate directly, while real productivity, time preference and expected growth determine the underlying real rate consistent with full capacity and stable prices. If policy—or a holding charge on money—pushes market lending rates below that natural rate when capacity is already full, the result is inflation or asset-price booms rather than extra ovens.
 
 For a longer loan, follow [who reinvests each payment](compound-interest-and-the-accumulation-of-wealth.md) and [how borrowers find the money to pay interest](../prices-debt-and-monetary-stability/does-interest-require-economic-growth.md). Growth of a claim and growth of the economy are different questions.

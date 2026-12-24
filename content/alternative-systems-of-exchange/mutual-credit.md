@@ -53,6 +53,10 @@ A low limit can exclude a newcomer who needs materials before making a first sal
 
 There is a reason to watch positive balances too. If the one shop everyone needs keeps accepting credits but can buy very little locally, it absorbs the group's sales until it stops accepting them. Charging the shop for holding credits may prompt a quicker purchase. It may equally prompt the shop to refuse the next sale. Ask what it could actually buy first.
 
+Two further real-world frictions constrain local mutual credit. First, **taxes remain due in national currency**: in most jurisdictions (such as UK VAT and income tax, or Italian VAT in Sardex), a sale paid in mutual credit still creates a tax bill payable in pounds or euros, draining outside cash from net sellers. Second, **price markups and dual pricing**: when members doubt they can spend credits easily, sellers quote higher prices in mutual credit, relegate credits to slow-moving stock or trade credits at an informal discount (as documented historically for WIR). Operating networks such as Sardex counter this by prohibiting price markups over euro prices and requiring deficits to rebalance within 12 months (or settle in euros on exit).
+
+To widen what members can buy without abandoning mutual credit, advocates propose **federated mutual credit** (such as the Credit Commons model), linking regional or sectoral groups through inter-group mutual accounts. Federation expands trading variety while introducing a harder governance layer: preventing persistent imbalances from building up between entire regions.
+
 ## What happens when a debtor leaves?
 
 Restore the original 40-unit limits. Suppose Bob closes after the original repair, before selling any bread. Maya holds +40. Bob has −40. The operator freezes new purchases and finds no recoverable assets. Removing his account without another entry would leave an unexplained 40.
