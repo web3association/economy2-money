@@ -56,9 +56,17 @@ A bank that pays out £10 in notes reduces both its cash holdings and what it ow
 
 A deposit can arise when someone brings cash in or when [a bank makes a new loan](../money-creation-banking-and-credit/how-commercial-banks-create-money.md). Those operations can leave the same number on a customer's screen and change the total amount of spendable money in different ways.
 
+Non-bank payment and **electronic money (e-money)** providers (such as digital wallets and transfer services) sit between commercial bank deposits and fully backed public accounts. They cannot lend out customer funds directly and are typically required to safeguard customer money in segregated bank accounts or high-quality liquid assets, though customers generally lack bank deposit insurance and still depend on the underlying safeguarding bank and timely administration if the provider fails. See [protecting everyday payment balances](../monetary-systems-and-monetary-policy/protecting-everyday-payment-balances.md).
+
+## Near-money and short-term institutional claims
+
+Large businesses, pension funds and financial firms hold much of their liquid cash outside ordinary bank accounts in **near-money** instruments: **money market funds (MMFs)**, **overnight repurchase agreements (repos)**, **short-dated Treasury bills** and **commercial paper**. In calm conditions these claims trade near face value and convert to bank deposits within hours, so treasuries treat them as cash-like while earning market interest.
+
+They are not insured deposits or central bank money. When a money market fund or repo dealer funds longer-term or risky securities with overnight claims—known as **maturity transformation**—a sudden rush to withdraw can force fire sales or freeze redemptions (as happened across US prime money market funds and repo markets in 2008). Because near-moneys can replicate deposit-like convenience outside banking rules, they pose one of the sharpest challenges to both [full-reserve banking](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md) and [a holding charge on money](../demurrage/which-balances-are-charged-and-who-pays.md).
+
 ## What does a token represent?
 
-A **token** is a unit recorded and transferred under the rules of a system. The digital form leaves several possibilities open.
+A **token** is a digital unit recorded and transferred under the rules of a system (on Web3 networks, a native **network coin** that pays ledger fees is usually distinguished from **tokens** issued on top of the network with their own rules). The digital form leaves several possibilities open.
 
 - A warehouse token could grant exactly the collection right described above. Losing access to the warehouse would still matter.
 - A tokenised bank deposit could remain a claim on a commercial bank. Transferring it may require coordination between banks.

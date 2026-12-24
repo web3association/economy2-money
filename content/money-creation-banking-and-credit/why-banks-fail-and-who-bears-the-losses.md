@@ -36,6 +36,8 @@ Suppose another institution lends A £600 in reserves against sound collateral. 
 
 The transfers complete. The bank has replaced £600 of customers' funding with a new creditor. It now has no reserves left and must still repay that creditor. If £600 of loan repayments arrive from other banks tomorrow, it can use the incoming reserves. If the loan to A falls due first, the problem returns.
 
+In a wider panic, private banks often refuse to lend to Bank A at all. That is why central banks act as **lender of last resort**, advancing reserves against sound collateral—normally with valuation haircuts and at a backstop rate—so a solvent bank does not have to dump loans at fire-sale prices. Even this backstop fails if the bank has not **pre-positioned collateral** operationally in time (as Silicon Valley Bank failed to do) or hesitates to borrow for fear of **discount-window stigma** signalling weakness to the market.
+
 Why might a run begin even when the loans are sound? A depositor who expects other people to withdraw may want to move first to avoid a delayed wage payment. The decision can be sensible for each depositor while making it harder for everyone to get paid.
 
 ## What if the bank has to sell?
@@ -74,15 +76,23 @@ Liquidating the bank and compensating eligible depositors can work where custome
 
 For a larger bank, authorities can in some circumstances write down eligible debts or convert them into equity so essential operations continue. This is known as **bail-in**. [The Bank of England explains the UK resolution framework](https://www.bankofengland.co.uk/paper/2023/the-bank-of-englands-approach-to-resolution), including transfer powers, creditor safeguards and the exclusion of protected deposits from bail-in. The three illustrative rules above do not describe a particular country's legal order of claims.
 
-Protection can reduce the reason to run. If customers expect every bank to be rescued, they may also have less reason to examine a high rate offered by a risky bank. Requiring everyone to judge a loan portfolio before receiving a wage is an expensive form of discipline. A stronger place to start is with owners, managers and investors who can examine the risks, alongside independent supervision and plans to keep payments available.
+Protection—typically provided by **deposit insurance** up to a per-depositor cap (such as £120,000 per person per authorised bank under the UK's FSCS or $250,000 under the US FDIC)—reduces retail depositors' reason to run. Balances above the cap, especially business payroll and corporate operating accounts, still have strong incentives to run immediately. Conversely, broad protection creates **moral hazard**: if customers and creditors expect every bank to be rescued, they have less reason to question risky lending, and bank owners may take larger gambles knowing upside stays private while tail losses fall on the insurer or taxpayers. Requiring everyone to judge a loan portfolio before receiving a wage is an expensive form of discipline. A stronger place to start is with owners, managers and investors who can examine the risks, alongside independent supervision and plans to keep payments available.
 
 ## What Silicon Valley Bank illustrates
 
 The [Federal Reserve's review of Silicon Valley Bank](https://www.federalreserve.gov/publications/2023-April-SVB-Executive-Summary.htm) describes a combination of concentrated, largely uninsured deposits, exposure to rising interest rates through longer-term securities and inadequate preparation to obtain emergency liquidity. On 9 March 2023 more than $40 billion in deposits left the bank. Management expected further withdrawals exceeding $100 billion the next day. The latter figure was an expectation.
 
-A security promising a fixed future payment can lose market value when comparable new investments pay more. A bank relying on being able to hold it until repayment may instead need to sell when depositors leave. Advance arrangements to obtain funds against the security matter. So does the value a lender will accept as security.
+A security promising a fixed future payment can lose market value when comparable new investments pay more (**interest-rate or duration risk**). For illustration, a 10-year fixed-rate government bond paying 1.5% that is worth £100 when market rates are 1.5% falls to roughly £82 in market value if yields jump to 3.75%—an 18% mark-to-market loss on a default-free asset. If a bank holds £3,000 of such bonds funded by deposits and has only £500 of equity, an 18% market drop (£540) wipes out its entire equity on a market-value basis the moment uninsured depositors force it to sell. Advance arrangements to obtain funds against the security matter. So does the value a lender will accept as security.
 
 The failure also affected [people holding a dollar token](../exchange-and-the-nature-of-money/what-forms-can-money-take.md) whose issuer used the bank. Holding assets against every token still leaves a question about access to those assets during a failure. The episode shows how interest rate exposure, a run and operational weaknesses can interact. It does not establish that any one protection would have been sufficient.
+
+## Why one failure can spread
+
+Bank A rarely fails in isolation. Three **contagion channels** can turn one failure into a systemic crisis:
+
+* **Direct counterparty losses.** Other banks, payment providers or money market funds holding uninsured claims on Bank A take immediate losses when it closes.
+* **Fire-sale mark-to-market contagion.** When Bank A dumps loans or bonds at 80p on the pound, Banks B and C holding similar assets see their market valuations fall too—eroding their equity and collateral values simultaneously.
+* **Confidence runs.** Depositors and wholesale repo or money-market-fund lenders pull funds from other institutions with similar business models or asset exposures, triggering parallel runs across both banks and shadow-bank near-moneys.
 
 ## Which protection addresses which failure?
 

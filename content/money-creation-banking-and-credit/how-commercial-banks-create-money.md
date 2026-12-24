@@ -27,7 +27,7 @@ Suppose instead that Bob draws a £1,000 loan from his bank. Alice keeps her dep
 
 The distinction turns on what the lender gives Bob. A transfer of existing deposits changes their owner. A bank can issue a new promise that other people are willing to accept at face value through the payment system.
 
-This example follows the banking arrangements described by the [Bank of England](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy). It counts the current accounts of households and businesses as money. An unused offer of credit contributes nothing to those balances until someone draws on it.
+This example follows the banking arrangements described by the [Bank of England](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy). It counts the current accounts of households and businesses as money. An unused offer of credit contributes nothing to those balances until someone draws on it. Commercial banks also create deposits when they buy securities or other assets from the non-bank public (and destroy deposits when they sell securities or issue long-term bonds or shares to non-banks)—not solely through loans. Because banks fund long-lived, illiquid loans with deposits payable on demand, they perform **maturity transformation**.
 
 ## How both sides can gain an asset
 
@@ -80,7 +80,7 @@ The [Bank of England's explanation of money creation](https://www.bankofengland.
 
 ## What happens when Bob repays?
 
-Suppose customers of Bank B pay Bob £1,050 for bread over the year. The rest of his receipts cover the bakery's expenses, with no net effect on either bank's balances. At the end of the year Bob uses the £1,050 to pay Bank A the £1,000 he borrowed, called the **principal**, plus £50 of interest.
+Suppose customers of Bank B pay Bob £1,050 from his wider bakery sales over the year. The rest of his receipts cover the bakery's expenses, with no net effect on either bank's balances. At the end of the year Bob uses the £1,050 to pay Bank A the £1,000 he borrowed, called the **principal**, plus £50 of interest.
 
 The bread sales send reserves back from B to A. Bank B's reserves fall from £1,800 to £750 and its customers' deposits from £4,600 to £3,550. Its loans stay at £3,200 and its equity at £400. The two sides still match at £3,950. Bank A receives the £1,050 in reserves and adds £1,050 to Bob's account.
 
@@ -125,7 +125,13 @@ A payment of principal uses up a deposit to discharge a debt. A loss reduces the
 
 ## What did the power to create money achieve?
 
-If Alice needed her money for emergencies, the bank loan could allow her to keep that security while Bob bought the oven. Give a lender using committed funds the same opportunity. If another saver can spare £1,000 for a year, Bob can buy the oven and Alice can keep her deposit under either system. The extra power to issue a deposit matters most when no such saver will commit at an affordable rate. The banking system then has to honour both Alice's deposit and the oven maker's, even if they want cash before Bob repays. If the oven maker had spare capacity, the order could bring additional work into production.
+If Alice needed her money for emergencies, the bank loan could allow her to keep that security while Bob bought the oven. Give a lender using committed funds the same opportunity. If another saver can spare £1,000 for a year, Bob can buy the oven and Alice can keep her deposit under either system. The strongest positive case for combining deposit-taking with lending rests on three mechanisms:
+
+* **Elastic credit when savers will not commit.** A bank can finance a viable order immediately without waiting for term savers to lock up funds, bringing idle capacity into production sooner.
+* **Liquidity pooling (maturity transformation).** By pooling thousands of demand deposits whose emergency cash needs rarely coincide, commercial banks finance long-lived capital while letting ordinary depositors retain instant access—relying on the law of large numbers in normal times, at the cost of run risk when depositors lose confidence together.
+* **Payment-flow information synergies.** Observing a small business's daily current-account inflows and outflows gives its bank live, low-cost evidence of trading health, helping it lend to borrowers like Bob without property collateral. Separating payments from lending weakens this link unless replaced by customer-consented open-banking data sharing alongside committed lending pools.
+
+The banking system then has to honour both Alice's deposit and the oven maker's, even if they want cash before Bob repays. If the oven maker had spare capacity, the order could bring additional work into production.
 
 If Bob and another baker were bidding for the only oven available, extra credit might instead raise the price or decide which bakery got it. Lending against an existing asset and financing new production can start with identical bank entries.
 

@@ -14,7 +14,7 @@ How much money disappears depends on who owns the loan, who receives the other p
 
 If Alice lent her own £1,000 and Bob sends it back to her, his deposit falls by £1,000 and hers rises by £1,000. The debt disappears. Total customer deposits stay the same. Paying Alice interest transfers more deposits to her.
 
-The same distinction matters for [fully backed banking](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md). A lending business that advanced existing currency receives it back. It may pay a term saver, lend again or keep it and pay demurrage. If it repays the currency issuer and the issuer cancels the units, the stock falls at that later step. Customer balances alone can fall while the lender holds the money.
+The same distinction matters for [fully backed banking](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md). A lending business that advanced existing currency receives it back. It may pay a term saver, lend again or keep it as a reserve (subject to any [holding charge](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) that applies). If it repays the currency issuer and the issuer cancels the units, the stock falls at that later step. Customer balances alone can fall while the lender holds the money.
 
 Now suppose the bank itself owns the loan and Bob pays from an account at that bank. The bank gives up its £1,000 claim on Bob in return for owing him £1,000 less. That part of Bob's deposit is cancelled. No saver receives a new £1,000 deposit in its place.
 
@@ -57,7 +57,7 @@ Now imagine the only deposit anywhere is the £1,000 created by this loan. No ot
 
 Change only the payment sequence. Bob pays £60 of interest and fees first. The bank pays £60 for work. The worker buys £60 of bread from Bob. Bob again has £1,000 and pays the principal. This requires a willing buyer, bread to sell, a bank willing to spend and time for the payments. If any is missing, the arithmetic possibility offers Bob little protection.
 
-The size of the debt compared with today's deposits cannot tell us whether payments due over several years will be affordable. Follow the dates, who receives each payment, what gets spent again and which borrowers can earn the proceeds.
+The size of the debt compared with today's deposits cannot tell us whether payments due over several years will be affordable. Follow the dates, who receives each payment, what gets spent again and which borrowers can earn the proceeds. Across the whole banking system, however, repayment's money-destroying effect creates a real macroeconomic risk: keeping broad money stable requires continuous new lending to replace repaid loans. When households and firms pay down debt together during a downturn (**deleveraging**) while banks cut new lending, total deposits contract procyclically just as spending is already weak.
 
 ## What if Bob refinances?
 

@@ -58,10 +58,12 @@ A generally stable unit makes many agreements easier. Stability against a broad 
 
 If the baker receives £100 in the morning, the baker can spend £100 that afternoon, pay off a debt, lend it or keep it for next month's rent. A sale creates the opportunity to buy without fixing when the next purchase happens.
 
-[Jean-Baptiste Say argued](https://la.utexas.edu/users/hcleaver/368/368SayTreatiseBk1Ch15table.pdf#page=2) that producing something valuable opens a market for other products. He expected a producer keen to sell before the product lost value to be keen to part with the proceeds too. The producer needs other goods, and money itself can lose value.
+Jean-Baptiste Say argued (in *A Treatise on Political Economy*, Book I, Chapter XV) that producing something valuable opens a market for other products. He expected a producer keen to sell before the product lost value to be keen to part with the proceeds too. The producer needs other goods, and money itself can lose value.
 
 That gives a reason to spend. Does it establish that the spending will reach a particular market when the goods are offered, or even that total spending will arrive in time? A need for rent money next month can be a powerful reason to wait today.
 
 Suppose the miller expects a £100 order today. If the baker waits and no other customer steps in, the miller loses the sale for today. If the baker lends £100 to another customer who buys the flour, the miller can still sell. If a bank creates a new loan for that customer, the baker can keep the original deposit as well. [The two ways to finance a purchase](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) leave different amounts of money and debt outstanding.
 
 Waiting protects the baker from a missed rent payment. It can also leave the miller short of orders. Deciding whether a monetary arrangement works well requires following both sides through time. Encouraging people to spend faster could ease one person's problem by making the other's more serious.
+
+This also exposes a built-in **tension between money's four functions**. Features that make an asset an attractive **store of value**—strict scarcity, rising purchasing power and zero storage cost—can pull directly against its role as a **medium of exchange** (giving holders a reason to wait rather than spend or lend) and as a **standard of deferred payment** (making fixed nominal debts heavier to repay as prices fall). Conversely, persistent inflation discourages idle holding while eroding savings and distorting long contracts. Much of monetary design is an attempt to manage that trade-off cleanly.

@@ -35,12 +35,12 @@ The £7 is the owners' required return above any funding cost already counted. I
 Change one assumption at a time.
 
 - If funding costs rise from 2% to 3%, the minimum rises to £55, or 5.5%. Bob's expected £80 still leaves room for agreement.
-- If the probability of a £500 loss rises from 2% to 10%, the expected loss becomes £50. With funding back at 2%, the minimum is now £85. Bob's £80 cannot cover it in the first year if he must also repay £100 of principal.
+- If the probability of a £500 loss rises from 2% to 10%, the expected loss becomes £50. With funding back at 2%, the minimum is now £85 (and higher still in practice, since greater credit risk also raises the equity capital required). Bob's £80 cannot cover it in the first year if he must also repay £100 of principal.
 - If a credible guarantee halves the £500 loss at the original probability, expected loss falls to £5. A guarantee fee above £5 wipes out that saving unless the guarantee also changes another cost.
 
-Could a 9% loan still work? Suppose Bob repays £90 of principal in year one, then another £90 each year through year nine. The first payment is £90 of principal plus £90 of interest. Interest then falls each year. The final £190 of principal plus £17.10 of interest would exceed £180. Bob can cover that £27.10 gap if he saves the £8.10, £16.20 and £24.30 left over in years two to four. A new schedule buys time by leaving the bank exposed for longer. The bank must price that risk and Bob must trust the later orders.
+Could a 9% loan still work? Only by changing the repayment schedule from equal principal (£100 a year) to a standard **amortising (level-payment) loan**. At 9% over ten years, ten equal annual payments of **£155.82** repay the full £1,000 plus interest—starting with £90 of interest and £65.82 of principal in year one, and ending with £12.87 of interest and £142.95 of principal in year ten. That leaves Bob £24.18 to spare every year from his £180 surplus, without any balloon payment. Slower early principal reduction buys time for Bob while keeping the bank exposed to a higher balance for longer. The bank must price that extra exposure and Bob must trust the later orders.
 
-Raising the rate can itself make repayment less likely. A cautious borrower may walk away while someone expecting a large gain if things go well and a limited personal loss if they go badly accepts. A bank might prefer to lend less, seek [security](collateral-guarantees-and-access-to-credit.md) or refuse the loan even at a high quoted rate.
+Raising the rate can itself make repayment less likely through **adverse selection** and risk-taking: a cautious borrower may walk away while someone expecting a large gain if things go well and a limited personal loss if they go badly accepts. A bank may therefore engage in **credit rationing**—lending less, seeking [security](collateral-guarantees-and-access-to-credit.md) or refusing the loan outright rather than simply raising the rate.
 
 ## Can the bank fund the payment?
 
@@ -48,7 +48,9 @@ Suppose the oven supplier uses another bank. As soon as Bob spends the deposit, 
 
 The bank could attract a deposit from elsewhere, borrow against an asset or use an eligible central bank facility. If the supplier uses the same bank, the payment creates no immediate outflow. The supplier can still transfer the funds tomorrow. A bank interested only in today's settlement could end up funding long loans with balances likely to leave together.
 
-Across the banking system an ordinary domestic transfer redistributes existing reserves. One bank attracting a deposit from another cannot increase the system's total reserves that way. If all banks seek liquidity together, the response of the central bank, available collateral and the terms of lending between institutions become important.
+Across the banking system an ordinary domestic transfer redistributes existing reserves. One bank attracting a deposit from another cannot increase the system's total reserves that way. If all banks seek liquidity together, the response of the central bank, available collateral and liquidity regulations (such as the **Liquidity Coverage Ratio**, requiring enough high-quality liquid assets to survive 30 days of severe outflows) become decisive.
+
+Notice what is *not* the binding limit in modern banking: the textbook **reserve money multiplier**, which claims central banks fix reserves first and commercial banks mechanically multiply them by `1 ÷ reserve ratio`. Neither the UK nor the US (which set statutory reserve requirements to 0% in 2020) constrains lending that way; central banks supply reserves as needed to keep short-term rates near target, while profitability, borrower demand, liquidity buffers and equity capital constrain how much banks lend.
 
 ## Can the bank absorb losses?
 
@@ -58,7 +60,7 @@ At the assumed ratio £500 supports £5,000 of loans. The bank has room for £50
 
 The bank could retain earnings, raise new equity, share the loan with another bank or wait for other loans to be repaid. A loss of £100 on existing loans would leave £400 of equity against £4,400 of loans. Even before Bob arrives it would fall £40 below its own rule.
 
-Actual capital requirements take account of exposures, risk and other constraints. The [Bank of England explains the role of bank capital](https://www.bankofengland.co.uk/explainers/what-is-capital). The simple ratio illustrates why more funds for settlement and more capacity to bear losses solve different problems.
+Actual capital requirements (such as the international **Basel** framework) apply **risk weights** alongside simple leverage ratios. Under standard risk weights, an unsecured small-business loan might carry a 100% weight while a residential mortgage carries roughly 35%: the exact same £500 of equity at a 10% risk-weighted capital rule can back £5,000 of bakery loans or more than £14,000 of residential mortgages. That regulatory structure gives commercial banks a powerful, built-in capital incentive to expand property lending faster than productive business credit. The [Bank of England explains the role of bank capital](https://www.bankofengland.co.uk/explainers/what-is-capital). The simple ratio illustrates why more funds for settlement and more capacity to bear losses solve different problems.
 
 ## Why can lending grow together and then contract?
 

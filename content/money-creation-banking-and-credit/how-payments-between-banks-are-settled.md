@@ -26,7 +26,7 @@ In **real-time gross settlement**, each payment settles separately for its full 
 
 A used all £100 before receiving £80 back. The system moved £180 of reserves over the day and finished with the same £200 of reserves it started with.
 
-What if A starts with only £20 and B with £180? The first ten £2 payments use all A's reserves. Even with £80 expected later, the eleventh must wait unless A obtains more funds. A short loan repaid later that day can bridge the gap. The lender will want to know whether those incoming payments are reliable.
+What if A starts with only £20 and B with £180? The first ten £2 payments use all A's reserves. Even with £80 expected later, the eleventh must wait unless A obtains more funds. To prevent payment gridlock, central banks routinely supply **collateralised intraday liquidity** (such as intraday repos or daylight overdrafts repaid before the system closes), alongside short interbank loans. The lender still wants reliable collateral or assurance that incoming payments will arrive.
 
 ## Can timing alone save £80?
 
@@ -62,6 +62,8 @@ The provider has exchanged £2 less owed to a customer for £2 less held with A.
 
 Using an intermediary can spare a small provider the cost of running a direct connection. It also leaves the provider dependent on A's fees, operating hours, credit limits and continuity. Two apparently independent services relying on A may both be unavailable when A fails.
 
+Across national borders—where banks share no common central bank—this tiered model operates through **correspondent banking**. A domestic bank holds an account (**nostro/vostro** account) with a correspondent bank in the foreign currency's jurisdiction. Payment messaging networks such as **SWIFT** transmit payment instructions, not money; actual settlement happens only as balances move down a chain of correspondent accounts. Multi-hop correspondent chains trap pre-funded liquidity, add fees and multi-day delays, and expose smaller countries and communities to "de-risking" when large global banks close correspondent relationships—a major friction behind interest in interlinked fast-payment systems and cross-border tokens.
+
 ## What if the currencies differ?
 
 A British bakery buys parts priced at €120. A dealer agrees to deliver €120 in exchange for £100. Assume the rate is fixed for the day and ignore fees. The bakery pays pounds through its bank. The dealer must arrange the transfer of euros through a separate account.
@@ -70,7 +72,7 @@ Suppose the sterling payment becomes final at noon and the dealer fails at 12.05
 
 In June 1974 Bankhaus Herstatt was closed after counterparties had delivered Deutsche marks and before they received dollars in New York. The [Bank for International Settlements describes the resulting disruption](https://www.bis.org/publ/qtrpdf/r_qt1912x.htm). Each domestic payment system could operate correctly while the two sides of the exchange failed to complete together.
 
-**Payment versus payment** makes final settlement of either currency conditional on final settlement of the other. If one side cannot deliver, neither principal changes hands under that arrangement. The bakery may still miss delivery, have funds tied up or pay more to find a replacement dealer. The arrangement also needs support for both currencies and participants able to fund both sides in time.
+**Payment versus payment** (operated globally for major currencies by **CLS**, Continuous Linked Settlement) makes final settlement of either currency conditional on final settlement of the other. If one side cannot deliver, neither principal changes hands under that arrangement. Many emerging-market currencies and trades outside CLS still carry Herstatt-style settlement risk. The bakery may still miss delivery, have funds tied up or pay more to find a replacement dealer. The arrangement also needs support for both currencies and participants able to fund both sides in time.
 
 ## Where is immediate settlement worth its cost?
 

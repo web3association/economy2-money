@@ -27,6 +27,7 @@ Imagine three different issues of 100 credits. Keep the farmer and spare part th
 | A warehouse gives the holder a sack of grain for 100 credits. | The supplier can use the grain or sell it elsewhere. | The grain may be poor, difficult to collect or already promised to another holder. |
 | A lender accepts the credits at face value on loans it has made. | The supplier owes the lender 100 next week. | The supplier has paid off the loan and can find no other borrower willing to take the credits. |
 | The local authority accepts them against a charge the supplier owes. | The supplier can extinguish a public obligation. | The charge is small, falls due much later or can be paid more cheaply another way. |
+| An essential supplier or platform accepts its own credits for its goods or services. | The holder can buy power, transport or network access directly from the issuer. | The issuer can raise prices, restrict supply or go out of business. |
 
 The first is **redemption**. A holder can surrender credits for something specified. The next two rely on an existing obligation. The creditor gives up its claim when it accepts payment. A borrower whose debt falls by 100 has obtained something valuable without receiving a sack of grain.
 
@@ -42,7 +43,7 @@ Changing the name on every price label to credits would still leave the farmer �
 
 ## Can a shop refuse legal tender?
 
-In the UK, a shop can decline a valid banknote when deciding whether to make a sale. A customer offering to settle an existing debt in full is in a different position. The [Bank of England explains the narrow meaning of legal tender](https://www.bankofengland.co.uk/explainers/what-is-legal-tender), including the effect of terms specifying a different means of payment, limits on coins and differences within the UK.
+In the UK, a shop can decline a valid banknote when deciding whether to make a sale. A customer offering to settle an existing debt in full is in a narrower legal position: in England and Wales, offering exact legal tender does not erase the debt or override a contract specifying another method, but gives the debtor a defence against being sued for non-payment if the creditor refuses it (and Bank of England notes are not legal tender in Scotland or Northern Ireland). The [Bank of England explains the narrow meaning of legal tender](https://www.bankofengland.co.uk/explainers/what-is-legal-tender), including limits on coins and regional differences within the UK.
 
 A debit card can be welcome in a shop that refuses a £50 note. A trader may want sterling while declining cash because of security costs, or want cash because a card terminal has failed. Refusing one way of transferring pounds tells us little by itself about confidence in the pound.
 
@@ -59,5 +60,7 @@ A network can make it easier to verify that a token moved. Confidence in the sel
 Suppose a supplier can replace today's part for 100 credits. If next week's replacement is expected to cost 125, keeping 100 credits until then will buy four fifths of a replacement. The supplier could quote 125 today, accept 100 only with immediate conversion, shorten the life of the quote or refuse credits altogether.
 
 Immediate conversion makes acceptance possible for the supplier. It passes the task of holding the balance to someone else. If many traders try to sell at once, the dealer may cut the offer or run out of pounds. High payment volumes could therefore accompany declining willingness to hold the currency.
+
+Strong **network effects and switching costs** work in the opposite direction while inflation stays moderate. Because wages, rents, tax bills and accounting software all use the incumbent unit, households and businesses keep accepting a gradually eroding currency long after a theoretically better alternative appears. Only once erosion crosses a tipping point do traders switch to pricing and settling in a stronger outside currency—a pattern called **currency substitution** (or **Thiers' law**, the opposite of **Gresham's law**, where fixed par rules make people spend weak money and hoard strong money). That lock-in explains why launching a rival currency is difficult even when the incumbent has clear flaws.
 
 For the farmer, the practical test is whether a suitable supplier will part with the component on usable terms before the sowing window closes. To assess the currency more broadly, look at the prices people quote, what they accept without a discount, what they keep voluntarily and what they use to settle longer contracts. Each reveals a different part of the answer.
