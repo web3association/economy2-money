@@ -8,11 +8,11 @@ A currency keeps its value when people have lasting reasons to want it and its i
 
 The supplier will take local credits for a £100 tractor part. The supplier might ask for 100 credits or for 125. [Finding someone willing to accept money](../exchange-and-the-nature-of-money/why-do-people-accept-money.md) still leaves the price to agree.
 
-Three values can move separately. A credit might repay one credit of debt, exchange for 80p and buy half a loaf. If bread becomes scarce it could buy less bread tomorrow while the first two values stay exactly the same.
+Three values can move separately. A credit might discharge one credit of council debt, exchange for 80p and buy half a loaf. If bread becomes scarce it could buy less bread tomorrow while the first two values stay exactly the same.
 
 ## What gives someone a reason to hold the next credit?
 
-Suppose the supplier owes the council £30. Each credit discharges £1 of that bill. A dealer offers 80p for any credits the supplier cannot use. There are no fees. Assume first that the supplier has no way to buy credits from anyone else. If the credits arrive in time, the first 30 save £30 and selling the remaining 70 brings in £56. That makes £86 in all.
+Suppose the supplier owes the council £30. Each credit discharges £1 of that bill. A dealer offers 80p for any credits the supplier cannot use. There are no fees. Assume first that the supplier has no way to buy credits from anyone else. Suppose the farmer offers 100 credits. If the credits arrive in time, the first 30 save £30 and selling the remaining 70 brings in £56. That makes £86 in all.
 
 Now let the supplier buy credits from the dealer for 81p as well. The supplier could have settled the bill by buying 30 for £24.30. Taking 30 from the farmer saves that much. Add £56 for the remaining 70 and the offer is worth £80.30 against the best available alternative. What changed? The council still takes a credit for £1. The supplier has gained another way to obtain it.
 
@@ -24,7 +24,7 @@ A dealer who can sell to many taxpayers may bid more than 80p. If the entire tow
 
 Issue only 100 numbered discs. Announce that there can never be any more. If nobody needs them, the limit gives no one a reason to give up a loaf. Let each disc admit its holder to one of 100 seats at a concert. Demand now depends on the performance, the chance of cancellation and the alternatives. After the performance the same scarce discs may have little value.
 
-A transferable balance can also be useful because it saves people time, lets them trade with strangers and keeps them ready for uncertain bills. Someone who expects to spend it next month has a reason to hold it today. The amount they keep depends partly on how quickly they can obtain more. A reliable credit line could reduce desired balances even as payments increase.
+A transferable balance can also be useful because it saves people time, lets them trade with strangers and keeps them ready for uncertain bills. Someone who expects to spend it next month has a reason to hold it today. Economists such as Paul Samuelson, Nobuhiro Kiyotaki and Randall Wright showed that an unbacked unit can even hold value purely through **self-fulfilling coordination**: people accept it today because they expect others to accept it tomorrow. Northern Iraq's old "Swiss dinars" kept trading for a decade after Baghdad demonetised them in 1993, and Bitcoin trades without tax obligations or commodity backing. Such pure network equilibria are fragile, however, because they have no fundamental floor—zero value is an equally consistent equilibrium if confidence shifts to another unit. The amount people keep also depends partly on how quickly they can obtain more. A reliable credit line could reduce desired balances even as payments increase.
 
 Consider a market with exactly 100 credits and no borrowing. Sellers offer 100 identical baskets. Buyers together spend every credit once and all baskets sell at one price. Each costs one credit. Start again with the same stock and baskets. This time the first sellers spend their receipts buying other sellers' baskets before the market closes. With 200 credits of expenditure on the same 100 baskets, the average price paid is two credits. The stock was fixed throughout. The [rate at which balances are spent](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md) changed. This calculation describes transactions that fit together. It leaves open why sellers would change prices or quantities.
 

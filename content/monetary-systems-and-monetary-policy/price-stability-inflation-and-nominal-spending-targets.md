@@ -12,7 +12,7 @@ Both figures can follow from a 2% objective. The difference is whether people ca
 
 ## Which price matters?
 
-A consumer price index tracks the cost of a weighted collection of purchases. A household spending much more than average on rent may experience a very different change. A measure of the prices of domestic output includes exports and excludes imports directly. Imported fuel can therefore affect households and domestic producers differently.
+A consumer price index tracks the cost of a weighted collection of purchases. Central banks often watch **core inflation**—which strips out volatile food and energy prices—to judge underlying persistence, even though **headline inflation** is what households actually pay. A household spending much more than average on rent may experience a very different change. A measure of the prices of domestic output includes exports and excludes imports directly. Imported fuel can therefore affect households and domestic producers differently.
 
 **Price stability** might mean an unchanged price level or a low and predictable rate of increase. A zero target would preserve more of the purchasing power of cash over time if achieved. A small positive target allows a firm's real wage costs to fall while money wages stay unchanged. It can also leave more room to cut nominal interest rates before people prefer holding cash. These benefits depend on how hard it is to cut wages, how often rates reach a lower limit and which other tools are available.
 
@@ -33,7 +33,7 @@ Use a price index starting at 100. It reaches 106 after one year. Suppose the au
 
 An **inflation target** usually aims to bring the rate of change back towards target. A **price-level target** specifies the path of the index itself. An **average inflation target** needs a definition of the average, the period and how much history still counts. A compound average over these two years would match the original price path. A rolling window can give a different instruction as earlier years drop out.
 
-A lender who agreed a fixed repayment expecting the original path has a reason to favour restoration after the overshoot. A household that took out a new mortgage after prices and wages rose may be harmed by the cuts in money income needed to reverse the increase. After a shortfall in prices, a credible promise to catch up can encourage spending now. If people doubt the promise, forcing a rapid return later may impose costs with little initial benefit.
+A lender who agreed a fixed repayment expecting the original path has a reason to favour restoration after the overshoot. A household that took out a new mortgage after prices and wages rose may be harmed by the cuts in money income needed to reverse the increase. After a shortfall in prices when interest rates are stuck near zero, a credible promise to catch up raises expected inflation temporarily, lowering real interest rates and encouraging spending now. If people doubt the promise, forcing a rapid return later may impose costs with little initial benefit. Standard inflation targets keep a practical advantage in communication: ordinary households and wage bargainers understand a 2% price objective far more readily than a nominal GDP path.
 
 ## What if the objective is total spending?
 
@@ -68,4 +68,4 @@ Give an explicit level path more weight where accumulated misses repeatedly unde
 
 Before switching, compare the alternative using the data available on each decision date, including mistaken early estimates. Announce how old misses will be treated. Forcing a return to a path nobody expected when signing their contracts can injure the very people a clearer promise was meant to protect.
 
-[Compare a shortage and a productivity gain](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) with the same £104.04 spending path. Stabilising receipts gives households very different prices under the two shocks.
+[Compare a shortage and a productivity gain](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) under inflation and nominal spending targets. Stabilising total receipts gives households very different prices under the two shocks.
