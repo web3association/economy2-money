@@ -77,7 +77,7 @@ Demurrage has different strengths. It requires no periodic valuation of illiquid
 
 ## How does the test adapt to a Web3 network coin?
 
-Where a [Web3 network coin](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage) serves as shared money or governs a network, replace "growth in total net wealth" with growth in total coin supply (for example, net issuance paid to validators or a treasury) when testing whether a passive holder's share of the coin supply grows:
+Where a [Web3 network coin](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage) serves as shared money, secures a network or governs one, replace "growth in total net wealth" with growth in total coin supply (for example, net issuance paid to validators or a treasury) when testing whether a passive holder's share of the coin supply grows:
 
 **Smallest coin charge = net passive holding or staking reward − operator and custody costs − growth in total coin supply**
 

@@ -118,7 +118,7 @@ Often it can start without one. In [mutual credit](../alternative-systems-of-exc
 
 ## Does a network need its own money?
 
-No. A network can record payments in another currency, such as pounds. If its own coin becomes [shared money](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage), check whether large holders can dictate terms or gain a growing share at little risk, even when fees cover the bills. A holding charge on the coin does not apply to other money on the same network unless that money's rules include it. If both charges apply, the [receipts go to separate treasuries](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#which-treasury-receives-the-charge).
+No. A network can record payments in another currency, such as pounds. If its own coin becomes [shared money](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage), check whether large holders can dictate terms or gain a growing share at little risk, even when fees cover the bills. Check a coin used only to secure the network for the same low-risk gain. A holding charge on the coin does not apply to other money on the same network unless that money's rules include it. If both charges apply, the [receipts go to separate treasuries](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#which-treasury-receives-the-charge).
 
 ## What would change the recommendations?
 

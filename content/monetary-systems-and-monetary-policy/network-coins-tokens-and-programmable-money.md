@@ -31,7 +31,7 @@ The [network treasury](../demurrage/what-should-happen-to-the-proceeds.md#what-s
 
 ## When should a coin carry demurrage?
 
-Start with what the coin does. A network can record payments in another issuer's currency and charge a fee for using space. It may have no reason to create money of its own. A bond that an operator must forfeit for breaking the rules can serve a specific purpose without ever becoming a currency.
+Start with what the coin does. A network can record payments in another issuer's currency and charge a fee for using space. It may have no reason to create money of its own. A bond that an operator must forfeit for breaking the rules can serve a specific purpose without ever becoming a currency. For a coin used only in that way, change the terms of entry, rewards and control first. Charge for holding it only if [a low-risk gain from ownership](../demurrage/how-should-the-rate-be-set.md#how-does-the-test-adapt-to-a-web3-network-coin) survives those changes.
 
 Now suppose traders need the same coin to settle bills and it can also be used to direct the network. A few owners can keep a large share indefinitely while other people pay enough in fees to run an excellent service. Even free transfers leave that ownership intact. For shared money, [apply a predictable holding charge](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) where it curbs that advantage at reasonable cost while protecting privacy and emergency balances. Use the receipts for the network. If traders can settle in other money just as easily, check whether the remaining holders still have that power before continuing the charge. Decide separately whether scarce capacity needs a usage fee and whether the voting rules give owners too much power.
 
