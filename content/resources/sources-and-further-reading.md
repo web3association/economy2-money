@@ -38,6 +38,18 @@ A description of a design being piloted by Grassroots Economics. It explains how
 
 A systematic review of public health outcomes. The reported social benefits and limits of the evidence help explain [what to measure in a time bank](../alternative-systems-of-exchange/time-banks-and-labour-credits.md).
 
+[**Residual Barter Networks and Macro-Economic Stability: Switzerland's Wirtschaftsring**](https://base.socioeco.org/docs/stodder_wir_paper2009.pdf) **(2007), James Stodder**
+
+Follows the Swiss WIR network's credits and turnover over several decades. It finds that members used WIR more when the wider economy weakened. It also records the fall in turnover after 1993 and the discounts at which unwanted credits were sold. The link is to a working paper version. Compare [the limits of mutual credit](../alternative-systems-of-exchange/mutual-credit.md).
+
+[**From an Idea of a Scalable Working Model: Merging Economic Benefits with Social Values in Sardex**](https://researchonline.lse.ac.uk/id/eprint/68262/) **(2017), Giuseppe Littera, Laura Sartori, Paolo Dini and Panayotis Antoniadis**
+
+Explains the fees, brokers, credit limits and tax treatment behind Sardinia's mutual credit network. Littera is one of its founders, so read it as an informed insider's account alongside [the evidence from other systems](../evidence-and-open-questions/alternative-systems-of-exchange-in-practice.md).
+
+[**The Rise and Fall of the Bristol Pound**](https://jyx.jyu.fi/jyx/Record/jyx_123456789_108638) **(2025), Marcus Petz and Diana Finch**
+
+Examines why a local currency fully backed by sterling and accepted for council tax still closed. Finch was its managing director. Useful for separating [confidence in a currency from a reason to use it](../evidence-and-open-questions/alternative-systems-of-exchange-in-practice.md).
+
 ## Interest, prices and debt
 
 [**The Theory of Interest**](https://www.econlib.org/library/YPDBooks/Fisher/fshToI.html?chapter_num=25) **(1930), Irving Fisher**
@@ -80,6 +92,10 @@ Develops the argument that compound claims put pressure on economies to expand. 
 
 Examines what happens when spent interest returns to interest-bearing accounts. Compare [Richters and Siemoneit on the stability of monetary growth models](https://www.econstor.eu/bitstream/10419/144750/1/863731139.pdf#page=2) with the [bank and bakery payment cycle](../prices-debt-and-monetary-stability/does-interest-require-economic-growth.md).
 
+[**Indebted Demand**](https://www.nber.org/papers/w26940) **(2020), Atif Mian, Ludwig Straub and Amir Sufi**
+
+A model in which rising inequality lowers interest rates and draws households into debts that later hold back spending. It offers [an explanation of recurring weak demand](../evidence-and-open-questions/production-purchasing-power-and-economic-growth.md) that does not depend on Douglas's account of prices.
+
 ## The distribution of purchasing power
 
 [**The Core of the Core of Douglas' A+B Theorem**](https://www.socred.org/s-c-action/social-credit-views/the-a-b-theorem/the-core-of-the-core-of-douglas-a-b-theorem-and-hence-of-social-credit-s-economic-diagnosis) **(2014), Oliver Heydorn**
@@ -93,6 +109,10 @@ Develops the case for [sharing the gains from inherited knowledge and cooperatio
 [**The Price Effects of Cash Versus In-Kind Transfers**](https://academic.oup.com/restud/article-abstract/86/1/240/4962153) **(2019), Jesse M. Cunha, Giacomo De Giorgi and Seema Jayachandran**
 
 Villages in Mexico received food deliveries, cash or neither. Follow [the effect of adding goods to local supply](../alternative-systems-of-exchange/sharing-gifts-and-direct-provision.md) and ask [whether a rise in spending draws in more goods](../the-distribution-of-purchasing-power/can-production-outgrow-purchasing-power.md). The [2011 working paper](https://www.nber.org/papers/w17456) and this journal article report the same experiment. Compare [a separate cash transfer experiment in Kenya](https://www.nber.org/papers/w26600).
+
+[**Deciphering the Fall and Rise in the Net Capital Share**](https://www.brookings.edu/articles/deciphering-the-fall-and-rise-in-the-net-capital-share) **(2015), Matthew Rognlie**
+
+Finds that housing accounts for the long-run rise in capital's share of income in seven large economies once depreciation is deducted. Compare [Karabarbounis and Neiman on cheaper investment goods](https://www.nber.org/papers/w19136) when asking [how much automation has already shifted income from workers to owners](../evidence-and-open-questions/dividends-income-support-and-automation.md).
 
 ## Monetary systems and monetary policy
 
@@ -123,6 +143,10 @@ Explains why room to cut rates, difficulties in reducing money wages and differe
 [**Monetary Policy Framework Renewal**](https://www.bankofcanada.ca/wp-content/uploads/2021/12/Monetary-Policy-Framework-Renewal-December-2021.pdf#page=36) **(2021), Bank of Canada**
 
 Compares objectives for prices, employment and nominal income. [Garín, Lester and Sims](https://www.nber.org/papers/w21420) test how alternative rules perform in a model with slow price and wage adjustment. Compare [the policy objectives in the same report](https://www.bankofcanada.ca/wp-content/uploads/2021/12/Monetary-Policy-Framework-Renewal-December-2021.pdf#page=34) on [a common shock](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) before applying the Canadian judgement elsewhere. Use the [missed target example](../monetary-systems-and-monetary-policy/price-stability-inflation-and-nominal-spending-targets.md) to compare the paths each rule would ask policymakers to pursue.
+
+[**Full Reserve Banking: More "Cranks" Than "Brave Heretics"**](https://eprints.whiterose.ac.uk/id/eprint/103348/) **(2016), Giuseppe Fontana and Malcolm Sawyer**
+
+A critical account of full-reserve proposals, covering shadow banking, near-moneys and the risk of holding back spending. Read it against the [case for securing payments](../evidence-and-open-questions/monetary-reform-and-the-security-of-payments.md).
 
 ## Holding charges and the ability to wait
 
@@ -158,11 +182,19 @@ Examines how far banks passed negative policy rates on to borrowers and deposito
 
 Working paper comparing Danish depositors facing negative rates at different times. [Asset switching and estimated spending](../demurrage/monetary-demand-velocity-and-avoidance.md) help distinguish changes in bank balances from new orders. The [comparison of Danish and Dutch savers](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) follows deposits across banks and examines how consumption was estimated. Compare [German evidence on fees and corporate deposits](https://www.bundesbank.de/en/publications/research/research-brief/2023-56-negative-interest-rate-policy-665708).
 
+[**Negative Nominal Interest Rates and the Bank Lending Channel**](https://restud.com/negative-nominal-interest-rates-and-the-bank-lending-channel) **(2024), Gauti Eggertsson, Ragnar Juelsrud, Lawrence Summers and Ella Getz Wold**
+
+Uses Swedish lending rates to show how policy cuts lost much of their effect on borrowers once deposit rates stopped falling. Compare its findings with the more favourable European Central Bank review above and ask [which effects a charge on every balance would share](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md).
+
 [**The Rate of Return on Everything, 1870–2015**](https://fraser.stlouisfed.org/files/docs/historical/frbsf/workingpapers/frbsf_wp2017-25.pdf) **(2017), Òscar Jordà, Katharina Knoll, Dmitry Kuvshinov, Moritz Schularick and Alan M. Taylor**
 
 Compares returns on bills, bonds, shares and housing with growth across advanced economies. Safe returns were below growth on average but above it for long periods. Use it with [the test of who gains today](../demurrage/where-can-people-earn-a-low-risk-return-today.md). It does not measure what any owner kept after tax and spending.
 
 ## Demurrage in practice
+
+[**The Bracteate as Economic Idea and Monetary Instrument**](https://www.ifn.se/media/3hmbs0fi/wp973.pdf) **(2013), Roger Svensson**
+
+Explains how medieval rulers withdrew coins and charged for replacing them, how people avoided the fee and why the practice ended. It provides [a much older case of a recurring charge on money](../evidence-and-open-questions/the-history-of-demurrage.md#was-medieval-recoinage-an-early-form-of-demurrage).
 
 [**Stamp Scrip**](https://userpage.fu-berlin.de/~roehrigw/fisher/) **(1933), Irving Fisher**
 
@@ -193,6 +225,10 @@ A community-maintained account of a currency based on Bitcoin that directs a hol
 [**The Labor Market Impacts of Universal and Permanent Cash Transfers**](https://pubs.aeaweb.org/doi/abs/10.1257/pol.20190299) **(2022), Damon Jones and Ioana Marinescu**
 
 Compares Alaska's employment with other US states after the introduction of its annual dividend. Read [how the fund is financed](https://apfc.org/the-fund/fund-structure/) before applying the result to [a newly established fund](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-can-a-wealth-fund-promise).
+
+[**Universal Basic Income: Short-Term Results from a Long-Term Experiment in Kenya**](https://conference.nber.org/conf_papers/f192616.pdf) **(2023), Abhijit Banerjee, Michael Faye, Alan Krueger, Paul Niehaus and Tavneet Suri**
+
+Compares a 12-year promise of monthly payments with two years of payments and a single lump sum. The results help separate [the value of a dependable income from the value of receiving enough to invest](../evidence-and-open-questions/dividends-income-support-and-automation.md).
 
 [**The Employment Effects of a Guaranteed Income**](https://academic.oup.com/qje/article/141/4/2675/8761769) **(2026), Eva Vivalt and colleagues**
 

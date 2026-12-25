@@ -60,7 +60,7 @@ The indexed contract covers more power than the worker needs. It also changes th
 
 A borrower owing 1,000 kilowatt-hours and earning pounds faces the reverse exposure. A doubling of the price doubles the pounds needed to settle. A generator able to deliver the promised output may prefer that debt because its production matches the obligation.
 
-Computing credits face an even steeper structural trend than volatile electricity prices: **rapid hardware obsolescence and falling inference costs**. Because computing cost per unit of capability has historically fallen by orders of magnitude every few years, a credit denominated in a fixed computing task or an hour on a named chip steadily loses general purchasing power against housing, food and human care—making it even less suitable as a long-term store of value or general unit of account.
+Computing credits face a further problem: the price of a given level of performance can fall very quickly. [Epoch AI found](https://epoch.ai/data-insights/llm-inference-price-trends) that the price of reaching a fixed score on AI tests had fallen by between 9 and 900 times a year, depending on the test, and cautioned that the fastest falls might not last. A credit for a fixed computing task, or for an hour on a named chip, could steadily buy less housing, food and human care. That makes it a poor long-term store of value or general unit of account.
 
 ## Unequal access and dependence on providers
 

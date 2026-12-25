@@ -16,7 +16,7 @@ Superintelligence raises the stakes. It can manage payments, credit and investme
 * People can save for future needs without taking unsuitable risks.
 * Individuals and organisations can finance worthwhile activities on reasonable terms.
 * People can refuse unreasonable terms even when they have less time to wait than the other party.
-* Keeping money cheaply and reinvesting low-risk returns after costs and spending gives no one a permanent advantage in acquiring a growing share of wealth.
+* Keeping money cheaply and reinvesting low-risk returns, after tax and costs, gives no one a permanent advantage in acquiring a growing share of wealth.
 * No small group gains lasting economic or political control through owning, issuing or managing money.
 * Payments and finance remain dependable through crises and changes in production, demand and technology.
 * People have financial privacy and can challenge decisions by issuers, lenders and payment providers.

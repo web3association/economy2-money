@@ -41,7 +41,7 @@ A £100,000 interest-only loan at 2% needs £2,000 a year until maturity. The sa
 | 2021 | $18.21tn | $12.70tn | $25.30tn |
 | 2024 | $20.20tn | $13.74tn | $31.62tn |
 
-These figures are year-end loans and debt securities in trillions of current US dollars. They use the Federal Reserve's [Financial Accounts, table D.3, March 2025 release](https://www.federalreserve.gov/releases/z1/20250313/html/d3.htm). The [household sector](https://www.federalreserve.gov/releases/z1/20250313/html/l101.htm) includes non-profit organisations. These totals can rise with prices, population, asset values or larger loans per borrower. Because US nominal gross domestic product roughly doubled between 2007 and 2024, household debt fell substantially as a share of national income even as its dollar total rose, whereas federal debt rose steeply both in dollars and as a share of income.
+These figures are year-end loans and debt securities in trillions of current US dollars. They use the Federal Reserve's [Financial Accounts, table D.3, March 2025 release](https://www.federalreserve.gov/releases/z1/20250313/html/d3.htm). The [household sector](https://www.federalreserve.gov/releases/z1/20250313/html/l101.htm) includes non-profit organisations. These totals can rise with prices, population, asset values or larger loans per borrower. [US output measured in current dollars](https://fred.stlouisfed.org/series/GDPA) roughly doubled between 2007 and 2024, from $14.5 trillion to $29.3 trillion. Household debt therefore fell from about 99% to 69% of annual output even as its dollar total rose. Federal debt rose from about 42% to 108%.
 
 | Fourth quarter | Household payments as a share of disposable income | Change since 2007 in percentage points |
 | --- | ---: | ---: |

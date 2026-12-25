@@ -157,6 +157,19 @@ The case for charging actual balances depends on what those differences achieve.
 
 ## Which part caused an improvement?
 
-Any trial or policy review must separate three distinct mechanisms: the **transfer** (who pays and who receives), the **holding incentive** (charging live time-weighted balances rather than fixed historical assessments) and the **service purchased** (what the receipts buy compared with funding the same work from an existing budget). Fix comparison bills in advance so participants cannot game opening dates, publish any outside top-up funding separately and verify that a successful repair actually establishes [how best to finance it](money-as-a-shared-resource.md).
+A trial needs to separate three things: the **transfer** (who pays and who receives), the **holding incentive** (charging the balances people actually keep) and the **service** the proceeds buy.
 
-The [trial design page](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md) works through the full four-arm comparison, and [the bakery model](../evidence-and-open-questions/modelling-alternative-monetary-systems.md#does-a-charge-produce-another-loaf) shows why identical £10 transfers can still yield different output depending on who finances extra production.
+Start with the same participants, balances, trading opportunities, dates and access to borrowing. For the first comparison keep the stock fixed, all balances covered at one rate and costs separately recorded.
+
+1. Leave the payment arrangements unchanged.
+2. Fix each bill using balances recorded before the choice to pay or wait. Divide the proceeds equally. Participants now experience a transfer, with no further saving from reducing the time they hold money.
+3. Charge on the balances actually held over time and divide the same total equally. Compare payment dates, offers, completed orders and financial distress with the second arrangement.
+4. Change only the use of the proceeds. For instance, commission the bridge repair under both collection rules. Compare with financing the same repair through an existing budget and identify the work displaced there.
+
+For a recurring trial, a bill based on each new month's opening balance would itself reward moving funds before that date. Fix the comparison bills in advance for the trial and protect participants who cannot pay. Replay earlier payment histories with consent to identify how much the rules alone would have changed bills. That calculation cannot reveal what people would have chosen under a different rule.
+
+If holders leave, exemptions expand or the stock changes, the totals can diverge. Publish the difference. A sponsor topping up one group's dividend has supplied additional funds. Include that cost or compare what each arrangement can actually afford. Measure the benefit of the transfer, the incentive to move a balance and the quality of any service separately. A successful repair makes a case for fixing the bridge. It leaves open [how best to finance it](money-as-a-shared-resource.md).
+
+The [trial design page](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#what-exactly-is-being-compared) works through the first three arrangements with figures and adds a group given faster invoice settlement, a practical alternative to a charge. It leaves the use of the proceeds to this fourth comparison.
+
+In [a comparison with fixed contributions](../evidence-and-open-questions/modelling-alternative-monetary-systems.md#does-a-charge-produce-another-loaf), the same £10 reaches households under both rules. Changing the incentive to order early matters only if someone will finance and accept the extra batch.

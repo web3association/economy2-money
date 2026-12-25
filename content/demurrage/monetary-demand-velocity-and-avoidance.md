@@ -16,7 +16,7 @@ Paying a supplier, financing new equipment or committing funds to a lending pool
 | --- | --- | --- |
 | New equipment, working capital or productive loans | Intended response | Expands real productive capacity and relieves credit bottlenecks |
 | Existing land and housing | Potentially harmful | Bids up land prices and worsens exclusion unless land rents are collected separately |
-| Listed equities and financial assets | Mixed | Raises asset valuations for existing owners without necessarily funding new investment (in the Danish negative-rate study below, roughly a third of deposit outflows went into shares) |
+| Listed equities and financial assets | Mixed | Raises asset valuations for existing owners without necessarily funding new investment (a Danish study of negative rates estimated higher share holdings alongside lower deposits, with [a wide margin of uncertainty](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md)) |
 | Foreign currencies, gold, uncharged stablecoins or crypto | Avoidance / flight | Drains domestic currency demand, weakens the exchange rate and can raise import prices |
 
 The boundary between higher circulation and currency flight turns on **Gresham's law versus Thiers' law**. Where taxes, rents and contracts require sellers to accept the charged currency at par, holders spend it first and hoard uncharged assets—raising velocity (Gresham's law). Where sellers are free to quote prices in an uncharged unit or refuse the charged currency, people abandon it altogether (Thiers' law).
