@@ -4,7 +4,7 @@ description: "How to protect essential balances and judge whether a lower rate p
 
 # Exemptions, thresholds and reduced rates
 
-**Protect essential reserves with an allowance or an equal payment to each person. Offer a lower rate only where it buys a service worth more than the receipts given up.** These are separate decisions. The best protection for a household need have little in common with the best way to buy a lending service.
+**Protect essential reserves with an allowance or an equal payment to each person. Offer a lower rate only where it buys a service worth more than the receipts given up, and set the standard rate high enough that the lower rate still stops a passive owner's share growing.** Protecting households and rewarding a service are separate decisions. The best protection for a household need have little in common with the best way to buy a lending service.
 
 A family needs £1,000 available in case the boiler fails. A landlord has £1,000 waiting for the next investment. At 5% a year both pay £50 if they keep the balance for a year. The landlord can move into another asset. The family may be unable to risk a delay in getting the money back. A single rate treats them alike and makes the bill easy to verify. Anything else needs a reason that survives the cost of checking claims.
 
@@ -75,7 +75,7 @@ On a fixed ledger where every unit remains covered, selling to someone else cann
 
 ## Does a useful service justify a lower rate?
 
-The community might accept less revenue in exchange for a service. A reserve of £1,000 charged at 2% instead of 5% saves its provider £30 a year. If it produces £1,000 of extra year-long lending and the whole saving reaches borrowers, borrowing costs could fall by three percentage points. If the provider makes the same loans on the same terms, it keeps the £30.
+Being able to charge less for useful activity is one of demurrage's strengths. The community might accept less revenue in exchange for a service. A reserve of £1,000 charged at 2% instead of 5% saves its provider £30 a year. If it produces £1,000 of extra year-long lending and the whole saving reaches borrowers, borrowing costs could fall by three percentage points. If the provider makes the same loans on the same terms, it keeps the £30.
 
 An unused promise to lend can itself have value. A bakery may keep employing people because it knows it can draw £1,000 if the mill pays late. Test whether the funds are really available when several firms draw at once, what the contract allows the provider to refuse and how much the bakery would pay for the commitment. A zero draw in a quiet year says little about its reliability.
 
@@ -98,9 +98,11 @@ Suppose a provider commits 10,000 units for a year. After paying for the work, i
 | Service at 4% | 400 | 400 | 0 |
 | Service at 3% | 400 | 300 | +100 |
 
-Even at the full rate the service saves the owner 400 relative to leaving the money idle. The two-point discount turns that advantage into a positive return. At 4% the owner can preserve the balance indefinitely on these terms. At 3%, repeating the arrangement and reinvesting at the same rate grows 10,000 to about 12,202 in 20 years. Follow who pays those fees and whether the same opportunity can continue as more people enter.
+Even at the full rate the service saves the owner 400 relative to leaving the money idle. At a 5% standard rate, the two-point discount turns that advantage into a positive return. At 4% the owner can preserve the balance indefinitely on these terms. At 3%, repeating the arrangement and reinvesting at the same rate grows 10,000 to about 12,202 in 20 years. Follow who pays those fees and whether the same opportunity can continue as more people enter.
 
-**A low-risk position that lets a passive owner's share of total wealth keep growing is a design failure.** Here total wealth is constant, so any positive return raises the share. If total wealth grew by 1% a year, the owner could keep 1% without gaining on everyone else. The [method for setting the rate](how-should-the-rate-be-set.md#what-is-the-test) applies the same test to the whole charge.
+The discount can stay if the standard rate allows for it. Raise the standard rate to 6% and the same two points leave the provider paying 4%. An idle balance now loses 600 and the provider breaks even, so the service is worth 600 to the owner without letting the balance grow. [Set the reduced rate first](how-should-the-rate-be-set.md#what-if-some-balances-pay-a-reduced-rate), then the standard rate above it.
+
+**A low-risk position that lets a passive owner's share of total wealth keep growing is a design failure.** Here total wealth is constant, so any positive return raises the share. If total wealth grew by 1% a year, the owner could keep 1% without gaining on everyone else. The [method for setting the rate](how-should-the-rate-be-set.md#what-is-the-test) applies the same test to the lowest rate an owner can reach.
 
 A year without a loss is insufficient to show that a position is low-risk. Separate payment for work, the cost of giving up access and the possibility of losing principal. Test what remains on the best terms a large owner can get.
 
@@ -114,7 +116,7 @@ The service can still be worth rewarding. If a provider needs 150 units to keep 
 
 Follow the [actual coins and the loan claim](which-balances-are-charged-and-who-pays.md#where-does-a-loan-leave-the-charge). Once the borrower spends the coins the next holder pays the charge on them. Any reduction of the amount owed to the lender is a contract term. It produces no second receipt for the treasury. A contractual reduction that makes lending just as costly as keeping the money can remove the incentive to lend.
 
-**Combined reductions.** Suppose a stake earns a one-point reduction and using its receipt as collateral earns another. Together they turn 5% into 3%. If the same owner still earns 4% after costs and can exit at face value, the last row of the table applies. Check the owner's combined position across contracts, including the cost of financing and the loss if both commitments are called. Cap the total reduction on the underlying balance. Paying for a verified service directly can be simpler than classifying every combination.
+**Combined reductions.** Suppose a stake earns a one-point reduction and using its receipt as collateral earns another. Together they turn 5% into 3%. If the same owner still earns 4% after costs and can exit at face value, the last row of the table applies. Check the owner's combined position across contracts, including the cost of financing and the loss if both commitments are called. Cap the total reduction on the underlying balance so that the lowest combined rate still passes the test. Paying for a verified service directly can be simpler than classifying every combination.
 
 ## Should public services require a balance?
 
@@ -124,6 +126,6 @@ For a real risk, such as failure to return rented equipment, estimate the loss a
 
 Keep access to essential services independent of supporting demand for a currency. A need for revenue gives the issuer no special claim to a household's emergency reserve. The [Tax documentation](https://tax.economy2.org/non-distortionary-taxes/public-services-and-collateral-in-the-currency) considers a wider deposit proposal. Test the currency with voluntary balances alone.
 
-[Check a household's ability to save for a future bill](../saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md#what-will-alice-need-to-buy-in-five-years) under the proposed rate. Compare a simple allowance and a funded payment before adding categories. Offer a reduction for a service only where its additional value justifies the cost, including verifying claims and tying up funds.
+[Check a household's ability to save for a future bill](../saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md#what-will-alice-need-to-buy-in-five-years) under the proposed rate. Compare a simple allowance and a funded payment before adding categories. Offer a reduction for a service only where its additional value justifies the cost, including verifying claims, tying up funds and the higher standard rate everyone else pays.
 
 [Follow a claim for 100 when only 80 can be withdrawn](../choosing-a-monetary-system/should-people-be-required-to-hold-money.md). The priority of competing claims and a guarantee determine whether the claimant, the holder or someone else must cover the remaining 20.

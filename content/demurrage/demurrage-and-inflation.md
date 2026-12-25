@@ -21,6 +21,7 @@ A deduction is a decision about balances. To work out its effect on prices we al
 | What happens to a £1,000 debt? | The borrower still owes £1,000 unless the contract says otherwise | The borrower still owes £1,000, which buys less |
 | What happens to a fixed wage? | It buys the same until the worker keeps part of it | It buys less every month until it is renegotiated |
 | Can interest cancel it? | Only if someone pays a reward on the covered balance | Yes, if the rate keeps up with prices |
+| Can useful activity cost less? | Yes, a [reduced rate](exemptions-thresholds-and-reduced-rates.md) can reward it | No, every pound held loses the same. Someone has to pay a reward on top |
 | How predictable is it? | The rate can be set a year ahead | Actual inflation can differ widely from the target |
 
 ## Which inflation rate costs a saver as much as a charge?
@@ -48,7 +49,7 @@ Call the fraction deducted d and the increase in what each remaining pound can b
 
 Where prices are rising quickly, a charge may be unnecessary. UK inflation of 3.6% in the year to November 2026 [cost holders of idle money more](where-can-people-earn-a-low-risk-return-today.md#what-do-safe-assets-return) than the test for a passive advantage requires. Adding a charge then would take more from savers for little gain.
 
-Relying on inflation has three drawbacks. It cuts the value of wages and pensions that are slow to adjust. It moves wealth from lenders to borrowers whether or not either has more need. It is a side effect of other decisions, so the cost of holding money can vanish when prices settle. Stable prices with a known charge give the same incentive without disturbing every contract.
+Relying on inflation has four drawbacks. It cuts the value of wages and pensions that are slow to adjust. It moves wealth from lenders to borrowers whether or not either has more need. It is a side effect of other decisions, so the cost of holding money can vanish when prices settle. It also takes the same from every pound held, so it cannot charge less for a balance that supplies a useful service. Stable prices with a known charge give the same incentive without disturbing every contract.
 
 The strongest reply is that modest inflation helps pay to adjust when employers avoid cutting it, and leaves room to lower interest rates in a downturn. Demurrage answers the second half of that reply directly: a holding charge that covers cash and close substitutes removes the zero lower bound, letting nominal and real interest rates fall below zero during a severe slump without requiring continuous 2–4% inflation in normal times. Downward nominal wage rigidity remains an advantage for modest inflation. [Compare a lower charge with modest inflation](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#could-a-smaller-charge-make-inflation-equally-attractive) before choosing. The two can leave a saver with the same purchasing power.
 
@@ -68,4 +69,4 @@ If she pays a supplier, the supplier now holds the money. With a fixed stock and
 
 Expected inflation can also lead people to spend sooner or move into other assets. The two differ when expectations change. A charge continues at its announced rate if people expect prices to fall. An inflation target can lose its effect at that point.
 
-A standing charge separates the cost of keeping a balance from how many units the issuer needs to supply. It can continue when the supply is unchanged, expanding or contracting. Its intended benefit for exchange is [steadier spending through changing conditions](monetary-demand-velocity-and-avoidance.md#what-would-stabilise-exchange). The rule can make the deduction predictable. It cannot guarantee a particular level or stability of spending.
+A standing charge separates the cost of keeping a balance from how many units the issuer needs to supply. It can continue when the supply is unchanged, expanding or contracting, so the issuer can respond in either direction if the charge itself moves prices. Relying on inflation removes that choice, because the cost lasts only while prices keep rising. The charge's intended benefit for exchange is [steadier spending through changing conditions](monetary-demand-velocity-and-avoidance.md#what-would-stabilise-exchange). The rule can make the deduction predictable. It cannot guarantee a particular level or stability of spending.

@@ -52,11 +52,11 @@ When cheaper production cuts the price of a loaf, a family on the same income ca
 
 ## Should ordinary money carry a charge?
 
-Only where owners would otherwise gain a growing share of wealth without work or much risk, or where a very large balance gives lasting power over others. End protected returns first. In the UK in late 2026, prices are rising by 3.6% a year and idle money already loses value, so [a charge on sterling would add little](../demurrage/where-can-people-earn-a-low-risk-return-today.md). The case is stronger with stable or falling prices. Then [set the lowest rate that works](../demurrage/how-should-the-rate-be-set.md) and protect [emergency reserves](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-only-small-holders-still-pay).
+Only where owners would otherwise gain a growing share of wealth without work or much risk, or where a very large balance gives lasting power over others. End protected returns first. In the UK in late 2026, prices are rising by 3.6% a year and idle money already loses value, so [a charge on sterling would add little](../demurrage/where-can-people-earn-a-low-risk-return-today.md). The case is stronger with stable or falling prices. Then [set the lowest rate that works](../demurrage/how-should-the-rate-be-set.md), even [after any discount for a useful service](../demurrage/how-should-the-rate-be-set.md#what-if-some-balances-pay-a-reduced-rate), and protect [emergency reserves](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-only-small-holders-still-pay).
 
 ## Isn't demurrage just inflation by another name?
 
-Both can reduce what a saved balance buys. A 5% deduction at stable prices leaves enough for 95 of the original 100 baskets. With the balance untouched, it takes a price rise of about 5.263% to do that. Inflation also reduces what a future fixed payment will buy. [The two treat wages and debts differently](../demurrage/demurrage-and-inflation.md).
+Both can reduce what a saved balance buys. A 5% deduction at stable prices leaves enough for 95 of the original 100 baskets. With the balance untouched, it takes a price rise of about 5.263% to do that. Inflation also reduces what a future fixed payment will buy. A charge can be lower for people who supply a useful service, and it can continue whether prices rise, fall or stay level. [The two treat wages and debts differently](../demurrage/demurrage-and-inflation.md).
 
 ## Would a holding charge stop people saving?
 

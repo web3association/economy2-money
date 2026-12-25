@@ -4,7 +4,7 @@ description: "How to work out the smallest charge that stops a passive owner's s
 
 # How should the rate be set?
 
-**Set the lowest rate at which a passive owner's share of total net wealth stops growing.** If that rate is zero, this reason for charging has gone. Going further, to shrink a share someone already holds, needs a separate reason: that the balance gives its owner power over other people.
+**Set the lowest rate at which a passive owner's share of total net wealth stops growing.** If some balances pay a [reduced rate](#what-if-some-balances-pay-a-reduced-rate) for supplying a useful service, the reduced rate has to pass this test and the standard rate sits above it. If the smallest charge is zero, this reason for charging has gone. Going further, to shrink a share someone already holds, needs a separate reason: that the balance gives its owner power over other people.
 
 ## What is the test?
 
@@ -31,6 +31,25 @@ A holder has £40,000, no debt and no other assets. Other customers' fees fund a
 Fixed costs matter less to a larger owner. If the £200 fee stays the same on £80,000, it costs 0.25% and the smallest charge becomes 2.25%. Run the calculation for several sizes of holding. [Deduct debts on both sides](../saving-liquidity-and-interest/compound-interest-and-the-accumulation-of-wealth.md#does-a-larger-claim-mean-a-larger-share-of-wealth) when measuring shares.
 
 The [comparison of UK assets](where-can-people-earn-a-low-risk-return-today.md) applies the same test to figures from late 2026. For idle sterling the result is zero, because inflation already costs the holder more than the test requires.
+
+## What if some balances pay a reduced rate?
+
+A community can reward people for supplying a useful service, such as keeping funds ready for borrowers, by charging their balances less. **Set the reduced rate at the smallest charge that passes the test. Then set the standard rate above it by the reduction needed to attract the service.** The service is rewarded and a passive share still stops growing.
+
+Return to the holder with £40,000, whose smallest charge was 2%. Suppose supplying the service takes one percentage point off the rate. The last two columns show what the holder finishes the year with.
+
+| Standard and reduced rates | Without the service | With the service |
+| --- | ---: | ---: |
+| 2%, reduced to 1% | £40,200 (10%) | £40,600 (10.1%) |
+| 3%, reduced to 2% | £39,800 (9.9%) | £40,200 (10%) |
+
+The percentages are the holder's share of total net wealth, which was 10% at the start.
+
+The service is worth an extra £400 to the holder in both rows. With a 2% standard rate the reduction hands back part of the advantage. With 3% the holder keeps the same incentive and gains no share.
+
+The higher standard rate has a cost. The family keeping £1,000 now pays £30 a year instead of £20. Make the gap no larger than the service needs, compare it with [paying for the service directly](exemptions-thresholds-and-reduced-rates.md#does-a-useful-service-justify-a-lower-rate) and protect essential reserves first. Shrinking the passive return lowers both rates. If the reward fell from 3% to 2%, the reduced rate could be 1% and the standard rate 2%.
+
+Test the lowest rate an owner can reach by combining every reduction. A protected amount for each person is different. It is capped, so it does little for a large owner.
 
 ## What if prices change?
 
@@ -64,6 +83,8 @@ Where a [Web3 network coin](../monetary-systems-and-monetary-policy/network-coin
 
 If new coins are issued at 3% a year and passive delegated stakers capture 3% after fees, their share of the coin supply stays flat (though non-stakers dilute); if passive stakers capture 4% after fees while supply grows 3%, a 1% gap compounds their share even before asking whether an unchanged dominant stake confers lasting governance control.
 
+The result is the lowest rate any holder should be able to reach. If staking or another useful service earns a [reduced rate](#what-if-some-balances-pay-a-reduced-rate), set the standard rate above it. With a 1% smallest charge and a two-point reduction for staking, the standard rate is 3%.
+
 ## When should the rate go further?
 
 The smallest charge stops a share growing. It leaves an existing share in place. Someone with 40% of the money could keep 40%.
@@ -86,7 +107,7 @@ The 5% used in many examples here makes the arithmetic easy to follow. It is not
 
 State the rate per year and accrue it [over time](stamped-money-holding-charges-and-transaction-fees.md). Publish the review dates, the evidence used, the limit on any single change and who can challenge the decision. The body that sets the rate should not depend on the receipts.
 
-* **A discount leaves a passive owner gaining share.** Narrow the discount first and allow for overlapping reductions. If the gain survives at the full rate, check guarantees and the source of the reward before charging every household more.
+* **A discount leaves a passive owner gaining share.** The reduced rate is too low. Raise it to the smallest charge, allowing for overlapping reductions. If the service still needs the same incentive, raise the standard rate by as much, once you have checked what households can afford. If the gain survives at the full rate, check guarantees and the source of the reward before charging every household more.
 * **Low-risk returns or the growth in wealth change.** Repeat the calculation. Avoid reacting to one unusual year. A surge in fees may end as new providers arrive.
 * **Holding money becomes disruptive.** If people repeatedly miss essential bills, face high conversion costs or stop accepting the money, lower the rate or increase the protection for households. Protect urgent payments immediately. A larger treasury cannot compensate someone who loses access to essentials.
 * **The budget is short.** Find other revenue. A funding gap says nothing about whether passive owners are gaining.

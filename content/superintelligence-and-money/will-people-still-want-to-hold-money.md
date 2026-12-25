@@ -66,7 +66,7 @@ Paying a provider to keep a reserve available can be worthwhile even when nobody
 
 Consider 100,000 chargeable units, half providing a qualifying service. A 1% charge on all of them yields 1,000. Reducing the rate on the qualifying half to 0.4% gives 500 plus 200, or 700. The concession costs 300 at unchanged balances. Compare buying the same service for 300 directly. Allow for a smaller base without the discount, any extra costs of checking it and who would otherwise have supplied the service.
 
-If avoiding the full charge is the main reason to classify more positions as productive, the discount could grow while genuine service stays flat. [Compare rates and exemptions](../demurrage/exemptions-thresholds-and-reduced-rates.md) on the service actually added. Test a system with no charge as well.
+If avoiding the full charge is the main reason to classify more positions as productive, the discount could grow while genuine service stays flat. [Compare rates and exemptions](../demurrage/exemptions-thresholds-and-reduced-rates.md) on the service actually added. Check that the [reduced rate still stops a passive owner's share growing](../demurrage/how-should-the-rate-be-set.md#what-if-some-balances-pay-a-reduced-rate). Test a system with no charge as well.
 
 ## What determines whether demurrage remains effective?
 
