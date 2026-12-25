@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="441" viewBox="0 0 660 441" role="img" aria-labelledby="title desc">
+<title id="title">Could a charge make another oven worthwhile?</title><desc id="desc">A charge on money could lead to a new oven. Each step needs a response that can be tested.</desc>
+<rect width="660" height="441" rx="16" fill="#f1f6f3"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#163e39">
+<text x="25" y="40" text-anchor="start" font-size="23" fill="#143d35" font-weight="bold">Could a charge make another oven worthwhile?</text>
+<text x="25" y="70" text-anchor="start" font-size="18" fill="#3c5b53">Alice has £1,000. Bob expects the oven to earn £40 a year.</text>
+<text x="30" y="109" text-anchor="start" font-size="17" fill="#137359" font-weight="bold">If the proposal works</text>
+<text x="365" y="109" text-anchor="start" font-size="17" fill="#8a4f18" font-weight="bold">What could interrupt it?</text>
+<rect x="23" y="123" width="306" height="64" rx="8" fill="#d6ede4"/>
+<rect x="355" y="123" width="282" height="64" rx="8" fill="#f8e9d8"/>
+<text x="39" y="149" text-anchor="start" font-size="17" fill="#143d35" font-weight="bold">Keeping £1,000 costs £50.</text>
+<text x="370" y="149" text-anchor="start" font-size="17" fill="#8a4f18">She can hold a substitute</text>
+<text x="39" y="172" text-anchor="start" font-size="17" fill="#143d35">Alice looks for a borrower.</text>
+<text x="370" y="172" text-anchor="start" font-size="17" fill="#8a4f18">for £5 a year instead.</text>
+<path d="M329 155 L355 155" fill="none" stroke="#a98255" stroke-width="2"/>
+<path d="M176 187v13m-6 -6l6 6 6 -6" stroke="#137359" fill="none" stroke-width="2"/>
+<rect x="23" y="203" width="306" height="64" rx="8" fill="#d6ede4"/>
+<rect x="355" y="203" width="282" height="64" rx="8" fill="#f8e9d8"/>
+<text x="39" y="229" text-anchor="start" font-size="17" fill="#143d35" font-weight="bold">Several savers compete.</text>
+<text x="370" y="229" text-anchor="start" font-size="17" fill="#8a4f18">One lender controls credit</text>
+<text x="39" y="252" text-anchor="start" font-size="17" fill="#143d35">Bob gets a loan offer at 2%.</text>
+<text x="370" y="252" text-anchor="start" font-size="17" fill="#8a4f18">and keeps the saving.</text>
+<path d="M329 235 L355 235" fill="none" stroke="#a98255" stroke-width="2"/>
+<path d="M176 267v13m-6 -6l6 6 6 -6" stroke="#137359" fill="none" stroke-width="2"/>
+<rect x="23" y="283" width="306" height="64" rx="8" fill="#d6ede4"/>
+<rect x="355" y="283" width="282" height="64" rx="8" fill="#f8e9d8"/>
+<text x="39" y="309" text-anchor="start" font-size="17" fill="#143d35" font-weight="bold">The oven earns £40.</text>
+<text x="370" y="309" text-anchor="start" font-size="17" fill="#8a4f18">Fewer bread orders cut</text>
+<text x="39" y="332" text-anchor="start" font-size="17" fill="#143d35">At 2%, interest costs £20.</text>
+<text x="370" y="332" text-anchor="start" font-size="17" fill="#8a4f18">earnings to £15.</text>
+<path d="M329 315 L355 315" fill="none" stroke="#a98255" stroke-width="2"/>
+<path d="M176 347v13m-6 -6l6 6 6 -6" stroke="#137359" fill="none" stroke-width="2"/>
+<rect x="23" y="363" width="306" height="64" rx="8" fill="#d6ede4"/>
+<rect x="355" y="363" width="282" height="64" rx="8" fill="#f8e9d8"/>
+<text x="39" y="389" text-anchor="start" font-size="17" fill="#143d35" font-weight="bold">Bob adds an oven and can</text>
+<text x="370" y="389" text-anchor="start" font-size="17" fill="#8a4f18">No space is available. He</text>
+<text x="39" y="412" text-anchor="start" font-size="17" fill="#143d35">supply more bread.</text>
+<text x="370" y="412" text-anchor="start" font-size="17" fill="#8a4f18">buys an existing bakery.</text>
+<path d="M329 395 L355 395" fill="none" stroke="#a98255" stroke-width="2"/>
+</g>
+</svg>

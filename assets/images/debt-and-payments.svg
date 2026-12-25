@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="730" viewBox="0 0 660 730" role="img" aria-labelledby="title desc">
+  <title id="title">US debt outstanding and household debt service, 2005 to 2024</title>
+  <desc id="desc">End-of-year household sector, federal government and non-financial corporate debt in current US dollars. Separately, required household payments were 15.85% of disposable income in the last quarter of 2007 and 11.06% in the last quarter of 2024.</desc>
+  <rect width="660" height="730" rx="16" fill="#f3f6f3"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#163e39" text-anchor="middle">
+    <text x="25" y="36" font-size="22" fill="#163e39" font-weight="bold" text-anchor="start">US debt outstanding at year end</text>
+    <text x="25" y="62" font-size="17" fill="#38554d" text-anchor="start">Loans and debt securities in trillions of current US dollars</text>
+    <path d="M63 330H518" stroke="#bdd3ce" stroke-width="1.3"/>
+    <text x="53" y="335" font-size="15" fill="#405f56" text-anchor="end">0</text>
+    <path d="M63 255H518" stroke="#bdd3ce" stroke-width="1.3"/>
+    <text x="53" y="260" font-size="15" fill="#405f56" text-anchor="end">10</text>
+    <path d="M63 180H518" stroke="#bdd3ce" stroke-width="1.3"/>
+    <text x="53" y="185" font-size="15" fill="#405f56" text-anchor="end">20</text>
+    <path d="M63 105H518" stroke="#bdd3ce" stroke-width="1.3"/>
+    <text x="53" y="110" font-size="15" fill="#405f56" text-anchor="end">30</text>
+    <path d="M63 643H518" stroke="#bdd3ce" stroke-width="1.3"/>
+    <text x="53" y="648" font-size="15" fill="#405f56" text-anchor="end">9%</text>
+    <path d="M63 593H518" stroke="#bdd3ce" stroke-width="1.3"/>
+    <text x="53" y="598" font-size="15" fill="#405f56" text-anchor="end">11%</text>
+    <path d="M63 543H518" stroke="#bdd3ce" stroke-width="1.3"/>
+    <text x="53" y="548" font-size="15" fill="#405f56" text-anchor="end">13%</text>
+    <path d="M63 493H518" stroke="#bdd3ce" stroke-width="1.3"/>
+    <text x="53" y="498" font-size="15" fill="#405f56" text-anchor="end">15%</text>
+    <text x="63" y="354" font-size="15" fill="#405f56">2005</text>
+    <text x="63" y="667" font-size="15" fill="#405f56">2005</text>
+    <text x="182.5" y="354" font-size="15" fill="#405f56">2010</text>
+    <text x="182.5" y="667" font-size="15" fill="#405f56">2010</text>
+    <text x="302" y="354" font-size="15" fill="#405f56">2015</text>
+    <text x="302" y="667" font-size="15" fill="#405f56">2015</text>
+    <text x="421.5" y="354" font-size="15" fill="#405f56">2020</text>
+    <text x="421.5" y="667" font-size="15" fill="#405f56">2020</text>
+    <text x="517.0999999999999" y="354" font-size="15" fill="#405f56">2024</text>
+    <text x="517.0999999999999" y="667" font-size="15" fill="#405f56">2024</text>
+    <polyline fill="none" stroke="#116e65" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.7" points="63.0,239.47 86.9,229.75 110.8,222.99 134.7,223.70 158.6,224.93 182.5,226.67 206.4,227.52 230.3,228.37 254.2,226.74 278.1,226.00 302.0,224.41 325.9,221.35 349.8,217.24 373.7,213.78 397.6,209.44 421.5,205.35 445.4,193.40 469.3,184.69 493.2,180.78 517.1,178.53"/>
+    <circle cx="517.0999999999999" cy="178.53" r="5" fill="#116e65"/>
+    <text x="532" y="175.53375" font-size="16" fill="#116e65" font-weight="bold" text-anchor="start">Households</text>
+    <text x="532" y="195.53375" font-size="16" fill="#116e65" font-weight="bold" text-anchor="start">$20.20tn</text>
+    <polyline fill="none" stroke="#97502b" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.7" stroke-dasharray="8 5" points="63.0,288.36 86.9,285.25 110.8,280.01 134.7,278.05 158.6,281.06 182.5,281.82 206.4,279.30 230.3,276.24 254.2,272.77 278.1,268.69 302.0,264.13 325.9,261.97 349.8,257.83 373.7,252.56 397.6,248.11 421.5,240.26 445.4,234.75 469.3,231.14 493.2,229.30 517.1,226.94"/>
+    <circle cx="517.0999999999999" cy="226.94" r="5" fill="#97502b"/>
+    <text x="532" y="223.94174999999998" font-size="16" fill="#97502b" font-weight="bold" text-anchor="start">Companies</text>
+    <text x="532" y="243.94174999999998" font-size="16" fill="#97502b" font-weight="bold" text-anchor="start">$13.74tn</text>
+    <polyline fill="none" stroke="#3e5597" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.7" stroke-dasharray="16 4" points="63.0,288.11 86.9,286.47 110.8,284.44 134.7,274.67 158.6,263.38 182.5,251.04 206.4,242.50 230.3,233.64 254.2,227.21 278.1,221.69 302.0,216.26 325.9,209.94 349.8,205.45 373.7,196.01 397.6,187.20 421.5,152.84 445.4,140.22 469.3,128.61 493.2,108.96 517.1,92.87"/>
+    <circle cx="517.0999999999999" cy="92.87" r="5" fill="#3e5597"/>
+    <text x="532" y="89.87474999999998" font-size="16" fill="#3e5597" font-weight="bold" text-anchor="start">Federal</text>
+    <text x="532" y="109.87474999999998" font-size="16" fill="#3e5597" font-weight="bold" text-anchor="start">$31.62tn</text>
+    <polyline fill="none" stroke="#116e65" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.7" points="63.0,492.25 86.9,480.25 110.8,471.75 134.7,475.00 158.6,495.50 182.5,528.50 206.4,549.25 230.3,574.25 254.2,568.25 278.1,577.25 302.0,574.50 325.9,571.25 349.8,572.50 373.7,576.25 397.6,574.75 421.5,608.25 445.4,612.75 469.3,599.75 493.2,592.50 517.1,591.50"/>
+    <circle cx="517.0999999999999" cy="591.50" r="5" fill="#116e65"/>
+    <text x="532" y="588.5" font-size="16" fill="#116e65" font-weight="bold" text-anchor="start">2024 Q4</text>
+    <text x="532" y="608.5" font-size="16" fill="#116e65" font-weight="bold" text-anchor="start">11.06%</text>
+    <text x="25" y="399" font-size="22" fill="#163e39" font-weight="bold" text-anchor="start">US household debt service in the fourth quarter</text>
+    <text x="25" y="426" font-size="17" fill="#38554d" text-anchor="start">Required household payments as a share of disposable income</text>
+    <circle cx="110.8" cy="471.75" r="5" fill="#116e65"/>
+    <text x="177" y="459" font-size="15" fill="#116e65" font-weight="bold">15.85% in 2007</text>
+    <circle cx="445.4" cy="612.75" r="5" fill="#116e65"/>
+    <text x="425.4" y="635.75" font-size="15" fill="#116e65" font-weight="bold">10.21% in 2021</text>
+    <text x="25" y="708" font-size="15" fill="#405f56" text-anchor="start">Federal Reserve   •   Financial Accounts D.3 and Household Debt Service Ratios</text>
+  </g>
+</svg>
