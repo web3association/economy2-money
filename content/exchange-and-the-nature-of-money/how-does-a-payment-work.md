@@ -37,7 +37,7 @@ Suppose Alice starts with a £10 bank deposit and Bob's account is empty. In thi
 
 ![Bob can use the coin at once. In this card example he waits for a payout of £1.98. Two tokens can be transferred before they are redeemed for pounds.](../../assets/images/three-ways-to-pay.svg)
 
-The card system passes on the information needed to calculate what the providers owe. In a typical four-party card network—connecting Alice's bank (the **issuer**), the **card scheme**, Bob's payment processor (the **acquirer**) and Bob—fees split between the **interchange fee** paid to Alice's bank, scheme fees and the acquirer's margin. Suppose the purchase goes through, the providers settle and Bob's provider credits him after deducting a fee of 1% of the sale. Ignore every other payment and cost.
+The card system passes on the information needed to calculate what the providers owe. A typical four-party card network connects Alice's bank (the issuer), the card scheme, Bob's payment processor (the acquirer) and Bob. The fees are split between the **interchange fee** paid to Alice's bank, scheme fees and the acquirer's margin. Suppose the purchase goes through, the providers settle and Bob's provider credits him after deducting a fee of 1% of the sale. Ignore every other payment and cost.
 
 | Recipient of the original £10 of purchasing power | Amount |
 | --- | ---: |
@@ -57,7 +57,7 @@ Suppose the approval expires without a completed purchase. The bank can release 
 
 Now suppose the sale was completed and Alice later disputes it. Card payments are **pull** instructions backed by formal **chargeback** rules: under a valid claim, her provider may reimburse her and seek recovery from Bob's provider through a new payment or deduction from a later payout, leaving the original [interbank settlement](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md) final.
 
-Direct **account-to-account bank transfers** (such as UK Faster Payments, Bacs, euro SEPA transfers or US ACH)—the main route used for wages, rent and supplier invoices—work differently. They skip card schemes and merchant percentage fees, crediting Bob directly once banks settle, and they are **push** payments initiated by the payer. Because push payments lack card chargebacks, reversing an authorised transfer made to a fraudster is far harder and relies on separate reimbursement rules. See [how to protect payments from fraud](../superintelligence-and-money/how-can-people-protect-payments-from-fraud.md).
+Direct bank transfers between accounts work differently. They include UK Faster Payments and Bacs, euro SEPA transfers and US ACH, and they are the main route for wages, rent and supplier invoices. They skip card schemes and merchant percentage fees, crediting Bob directly once banks settle, and they are **push** payments initiated by the payer. Because push payments lack card chargebacks, reversing an authorised transfer made to a fraudster is far harder and relies on separate reimbursement rules. See [how to protect payments from fraud](../superintelligence-and-money/how-can-people-protect-payments-from-fraud.md).
 
 Agreeing to give buyers a remedy can encourage them to buy from unfamiliar sellers. It also creates a risk that Bob has delivered the bread and loses the proceeds. The evidence required, who decides a dispute and which provider absorbs an unrecovered refund all affect the value of that protection.
 
@@ -83,6 +83,12 @@ The payment record may be final while the issuer can still freeze future transfe
 
 Suppose Bob has to pay £2 for flour this afternoon. Cash works if the supplier takes the coin. An approved card sale paying £1.98 tomorrow leaves both a shortfall and a delay. A token payment works now if the supplier accepts the two tokens, even when redemption is expensive. Changing only the supplier's terms can reverse the ranking.
 
-For a small local purchase, immediate use, **financial privacy** and a way to pay through an outage may matter most. Compare privacy and control across the routes: **cash** is bilateral and cannot be remotely frozen, but requires physical handover; **cards and bank transfers** reveal full transaction histories to intermediaries and can be frozen or blocked under legal or provider rules; and **public-ledger tokens** avoid a bank intermediary for routing, yet record pseudonymous transfers permanently on a public ledger (often linkable to identity at exchanges) and remain freezable wherever the token issuer retains blacklist controls. For a distant order, proof of delivery and a route to recover a mistaken payment can be worth the fee. Someone who lacks a particular device, account or form of identification needs an accessible alternative. A second payment app offers little protection from an outage if it depends on the same bank, connection and approval service.
+For a small local purchase, immediate use, financial privacy and a way to pay through an outage may matter most. For a distant order, proof of delivery and a route to recover a mistaken payment can be worth the fee. Someone who lacks a particular device, account or form of identification needs an accessible alternative. A second payment app offers little protection from an outage if it depends on the same bank, connection and approval service.
+
+Privacy and control also differ between the routes:
+
+* **Cash** passes directly between two people and cannot be frozen remotely, but it has to be handed over in person.
+* **Cards and bank transfers** show intermediaries a full transaction history and can be frozen or blocked under legal or provider rules.
+* **Tokens on a public ledger** need no bank to route the payment. Transfers are recorded permanently under pseudonyms, which exchanges can often link to an identity. Some issuers can also freeze their tokens.
 
 Follow the payment through the recipient's next purchase. Count the time, the fees, any need for an advance and what each party can do when a step fails. That gives a more useful comparison than the time it takes a screen to report success.

@@ -20,7 +20,9 @@ description: "What a nation and a Web3 network should fund first, and how spendi
 
 The dividend is the better tool for spreading money. If dispersing large balances is the main reason for the charge and essential services are already secure, share the proceeds equally. Services come first where people still go without them, because £50 in cash cannot buy one household a flood defence or a court system. A tax cut deserves priority only when the tax does more harm than the unmet need.
 
-**Earmarking the receipts guarantees nothing by itself.** Suppose a service costs 5,000 units and the charge raises 4,000 for it. If the government moves 4,000 of its existing funding elsewhere, the service is no better off. The charge has paid for whatever received the money instead. Publish the service's total budget before and after the charge, and compare it with what was planned. For a nation-state with a broad tax base, "essential services first" therefore means paying receipts into the consolidated budget covering core services before creating new discretionary programmes or dividends—never leaving core services exposed to demurrage volatility. For a Web3 network with no general tax base, the spending priority below is genuinely binding.
+**Earmarking the receipts guarantees nothing by itself.** Suppose a service costs 5,000 units and the charge raises 4,000 for it. If the government moves 4,000 of its existing funding elsewhere, the service is no better off. The charge has paid for whatever received the money instead. Publish the service's total budget before and after the charge, and compare it with what was planned.
+
+For a nation-state with a broad tax base, "essential services first" therefore means paying receipts into the consolidated budget covering core services before creating new programmes or dividends. Core services should not depend on receipts that can vary. For a Web3 network with no general tax base, the spending priority below is genuinely binding.
 
 Start with the [services the nation is responsible for](https://tax.economy2.org/non-distortionary-taxes/holding-charges-on-money), such as national infrastructure, defence and the courts. Which services the national budget covers depends on how the nation and its regions divide their responsibilities.
 
@@ -157,7 +159,7 @@ The case for charging actual balances depends on what those differences achieve.
 
 ## Which part caused an improvement?
 
-A trial needs to separate three things: the **transfer** (who pays and who receives), the **holding incentive** (charging the balances people actually keep) and the **service** the proceeds buy.
+A trial needs to separate three things: the transfer (who pays and who receives), the holding incentive (charging the balances people actually keep) and the service the proceeds buy.
 
 Start with the same participants, balances, trading opportunities, dates and access to borrowing. For the first comparison keep the stock fixed, all balances covered at one rate and costs separately recorded.
 

@@ -62,7 +62,7 @@ Bringing goods in expanded local supply. Buying every food parcel from the same 
 
 ## What changes when a good can be copied freely?
 
-A tractor is **rival**: two farms cannot use the same machine on the same morning, so sharing requires scheduling, queues or backup stock. **Non-rival goods**—open-source software, public research, agricultural designs and digital tools—behave differently: one farmer using a blueprint or weather model leaves it completely intact for everyone else at negligible marginal cost. Direct, open provision avoids both rationing clashes and per-use exclusion, shifting the practical challenge from allocating scarce slots to [funding creation and ongoing maintenance](../superintelligence-and-money/paying-for-free-goods.md).
+A tractor is **rival**: two farms cannot use the same machine on the same morning, so sharing requires scheduling, queues or backup stock. **Non-rival goods** such as open-source software, public research, agricultural designs and digital tools behave differently: one farmer using a blueprint or weather model leaves it completely intact for everyone else at negligible marginal cost. Direct, open provision avoids both rationing clashes and per-use exclusion, shifting the practical challenge from allocating scarce slots to [funding creation and ongoing maintenance](../superintelligence-and-money/paying-for-free-goods.md).
 
 ## Which promises should people be able to rely on?
 

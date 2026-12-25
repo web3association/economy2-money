@@ -12,7 +12,7 @@ Both figures can follow from a 2% objective. The difference is whether people ca
 
 ## Which price matters?
 
-A consumer price index tracks the cost of a weighted collection of purchases. Central banks often watch **core inflation**—which strips out volatile food and energy prices—to judge underlying persistence, even though **headline inflation** is what households actually pay. A household spending much more than average on rent may experience a very different change. A measure of the prices of domestic output includes exports and excludes imports directly. Imported fuel can therefore affect households and domestic producers differently.
+A consumer price index tracks the cost of a weighted collection of purchases. Central banks often watch **core inflation**, which strips out volatile food and energy prices, to judge how persistent price rises are. Households pay **headline inflation**, which includes them. A household spending much more than average on rent may experience a very different change. A measure of the prices of domestic output includes exports and excludes imports directly. Imported fuel can therefore affect households and domestic producers differently.
 
 **Price stability** might mean an unchanged price level or a low and predictable rate of increase. A zero target would preserve more of the purchasing power of cash over time if achieved. A small positive target allows a firm's real wage costs to fall while money wages stay unchanged. It can also leave more room to cut nominal interest rates before people prefer holding cash. These benefits depend on how hard it is to cut wages, how often rates reach a lower limit and which other tools are available.
 

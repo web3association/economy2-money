@@ -47,7 +47,7 @@ A common token can let members earn from one project and spend in another. Test 
 
 Players earn 10,000 credits a week from tasks and spend 8,000 buying items from the operator, who cancels those credits. Trading 50,000 credits among players changes ownership. The stock rises by 2,000. More players, new items or greater willingness to save could absorb that increase. A fixed stock could instead leave new players unable to obtain items already held by long-standing participants.
 
-The operator may want a challenging progression through the game. Making every item affordable on day one would undermine that purpose. An expiring seasonal score can serve it without promising an enduring asset. Once people sell services for credits and rely on the proceeds outside the game, a reset can wipe out earned income—and once game credits become convertible into national money or tradeable on open markets, regulators often treat them as electronic money, securities or taxable income. Keep paid entitlements distinct from scores, state what survives closure and fund any promise to cash out.
+The operator may want a challenging progression through the game. Making every item affordable on day one would undermine that purpose. An expiring seasonal score can serve it without promising an enduring asset. Once people sell services for credits and rely on the proceeds outside the game, a reset can wipe out earned income. Once game credits become convertible into national money or tradeable on open markets, regulators often treat them as electronic money, securities or taxable income. Keep paid entitlements distinct from scores, state what survives closure and fund any promise to cash out.
 
 ## What if the same person belongs to all four?
 

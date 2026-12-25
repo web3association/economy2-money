@@ -32,9 +32,11 @@ Suppose an unpaid principal of £1,000 remains when the workshop is sold. Assume
 | Urgent sale | £900 | £100 | £800 | £0 | £200 |
 | Local downturn | £600 | £100 | £500 | £0 | £500 |
 
-The same workshop looked sufficient when the loan was made. The right to sell it did not guarantee a buyer at the original valuation. If a more senior creditor is entitled to £300 first, the urgent sale leaves only £500 for this lender. Whether the remaining £200 or £500 shortfall follows the borrower depends on whether the loan is **recourse** (letting the lender pursue the borrower's other assets and future income) or **non-recourse** (capping the lender's recovery at the pledged asset). Even when a small bakery operates as a limited-liability company, lenders routinely require **personal guarantees** from the founders—putting their homes at risk despite corporate limited liability.
+The same workshop looked sufficient when the loan was made. The right to sell it did not guarantee a buyer at the original valuation. If a more senior creditor is entitled to £300 first, the urgent sale leaves only £500 for this lender.
 
-One precaution is to lend no more than a fraction of the estimated value. At a two-thirds limit, a £1,500 workshop supports £1,000. If the valuation falls to £1,200, it supports only £800. A contract requiring immediate restoration of that ratio—a **margin call**—could force the borrower to pay down £200 or pledge another £300 of eligible property. On financial securities or crypto tokens pledged as collateral, automated **forced liquidations** sell the collateral immediately when prices dip, which can cascade into further market falls.
+Whether the remaining £200 or £500 shortfall follows the borrower depends on whether the loan is **recourse** (letting the lender pursue the borrower's other assets and future income) or **non-recourse** (capping the lender's recovery at the pledged asset). Even when a small bakery operates as a limited-liability company, lenders routinely require personal guarantees from the founders, which puts their homes at risk despite the company's limited liability.
+
+One precaution is to lend no more than a fraction of the estimated value. At a two-thirds limit, a £1,500 workshop supports £1,000. If the valuation falls to £1,200, it supports only £800. A contract requiring immediate restoration of that ratio, known as a **margin call**, could force the borrower to pay down £200 or pledge another £300 of eligible property. On financial securities or crypto tokens pledged as collateral, automated forced liquidations sell the collateral immediately when prices dip, which can cascade into further market falls.
 
 If the bakery is still fulfilling orders, demanding the £200 from payroll could trigger the failure the rule was intended to prevent. Waiting can preserve a viable business. It can also leave a lender with less to recover if prices keep falling. The terms should specify who values the asset, when a shortfall must be cured and how an assessment can be challenged.
 
@@ -68,7 +70,7 @@ Keeping a particular balance locked could still preserve a membership right, ful
 
 ## Can two promises rely on the same security?
 
-Suppose a member expects 100 units back from a provider on Friday. The provider holds 100 units, of which a different creditor can take 20 before Friday—for example, when an intermediary re-pledges a client's collateral to secure its own borrowing (**rehypothecation**). Only 80 remain available to the member. A promise of another 20 next month cannot pay Friday's bill.
+Suppose a member expects 100 units back from a provider on Friday. The provider holds 100 units, of which a different creditor can take 20 before Friday. That can happen when an intermediary re-pledges a client's collateral to secure its own borrowing (**rehypothecation**). Only 80 remain available to the member. A promise of another 20 next month cannot pay Friday's bill.
 
 The provider could keep separate assets, subordinate the second creditor by agreement, obtain a reliable top-up payable by Friday or disclose that only 80 is secure. If it promises immediate access to all 100, identify who can deliver the other 20 under stress. The same question applies to [claims marketed as money](../exchange-and-the-nature-of-money/what-forms-can-money-take.md).
 

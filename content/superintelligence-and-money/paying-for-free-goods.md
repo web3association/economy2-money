@@ -14,7 +14,7 @@ One supporter wants a record of having backed the team for twenty seasons. Anoth
 
 A musician spends six months making a recording. The first listener can pass a copy to the next at negligible cost. Keeping the recording available, answering questions and making the next album can still use time and equipment.
 
-Suppose the first recording costs £10,000 and copies cost nothing. A price of £1 covers the original cost if 10,000 listeners pay. Charging can exclude another 5,000 people who would enjoy a free copy without diminishing anyone else's enjoyment. Separate **zero-marginal-cost static copies** (a recording, blueprint or software download) from **automated superintelligence services** (such as tutoring, medical advice or robotic work): even when software weights copy freely, running inference and delivery still faces real bottlenecks in computing capacity, electricity, memory and physical sites.
+Suppose the first recording costs £10,000 and copies cost nothing. A price of £1 covers the original cost if 10,000 listeners pay. Charging can exclude another 5,000 people who would enjoy a free copy without diminishing anyone else's enjoyment. Separate zero-marginal-cost static copies (a recording, blueprint or software download) from automated superintelligence services (such as tutoring, medical advice or robotic work): even when software weights copy freely, running inference and delivery still faces real bottlenecks in computing capacity, electricity, memory and physical sites.
 
 Several mechanisms can fund high fixed costs while keeping copies open to everyone.
 

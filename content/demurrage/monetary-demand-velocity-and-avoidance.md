@@ -10,7 +10,7 @@ How much a currency is used for payments, how much people choose to keep and how
 
 ## When is moving money the point?
 
-Paying a supplier, financing new equipment or committing funds to a lending pool can be the intended response to a charge. Buying an existing asset also passes money to its seller, and the economic effect depends heavily on **which asset** absorbs the outflow:
+Paying a supplier, financing new equipment or committing funds to a lending pool can be the intended response to a charge. Buying an existing asset also passes money to its seller, and the economic effect depends heavily on which asset absorbs the outflow:
 
 | Destination of funds leaving money | Intended or harmful? | What happens next |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ Paying a supplier, financing new equipment or committing funds to a lending pool
 | Listed equities and financial assets | Mixed | Raises asset valuations for existing owners without necessarily funding new investment (a Danish study of negative rates estimated higher share holdings alongside lower deposits, with [a wide margin of uncertainty](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md)) |
 | Foreign currencies, gold, uncharged stablecoins or crypto | Avoidance / flight | Drains domestic currency demand, weakens the exchange rate and can raise import prices |
 
-The boundary between higher circulation and currency flight turns on **Gresham's law versus Thiers' law**. Where taxes, rents and contracts require sellers to accept the charged currency at par, holders spend it first and hoard uncharged assets—raising velocity (Gresham's law). Where sellers are free to quote prices in an uncharged unit or refuse the charged currency, people abandon it altogether (Thiers' law).
+The boundary between higher circulation and currency flight turns on Gresham's law versus Thiers' law. Where taxes, rents and contracts require sellers to accept the charged currency at par, holders spend it first and hoard uncharged assets, raising velocity (Gresham's law). Where sellers are free to quote prices in an uncharged unit or refuse the charged currency, people abandon it altogether (Thiers' law).
 
 A different result arises if an intermediary gives the seller a transferable receipt that functions just like the currency, promises immediate redemption and absorbs the charge for selected customers. Ask what funds the promise, whether customers retain the same ability to pay and [which claim is charged](which-balances-are-charged-and-who-pays.md). The important distinction is what access and risk actually change.
 
@@ -33,7 +33,7 @@ Suppose a household normally keeps £1,000 available throughout the year. A 5% a
 | £45 | £50 | £0 |
 | £60 | £65 | −£15 |
 
-Change the holding period. An £8 round trip on £900 requires £8 ÷ (£900 × 0.05) of a year to break even at simple daily accrual, about 65 days. A ten-day gap saves only £1.23. A household making twelve separate £8 round trips spends £96. A large firm already paying for automatic cash management—or a household using [automated financial agents](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md)—can drive explicit switching fees close to zero, collapsing the 65-day breakeven unless market spreads, asset price risk or coverage rules close the gap.
+Change the holding period. An £8 round trip on £900 requires £8 ÷ (£900 × 0.05) of a year to break even at simple daily accrual, about 65 days. A ten-day gap saves only £1.23. A household making twelve separate £8 round trips spends £96. A large firm already paying for automatic cash management, or a household using [automated financial agents](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md), can drive explicit switching fees close to zero. The 65-day break-even then collapses unless market spreads, asset price risk or coverage rules close the gap.
 
 A household may also lose money by waiting for conversion. Suppose there is a one-in-twenty chance of missing a particular deadline and the penalty is £200. The expected cost is £10. A household facing eviction or the loss of a crucial supplier may prefer certainty even if switching still looks attractive on average. Compare returns, the risk of loss, time to convert and the value of immediate access. An [exemption for essential funds](exemptions-thresholds-and-reduced-rates.md) changes the amount saved by switching.
 

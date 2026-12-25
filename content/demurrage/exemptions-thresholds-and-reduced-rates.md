@@ -26,7 +26,7 @@ A community promising £25 to everyone needs to fund it even if many people hold
 
 ## Does the protection follow the person or the account?
 
-A person keeping £1,000 in one account pays £25 with a £500 protected band. Two accounts of £500 each pay nothing if the band applies per account. Choosing how to prevent splitting creates a sharp trade-off between **financial privacy**, **resistance to account splitting (Sybil attacks)** and **upfront funding**.
+A person keeping £1,000 in one account pays £25 with a £500 protected band. Two accounts of £500 each pay nothing if the band applies per account. Choosing how to prevent splitting is a trade-off between financial privacy, resistance to account splitting (known as a Sybil attack) and upfront funding.
 
 | Design | Balance privacy | Account-splitting resistance | Switching and outage resilience | Upfront funding needed |
 | --- | --- | --- | --- | --- |
@@ -34,13 +34,23 @@ A person keeping £1,000 in one account pays £25 with a £500 protected band. T
 | Single nominated exempt account | Moderate: requires a uniqueness check without pooling all balances, though the nominated account is linked | Moderate: stops one person claiming twice, but invites splitting across family members or nominees | Weak: a switch, separation or provider outage can leave the wrong account protected | None (forgone receipts only) |
 | Flat charge on all accounts plus equal per-person payment | Strong: accounts can remain unlinked or pseudonymous; identity is checked only once to claim the payment | Complete: splitting money across ten accounts saves nothing | High: payment arrives regardless of which account holds bills | Requires budgeted funding even when average balances are small |
 
-That privacy and anti-splitting advantage is a decisive point in favour of a **flat charge paired with a universal per-person payment** wherever funding and timely delivery can be guaranteed. Where upfront funding is unavailable, a single nominated account backed by a privacy-preserving uniqueness credential avoids building a centralised wealth register, provided users can reassign it quickly during an outage or separation.
+Privacy and resistance to splitting favour a flat charge paired with an equal payment to each person wherever the payment can be funded and arrive on time. Where upfront funding is unavailable, a single nominated account backed by a privacy-preserving uniqueness credential avoids building a centralised wealth register, provided users can reassign it quickly during an outage or separation.
 
-Legal entities present a separate problem. Giving companies an exempt band encourages splitting one business into shell subsidiaries, while exempting nothing hits small labour-intensive firms and charities holding weekly payroll reserves. Do not grant entity-level allowances; instead, support small employers where needed through prompt-payment enforcement, short-term working capital or transparent, audited payroll rebates tied to verifiable payroll disbursements rather than entity count. Offer an alternative for people without standard documents and an appeal with prompt temporary protection.
+A joint household account, a sole trader's payroll account and money held on someone else's behalf present different claims. Paying by household can disadvantage unrelated adults sharing accommodation. Offer an alternative for people without standard documents and an appeal with prompt temporary protection.
 
 **When the band applies** also matters. A worker has £1,000 for half a year and nothing for the other half. The yearly average is £500. Exempting the first £500 of that average leaves nothing to pay. Exempting the first £500 at every instant leaves £500 exposed for half a year, costing £12.50. The second rule charges more for irregular income even when the annual average is identical.
 
 A household facing an unusually large medical or repair bill may need more than a standard allowance. A temporary waiver or direct grant can meet that need. Requiring proof of every intended purchase can delay help and expose private information. Where ordinary payments would require repeated intrusive checks, favour an allowance or a payment everyone can claim.
+
+## Should companies and charities have an allowance?
+
+Usually not, because an allowance for each organisation is easy to multiply. Suppose the first £500 is free and the rate is 5%. Each organisation saves up to £25 a year. A business that divides itself into ten companies could save £250 instead of £25 without changing what it does. A larger allowance makes the paperwork more worthwhile. An allowance for each person avoids this where identity is checked, because one person cannot register as several.
+
+Charging the whole balance has a cost too. Suppose a charity sets aside £20,000 for wages a week before each monthly payday. At 5% a year that costs about £19 a month, or £230 a year. A large firm that can move money automatically or borrow for a few days may avoid most of the charge.
+
+Start with the reason for holding the money. [Prompt payment](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#could-prompt-payment-do-the-same-job) and [short-term working capital](../money-creation-banking-and-credit/financing-working-capital-and-investment.md) can shorten the time an employer needs to keep it. If the remaining cost threatens useful work, a rebate based on wages actually paid follows the number of workers, however many companies employ them. Someone still has to check the payroll records.
+
+An allowance could be the better choice where companies can be traced reliably to their owners, so that a whole group shares one, and where checking wages would cost more than the help is worth.
 
 ## Can a discount pay for itself?
 

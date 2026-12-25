@@ -37,7 +37,7 @@ A universal payment also avoids a decision about who qualifies, can reach someon
 
 Instead offer 25% off the first eight loaves per household. The bakery charges 75p for each of those loaves and £1 for each further loaf. The fund pays the remaining 25p on eligible sales. The maximum public cost is ten households × eight loaves × 25p = £20.
 
-Each household with £14 pays £6 for eight and another £2 for two more. Each household with £6 buys eight. The first five spend £40 and the other five £30. The fund pays £20, bringing the bakery's receipts to £90 for 90 loaves. Notice that this capped checkout discount produces the exact same 90-loaf total—and the exact same £10 spillover to the better-off five—as the £2 universal cash grant, while restricting the subsidy to bread rather than letting families choose what they need most.
+Each household with £14 pays £6 for eight and another £2 for two more. Each household with £6 buys eight. The first five spend £40 and the other five £30. The fund pays £20, bringing the bakery's receipts to £90 for 90 loaves. This capped checkout discount produces the same 90-loaf total and the same £10 spillover to the better-off five as the £2 universal cash grant, while restricting the subsidy to bread rather than letting families choose what they need most.
 
 Now require customers to pay full price and claim the same amount next week. They cannot borrow or spend a promised refund today.
 

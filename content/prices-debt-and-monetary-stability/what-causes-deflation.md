@@ -34,7 +34,7 @@ A 5% annual holding charge on £1,000 leaves £950. It exactly matches the expec
 
 A household owes £100 a month on £1,000 of monthly income. If prices fall 10% and income holds up, payments still take 10% of income. If income also falls 10%, they take £100 ÷ £900, about 11.1%. The same price change can increase the goods a creditor can buy with a payment while leaving the debtor's cash burden unchanged or making it worse.
 
-Expected deflation can be reflected in lower interest on new loans, but cash creates a **zero lower bound** on nominal interest rates. At 0% nominal interest, a 5% fall in prices still delivers about 5.26% in additional purchasing power to a holder of cash (1 ÷ 0.95 − 1). If people can hold cash cheaply, it is hard to push safe deposit rates far below zero, so real borrowing costs can rise precisely when spending is weakest. Existing fixed-rate borrowers see even less immediate relief.
+Expected deflation can be reflected in lower interest on new loans, but cash creates a zero lower bound on nominal interest rates. At 0% nominal interest, a 5% fall in prices still delivers about 5.26% in additional purchasing power to a holder of cash (1 ÷ 0.95 − 1). If people can hold cash cheaply, it is hard to push safe deposit rates far below zero, so real borrowing costs can rise precisely when spending is weakest. Existing fixed-rate borrowers see even less immediate relief.
 
 When many debtors try to pay down fixed obligations at once, they sell assets and cut spending, pushing prices down further and raising the real burden of the remaining debt. Irving Fisher called this self-reinforcing contraction a [debt-deflation spiral](debt-defaults-and-financial-crises.md).
 

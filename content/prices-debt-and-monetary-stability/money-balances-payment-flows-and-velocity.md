@@ -41,7 +41,7 @@ A holding charge that moves balances into an exempt fund could produce the secon
 
 ## What does the equation explain?
 
-The **equation of exchange** writes **M × V = P × Y**, where M is average money, V its income velocity for the period, Y real final output and P the matching price index. An older version writes **M × V = P × T**, counting all transactions T including intermediate supplies and financial trades. With V defined by division, both sides must agree by accounting identity. For the first row, £300 × 4 = £2 × 600.
+The **equation of exchange** writes **M × V = P × Y**, where M is average money, V its income velocity for the period, Y real final output and P the matching price index. An older version writes M × V = P × T, counting all transactions T including intermediate supplies and financial trades. With V defined by division, both sides must agree by accounting identity. For the first row, £300 × 4 = £2 × 600.
 
 If money rises 25% to £375 while velocity falls to 3.2, spending is unchanged. With velocity still four, spending reaches £1,500. That buys 750 loaves at £2 if the bakery can expand, or 600 at £2.50 if output is fixed and prices adjust. In practice velocity is rarely constant. It shifts sharply when interest rates change the cost of holding money, when recessions raise precautionary saving, when faster payment tools or sweeps let people hold smaller working balances or when financial-asset trading absorbs balances outside final output. Higher prices can also prompt requests for larger loans, and income can change how much money people wish to hold. Direction of cause needs a separate argument.
 

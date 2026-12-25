@@ -106,7 +106,7 @@ If the first baker gets the repair, who should get the next one? The group might
 
 The limit protects the pool from accumulating more bread than anyone wants. Lifting it may help a third baker today while leaving the next mechanic with little worth taking. A higher price of two bread vouchers per repair would fill the same bread limit after just one swap. Charging more for the scarce service can actually reduce the number of repairs accessible through this pool. Check the admission rule and the exchange rate together.
 
-Fixed or slow-updating swap ratios also create **adverse selection (Gresham's law inside the pool)**. Because vouchers are non-fungible promises from different issuers with varying outside market values and reliability, any mispriced swap ratio invites participants to drain underpriced, highly reliable vouchers and deposit overpriced or hard-to-redeem ones. Curated admission, periodic ratio updates or dynamic pricing can curb that drain, at the cost of administrative overhead and disputes over valuation.
+Fixed or slow-updating swap ratios also create adverse selection (Gresham's law inside the pool). Because vouchers are non-fungible promises from different issuers with varying outside market values and reliability, any mispriced swap ratio invites participants to drain underpriced, highly reliable vouchers and deposit overpriced or hard-to-redeem ones. Curated admission, periodic ratio updates or dynamic pricing can curb that drain, at the cost of administrative overhead and disputes over valuation.
 
 ## How much bread does Bob still owe?
 
@@ -145,7 +145,7 @@ To isolate what pooling adds, give comparable groups the same starting contribut
 
 A voucher can change hands five times before anyone eats a loaf. A repair that saves one day's production might justify the whole arrangement even if the repair voucher changes hands only once.
 
-The strongest case for a pool is a group with useful spare capacity, unmet needs and credible commitments that are difficult to match directly—especially in informal or underbanked communities where commercial bank credit, cheap payment accounts and enforceable supplier contracts are absent or unaffordable, and pools can build on existing rotational saving and labour-sharing customs. Where the missing input is scarce, the promises unreliable or the outside bills unavoidable, pooling alone leaves the main problem unresolved.
+The strongest case for a pool is a group with useful spare capacity, unmet needs and credible commitments that are difficult to match directly. It is especially strong where bank credit, cheap payment accounts and enforceable supplier contracts are absent or unaffordable, and where a pool can build on existing customs of saving together or sharing labour. Where the missing input is scarce, the promises unreliable or the outside bills unavoidable, pooling alone leaves the main problem unresolved.
 
 Organisers should measure the share of requests met and the share of promises kept. [A pool can improve the first and worsen the second](../evidence-and-open-questions/alternative-systems-of-exchange-in-practice.md) by offering rides it cannot reliably arrange.
 

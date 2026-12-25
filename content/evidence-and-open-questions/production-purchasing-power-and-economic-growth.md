@@ -66,7 +66,7 @@ In the [September 2025 US estimates, table 2, line 40](https://www.bea.gov/sites
 
 [Mian and Sufi's US county study](https://www.nber.org/papers/w17830) asks a different question. If indebted households cut purchases after losing wealth, local restaurants and shops should lose more work in the places hardest hit. Producers serving a national market should be less tied to local customers. The authors found that pattern during 2007–09. It supports a demand explanation for part of that downturn. Local credit conditions and exposure to the housing bust can also vary with debt. The comparison cannot establish a fixed shortfall in every production cycle.
 
-[Atif Mian, Ludwig Straub and Amir Sufi](https://www.nber.org/papers/w26940) examine a longer-run channel, which they call **indebted demand**. Their model starts from wealthier households saving a larger share of any lasting rise in income. Growing inequality then lowers interest rates and draws other households into debt, whose repayments later hold back spending. Unequal incomes can therefore contribute to recurring weak demand without supporting Douglas's claim that payments between businesses mechanically create a permanent gap.
+[Atif Mian, Ludwig Straub and Amir Sufi](https://www.nber.org/papers/w26940) examine a longer-run channel, which they call indebted demand. Their model starts from wealthier households saving a larger share of any lasting rise in income. Growing inequality then lowers interest rates and draws other households into debt, whose repayments later hold back spending. Unequal incomes can therefore contribute to recurring weak demand without supporting Douglas's claim that payments between businesses mechanically create a permanent gap.
 
 ## Which response fits?
 

@@ -77,7 +77,13 @@ The workshop can use hectares, expected food output or other measures to compare
 
 Modern economies already run vast amounts of allocation without internal prices *inside* households, hospitals and large corporations. [Ronald Coase's explanation of why firms exist](https://doi.org/10.1111/j.1468-0335.1937.tb00002.x) is that directing work can cost less than negotiating a price and contract for every step.
 
-Scaling that model across an entire economy hits three classic obstacles. First, **dispersed knowledge**, the problem [Friedrich Hayek set out in 1945](https://www.econlib.org/library/Essays/hykKnw.html): millions of local conditions and preferences shift continuously and are hard to articulate before a choice arises. Second, **comparing the cost of capital goods**: without market prices across interdependent inputs, estimating true shadow prices for steel, workshops and long-lived equipment becomes guesswork—whereas firms inside a market economy still rely on external prices for those inputs. Third, **incentives to misreport**: units evaluated against non-monetary plan targets have incentives to pad resource requests and hide spare capacity. [Could superintelligence coordinate an economy without money?](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md) tests which of these obstacles advanced computation reduces and which remain intact.
+Scaling that model across an entire economy meets three classic obstacles:
+
+1. **Dispersed knowledge.** This is the problem [Friedrich Hayek set out in 1945](https://www.econlib.org/library/Essays/hykKnw.html). Millions of local conditions and preferences shift continuously and are hard to articulate before a choice arises.
+2. **Comparing the cost of capital goods.** Without market prices for inputs that depend on one another, it is hard to tell what using steel, workshops or long-lived equipment in one place costs elsewhere. Firms inside a market economy can still rely on external prices for those inputs.
+3. **Incentives to misreport.** Units judged against plan targets have reasons to pad their requests and hide spare capacity.
+
+[Could superintelligence coordinate an economy without money?](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md) tests which of these obstacles advanced computation reduces and which remain intact.
 
 ## Who can change a decision?
 

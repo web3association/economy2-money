@@ -12,7 +12,7 @@ Take an owner who does no work for the return, bears negligible risk and reinves
 
 **Smallest charge = after-tax low-risk return − costs − growth in total net wealth**
 
-Use zero if the result is negative. Express all three as annual **nominal** rates (before adjusting for inflation), because demurrage is deducted from nominal units. Working in real rates after inflation is a close approximation when price changes are small; for the exact nominal charge, multiply the real gap by `1 + inflation` (or `1 − deflation`). Use the best low-risk return open to a large owner after tax. The average saver's return can hide the terms available to the owner whose share matters most.
+Use zero if the result is negative. Express all three as annual nominal rates (before adjusting for inflation), because demurrage is deducted from nominal units. Working in real rates after inflation is a close approximation when price changes are small; for the exact nominal charge, multiply the real gap by `1 + inflation` (or `1 − deflation`). Use the best low-risk return open to a large owner after tax. The average saver's return can hide the terms available to the owner whose share matters most.
 
 Testing an owner who reinvests everything keeps personal spending out of the calculation. For the largest fortunes, ordinary consumption is a tiny fraction of wealth, so a passive return that beats wealth growth still compounds their share. An owner who spends the whole return on food will see their share fall. The next owner may not.
 
@@ -34,7 +34,7 @@ The [comparison of UK assets](where-can-people-earn-a-low-risk-return-today.md) 
 
 ## What if prices change?
 
-Falling prices reward people for holding money. Suppose a basket costs one unit today and 0.97 next year (3% deflation). Ten thousand idle units then buy about 10,309 baskets, a real gain of about 3.09%. If everyone's wealth grows by 1% in real terms, the owner's share stays constant only if they finish able to buy 10,100 baskets. At 0.97 per basket, that takes 10,100 × 0.97 = 9,797 units, so the exact smallest charge is 203 units on 10,000, or **2.03%**. Subtracting the real rates directly (`3.09% − 1% = 2.09%`) overstates the nominal charge slightly; multiplying by 0.97 gives the exact 2.03% (matching the nominal formula, where nominal wealth grows by `1.01 × 0.97 − 1 = −2.03%`).
+Falling prices reward people for holding money. Suppose a basket costs one unit today and 0.97 next year (3% deflation). Ten thousand idle units then buy about 10,309 baskets, a real gain of about 3.09%. If everyone's wealth grows by 1% in real terms, the owner's share stays constant only if they finish able to buy 10,100 baskets. At 0.97 per basket, that takes 10,100 × 0.97 = 9,797 units, so the exact smallest charge is 203 units on 10,000, or 2.03%. Subtracting the real rates directly (`3.09% − 1% = 2.09%`) overstates the nominal charge slightly; multiplying by 0.97 gives the exact 2.03% (matching the nominal formula, where nominal wealth grows by `1.01 × 0.97 − 1 = −2.03%`).
 
 **Losing units can still mean gaining purchasing power.** At a 5% charge the same owner keeps 9,500 units and can buy about 9,794 baskets. If a service pays them another 400 units, they finish with 9,900, enough for about 10,206.
 
@@ -52,13 +52,13 @@ Avoid a standing public guarantee of a real return for passive ownership. Where 
 
 ## How does demurrage compare with a net wealth tax?
 
-A strong rival to demurrage for stopping passive accumulation is a **net wealth tax above a high threshold**, alongside land value and capital income taxation. A thresholded net wealth tax reaches property, shares, bonds and cash together—which makes it far harder to escape by moving money into land or money market funds—and exempts ordinary households automatically without balance-tracking per-person allowances.
+A strong rival to demurrage for stopping passive accumulation is a net wealth tax above a high threshold, alongside land value and capital income taxation. It reaches property, shares, bonds and cash together, so moving money into land or money market funds offers far less of an escape. The threshold also exempts ordinary households without tracking an allowance for each person.
 
 Demurrage has different strengths. It requires no periodic valuation of illiquid houses or private businesses, operates natively on currencies and Web3 networks that lack a national tax authority, and acts specifically on the liquidity advantage of holding money. The two are not mutually exclusive: in a nation-state where land and equities dominate top-end wealth, monetary demurrage deals only with money and close substitutes, while [land](https://land.economy2.org) and [taxation](https://tax.economy2.org) address broader wealth concentration.
 
 ## How does the test adapt to a Web3 network coin?
 
-Where a [Web3 network coin](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage) serves as shared money or governs a network, replace "growth in total net wealth" with **growth in total coin supply** (for example, net issuance paid to validators or a treasury) when testing whether a passive holder's share of the coin supply grows:
+Where a [Web3 network coin](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage) serves as shared money or governs a network, replace "growth in total net wealth" with growth in total coin supply (for example, net issuance paid to validators or a treasury) when testing whether a passive holder's share of the coin supply grows:
 
 **Smallest coin charge = net passive holding or staking reward − operator and custody costs − growth in total coin supply**
 

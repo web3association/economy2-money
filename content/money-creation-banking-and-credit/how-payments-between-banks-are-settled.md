@@ -26,7 +26,7 @@ In **real-time gross settlement**, each payment settles separately for its full 
 
 A used all £100 before receiving £80 back. The system moved £180 of reserves over the day and finished with the same £200 of reserves it started with.
 
-What if A starts with only £20 and B with £180? The first ten £2 payments use all A's reserves. Even with £80 expected later, the eleventh must wait unless A obtains more funds. To prevent payment gridlock, central banks routinely supply **collateralised intraday liquidity** (such as intraday repos or daylight overdrafts repaid before the system closes), alongside short interbank loans. The lender still wants reliable collateral or assurance that incoming payments will arrive.
+What if A starts with only £20 and B with £180? The first ten £2 payments use all A's reserves. Even with £80 expected later, the eleventh must wait unless A obtains more funds. To prevent payment gridlock, central banks routinely supply collateralised intraday liquidity (such as intraday repos or daylight overdrafts repaid before the system closes), alongside short interbank loans. The lender still wants reliable collateral or assurance that incoming payments will arrive.
 
 ## Can timing alone save £80?
 
@@ -62,7 +62,7 @@ The provider has exchanged £2 less owed to a customer for £2 less held with A.
 
 Using an intermediary can spare a small provider the cost of running a direct connection. It also leaves the provider dependent on A's fees, operating hours, credit limits and continuity. Two apparently independent services relying on A may both be unavailable when A fails.
 
-Across national borders—where banks share no common central bank—this tiered model operates through **correspondent banking**. A domestic bank holds an account (**nostro/vostro** account) with a correspondent bank in the foreign currency's jurisdiction. Payment messaging networks such as **SWIFT** transmit payment instructions, not money; actual settlement happens only as balances move down a chain of correspondent accounts. A long chain ties up funds at each step, adds fees and takes time. A small country can lose access altogether if its main correspondent closes the account.
+Across national borders, where banks share no common central bank, this tiered model operates through **correspondent banking**. A domestic bank holds an account (nostro/vostro account) with a correspondent bank in the foreign currency's jurisdiction. Payment messaging networks such as SWIFT transmit payment instructions, not money. Settlement happens only as balances move down a chain of correspondent accounts. A long chain ties up funds at each step, adds fees and takes time. A small country can lose access altogether if its main correspondent closes the account.
 
 ## What if the currencies differ?
 
@@ -72,7 +72,7 @@ Suppose the sterling payment becomes final at noon and the dealer fails at 12.05
 
 In June 1974 Bankhaus Herstatt was closed after counterparties had delivered Deutsche marks and before they received dollars in New York. The [Bank for International Settlements describes the resulting disruption](https://www.bis.org/publ/qtrpdf/r_qt1912x.htm). Each domestic payment system could operate correctly while the two sides of the exchange failed to complete together.
 
-**Payment versus payment** (operated globally for major currencies by **CLS**, Continuous Linked Settlement) makes final settlement of either currency conditional on final settlement of the other. If one side cannot deliver, neither principal changes hands under that arrangement. Much trading happens without it. A [survey by the Bank for International Settlements](https://www.bis.org/publ/qtrpdf/r_qt2606c.htm) found that about 36% of daily foreign exchange settlement used payment versus payment in 2025, and [currencies of emerging economies are less often covered](https://www.bis.org/publ/qtrpdf/r_qt2212i.htm). The bakery may still miss delivery, have funds tied up or pay more to find a replacement dealer. The arrangement also needs support for both currencies and participants able to fund both sides in time.
+**Payment versus payment** (operated globally for major currencies by CLS, Continuous Linked Settlement) makes final settlement of either currency conditional on final settlement of the other. If one side cannot deliver, neither principal changes hands under that arrangement. Much trading happens without it. A [survey by the Bank for International Settlements](https://www.bis.org/publ/qtrpdf/r_qt2606c.htm) found that about 36% of daily foreign exchange settlement used payment versus payment in 2025, and [currencies of emerging economies are less often covered](https://www.bis.org/publ/qtrpdf/r_qt2212i.htm). The bakery may still miss delivery, have funds tied up or pay more to find a replacement dealer. The arrangement also needs support for both currencies and participants able to fund both sides in time.
 
 ## Where is immediate settlement worth its cost?
 

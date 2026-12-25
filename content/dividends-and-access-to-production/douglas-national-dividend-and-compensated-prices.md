@@ -41,7 +41,7 @@ Suppose the capital valuation doubles because existing land becomes dearer, with
 
 ## Who can afford to claim?
 
-A household has £6 for bread at £1 a loaf. It wants ten. Give it 25% relief on the first eight loaves. The eight-loaf limit is an illustrative way to contain the cost; Douglas's actual economy-wide assisted price carried no per-person quantity cap, which makes an uncapped retail discount **regressive in absolute pounds** (a household spending £1,000 receives £250 while a household spending £100 receives £25). The delay below is also an assumption. Douglas's proposal to credit a receipt does not require a week's wait.
+A household has £6 for bread at £1 a loaf. It wants ten. Give it 25% relief on the first eight loaves. The eight-loaf limit is an illustrative way to contain the cost; Douglas's actual economy-wide assisted price carried no per-person quantity cap, which makes an uncapped retail discount regressive in absolute pounds (a household spending £1,000 receives £250 while a household spending £100 receives £25). The delay below is also an assumption. Douglas's proposal to credit a receipt does not require a week's wait.
 
 | Arrangement | Cash needed at the shop for eight | Loaves bought today | Credit paid by the scheme |
 | --- | ---: | ---: | --- |
@@ -63,7 +63,7 @@ There are three limits.
 
 1. **What is being measured?** An oven and a loaf need a common valuation. Include the wear of old ovens, damaged stock and imports used up. Avoid counting flour in full alongside the bread made from it. A different asset life, valuation or accounting period changes the fraction. Building equipment can absorb workers and energy that would otherwise produce food today.
 2. **What would the seller have charged?** Raise a £1 price to £1.20. A 25% discount brings it to 90p. The customer saves 10p against the original price while compensation costs 30p. Margin rules may limit this, but a firm can raise recorded costs or reduce quality. Check comparable unassisted sales, entry, supply and waiting times.
-3. **Where does the saving go?** Even with bread at 75p the buyer can spend the saving on scarce housing. A lower price on the receipt can coexist with higher rents. In a mature or stationary economy where net capital accumulation is zero (`consumption = production`), the ratio equals one and delivers **zero price discount**—even if automation has eliminated most human wages. Above one it implies a surcharge. A community running down stocks after a flood could need relief most urgently then.
+3. **Where does the saving go?** Even with bread at 75p the buyer can spend the saving on scarce housing. A lower price on the receipt can coexist with higher rents. In a mature or stationary economy where net capital accumulation is zero (`consumption = production`), the ratio equals one and delivers no price discount, even if automation has eliminated most human wages. Above one it implies a surcharge. A community running down stocks after a flood could need relief most urgently then.
 
 ## What survives the challenge to A+B?
 

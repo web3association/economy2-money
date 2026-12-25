@@ -71,7 +71,7 @@ Now let Bob also pledge 1,000 of his own coins, charged at 3%. They fall to 970.
 
 Bob could have spent his own 1,000 on the oven and ended with the same number of coins. The arrangement needs some other benefit to justify it. A baker with no coins to pledge needs someone willing to [bear a loss](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md). Test the effect on that baker separately.
 
-Finance can come from a bank, a saver, an investor sharing revenue or a public lender. The [choice of funding for wages and equipment](../money-creation-banking-and-credit/financing-working-capital-and-investment.md) remains open under either charging rule.
+Finance can come from a bank, a saver, an investor sharing revenue or a public lender. [David Schweickart's proposal](https://thenextsystem.org/sites/default/files/2017-08/NewSystems_DavidSchweickart.pdf) allocates public investment funds to regions and uses public banks. Such lenders could serve neglected areas. They also have to screen projects and resist political favouritism. The [choice of funding for wages and equipment](../money-creation-banking-and-credit/financing-working-capital-and-investment.md) remains open under either charging rule.
 
 ## Which routes remain outside the system?
 

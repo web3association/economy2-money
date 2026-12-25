@@ -129,6 +129,8 @@ A lower rate could preserve access to emergency funds or reward a commitment to 
 
 Compare the concession with a single rate and a direct payment for the extra lending actually needed. Find out whether useful new loans result, how often borrowers draw the funds and who bears losses. A provider could relabel an existing balance or promise the same reserve to several projects. Count the money once and include the cost of checking the claims. Decide separately how to protect essential household savings. A household should not have to become a lender to keep its rent safe.
 
+For households, prefer [an equal payment to each person](../demurrage/exemptions-thresholds-and-reduced-rates.md#does-the-protection-follow-the-person-or-the-account) over an exempt amount where the payment can be funded and arrive on time. Splitting money between accounts then saves nothing, and nobody needs to add up a person's balances. Companies and charities usually need [a different kind of help](../demurrage/exemptions-thresholds-and-reduced-rates.md#should-companies-and-charities-have-an-allowance), because an allowance for each organisation rewards dividing one into several.
+
 A discount that routinely leaves the passive owner ahead after fees, with somebody else doing the work and bearing significant losses, defeats the purpose of the rule. [Combine all the rewards and reductions](../demurrage/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership) before deciding how much to offer.
 
 ## Should someone pay for time they could not use the money?

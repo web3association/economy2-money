@@ -36,7 +36,9 @@ The same equal £2 can be a basic income payment, a share of fund returns or a d
 
 With an equal dividend the ten households start shopping with £120, spend £90 and keep £30. The first five keep £6 each. With accurate £4 supplements the households spend £100 and keep £20. In both cases the fund has spent its £20.
 
-With the checkout discount each of the first five spends £8 to buy ten loaves and each of the others spends £6 to buy eight. Customers pay £70 and keep £30. The fund pays the bakery £20 on 80 qualifying loaves. The bakery receives £90. For these particular purchases the capped discount and equal dividend leave everyone in the same position. Remove the eight-loaf cap, however, and an uncapped 25% discount becomes regressive in absolute pounds: the five better-off households take £2.50 each (£12.50 of the £20 budget) on their 50 loaves, leaving only £1.50 each for the five poorer households—enough for six discounted loaves (£4.50) plus one full-price loaf (£1), or seven loaves each (covering eight each would push the fund's bill to £22.50). Change a household's desire to buy bread and the two approaches diverge further.
+With the checkout discount each of the first five spends £8 to buy ten loaves and each of the others spends £6 to buy eight. Customers pay £70 and keep £30. The fund pays the bakery £20 on 80 qualifying loaves. The bakery receives £90. For these particular purchases the capped discount and equal dividend leave everyone in the same position.
+
+Remove the eight-loaf cap and a 25% discount becomes regressive in absolute pounds. The five better-off households take £2.50 each (£12.50 of the £20 budget) on their 50 loaves, leaving only £1.50 each for the five poorer households. That covers six discounted loaves (£4.50) and one at full price (£1), or seven loaves each. Covering eight each would push the fund's bill to £22.50. Change a household's desire to buy bread and the two approaches diverge further.
 
 With later reimbursement, customers pay £80 today. Only 40 purchases by the first group and 30 by the second qualify. The fund owes 70 × 25p = £17.50. Paying the remaining £2.50 to the fund's next project cannot restore today's missed meals. If the shop advances the discount instead, sales return to 90 but the shop needs [finance until it is paid](funding-timing-and-limits-on-production.md).
 
@@ -68,7 +70,9 @@ Reserve up to eight for each household until closing. With no transfer, the firs
 
 ![Of 80 loaves, the first group can take 50 leaving 30. Reserving eight each without help leaves ten unsold. A reservation plus £10 in targeted support delivers 40 to each group.](../../assets/images/bread-reservations.svg)
 
-If only 70 loaves arrive, even the reservation for eight must change. Seven each with five £1 supplements works if needs are equal. A family of six and someone living alone might have a stronger reason to divide by people or actual need. Watch prices too when supply is fixed at 80 loaves: if the town pays everyone an equal £2 cash dividend and the baker responds by raising the price from £1 to £1.25 to clear the fixed stock, the better-off five (now with £16) still buy 50 loaves for £12.50 each while the poorer five (now with £8) still afford only six whole loaves each (£7.50). The entire £20 dividend has been captured by the baker as higher prices with zero extra bread reaching poorer families.
+If only 70 loaves arrive, even the reservation for eight must change. Seven each with five £1 supplements works if needs are equal. A family of six and someone living alone might have a stronger reason to divide by people or actual need.
+
+Watch prices too when supply is fixed at 80 loaves: if the town pays everyone an equal £2 cash dividend and the baker responds by raising the price from £1 to £1.25 to clear the fixed stock, the better-off five (now with £16) still buy 50 loaves for £12.50 each while the poorer five (now with £8) still afford only six whole loaves each (£7.50). The entire £20 dividend has been captured by the baker as higher prices with zero extra bread reaching poorer families.
 
 ## Can £20 add supply instead?
 

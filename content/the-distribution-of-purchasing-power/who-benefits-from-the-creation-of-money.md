@@ -55,7 +55,7 @@ Under [one-for-one backing](../choosing-a-monetary-system/who-should-create-mone
 
 ## Who captures seigniorage and lending spreads?
 
-When a public issuer supplies currency that pays no interest and buys earning assets or funds public spending with it, the net gain is **seigniorage**—typically transferred to the treasury after covering printing, infrastructure and operating costs. When a central bank pays policy interest on bank reserves, that net fiscal gain shrinks or can turn negative if reserve rates rise above the yield on the bonds it holds.
+When a public issuer supplies currency that pays no interest and buys earning assets or funds public spending with it, the net gain is **seigniorage**, typically transferred to the treasury after covering printing, infrastructure and operating costs. When a central bank pays policy interest on bank reserves, that net fiscal gain shrinks or can turn negative if reserve rates rise above the yield on the bonds it holds.
 
 Reformers sometimes argue that commercial banks capture private seigniorage whenever they create deposits. That claim needs care. Unlike a sovereign issuer printing debt-free cash, a commercial bank creates a matching deposit liability alongside each loan, pays operating and payment-network costs, absorbs credit defaults, holds regulatory capital and often pays interest on deposits. Where banks compete closely, much of the lending spread covers those costs rather than pure windfall profit. Genuine private rents arise mainly where banks enjoy market power, pay well below market rates on sticky sight deposits, rely on implicit public rescues when large banks fail or channel cheap credit disproportionately to collateral-rich borrowers.
 

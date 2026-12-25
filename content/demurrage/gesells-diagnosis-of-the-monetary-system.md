@@ -26,7 +26,7 @@ Use a simple rate of 5% a year on the balance held, counting 365 days. Holding �
 
 Suppose the merchant can get the crop for £950 tomorrow instead of £960 today and still receive the same net £1,000 on resale tomorrow. Buying now leaves £40 overnight from the original £1,000. Waiting leaves £1,000. The extra cost of waiting one night is about 13p on the £960 difference. A £10 gain still gives the merchant a reason to delay.
 
-Now suppose the merchant can resell today and keep the receipts. Trading leaves £1,040 overnight. Waiting leaves £1,000. This time the merchant who trades pays slightly **more**—about 14.25p instead of 13.70p, roughly 0.55p extra on a £40 gain. A charge can reward bringing a payment forward, yet the effect on a round of buying and selling depends on when both payments arrive.
+Now suppose the merchant can resell today and keep the receipts. Trading leaves £1,040 overnight. Waiting leaves £1,000. This time the merchant who trades pays slightly **more**: about 14.25p instead of 13.70p, roughly 0.55p extra on a £40 gain. A charge can reward bringing a payment forward, yet the effect on a round of buying and selling depends on when both payments arrive.
 
 A reform could still work through the offers made by other people. A saver facing a year's charge has more to gain from finding a borrower than this merchant has to gain from advancing a payment by a day.
 
@@ -44,7 +44,7 @@ In the middle case Alice avoids the £50 by lending. If her best alternative is 
 
 Give Alice another option. She can hold a readily saleable claim worth £995 after a year's fees, with risks and convenience comparable to money. Lending at zero now leaves her £25 worse off. Her minimum acceptable interest has fallen from £30 to £25. A £50 charge on one asset has reduced the price she needs for the loan by just £5. If the claim costs nothing to use, even that gain disappears.
 
-[Keynes's assessment of Gesell](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm) draws attention to this substitution and to why people value liquidity. As many savers try to buy the same alternative its price can rise and its prospective return fall. The result depends on how readily others can supply more of it. Following just the first saver could exaggerate how easily everyone can escape the charge. Keynes also noted a sharper limit during a deep slump: when expected business returns turn steeply negative—say, a baker risks losing 30% of principal if orders collapse—even a 5% annual holding charge on cash will not make investing look worthwhile.
+[Keynes's assessment of Gesell](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm) draws attention to this substitution and to why people value liquidity. As many savers try to buy the same alternative its price can rise and its prospective return fall. The result depends on how readily others can supply more of it. Following just the first saver could exaggerate how easily everyone can escape the charge. Keynes also noted a sharper limit during a deep slump: when expected business returns turn steeply negative, even a 5% annual charge on cash will not make investing look worthwhile. A baker who expects to lose 30% of the money invested would rather pay the charge.
 
 ## Why a cheaper loan might change more than interest payments
 
