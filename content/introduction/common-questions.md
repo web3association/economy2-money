@@ -34,9 +34,9 @@ This would not end bank failures. A lender could still lose money and fail, and 
 
 Sometimes. A household saves when its income exceeds its consumption. It might use the difference to repay a debt, buy a share or build up [an emergency reserve](../saving-liquidity-and-interest/why-do-people-hold-money.md). The person selling the share now holds the money. Money kept for an emergency may stay in the account for months. The number of transfers tells us little about [saving or new investment](../saving-liquidity-and-interest/saving-idle-balances-and-investment.md).
 
-## Does paying interest force the economy to grow?
+## Does paying interest mean the money supply must keep growing?
 
-No. [A bakery and a bank](../prices-debt-and-monetary-stability/does-interest-require-economic-growth.md) can pay loan and deposit interest every year at unchanged output if enough income returns as spending. When creditors accumulate claims and borrowers repeatedly refinance the gap, there can still be [pressure to expand](../prices-debt-and-monetary-stability/financial-obligations-growth-and-environmental-limits.md).
+No. A £100 bank loan at 10% leaves £110 to repay, so it can look as if someone must always borrow the missing £10. But the same money can be used more than once. When [the bank spends the interest it receives](../prices-debt-and-monetary-stability/does-interest-require-economic-growth.md), the borrower can earn it back through sales. This can continue with no growth in money, debt or output, as long as enough of the interest is spent and loans can be renewed. If recipients keep it instead, borrowers may have to take on more debt or sell more, which creates [pressure for the economy to grow](../prices-debt-and-monetary-stability/financial-obligations-growth-and-environmental-limits.md).
 
 ## Would creating more money always raise prices?
 
@@ -52,7 +52,9 @@ When cheaper production cuts the price of a loaf, a family on the same income ca
 
 ## Should ordinary money carry a charge?
 
-Only where owners would otherwise gain a growing share of wealth without work or much risk, or where a very large balance gives lasting power over others. End protected returns first. In the UK in late 2026, prices are rising by 3.6% a year and idle money already loses value, so [a charge on sterling would add little](../demurrage/where-can-people-earn-a-low-risk-return-today.md). The case is stronger with stable or falling prices. Then [set the lowest rate that works](../demurrage/how-should-the-rate-be-set.md), even [after any discount for a useful service](../demurrage/how-should-the-rate-be-set.md#what-if-some-balances-pay-a-reduced-rate), and protect [emergency reserves](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-only-small-holders-still-pay).
+Yes, as part of a system with stable or gently falling prices. Someone who can keep money at no cost and reinvest low-risk returns can gain [a growing share of wealth](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) without doing the work or bearing the risk. Set [the lowest rate that stops this](../demurrage/how-should-the-rate-be-set.md), even [after any discount for a useful service](../demurrage/how-should-the-rate-be-set.md#what-if-some-balances-pay-a-reduced-rate). It can fall to zero while nobody gains this way, though a very large balance that gives lasting power over others can justify [a higher rate](../demurrage/how-should-the-rate-be-set.md#when-should-the-rate-go-further). End protected returns too, because a charge on money cannot reach assets such as inflation-linked government bonds.
+
+Adopting the rule does not mean rushing it. In the UK in late 2026, prices are rising by 3.6% a year and idle money already loses value, so [a charge on sterling would add little today](../demurrage/where-can-people-earn-a-low-risk-return-today.md). Inflation is a poor substitute: it also erodes fixed wages, and it can slow or reverse. [Agree the rule](../implementation-and-transition/a-practical-sequence-for-monetary-reform.md) and how to protect [emergency reserves](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-only-small-holders-still-pay) now, so the charge is ready before prices settle.
 
 ## Isn't demurrage just inflation by another name?
 
