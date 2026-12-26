@@ -25,7 +25,7 @@ They can still settle all £2,200 today if each accepts part payments and can us
 | Inn | £600 | £600 | £0 |
 | All three | £2,200 | £2,200 | £0 |
 
-Every pound payable appears once as a pound receivable. Adding both columns together would count each invoice twice. The total of the last column would be zero even if the bakery were about to fail.
+Every amount payable appears once as an amount receivable. Adding both columns together would count each invoice twice. The total of the last column would be zero even if the bakery were about to fail.
 
 No pair can cancel bills directly. The oven maker owes the bakery nothing. Look around all three sides, though, and £600 appears on every side. That is the most they can cancel in this circle because the two smaller invoices end there.
 

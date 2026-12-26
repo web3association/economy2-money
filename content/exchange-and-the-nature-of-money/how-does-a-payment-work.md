@@ -35,7 +35,7 @@ Alice cannot take the coin back by cancelling an instruction on her phone. If th
 
 Suppose Alice starts with a £10 bank deposit and Bob's account is empty. In this simplified example Alice's bank approves a £2 purchase and sets aside £2. She now has £8 available. Her statement may show the purchase as pending. Bob has an approved sale but no new balance he can spend yet.
 
-![Bob can use the coin at once. In this card example he waits for a payout of £1.98. Two tokens can be transferred before they are redeemed for pounds.](../../assets/images/three-ways-to-pay.svg)
+![Bob can use the coin at once. In this card example he waits for a payout of £1.98. Two tokens can be transferred before they are redeemed for national currency.](../../assets/images/three-ways-to-pay.svg)
 
 The card system passes on the information needed to calculate what the providers owe. A typical four-party card network connects Alice's bank (the issuer), the card scheme, Bob's payment processor (the acquirer) and Bob. The fees are split between the **interchange fee** paid to Alice's bank, scheme fees and the acquirer's margin. Suppose the purchase goes through, the providers settle and Bob's provider credits him after deducting a fee of 1% of the sale. Ignore every other payment and cost.
 
@@ -67,9 +67,9 @@ Assume Bob accepts a token whose issuer offers £1 on redemption. Alice has ten 
 
 If Bob started with one network coin for future fees and zero tokens, he now has one coin and two tokens. A later transfer costing 0.01 coin would leave him with 0.99 coins before any other changes. The coin pays for use of the network. The token carries the value the customers agreed to transfer.
 
-Bob's wholesaler might take the two tokens directly. If it wants pounds instead, what can Bob obtain?
+Bob's wholesaler might take the two tokens directly. If it wants national currency instead, what can Bob obtain?
 
-| How Bob obtains pounds | Proceeds from the two tokens before network costs |
+| How Bob obtains national currency | Proceeds from the two tokens before network costs |
 | --- | ---: |
 | Immediate redemption at £1 with no fee | £2.00 |
 | Redemption with a fixed 10p fee for this request | £1.90 |

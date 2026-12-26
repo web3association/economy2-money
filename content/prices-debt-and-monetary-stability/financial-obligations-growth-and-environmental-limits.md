@@ -34,7 +34,7 @@ The £94,575 added to debt after three years is a claim on future income. Nobody
 
 ## How can pressure spread beyond the borrowers?
 
-A lender may spend less of each extra pound than a borrower would have spent. Transferring income to that lender can reduce orders unless the saving finances other demand. Rising collateral values may let households keep spending through new loans. A reversal can expose the gap across many firms at once.
+A lender may spend less of any extra money than a borrower would have spent. Transferring income to that lender can reduce orders unless the saving finances other demand. Rising collateral values may let households keep spending through new loans. A reversal can expose the gap across many firms at once.
 
 Governments face another choice. Suppose public debt is £100, annual national income is £100 and interest is 4%. If spending apart from interest equals revenue (a zero **primary balance**) and the government borrows the £4 of interest, debt becomes £104. With income unchanged the debt ratio rises to 104%. With nominal income of £104 it stays at 100%.
 

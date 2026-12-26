@@ -41,7 +41,7 @@ Suppose the capital valuation doubles because existing land becomes dearer, with
 
 ## Who can afford to claim?
 
-A household has £6 for bread at £1 a loaf. It wants ten. Give it 25% relief on the first eight loaves. The eight-loaf limit is an illustrative way to contain the cost; Douglas's actual economy-wide assisted price carried no per-person quantity cap, which makes an uncapped retail discount regressive in absolute pounds (a household spending £1,000 receives £250 while a household spending £100 receives £25). The delay below is also an assumption. Douglas's proposal to credit a receipt does not require a week's wait.
+A household has £6 for bread at £1 a loaf. It wants ten. Give it 25% relief on the first eight loaves. The eight-loaf limit is an illustrative way to contain the cost; Douglas's actual economy-wide assisted price carried no per-person quantity cap, which makes an uncapped retail discount regressive in absolute terms (a household spending £1,000 receives £250 while a household spending £100 receives £25). The delay below is also an assumption. Douglas's proposal to credit a receipt does not require a week's wait.
 
 | Arrangement | Cash needed at the shop for eight | Loaves bought today | Credit paid by the scheme |
 | --- | ---: | ---: | --- |

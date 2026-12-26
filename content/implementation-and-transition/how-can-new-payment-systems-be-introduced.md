@@ -57,7 +57,7 @@ Rehearse a missed conversion, a late wage and a request to redeem through both r
 
 ## What if nobody owes the coin's face value?
 
-A network can split while the shops and farms using it remain in business. Compare an issuer's [redeemable token on two networks](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) with a coin that carries no promise of redemption. In the second case the community can agree which balances the new service recognises. That agreement alone supplies no pounds, grain or guaranteed exchange rate.
+A network can split while the shops and farms using it remain in business. Compare an issuer's [redeemable token on two networks](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) with a coin that carries no promise of redemption. In the second case the community can agree which balances the new service recognises. That agreement alone supplies no national currency, grain or guaranteed exchange rate.
 
 Suppose a mechanic has finished a repair and the farmer owes 100 coins. No payment has been attempted. The community splits and the farmer receives 100 units on each successor network. One unit trades for 70p on the first and 20p on the second. Assume the mechanic can sell at those prices without fees. The farmer can offer £70 of immediate purchasing power on one network, £20 on the other or £90 across both. Two entries of 100 tell the mechanic little about the value of the repair.
 

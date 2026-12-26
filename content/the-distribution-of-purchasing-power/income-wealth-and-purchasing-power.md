@@ -16,7 +16,7 @@ A lender will collect £70 on Friday. The next payday is Monday. Unless the hous
 
 **Net wealth** is the value of assets less debts on a particular date. A home worth £200,000 with £150,000 still owing adds £50,000 to net wealth. What the owner could raise against it by Friday depends on the lender, the owner's income and the costs and risks of borrowing.
 
-**Purchasing power** can refer to [what one unit of money buys](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) or to what a person can afford. A pound buys the same loaf for two customers facing the same price. One may have much less money available after paying the rent.
+**Purchasing power** can refer to [what one unit of money buys](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) or to what a person can afford. The same sum buys the same loaf for two customers facing the same price. One may have much less money available after paying the rent.
 
 For a bill due on Saturday, start with spendable balances. Add receipts that will clear by then and subtract other commitments due first. Show separately what an advance, asset sale or postponed bill would make possible and what the household would owe afterwards. The figure depends on which commitments take priority. Someone who skips rent to eat has met one need by putting another at risk.
 

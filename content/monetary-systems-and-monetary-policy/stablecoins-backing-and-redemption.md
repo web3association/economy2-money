@@ -4,21 +4,21 @@ description: "Why a token can trade below £1 with £1 of assets behind it, and 
 
 # Stablecoins, backing and redemption
 
-A token is as good as a pound only if its holder can get a pound for it when it is needed. That depends on what backs it, who has the right to redeem it, how quickly and what happens if the issuer fails.
+A token is as good as the money it promises only if its holder can get that money when it is needed. That depends on what backs it, who has the right to redeem it, how quickly and what happens if the issuer fails.
 
-A shop accepts 500 tokens because each is supposed to be worth £1. Its supplier wants pounds this afternoon. The issuer publishes a statement showing £1,000 of reserves against 1,000 tokens. The statement alone does not show that the shop can get its £500 in time.
+A shop accepts 500 tokens because each is supposed to be worth £1. Its supplier wants national currency this afternoon. The issuer publishes a statement showing £1,000 of reserves against 1,000 tokens. The statement alone does not show that the shop can get its £500 in time.
 
 A **stablecoin** aims to track a reference value. The shop also needs to know which assets belong to the holders, when they can be sold, who has a right to redeem and when the money will arrive.
 
 ## Follow the claim to the bank account
 
-Suppose a customer pays £500 to an issuer. The issuer adds £500 to a reserve account and issues 500 tokens. The customer pays the shop. Ownership of the tokens changes. The balance at the reserve bank need not move. For the shop to receive money at its own bank, someone must still transfer pounds.
+Suppose a customer pays £500 to an issuer. The issuer adds £500 to a reserve account and issues 500 tokens. The customer pays the shop. Ownership of the tokens changes. The balance at the reserve bank need not move. For the shop to receive money at its own bank, someone must still transfer national currency.
 
 ![At issue a customer pays £500 into reserves. At the till 500 tokens pass to the shop while reserves stay put. At redemption the tokens are cancelled and the shop receives £500 if the issuer can pay.](../../assets/images/token-redemption.svg)
 
 An eligible dealer can buy tokens for 97p and redeem for £1. At a cost of 1p per token, the dealer earns 2p before financing and risk. A small holder facing a fixed £5 charge for redeeming 100 tokens would receive only £95. Selling all 100 to the dealer for £97 could be better. If redemption closes over a weekend, the dealer has to finance the purchase and bear the risk of a loss on Monday.
 
-Check whose terms apply. [Circle's USDC terms for holders outside the European Economic Area](https://www.circle.com/legal/usdc-terms) require a Circle Mint account in good standing for direct redemption with Circle. Within the area, [Circle France describes a separate route for retail holders](https://www.circle.com/legal/mica-redemption-policy) using a request form, eligibility and identity checks and a bank account in the area. A shop redeeming business receipts cannot assume it qualifies as a retail holder. A secondary market price reflects what a buyer will pay now. It can move even when the issuer's formal promise is unchanged. That weakens the **singleness of money**, the expectation that every pound-denominated payment trades reliably at face value across the economy.
+Check whose terms apply. [Circle's USDC terms for holders outside the European Economic Area](https://www.circle.com/legal/usdc-terms) require a Circle Mint account in good standing for direct redemption with Circle. Within the area, [Circle France describes a separate route for retail holders](https://www.circle.com/legal/mica-redemption-policy) using a request form, eligibility and identity checks and a bank account in the area. A shop redeeming business receipts cannot assume it qualifies as a retail holder. A secondary market price reflects what a buyer will pay now. It can move even when the issuer's formal promise is unchanged. That weakens the **singleness of money**, the expectation that every payment in the same currency trades reliably at face value across the economy.
 
 Follow the reserve income too. An issuer holding short government bills that earn 4% while paying token holders 0% captures substantial private seigniorage, income that public cash and central bank reserves normally return to the treasury. When interest rates fall, that business model can also tempt issuers to reach for riskier or less liquid reserve assets.
 
@@ -32,7 +32,7 @@ The [Financial Stability Board's recommendation 9](https://www.fsb.org/uploads/P
 
 ## When selling reserves creates the loss
 
-Suppose all 1,000 holders have equal direct claims of £1. The reserve contains £200 available immediately and bills that pay £800 in a month. Assume the bills will pay in full but a hurried sale today yields only 80p per pound due. Ignore interest and costs. The unusually large discount makes the consequences easy to see.
+Suppose all 1,000 holders have equal direct claims of £1. The reserve contains £200 available immediately and bills that pay £800 in a month. Assume the bills will pay in full but a hurried sale today yields only 80p per £1 due. Ignore interest and costs. The unusually large discount makes the consequences easy to see.
 
 The first 500 claims arrive today. Paying £500 requires £300 beyond the cash. The issuer has to sell £300 ÷ 0.80 = £375 of the bills. That leaves £425 due next month for the remaining 500 claims.
 
@@ -79,7 +79,7 @@ Suppose a facility holds 100 units of a second coin available at one for one. Ho
 
 ## Can a fully backed token escape the charge?
 
-Suppose 1,000 tokens promise one pound each on demand and the provider sets aside £1,000. Demurrage at 5% leaves £950 after a year. Cancel 50 tokens in proportion to customer balances and the remaining 950 are still backed at £1 each. Merely transferring 50 tokens to the treasury would leave all 1,000 claims outstanding against £950. Give the treasury either the £50 collected on the backing or the corresponding tokens with their backing intact. Taking another £50 for the same holding would charge twice.
+Suppose 1,000 tokens promise £1 each on demand and the provider sets aside £1,000. Demurrage at 5% leaves £950 after a year. Cancel 50 tokens in proportion to customer balances and the remaining 950 are still backed at £1 each. Merely transferring 50 tokens to the treasury would leave all 1,000 claims outstanding against £950. Give the treasury either the £50 collected on the backing or the corresponding tokens with their backing intact. Taking another £50 for the same holding would charge twice.
 
 Keeping all 1,000 tokens redeemable requires someone to supply £50. A subsidy from the provider can preserve full backing while leaving customers free to keep money indefinitely at no cost. Identify who pays, how long it can continue and whether it creates a privileged route around the [holding rule](../demurrage/which-balances-are-charged-and-who-pays.md#which-balances-should-the-rule-cover). If the reserve consists of another token, trace the claim to the final settlement asset.
 

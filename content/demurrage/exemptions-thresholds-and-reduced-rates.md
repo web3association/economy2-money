@@ -20,7 +20,7 @@ Compare a single annual 5% rate with three ways to protect £500. For now balanc
 | £501 | £25.05 | £0.05 | £0.05 | £25.05 |
 | £1,000 | £50 | £25 | £25 | £50 |
 
-Under the last rule, receiving £1 at the boundary could cost £25.05. Charging only the excess removes that cliff. A fixed payment has the same effect as the protected band above £500, but helps people with little or no money more. It also keeps the incentive to reduce even small balances. Someone who needs every pound for a bill may prefer the protected band.
+Under the last rule, receiving £1 at the boundary could cost £25.05. Charging only the excess removes that cliff. A fixed payment has the same effect as the protected band above £500, but helps people with little or no money more. It also keeps the incentive to reduce even small balances. Someone who needs their whole balance for a bill may prefer the protected band.
 
 A community promising £25 to everyone needs to fund it even if many people hold less than £500. If it uses [only the charge receipts](what-should-happen-to-the-proceeds.md), the payment can change. Payment dates matter too. A refund next month cannot save this week's rent.
 

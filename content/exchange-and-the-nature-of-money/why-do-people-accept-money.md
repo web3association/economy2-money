@@ -45,7 +45,7 @@ Changing the name on every price label to credits would still leave the farmer �
 
 In the UK, a shop can decline a valid banknote when deciding whether to make a sale. A customer offering to settle an existing debt in full is in a narrower legal position: in England and Wales, offering exact legal tender does not erase the debt or override a contract specifying another method, but gives the debtor a defence against being sued for non-payment if the creditor refuses it (and Bank of England notes are not legal tender in Scotland or Northern Ireland). The [Bank of England explains the narrow meaning of legal tender](https://www.bankofengland.co.uk/explainers/what-is-legal-tender), including limits on coins and regional differences within the UK.
 
-A debit card can be welcome in a shop that refuses a £50 note. A trader may want sterling while declining cash because of security costs, or want cash because a card terminal has failed. Refusing one way of transferring pounds tells us little by itself about confidence in the pound.
+A debit card can be welcome in a shop that refuses a £50 note. A trader may want sterling while declining cash because of security costs, or want cash because a card terminal has failed. Refusing one way of transferring a currency tells us little by itself about confidence in it.
 
 ## Whom does the supplier have to trust?
 
@@ -53,13 +53,13 @@ If the farmer hands over a genuine note, the supplier need know little about the
 
 The supplier still needs answers to several questions. Has the payment actually arrived? Can the account be used immediately? Can another bank take the money at face value? Who will act if the bank fails? [How a payment works](how-does-a-payment-work.md) and [what keeps bank money exchangeable at par](../money-creation-banking-and-credit/cash-reserves-and-central-bank-money.md) are closely related to acceptance.
 
-A network can make it easier to verify that a token moved. Confidence in the seller's ability to turn that token into pounds still depends on the token's terms, backing and buyers. A dependable record can coexist with an unreliable promise.
+A network can make it easier to verify that a token moved. Confidence in the seller's ability to turn that token into national currency still depends on the token's terms, backing and buyers. A dependable record can coexist with an unreliable promise.
 
 ## What happens as confidence falls?
 
 Suppose a supplier can replace today's part for 100 credits. If next week's replacement is expected to cost 125, keeping 100 credits until then will buy four fifths of a replacement. The supplier could quote 125 today, accept 100 only with immediate conversion, shorten the life of the quote or refuse credits altogether.
 
-Immediate conversion makes acceptance possible for the supplier. It passes the task of holding the balance to someone else. If many traders try to sell at once, the dealer may cut the offer or run out of pounds. High payment volumes could therefore accompany declining willingness to hold the currency.
+Immediate conversion makes acceptance possible for the supplier. It passes the task of holding the balance to someone else. If many traders try to sell at once, the dealer may cut the offer or run out of national currency. High payment volumes could therefore accompany declining willingness to hold the currency.
 
 Strong network effects and switching costs work in the opposite direction while inflation stays moderate. Because wages, rents, tax bills and accounting software all use the incumbent unit, households and businesses keep accepting a gradually eroding currency long after a theoretically better alternative appears. Only once erosion crosses a tipping point do traders switch to pricing and settling in a stronger outside currency, a pattern called **currency substitution** (or Thiers' law, the opposite of Gresham's law, where fixed par rules make people spend weak money and hoard strong money). That lock-in explains why launching a rival currency is difficult even when the incumbent has clear flaws.
 

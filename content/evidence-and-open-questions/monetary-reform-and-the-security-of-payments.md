@@ -4,7 +4,7 @@ description: "What a bank failure, a settlement outage and a run on a stablecoin
 
 # Monetary reform and the security of payments
 
-A bakery has enough to pay its staff on Friday. Its bank fails on Thursday evening. The owners need to know how much of the balance will survive, whether the payroll file will run and what to do if a worker needs money before the bank reopens. A promise to make good every pound answers only the first question.
+A bakery has enough to pay its staff on Friday. Its bank fails on Thursday evening. The owners need to know how much of the balance will survive, whether the payroll file will run and what to do if a worker needs money before the bank reopens. A promise to make good the full balance answers only the first question.
 
 ## Can a bank fail without its customers losing their deposits?
 
@@ -40,7 +40,7 @@ Test a second route by disabling the bank, its identity service and the settleme
 | --- | --- | --- |
 | Insured deposits with rapid transfer | A fund or buyer protects eligible balances | Coverage, access before transfer, reliable records and a crisis with few buyers |
 | Separately held client assets | A pool kept apart from the provider's own business can be returned | Missing money, failure of the custodian and time to identify the owners |
-| Fully reserved accounts | Settlement money backs every covered pound if the rule is enforced and claims are protected | Access to reserves, fraud, operating failures and finance for borrowers |
+| Fully reserved accounts | Settlement money backs covered balances in full if the rule is enforced and claims are protected | Access to reserves, fraud, operating failures and finance for borrowers |
 | Direct public accounts | Households have a claim on the public issuer even if their intermediary fails | Ability to change provider, privacy, exclusion and failure of shared infrastructure |
 
 The [UK distinction between safeguarding and deposit insurance](https://www.fca.org.uk/consumers/using-payment-service-providers) matters here. The FCA describes two ways authorised payment and electronic money institutions can safeguard funds. They can separate the funds in a bank account or arrange insurance or a comparable guarantee. Check the bank's ability to release the money in the first case and the terms and speed of a claim in the second. A right to a share of a pool and a guarantee to restore an eligible balance can give different results when assets are missing. A direct public option could protect those choosing it while leaving other banks free to issue deposits. To justify making it exclusive, ask what additional failure exclusivity prevents, how much activity would move to unprotected promises and who could prevent a valid payment.

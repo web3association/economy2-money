@@ -8,7 +8,7 @@ Use a second system only where it solves a problem the first leaves behind. Shar
 
 Ten small businesses need repairs this week. The mechanics are free, the parts are in stock and the businesses can cover the cost from next month's sales. The businesses have £400 available between them today.
 
-The group might share tools, pay for parts in pounds and use local promises for the labour. It might achieve just as much by agreeing a payment date with the mechanics. To choose, follow the money, the work and the obligations that remain after the repairs.
+The group might share tools, pay for parts in national currency and use local promises for the labour. It might achieve just as much by agreeing a payment date with the mechanics. To choose, follow the money, the work and the obligations that remain after the repairs.
 
 ## What has to be supplied?
 
@@ -26,13 +26,13 @@ Each business will have £40 of its own output available in thirty days, after a
 
 With ordinary credit, the customer buys the bread for £40 and the bakery uses the money to meet the labour bill. With a transferable promise, the mechanic can accept the bread voucher and later sell it to the same customer for £40, or take the bread if wanted. Once the customer pays the mechanic for the voucher, the bakery owes bread and loses that future cash sale. Counting both would invent a second £40.
 
-The mechanic may prefer a claim in pounds. If the customer changes their mind about bread, the bakery still owes pounds under supplier credit. A mechanic holding a voucher may have to find another buyer, accept a discount or use the bread. Give each mechanic the choice before counting the match.
+The mechanic may prefer a claim in national currency. If the customer changes their mind about bread, the bakery still owes money under supplier credit. A mechanic holding a voucher may have to find another buyer, accept a discount or use the bread. Give each mechanic the choice before counting the match.
 
 ## What if there is only £400?
 
 Suppose eight mechanics can arrange acceptable exchanges directly using a common list. Two more would take a voucher if the group could arrange a suitable exchange while the parties are away. Assume a pool with agreed exchange rules can find both extra matches. These are assumptions to test in the community.
 
-| Terms for ten repairs | Pounds due now including the £360 | Shortfall against £400 | Who waits for the value of the labour? |
+| Terms for ten repairs | Money due now including the £360 | Shortfall against £400 | Who waits for the value of the labour? |
 | --- | ---: | ---: | --- |
 | All labour paid immediately | £760 | £360 | Nobody supplying labour. A lender may have to wait. |
 | Eight direct matches and two immediate payments | £440 | £40 | Eight mechanics or people taking their claims. |
@@ -72,11 +72,11 @@ If the lender will advance only £40, the list plus a loan beats the pool by £3
 
 The choice can change again with repeated use. If the group spends five hours setting up the pool once and only an hour each month after that, against two hours every month for the list, they tie at ten hours after five months. Check how often offers change and disputes arise before relying on that saving.
 
-## What if members need to turn credits into pounds?
+## What if members need to turn credits into national currency?
 
 Suppose a mechanic needs £30 for fuel before the bread is available. A buyer offers 95p per unit for a divisible claim valued at 40 units. Selling it all yields £38. The mechanic can cover the fuel but gives up £2 of expected value. A different buyer may pay more. If nobody will buy, the stated exchange rate provides no fuel.
 
-A community promising to convert all ten 40-unit claims at that rate needs £380 available if everyone asks at once. The £40 left after paying for parts and kit covers one such conversion. That leaves £2 of emergency cash and £342 still to pay. The group now holds a voucher, which it may be able to sell later. That will matter little to the next person needing fuel today. A buyer bringing new pounds, a funded reserve and a promise to look for a buyer later are different protections. A right to deliver output within the group cannot ensure conversion outside it.
+A community promising to convert all ten 40-unit claims at that rate needs £380 available if everyone asks at once. The £40 left after paying for parts and kit covers one such conversion. That leaves £2 of emergency cash and £342 still to pay. The group now holds a voucher, which it may be able to sell later. That will matter little to the next person needing fuel today. A buyer bringing outside money, a funded reserve and a promise to look for a buyer later are different protections. A right to deliver output within the group cannot ensure conversion outside it.
 
 ## What if one business closes?
 
@@ -90,4 +90,4 @@ Keep the shared hire if the schedule works. Ask suppliers about payment dates an
 
 Organisers of a trial should give comparable groups the same access to tools, customers, initial finance and help finding matches. Record jobs completed by the deadline, goods eventually supplied, unpaid claims, outside money required, hours of organising and who gave up income or choice. Include firms that declined the terms and those that left. Recheck the results after the original organisers stop donating time.
 
-Expand only if the gain survives those costs and ordinary failures. If promises regularly go unfulfilled or a few people accumulate claims they cannot use, pause new commitments, identify who holds outstanding claims and settle or agree replacements before closing. Someone who preferred to be paid in pounds should be able to keep trading with neighbours without joining.
+Expand only if the gain survives those costs and ordinary failures. If promises regularly go unfulfilled or a few people accumulate claims they cannot use, pause new commitments, identify who holds outstanding claims and settle or agree replacements before closing. Someone who preferred to be paid in national currency should be able to keep trading with neighbours without joining.

@@ -18,9 +18,9 @@ Who can reject a change if the state pays benefits in that unit and the landlord
 
 ## A voluntary trading scheme
 
-Suppose one local unit can be redeemed for £1 less a 1% fee. A shop has just taken 500 units and expects to pay a local supplier in a month. Assume a simple 1% annual charge on the original amount, no interest on pounds and no exchange risk.
+Suppose one local unit can be redeemed for £1 less a 1% fee. A shop has just taken 500 units and expects to pay a local supplier in a month. Assume a simple 1% annual charge on the original amount, no interest on national currency and no exchange risk.
 
-| Use of the 500 units | Cost in pound equivalents | Remaining value |
+| Use of the 500 units | Equivalent cost in national currency | Remaining value |
 | --- | ---: | ---: |
 | Redeem immediately | 500 × 1% = £5 | £495 |
 | Keep a month and spend locally at face value | 500 × 1% ÷ 12 ≈ £0.42 | £499.58 |
@@ -51,7 +51,7 @@ The operator may want a challenging progression through the game. Making every i
 
 ## What if the same person belongs to all four?
 
-The designer can earn credits in a game, invoice an online project, spend in local shops and pay rent in national currency. Record what can actually meet each bill. Two balances worth £250 each at the last quoted price are poor substitutes for £500 rent if a club admits only local buyers and the game forbids transfers. A wallet can hide conversion from view, so show the currency of the original payment, the price obtained and who can block withdrawal. A guarantee to cover the difference shifts risk to the guarantor. A wage floor payable directly in pounds avoids that conversion but leaves the project responsible for obtaining pounds.
+The designer can earn credits in a game, invoice an online project, spend in local shops and pay rent in national currency. Record what can actually meet each bill. Two balances worth £250 each at the last quoted price are poor substitutes for £500 rent if a club admits only local buyers and the game forbids transfers. A wallet can hide conversion from view, so show the currency of the original payment, the price obtained and who can block withdrawal. A guarantee to cover the difference shifts risk to the guarantor. A wage floor payable directly in national currency avoids that conversion but leaves the project responsible for obtaining it.
 
 A government accepting a token for taxes can give it a use beyond the original group. That decision changes the government's exposure to redemption, price and operational risk. A shop accepting the same token voluntarily need only consider the bills it faces and the terms it can obtain. [Compare dependence on one issuer with the cost of several currencies](network-coins-tokens-and-programmable-money.md#could-there-be-one-token-or-thousands).
 

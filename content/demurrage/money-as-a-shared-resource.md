@@ -23,7 +23,7 @@ These contributions give participants a legitimate interest in the rules. They a
 * A community could pay from ordinary revenue because access for one more person makes the currency useful to others.
 * An issuer could use [income from assets held against money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) where that income is sufficient and the risks are acceptable.
 
-A fixed cost of running the accounts would support a different division of costs from insurance against the loss of a large balance. A percentage charge makes a person with ten times as much money pay ten times as much. That can be a deliberate judgement about the value of the service or ability to pay. It needs a separate defence from the claim that every extra pound kept causes a pound of harm.
+A fixed cost of running the accounts would support a different division of costs from insurance against the loss of a large balance. A percentage charge makes a person with ten times as much money pay ten times as much. That can be a deliberate judgement about the value of the service or ability to pay. It needs a separate defence from the claim that each extra unit of money kept causes an equal amount of harm.
 
 ## When does someone else lose a trade?
 

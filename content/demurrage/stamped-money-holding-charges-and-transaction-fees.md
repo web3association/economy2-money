@@ -26,7 +26,7 @@ A fee on transfers can make it worthwhile to combine orders, clear debts before 
 
 ## Whose week was it?
 
-Measure each person's share of the week by how long they held the money. Alice holds £1,000 for six days, then the baker holds it for one. A **time-weighted average** counts a pound kept for six days six times as much as a pound kept for one day. The pair have 7,000 pound-days between them.
+Measure each person's share of the week by how long they held the money. Alice holds £1,000 for six days, then the baker holds it for one. A **time-weighted average** counts money kept for six days six times as much as the same amount kept for one day. The pair's total for the week is £1,000 × 7 days.
 
 | Holder | Balance averaged over seven days | Weekly charge on the average | Charge on the final balance |
 | --- | ---: | ---: | ---: |

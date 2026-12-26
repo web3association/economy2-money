@@ -12,7 +12,7 @@ Separate four powers. Someone sets the objective, someone estimates conditions, 
 
 ## Which judgements can a rule settle?
 
-Suppose the rule increases the money stock by 3% each year. Begin with £1,000 spent five times on domestic output worth £5,000. The next stock is £1,030. If each pound is spent five times, expenditure reaches £5,150. If people build reserves and spend each pound only four times, expenditure falls to £4,120. The rule was followed exactly in both years.
+Suppose the rule increases the money stock by 3% each year. Begin with £1,000 spent five times on domestic output worth £5,000. The next stock is £1,030. If it is spent five times, expenditure reaches £5,150. If people build reserves and spend it only four times, expenditure falls to £4,120. The rule was followed exactly in both years.
 
 A fixed path makes excess issue easier to spot. It still leaves someone to decide who gets the £30. Buying £30 of supplies from one firm, distributing £1 each to 30 people and lending £30 to a minister's relative would all meet the quantity rule. Publish the allocation terms and check conflicts of interest even when the total is beyond dispute. A fixed path may appeal particularly where officials have repeatedly abused their discretion. But a rule for one monetary aggregate leaves open which [balances and substitutes](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md) count. A bank promising immediate withdrawal from an investment account could change spending conditions while the recorded stock stays on target.
 

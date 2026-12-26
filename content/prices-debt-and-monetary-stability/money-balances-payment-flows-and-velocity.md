@@ -4,9 +4,9 @@ description: "How to measure circulation, why the same purchases can give differ
 
 # Money balances, payment flows and velocity
 
-Velocity is spending over a period divided by the money people hold. It is an average. It cannot show how often a particular pound moved, who received it or whether faster spending did any good.
+Velocity is spending over a period divided by the money people hold. It is an average. It cannot show how often a particular unit of money moved, who received it or whether faster spending did any good.
 
-A town sells £1,200 of newly produced final goods and services in a month. People hold £300 in payment balances on average. Dividing £1,200 by £300 gives a monthly income velocity of four. That does not mean every pound changed hands four times.
+A town sells £1,200 of newly produced final goods and services in a month. People hold £300 in payment balances on average. Dividing £1,200 by £300 gives a monthly income velocity of four. That does not mean every unit of money changed hands four times.
 
 Some balances might have stayed untouched. Others could have moved dozens of times through suppliers, wages and shops. The ratio describes how much final production was bought relative to the stock of money people held.
 

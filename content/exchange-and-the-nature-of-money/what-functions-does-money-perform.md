@@ -42,9 +42,9 @@ This distinguishes [storability from the ability to preserve value](../saving-li
 
 The **standard of deferred payment** is the measure the parties use to decide how much will be due later. It is often treated as an application of the unit of account. Considering it separately reveals who has accepted the risk of a price change.
 
-Suppose flour costs £20 a sack today. The miller supplies ten sacks on credit. Consider three possible contracts, each initially worth £200. Ignore interest. The baker will pay in pounds after a year. By then flour costs £25 a sack and the price of a wider basket of goods has risen by 10%.
+Suppose flour costs £20 a sack today. The miller supplies ten sacks on credit. Consider three possible contracts, each initially worth £200. Ignore interest. The baker will pay in money after a year. By then flour costs £25 a sack and the price of a wider basket of goods has risen by 10%.
 
-| What the agreement fixes | Pounds due | Sacks the miller could buy then |
+| What the agreement fixes | Amount due | Sacks the miller could buy then |
 | --- | ---: | ---: |
 | A sum of £200 | £200 | 8 |
 | The cost of the original basket | £200 × 1.10 = £220 | 8.8 |

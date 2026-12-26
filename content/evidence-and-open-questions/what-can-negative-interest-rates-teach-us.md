@@ -16,7 +16,7 @@ A policy rate sets terms for a particular transaction with the central bank. A d
 
 The [ECB's 2020 review](https://www.ecb.europa.eu/press/economic-bulletin/articles/2020/html/ecb.ebart202003_02~4768be84e7.en.html) found little sign of a general move into cash under negative policy rates. [A separate ECB breakdown](https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202011_02~c984477181.en.html) reported that 7% of household overnight deposits were priced below zero in September 2020, with a negligible share of longer-term household deposits. The denominator is the amount on deposit. It does not say that 7% of people paid, still less that everyone faced the same choice.
 
-[German evidence on bank pricing](https://www.bundesbank.de/en/publications/research/research-brief/2023-56-negative-interest-rate-policy-665708) points to negative rates on corporate deposits and higher fees. A bank may prefer a fixed fee to the risk that a long-standing customer moves to another provider. For a household paying £30 a year, keeping £100 less in the account saves nothing if the fee is fixed. At a rate of −0.5% on each additional pound, moving £100 saves 50p over a year.
+[German evidence on bank pricing](https://www.bundesbank.de/en/publications/research/research-brief/2023-56-negative-interest-rate-policy-665708) points to negative rates on corporate deposits and higher fees. A bank may prefer a fixed fee to the risk that a long-standing customer moves to another provider. For a household paying £30 a year, keeping £100 less in the account saves nothing if the fee is fixed. At a rate of −0.5% on each additional £1, moving £100 saves 50p over a year.
 
 ## Which comparison did Denmark make possible?
 

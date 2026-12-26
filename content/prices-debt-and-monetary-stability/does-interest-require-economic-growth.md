@@ -41,7 +41,7 @@ The bakery sells £100 of bread, pays £90 of wages and pays £10 of interest. H
 
 [Felix Fuders and Milagros Guerrero](https://doi.org/10.1111/ajes.70036) argue that a recipient who spends interest can pass it to someone else whose bank pays interest in turn. Following only the first recipient would miss the accumulation across accounts. Their argument also gives banks a reason to seek additional earnings to cover interest owed to depositors.
 
-In the example every pound ends up in an interest-bearing deposit again. The bank must find the next £4. The existing loan earns £10 next year if the bakery keeps selling bread. Crediting deposit interest increases deposits at that step, while receiving loan interest reduces them at another. Adding every interest credit across accounts without the corresponding debits would miss this offset.
+In the example all the money ends up in interest-bearing deposits again. The bank must find the next £4. The existing loan earns £10 next year if the bakery keeps selling bread. Crediting deposit interest increases deposits at that step, while receiving loan interest reduces them at another. Adding every interest credit across accounts without the corresponding debits would miss this offset.
 
 Paying interest on daily balances changes the numbers. If the total eligible balance averages £100 over the year and earns 4% simple interest, depositors collectively earn £4 regardless of whose account holds it each day. If it averages £95 they earn £3.80. With £10 of loan income, the bank could distribute the remaining £6.20. Who receives it and when they spend it can change the next year's sales.
 

@@ -16,7 +16,7 @@ The textbook bill has gone. The bread bill depends on who controls the bakery an
 
 A tenant pays £800 a month from wages. Suppose an income guarantee now covers the £800. The tenant can keep the home during a gap in paid employment. The landlord still receives £800 and the authority paying the guarantee still needs a way to finance it. If the landlord [refuses the form of payment](what-if-digital-money-loses-trust.md), the household can be entitled to the full amount and still face eviction.
 
-Give the tenant a secure right to occupy the home without paying rent instead. The tenant's need to earn and spend that £800 disappears. Someone must still arrange repairs, decide who can move into vacant homes and settle any remaining debt on the building. Those obligations may still be in pounds.
+Give the tenant a secure right to occupy the home without paying rent instead. The tenant's need to earn and spend that £800 disappears. Someone must still arrange repairs, decide who can move into vacant homes and settle any remaining debt on the building. Those obligations may still have to be paid in money.
 
 Suppose a different home requires a deposit of £800. A portable allowance can help with the next rent payment. It supplies no deposit if every penny goes on rent. A right to remain in the current home can be even harder to take elsewhere. A guarantee accepted by the next landlord or a transferable right to another vacancy could protect the freedom to move without requiring £800 in savings.
 
@@ -48,7 +48,7 @@ Money lets people compare values, settle exchanges, carry purchasing power throu
 | Store of value | Guarantee future meals or reserve grain | The family wants to preserve the option to meet a different, unforeseen need |
 | Standard for deferred payment | Promise 100 lunches each day next term | The school and bakery want a common way to settle changes, cancellations or compensation |
 
-A planner might calculate that giving the school another oven hour would cost the town 40 loaves elsewhere. This is an opportunity cost. Even if the planner expresses it as £40, nobody has necessarily acquired a transferable £40 claim. Conversely, a family can keep savings in another asset, let an agent convert it at checkout and still pay every bill in pounds.
+A planner might calculate that giving the school another oven hour would cost the town 40 loaves elsewhere. This is an opportunity cost. Even if the planner expresses it as £40, nobody has necessarily acquired a transferable £40 claim. Conversely, a family can keep savings in another asset, let an agent convert it at checkout and still pay every bill in national currency.
 
 ## What remains scarce?
 
@@ -58,7 +58,7 @@ Scarcity requires a way to choose among incompatible uses. A sale is one option.
 
 ## What happens to purchasing power?
 
-If the price of bread halves, every pound buys twice as much bread. If a household's bread budget falls from £6 to £2 at the same time, it can afford four loaves at 50p instead of six at £1. With a secure right to ten loaves a week, its money income could fall to zero without affecting its access to bread.
+If the price of bread halves, the same money buys twice as much bread. If a household's bread budget falls from £6 to £2 at the same time, it can afford four loaves at 50p instead of six at £1. With a secure right to ten loaves a week, its money income could fall to zero without affecting its access to bread.
 
 The family can still be worse off if it loses the ability to choose a supplier, move home or pay an unexpected bill. A right tied to a workplace or a place of residence can be worth a great deal while a person stays and very little on the day they need to leave. Compare [who benefits from cheaper production](who-benefits-from-increasingly-abundant-production.md) across the whole household budget.
 
@@ -66,7 +66,7 @@ The family can still be worse off if it loses the ability to choose a supplier, 
 
 Where everyone can obtain the bread they want freely, a millionaire cannot use money to secure any more useful bread. The same person can still bid for land near the bakery, buy the business that controls its equipment or direct substantial payments towards [projects they value](paying-for-free-goods.md).
 
-If households save £100 a month on necessities and bid an extra £100 for the same limited homes, a landlord could eventually receive the gain. If they can build elsewhere, negotiate longer leases or obtain housing directly, the effect can be different. A pound passing through many hands can keep ending up with the same owner. A [holding charge](../demurrage/gesells-diagnosis-of-the-monetary-system.md) could prompt further transfers. To judge its effect on [concentration](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md), measure who can refuse terms and obtain alternatives alongside financial holdings.
+If households save £100 a month on necessities and bid an extra £100 for the same limited homes, a landlord could eventually receive the gain. If they can build elsewhere, negotiate longer leases or obtain housing directly, the effect can be different. Money passing through many hands can keep ending up with the same owner. A [holding charge](../demurrage/gesells-diagnosis-of-the-monetary-system.md) could prompt further transfers. To judge its effect on [concentration](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md), measure who can refuse terms and obtain alternatives alongside financial holdings.
 
 ## How does the role of money change?
 

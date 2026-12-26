@@ -29,7 +29,7 @@
     <text x="284" y="298" font-size="17" fill="#116e65" font-weight="bold">Others' wealth grows 5% a year</text>
     <rect x="22" y="394" width="616" height="66" rx="10" fill="#fff" stroke="#cee1d9" stroke-width="1.3"/>
     <text x="43" y="421" font-size="16" fill="#163e39" font-weight="bold" text-anchor="start">Alice's own wealth</text>
-    <text x="43" y="444" font-size="15" fill="#40655c" text-anchor="start">Rounded to the nearest pound</text>
+    <text x="43" y="444" font-size="15" fill="#40655c" text-anchor="start">Rounded to the nearest £1</text>
     <text x="344" y="419" font-size="15" fill="#40655c" font-weight="bold">Start</text>
     <text x="460" y="419" font-size="15" fill="#40655c" font-weight="bold">Year 20</text>
     <text x="570" y="419" font-size="15" fill="#40655c" font-weight="bold">Year 40</text>

@@ -52,7 +52,7 @@ An issuer can respond to an increased demand for money without waiting for more 
 
 A bank balance of £10 is a claim on a particular bank. The customer can ordinarily ask the bank to provide cash or pay someone else. The bank may hold loans that mature years later alongside balances it can use for settlement today.
 
-A bank that pays out £10 in notes reduces both its cash holdings and what it owes the customer. When a customer transfers £10 to another bank, the banks need an arrangement to settle with one another. [Cash, reserves and central bank money](../money-creation-banking-and-credit/cash-reserves-and-central-bank-money.md) explains why customers can usually treat these forms of sterling as interchangeable.
+A bank that pays out £10 in notes reduces both its cash holdings and what it owes the customer. When a customer transfers £10 to another bank, the banks need an arrangement to settle with one another. [Cash, reserves and central bank money](../money-creation-banking-and-credit/cash-reserves-and-central-bank-money.md) explains why customers can usually treat these forms of money as interchangeable.
 
 A deposit can arise when someone brings cash in or when [a bank makes a new loan](../money-creation-banking-and-credit/how-commercial-banks-create-money.md). Those operations can leave the same number on a customer's screen and change the total amount of spendable money in different ways.
 
@@ -71,7 +71,7 @@ A **token** is a digital unit recorded and transferred under the rules of a syst
 - A warehouse token could grant exactly the collection right described above. Losing access to the warehouse would still matter.
 - A tokenised bank deposit could remain a claim on a commercial bank. Transferring it may require coordination between banks.
 - An issuer might offer to redeem each token for £1 from a pool of assets. Holders need to know who can redeem, when, in what minimum quantity and at what fee.
-- A network might accept its own coin in payment for recording transactions without promising to redeem it for anything else. A holder needing pounds then depends on someone willing to buy it.
+- A network might accept its own coin in payment for recording transactions without promising to redeem it for anything else. A holder needing national currency then depends on someone willing to buy it.
 
 A market price near £1 can arise in several ways. Suppose authorised dealers can reliably buy a token for 98p and redeem it for £1 at a cost of 1p. They can earn 1p per token, giving them a reason to buy and push up its price. If redemption closes for the weekend or the cost rises to 3p, that reason disappears at 98p.
 

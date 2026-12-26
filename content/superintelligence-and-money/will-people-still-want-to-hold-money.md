@@ -6,7 +6,7 @@ description: "What remains worth holding when an agent can buy money just before
 
 Someone always holds the money between payments, even if everyone can obtain it seconds before paying. Many people will also want some ready for emergencies. A large number of fast payments does not show that anyone wants to keep a currency.
 
-A shop takes 500 local units every morning and sells them for pounds one minute later. Its customers buy the units just before paying. Thousands of payments clear.
+A shop takes 500 local units every morning and sells them for national currency one minute later. Its customers buy the units just before paying. Thousands of payments clear.
 
 The overnight holder could be a dealer, a supplier with local bills or someone expecting the price to rise. There may be nobody willing at today's exchange rate. If nobody wants the stock on offer, a seller must accept different terms, wait or ask an issuer to redeem it. The speed of the payments does not show which.
 

@@ -4,7 +4,7 @@ description: "How to keep paying, borrowing and settling debts if people stop tr
 
 # What if digital money loses trust?
 
-**Keep a way to pay, hold money and prove a debt that does not depend on digital approvals.** If people could no longer rely on them, balances might still be recorded and prices still be in pounds, but a pound in one place would no longer be as good as a pound in another. Cash, records that can be checked in person and local agreements would carry urgent payments while the system was repaired.
+**Keep a way to pay, hold money and prove a debt that does not depend on digital approvals.** If people could no longer rely on them, balances might still be recorded and prices still be in the same currency, but money in one place would no longer be as good as money in another. Cash, records that can be checked in person and local agreements would carry urgent payments while the system was repaired.
 
 A farmer sells grain to a mill. The mill pays on time and both can see the £100 credit. The mechanic needs £100 for a tractor repair today. The mechanic's bank will accept the farmer's instruction only if someone can independently confirm who can spend the balance, and nobody can do that before sowing starts.
 
@@ -43,7 +43,7 @@ Suppose better planning cuts the cost of the repair by £20 and the mechanic pas
 
 In the last case the farmer can sow, but has surrendered a claim worth up to £100. A tenant selling the same claim to meet a fixed £100 rent is still £15 short. If the only mechanic keeps the saving, the farmer faces that gap too. If nobody can establish even the right to sell the claim, the £85 offer disappears.
 
-The buyer's discount is the price of taking on delay and uncertainty. It tells us little about the general price level. There is a deeper change if shops routinely take £100 of completed payments through one provider for goods that cost £115 through another, even after both payments settle. The [singleness of money](https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system) depends on people being able to treat a pound from either source as worth the same.
+The buyer's discount is the price of taking on delay and uncertainty. It tells us little about the general price level. There is a deeper change if shops routinely take £100 of completed payments through one provider for goods that cost £115 through another, even after both payments settle. The [singleness of money](https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system) depends on people being able to treat the same amount from either source as worth the same.
 
 ## Could better planning reduce the need for money?
 

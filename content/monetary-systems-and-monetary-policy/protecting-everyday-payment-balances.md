@@ -4,7 +4,7 @@ description: "How much of a payment balance survives a failure, when the holder 
 
 # Protecting everyday payment balances
 
-On Thursday a household has £1,000 in a payment account. Rent of £800 is due on Friday. The provider fails overnight. On Monday the household is given back every pound.
+On Thursday a household has £1,000 in a payment account. Rent of £800 is due on Friday. The provider fails overnight. On Monday the household is given back its full balance.
 
 A balance sheet records no loss of principal. The landlord may already have charged a late fee. Protection has at least three parts. Preserve the value, keep payments working and correct unauthorised or mistaken transfers.
 
@@ -55,7 +55,7 @@ Agree who can pause a disputed transfer, how quickly someone can obtain emergenc
 
 ## Which protection should come first?
 
-Give the insured bank a funded agreement to transfer all covered balances overnight. Give the fully reserved provider the same access to a replacement operator. If each can recover the household's records and pay the £800 rent on Friday, full backing saves no further late fee. Its advantage is that meeting the claim no longer depends on recovering loans or obtaining money from an insurer. Conversely, a provider with every pound set aside but no accessible records could lose this comparison.
+Give the insured bank a funded agreement to transfer all covered balances overnight. Give the fully reserved provider the same access to a replacement operator. If each can recover the household's records and pay the £800 rent on Friday, full backing saves no further late fee. Its advantage is that meeting the claim no longer depends on recovering loans or obtaining money from an insurer. Conversely, a provider with the full amount set aside but no accessible records could lose this comparison.
 
 Move towards [fully backed payment accounts](full-reserve-banking-and-sovereign-money.md) where the protection through a wider failure justifies the cost of replacing bank funding. Keep insurance, rapid transfer and independent fallbacks working during conversion. Require each custodian to reconcile the settlement money it holds for customers with the balances due, protect it from other creditors and fund operations separately. Where providers can collectively deny access, compare [a public payment option](public-payment-infrastructure-and-central-bank-digital-currencies.md).
 
@@ -63,4 +63,4 @@ Test the household's Friday rent, a firm's payroll above the insurance limit and
 
 Ask which deadline matters. During [a UK settlement outage](../evidence-and-open-questions/monetary-reform-and-the-security-of-payments.md) the payment system cleared its queue by an extended closing time while some buyers faced delays getting into their homes.
 
-[Follow a household through a Thursday bank failure](../choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md). A balance available on Monday may preserve every pound while leaving the household unable to pay on Friday.
+[Follow a household through a Thursday bank failure](../choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md). A balance available on Monday may preserve the full amount while leaving the household unable to pay on Friday.

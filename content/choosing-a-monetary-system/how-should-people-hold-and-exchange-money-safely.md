@@ -8,9 +8,9 @@ People should be able to keep money for ordinary bills without judging a lender'
 
 ## What must work on Friday?
 
-A household has £600 for rent on Friday, £60 for groceries and £40 for travel. The bank fails on Thursday evening. By Monday every pound is available again. The outcome depends on whether the landlord can wait, the shop accepts another form of payment and a missed shift costs the worker a job.
+A household has £600 for rent on Friday, £60 for groceries and £40 for travel. The bank fails on Thursday evening. By Monday the full balance is available again. The outcome depends on whether the landlord can wait, the shop accepts another form of payment and a missed shift costs the worker a job.
 
-Separate three promises. **Value** concerns how many pounds survive the failure. **Access** concerns when the holder can use them. **Acceptance** concerns whether the intended recipient can take them in time and on affordable terms. Purchasing power over a longer period is a [further question](how-should-the-supply-and-purchasing-power-of-money-be-managed.md).
+Separate three promises. **Value** concerns how much money survives the failure. **Access** concerns when the holder can use it. **Acceptance** concerns whether the intended recipient can take it in time and on affordable terms. Purchasing power over a longer period is a [further question](how-should-the-supply-and-purchasing-power-of-money-be-managed.md).
 
 Publish how soon after a failure customers are guaranteed access to their money. Test it against the bills due that day. If the household needs cash for the journey to work at 7 am on Friday, a service that opens at nine leaves the worker stranded. Rehearse an assisted payment for someone who has lost their phone or cannot use the usual identity check.
 
@@ -18,7 +18,7 @@ A transfer to a sound provider could deliver all three promises. The [Bank of En
 
 ## How much protection does each arrangement buy?
 
-| Arrangement | What makes the pounds good | What still has to work |
+| Arrangement | What makes the money good | What still has to work |
 | --- | --- | --- |
 | Ordinary bank account with protection up to an agreed limit | The bank, followed by the protection scheme for covered amounts | Records of entitlements, a funded transfer or payout and treatment of balances above the limit |
 | Separate payment business holding safe assets | Separation from the operator's debts and the ability to realise the assets | Enforceable separation, enough value after sale, a replacement operator and protection against missing funds |
@@ -54,7 +54,7 @@ Two cards may depend on the same terminal, power supply or identity check. Cash 
 
 ## What if the payment records agree?
 
-The bank opens on Friday. The £600 for rent has gone to a new account. All the bank's records show the same change of payee. The tenant denies asking for it and the landlord has received nothing. The bank holds a pound of settlement money for every pound payable on demand, including the £600 in the receiving account.
+The bank opens on Friday. The £600 for rent has gone to a new account. All the bank's records show the same change of payee. The tenant denies asking for it and the landlord has received nothing. The bank holds settlement money equal to everything payable on demand, including the £600 in the receiving account.
 
 A second provider could repeat the transfer to the right landlord. If the first recipient still has the money, someone has to advance another £600. Giving the customer a new login or confirming the reserve total cannot decide who should bear that cost.
 

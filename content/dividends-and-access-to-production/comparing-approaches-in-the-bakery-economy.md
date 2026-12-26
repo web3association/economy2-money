@@ -38,7 +38,7 @@ With an equal dividend the ten households start shopping with £120, spend £90 
 
 With the checkout discount each of the first five spends £8 to buy ten loaves and each of the others spends £6 to buy eight. Customers pay £70 and keep £30. The fund pays the bakery £20 on 80 qualifying loaves. The bakery receives £90. For these particular purchases the capped discount and equal dividend leave everyone in the same position.
 
-Remove the eight-loaf cap and a 25% discount becomes regressive in absolute pounds. The five better-off households take £2.50 each (£12.50 of the £20 budget) on their 50 loaves, leaving only £1.50 each for the five poorer households. That covers six discounted loaves (£4.50) and one at full price (£1), or seven loaves each. Covering eight each would push the fund's bill to £22.50. Change a household's desire to buy bread and the two approaches diverge further.
+Remove the eight-loaf cap and a 25% discount becomes regressive in absolute terms. The five better-off households take £2.50 each (£12.50 of the £20 budget) on their 50 loaves, leaving only £1.50 each for the five poorer households. That covers six discounted loaves (£4.50) and one at full price (£1), or seven loaves each. Covering eight each would push the fund's bill to £22.50. Change a household's desire to buy bread and the two approaches diverge further.
 
 With later reimbursement, customers pay £80 today. Only 40 purchases by the first group and 30 by the second qualify. The fund owes 70 × 25p = £17.50. Paying the remaining £2.50 to the fund's next project cannot restore today's missed meals. If the shop advances the discount instead, sales return to 90 but the shop needs [finance until it is paid](funding-timing-and-limits-on-production.md).
 

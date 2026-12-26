@@ -6,13 +6,13 @@ description: "What an automated wallet may do, who holds the money after a trade
 
 Let an agent compare options and make routine payments within limits you set, and keep control of any decision whose loss you could not afford. When many agents react to the same signal they can all want the same money at once, so cheap switching does not remove the need for reserves.
 
-A shop has 500 local units and owes a supplier exactly 500 in one month. Its wallet can leave the money where it is, convert it into pounds or lend it until the day before payment. The shopkeeper asks the wallet to save money. Each choice carries a different risk to next month's flour.
+A shop has 500 local units and owes a supplier exactly 500 in one month. Its wallet can leave the money where it is, convert it into national currency or lend it until the day before payment. The shopkeeper asks the wallet to save money. Each choice carries a different risk to next month's flour.
 
 An agent acts on a person's behalf within powers they grant. Predicting the cheapest route, recommending it, reserving a quote and moving money are different powers. A service can be good at the first task while the shopkeeper has a strong reason to keep the last decision.
 
 ## The declining cost of exchanging assets
 
-Assume one local unit trades for £1, a simple annual holding charge of 1% on the original balance and no income on pounds. For a month the charge costs 500 × 1% ÷ 12, about 0.42 units. The shop must find that much extra to settle a bill for exactly 500. A 1% fee to redeem today would cost five units before any cost of buying back.
+Assume one local unit trades for £1, a simple annual holding charge of 1% on the original balance and no income on national currency. For a month the charge costs 500 × 1% ÷ 12, about 0.42 units. The shop must find that much extra to settle a bill for exactly 500. A 1% fee to redeem today would cost five units before any cost of buying back.
 
 Now let a dealer offer a cheaper route out and back. Include both legs and the gap between quoted buying and selling prices once. Assume unchanged prices, immediate settlement and no other risk for the moment.
 
@@ -24,7 +24,7 @@ Now let a dealer offer a cheaper route out and back. Include both legs and the g
 
 The five-unit redemption fee alone takes a year of charges to recover on these assumptions. With a 20p round trip, the threshold is 0.2 ÷ 5 of a year, about 14.6 days on a 365-day basis. A better agent can lower the cost of finding a quote. It cannot make a dealer supply the other side of every trade at that price.
 
-If the local unit rises to £1.02 before the shop buys back, 500 units cost £510. That £10 change overwhelms a 22p expected saving. If the bill is in pounds instead, holding the local units until the last moment exposes the shop to the opposite movement. Start with the [currency and date of the obligation](../monetary-systems-and-monetary-policy/currencies-for-countries-local-communities-online-communities-and-games.md).
+If the local unit rises to £1.02 before the shop buys back, 500 units cost £510. That £10 change overwhelms a 22p expected saving. If the bill is in national currency instead, holding the local units until the last moment exposes the shop to the opposite movement. Start with the [currency and date of the obligation](../monetary-systems-and-monetary-policy/currencies-for-countries-local-communities-online-communities-and-games.md).
 
 ## Where did the 500 units go?
 
@@ -42,13 +42,13 @@ The agents request 50,000 units. Only 30,000 can reach them in time. Filling com
 
 If each shop had kept 200 in advance, orders for the remaining 300 each would fit the 30,000 available. That conclusion assumes the advance purchases came from other holders or earlier supply. If they depleted the same dealer and sellers by 20,000, only 10,000 would remain on Friday. The shortfall would be unchanged. The same shortage can now interrupt more deliveries. Each shop holds 200 and needs 300. The remaining 10,000 supplies 33 complete orders of 300 with 100 left. Without the early purchases, 60 shops could pay in full. The remaining 67 shops now hold 13,400 between them. Together with the 100 unused units, that could settle another 27 bills if they agreed to pool balances and choose who goes first. A promise to repay the other shops later would transfer risk to them. Check whose inventory backs each fallback and who can share it.
 
-Return to the case with no early purchases. What if the suppliers sell half of each receipt back before the deadline? The first 60 complete payments release 15,000 units for another 30 shops. Their receipts release 7,500, enough for the final ten. Extra rounds need time and buyers for the pounds offered. A locked settlement window can turn an adequate daily flow into a missed deadline.
+Return to the case with no early purchases. What if the suppliers sell half of each receipt back before the deadline? The first 60 complete payments release 15,000 units for another 30 shops. Their receipts release 7,500, enough for the final ten. Extra rounds need time and buyers for the national currency offered. A locked settlement window can turn an adequate daily flow into a missed deadline.
 
 ## When is a reserve worth keeping?
 
 Keep 200 units for a month at 1%. The charge is about 17p. Suppose a failed payment costs £80 in lost production. If the reserve cuts the chance of failure by one percentage point, it saves 80p in expected loss. If it cuts it by one tenth of a percentage point, it saves 8p.
 
-The break-even reduction is about 0.21 percentage points before other costs. A partial reserve may provide no protection when a complete outage prevents obtaining the remaining 300. Compare holding the full bill, paying early, agreeing to pay pounds, obtaining a guaranteed quote with delivery and maintaining an independent payment route. A household unable to absorb a large loss may reasonably insure even where the average financial return looks poor.
+The break-even reduction is about 0.21 percentage points before other costs. A partial reserve may provide no protection when a complete outage prevents obtaining the remaining 300. Compare holding the full bill, paying early, agreeing to pay in national currency, obtaining a guaranteed quote with delivery and maintaining an independent payment route. A household unable to absorb a large loss may reasonably insure even where the average financial return looks poor.
 
 The [Financial Stability Board's assessment of AI in finance](https://www.fsb.org/2024/11/fsb-assesses-the-financial-stability-implications-of-artificial-intelligence/) identifies common providers and correlated behaviour as possible sources of instability. The Friday figures illustrate benign synchronised deadlines. The sharper risk is a flash run lasting milliseconds, where thousands of wallets react at once to the same solvency rumour or price-feed dip, draining a bank, stablecoin or dealer far faster than a human-paced run such as Silicon Valley Bank in 2023.
 

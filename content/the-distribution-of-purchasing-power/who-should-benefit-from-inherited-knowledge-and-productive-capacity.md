@@ -55,11 +55,11 @@ Separate rights to repayment, income, a vote, use of equipment and exclusion of 
 ## How could a common claim reach people?
 
 * **Open knowledge and tools.** Let anyone use the design. This can support competition and make further improvements possible. People who cannot afford materials, equipment or training may benefit very little.
-* **Lower prices.** Where several bakeries compete, cost savings can reach buyers without a central decision about shares. People with the greatest need may still lack cash. Heavy buyers gain more pounds than light buyers.
+* **Lower prices.** Where several bakeries compete, cost savings can reach buyers without a central decision about shares. People with the greatest need may still lack cash. Heavy buyers save more money than light buyers.
 * **Shared returns or a dividend.** [A fund that owns a stake](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-can-a-wealth-fund-promise) can distribute part of its receipts. It needs a way to acquire the stake, rules for losses and safeguards against managers controlling many businesses at once. An equal payment gives recipients freedom over uses but may be small where competition passes gains into prices.
 * **A guarantee of access.** A community might secure a minimum quantity of food or shared access to ovens. This can reach people unable to pay. Someone must provide ingredients, maintain capacity and decide how competing requests are handled.
 
-A successful open design might leave very little profit to distribute. Counting every pound of price reduction and promising the same pound as a dividend would spend the benefit twice. Nor can a monetary issuer infer how many additional goods people can claim by estimating the historical value of knowledge. It must examine [what can be supplied today](can-production-outgrow-purchasing-power.md).
+A successful open design might leave very little profit to distribute. Counting the full price reduction and promising the same money as a dividend would spend the benefit twice. Nor can a monetary issuer infer how many additional goods people can claim by estimating the historical value of knowledge. It must examine [what can be supplied today](can-production-outgrow-purchasing-power.md).
 
 ## Who gets the chance to contribute next?
 

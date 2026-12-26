@@ -21,7 +21,7 @@ Suppose £100 buys a basket of supplies. Alice puts aside £1,000, enough for te
 | 5% holding charge, stable prices | £950 | £100 | 9.50 |
 | 5% holding charge, prices fall by 5% | £950 | £95 | 10 |
 
-In the last row, each pound left buys 100 ÷ 95 times as much as before, a gain of about 5.263%. A 5% gain in the purchasing power of each pound would leave Alice slightly short. She would have 95% × 105% = 99.75% of her original purchasing power.
+In the last row, each unit of money left buys 100 ÷ 95 times as much as before, a gain of about 5.263%. A 5% gain in the purchasing power of each unit would leave Alice slightly short. She would have 95% × 105% = 99.75% of her original purchasing power.
 
 For a fraction **d** deducted and a proportional gain **g** in what each remaining unit buys, the break-even condition is **(1 − d) × (1 + g) = 1**. This calculation assumes one deduction, with no refund or other income. If Alice receives a share of the proceeds, add it to her balance on the date she receives it.
 
