@@ -8,7 +8,7 @@ When a commercial bank makes a loan, it usually adds the amount to the borrower'
 
 The gap between making the promise and honouring it explains both the power of banks to finance new activity and an important limit on that power.
 
-This is how banks work in most countries today. Under [one-for-one backing](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md), a bank would have to set aside the same amount of settlement money for every pound in a spending account. It could still lend, using funds it had obtained for that purpose.
+This is how banks work in most countries today. Under [one-for-one backing](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md), a bank would have to set aside settlement money equal to the full balance of every spending account. It could still lend, using funds it had obtained for that purpose.
 
 ## Two ways to finance the same oven
 

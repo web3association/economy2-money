@@ -4,7 +4,7 @@ description: "What firms and households have gained from clearing, mutual credit
 
 # Alternative systems of exchange in practice
 
-A farmer owes a miller £100, the miller owes a baker £100 and the baker owes the farmer £100. All three deliveries have happened. Cancelling the obligations settles £300 of invoices without a pound changing hands. It adds no bread to last week's production. It might save three late fees, or release enough credit to plant next season's crop.
+A farmer owes a miller £100, the miller owes a baker £100 and the baker owes the farmer £100. All three deliveries have happened. Cancelling the obligations settles £300 of invoices without any money changing hands. It adds no bread to last week's production. It might save three late fees, or release enough credit to plant next season's crop.
 
 An exchange system can help at several points. It can introduce a buyer, finance production, settle an existing debt or get a promised item delivered. Counting the value entered in a ledger cannot distinguish these achievements.
 

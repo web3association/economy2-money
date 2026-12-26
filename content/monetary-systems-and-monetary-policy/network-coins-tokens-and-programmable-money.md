@@ -12,7 +12,7 @@ Alice buys bread from Bob for £2. His wallet shows ten network coins and 1,000 
 
 Suppose the issuer promises £1 for a token. Alice pays two tokens. Bob agrees to pay the network fee of 0.01 coin. One network coin trades at £2. Assume exact exchanges without a spread, no other fees and immediate redemption.
 
-| After each step | Bob's trading tokens | Bob's network coins | New pounds in Bob's account |
+| After each step | Bob's trading tokens | Bob's network coins | New money in Bob's bank account |
 | --- | ---: | ---: | ---: |
 | Before the sale | 1,000 | 10 | £0 |
 | Transfer recorded and fee paid | 1,002 | 9.99 | £0 |
@@ -49,8 +49,8 @@ Apply the [same return calculation](../demurrage/how-should-the-rate-be-set.md#w
 
 A **network coin** is the native unit of a network. A **token** records a unit, claim or right on top of infrastructure that may also support other assets. Ask what the seller wants to hold and which party owes the next performance.
 
-* **Use the native coin.** There is one balance to manage if fees and purchases use the same coin. A merchant pricing in pounds still faces an exchange rate. If wages and rents are in the coin, domestic prices and incomes matter more than the pound quote.
-* **Use a bank deposit or a redeemable token.** A deposit can move between banks with settlement in public money. A token can stay a claim on the same issuer as it moves between holders. [The BIS comparison of tokenised deposits and stablecoins](https://www.bis.org/publications/bulletin-73-stablecoins-versus-tokenised-deposits-implications-singleness-money) explains why these two designs may differ in how reliably one pound trades for another.
+* **Use the native coin.** There is one balance to manage if fees and purchases use the same coin. A merchant pricing in national currency still faces an exchange rate. If wages and rents are in the coin, domestic prices and incomes matter more than that exchange rate.
+* **Use a bank deposit or a redeemable token.** A deposit can move between banks with settlement in public money. A token can stay a claim on the same issuer as it moves between holders. [The BIS comparison of tokenised deposits and stablecoins](https://www.bis.org/publications/bulletin-73-stablecoins-versus-tokenised-deposits-implications-singleness-money) explains why these two designs may differ in how reliably each trades at face value.
 * **Transfer a claim on an asset.** A gram of stored metal, a share of a building or a claim on several commodities can change hands. Find out whether the holder can collect the metal, receive rent, vote, sell a fraction or demand cash. A record of a share does little to resolve a dispute with a prior creditor of the building.
 * **Use an ordinary account.** A bank or co-operative can run a transferable balance, membership discount or conditional payment without requiring customers to obtain a second asset. Its administrator has power over access. Compare the cost and ability to challenge decisions under each arrangement.
 
@@ -78,7 +78,7 @@ A community can also issue units against hours of work or offers of future goods
 
 More accepting shops make a currency useful to customers. More customers give shops reasons to accept it. This can favour a common currency even where a thousand alternatives are technically possible. A group with [regular purchases from one another](currencies-for-countries-local-communities-online-communities-and-games.md) may sustain a separate currency. One common price list, several ways of paying and a single asset for final settlement can coexist.
 
-Suppose Bob wants pounds for 500 tokens. Assume each is initially quoted at £1. A dealer offers 99p per token directly. An alternative route through a network coin loses 0.4% at each of two exchanges. Before fixed fees the direct route gives £495 and the indirect route gives £500 × 0.996 × 0.996, about £496.01. Another £2 charge on the indirect route reverses the choice. Get a quote for all 500 and specify who pays if only the first exchange completes. Several thin markets could do worse than a single well-used one. Compare the [effect of many wallets selling at once](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md) and [how losses are shared when people leave](../implementation-and-transition/how-should-monetary-reforms-respond-to-failure.md).
+Suppose Bob wants national currency for 500 tokens. Assume each is initially quoted at £1. A dealer offers 99p per token directly. An alternative route through a network coin loses 0.4% at each of two exchanges. Before fixed fees the direct route gives £495 and the indirect route gives £500 × 0.996 × 0.996, about £496.01. Another £2 charge on the indirect route reverses the choice. Get a quote for all 500 and specify who pays if only the first exchange completes. Several thin markets could do worse than a single well-used one. Compare the [effect of many wallets selling at once](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md) and [how losses are shared when people leave](../implementation-and-transition/how-should-monetary-reforms-respond-to-failure.md).
 
 A token may offer steadier prices or a discount that justifies carrying it despite a higher holding charge than the coin. At £500, an extra percentage point costs £5 a year on a constant balance. If the alternative is to buy the token just before shopping, compare £5 with the conversion costs saved by holding it. The discount is relevant only to the extent that buying at the last moment would forfeit it.
 
@@ -86,7 +86,7 @@ A token may offer steadier prices or a discount that justifies carrying it despi
 
 Bob can instruct a service to pay the mill when delivery is confirmed. That is a **programmable payment**: the condition belongs to Bob's agreement with the mill, and once the mill receives the money it can spend it anywhere. **Programmable money** embeds rules directly inside the unit. A rule might allow the mill to spend those units only on approved grain, or only before an expiry date. The restriction then follows the money to later holders. [The Bank of England distinguishes these two designs](https://www.bankofengland.co.uk/the-digital-pound/progress-update-digital-pound-design-phase).
 
-Embedding restrictions into money itself breaks fungibility (one pound no longer equals another), expands political or issuer control over recipients and introduces software-bug and external-data ("oracle") risks when automated code misfires.
+Embedding restrictions into money itself breaks fungibility (one unit no longer equals another), expands political or issuer control over recipients and introduces software-bug and external-data ("oracle") risks when automated code misfires.
 
 A conditional transfer can protect Alice from paying for undelivered goods. Who confirms delivery when a parcel arrives empty? An automatic release on the courier's scan favours the seller. Giving either party an indefinite veto invites delay. A short inspection period, independent review and a reserve for contested payments can improve on both. For a 2p fee, manual adjudication on every £2 sale could cost more than the goods. Pool small losses or provide a simple refund process and test for repeated abuse.
 

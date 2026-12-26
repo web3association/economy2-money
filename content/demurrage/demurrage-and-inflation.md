@@ -21,7 +21,7 @@ A deduction is a decision about balances. To work out its effect on prices we al
 | What happens to a £1,000 debt? | The borrower still owes £1,000 unless the contract says otherwise | The borrower still owes £1,000, which buys less |
 | What happens to a fixed wage? | It buys the same until the worker keeps part of it | It buys less every month until it is renegotiated |
 | Can interest cancel it? | Only if someone pays a reward on the covered balance | Yes, if the rate keeps up with prices |
-| Can useful activity cost less? | Yes, a [reduced rate](exemptions-thresholds-and-reduced-rates.md) can reward it | No, every pound held loses the same. Someone has to pay a reward on top |
+| Can useful activity cost less? | Yes, a [reduced rate](exemptions-thresholds-and-reduced-rates.md) can reward it | No, every unit of money held loses the same. Someone has to pay a reward on top |
 | How predictable is it? | The rate can be set a year ahead | Actual inflation can differ widely from the target |
 
 ## Which inflation rate costs a saver as much as a charge?
@@ -43,13 +43,13 @@ A 5% charge therefore has the same effect on this particular balance as inflatio
 
 Now let the basket price **fall** by 5% while the balance is charged 5%. Alice finishes with £95 and each basket costs 95p. She can still buy 100 baskets. If prices fall further, the holder can gain by waiting.
 
-Call the fraction deducted d and the increase in what each remaining pound can buy g. The holder breaks even when (1 − d) × (1 + g) = 1. For d = 0.05, g must be 1 ÷ 0.95 − 1, about 5.263%. A 5% fall in the price and a 5.263% rise in the amount bought per pound describe the same change from opposite directions.
+Call the fraction deducted d and the increase in what each remaining unit of money can buy g. The holder breaks even when (1 − d) × (1 + g) = 1. For d = 0.05, g must be 1 ÷ 0.95 − 1, about 5.263%. A 5% fall in the price and a 5.263% rise in the amount bought per unit describe the same change from opposite directions.
 
 ## Why charge if inflation already does the job?
 
 Where prices are rising quickly, a charge may be unnecessary. UK inflation of 3.6% in the year to November 2026 [cost holders of idle money more](where-can-people-earn-a-low-risk-return-today.md#what-do-safe-assets-return) than the test for a passive advantage requires. Adding a charge then would take more from savers for little gain.
 
-Relying on inflation has four drawbacks. It cuts the value of wages and pensions that are slow to adjust. It moves wealth from lenders to borrowers whether or not either has more need. It is a side effect of other decisions, so the cost of holding money can vanish when prices settle. It also takes the same from every pound held, so it cannot charge less for a balance that supplies a useful service. Stable prices with a known charge give the same incentive without disturbing every contract.
+Relying on inflation has four drawbacks. It cuts the value of wages and pensions that are slow to adjust. It moves wealth from lenders to borrowers whether or not either has more need. It is a side effect of other decisions, so the cost of holding money can vanish when prices settle. It also takes the same from every unit held, so it cannot charge less for a balance that supplies a useful service. Stable prices with a known charge give the same incentive without disturbing every contract.
 
 The strongest reply is that modest inflation helps pay to adjust when employers avoid cutting it, and leaves room to lower interest rates in a downturn. Demurrage answers the second half of that reply directly: a holding charge that covers cash and close substitutes removes the zero lower bound, letting nominal and real interest rates fall below zero during a severe slump without requiring continuous 2–4% inflation in normal times. Downward nominal wage rigidity remains an advantage for modest inflation. [Compare a lower charge with modest inflation](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#could-a-smaller-charge-make-inflation-equally-attractive) before choosing. The two can leave a saver with the same purchasing power.
 
@@ -57,7 +57,7 @@ The strongest reply is that modest inflation helps pay to adjust when employers 
 
 The answer depends on the benefit being measured. After equal falls in the balance and the price of goods, Alice can buy as much as before. If the issuer spends the £5 on work done by Bob and nobody else pays or receives anything, Alice's balance has still fallen from £100 to £95 and Bob has received £5. With £100 outstanding, her share has fallen from 100% to 95%. Retiring the £5 instead would leave her with all the money.
 
-With a 3% price fall, keeping the money costs Alice about 2.06% in purchasing power. A [loan repaying £97 for every £100 lent](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend) preserves it before costs and default. Lending beats holding by £2 in either price environment if the terms are unchanged. The price path changes what both choices buy. The gap in pounds depends on the charge and the contract.
+With a 3% price fall, keeping the money costs Alice about 2.06% in purchasing power. A [loan repaying £97 for every £100 lent](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend) preserves it before costs and default. Lending beats holding by £2 in either price environment if the terms are unchanged. The price path changes what both choices buy. The gap in money terms depends on the charge and the contract.
 
 Without a charge, falling prices reward everyone who holds money, in proportion to how much they hold. That makes the case for a charge stronger, as long as [ordinary savers can still protect what they need](exemptions-thresholds-and-reduced-rates.md). It is also why [allowing productivity gains to lower prices](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) can help make a charged currency attractive for everyday use. Remember, however, that pairing demurrage with falling prices changes the first table above for debts and pay: existing fixed nominal debts grow heavier in real terms as prices fall, and firms whose output prices decline face pressure to cut nominal wages unless productivity rises fast enough to offset it. Test actual demand and contract adjustment alongside alternatives.
 

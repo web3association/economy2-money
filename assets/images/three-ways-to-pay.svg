@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="724" height="385" viewBox="0 0 724 385" role="img" aria-labelledby="title desc">
   <title id="title">Three ways to pay for a £2 loaf</title>
-  <desc id="desc">Bob can use the coin at once. In this card example he waits for a payout of £1.98. Two tokens can be transferred before they are redeemed for pounds.</desc>
+  <desc id="desc">Bob can use the coin at once. In this card example he waits for a payout of £1.98. Two tokens can be transferred before they are redeemed for national currency.</desc>
   <rect width="724" height="385" rx="16" fill="#f5f8f6"/>
   <g font-family="Arial,Helvetica,sans-serif" fill="#183e3a">
     <text x="24" y="38" font-weight="bold" font-size="23">What can Bob spend after selling the loaf?</text>
@@ -31,7 +31,7 @@
       <text x="157" y="46" font-size="19">Two tokens received</text>
       <path d="M380 39h58v-6l11 8-11 8v-6h-58z" fill="#207865"/>
       <text x="469" y="34" fill="#12634e" font-weight="bold" font-size="20">Two tokens</text>
-      <text x="469" y="58" font-size="17">Pounds on conversion</text>
+      <text x="469" y="58" font-size="17">Up to £2 if redeemed</text>
     </g>
   </g>
 </svg>

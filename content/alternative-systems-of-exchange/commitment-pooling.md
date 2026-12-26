@@ -88,7 +88,7 @@ Choosing how to find a match leaves a second question. What can Bob offer now th
 
 | Arrangement | What could Bob offer for the repair? | What must the other participants trust? |
 | --- | --- | --- |
-| Supplier credit | A promise to pay Maya in pounds after selling bread. | Maya must expect Bob to pay and be able to wait. |
+| Supplier credit | A promise to pay Maya in national currency after selling bread. | Maya must expect Bob to pay and be able to wait. |
 | [Clearing](clearing-obligations-between-participants.md) | A reduction in a debt Maya owes elsewhere if she invoices Bob and the bills form a circle. | The firms must agree which claims are settled together and when the cancellation is final. |
 | Mutual credit | A debit on his account matched by a credit on Maya's. | Maya must be able to spend the common credit and trust the group's handling of deficits. |
 | Commitment pool | An approved promise of bread in exchange for an available repair voucher. | A holder must be able to obtain the promised bread or invoke the agreed remedy. |

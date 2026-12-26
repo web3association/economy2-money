@@ -26,7 +26,7 @@ Before comparing the proposals, establish what the holder can demand.
 | A claim backed by generating assets | Rights over specified assets or receipts under the agreement | Selling the equipment takes time and gives up future output |
 | A share in a generator | A share of returns and any voting rights | Costs rise with revenues or the business makes a loss |
 
-All five can have a price in pounds. Only some entitle the holder to power. A community could also quote every contract in kilowatt-hours but settle the resulting debt in pounds. That changes who bears price changes without requiring every shop to arrange physical delivery.
+All five can have a price in money. Only some entitle the holder to power. A community could also quote every contract in kilowatt-hours but settle the resulting debt in money. That changes who bears price changes without requiring every shop to arrange physical delivery.
 
 ## When are two kilowatt-hours interchangeable?
 
@@ -58,7 +58,7 @@ A worker agrees to receive the value of 1,000 kilowatt-hours each month. Another
 
 The indexed contract covers more power than the worker needs. It also changes the budget for rent and food. Indexing just 200 kilowatt-hours and fixing the rest at £160 would leave £160 after the bill in each case, provided the reference price matches the bill. The employer now bears the power price risk on that portion.
 
-A borrower owing 1,000 kilowatt-hours and earning pounds faces the reverse exposure. A doubling of the price doubles the pounds needed to settle. A generator able to deliver the promised output may prefer that debt because its production matches the obligation.
+A borrower owing 1,000 kilowatt-hours and earning national currency faces the reverse exposure. A doubling of the price doubles the money needed to settle. A generator able to deliver the promised output may prefer that debt because its production matches the obligation.
 
 Computing credits face a further problem: the price of a given level of performance can fall very quickly. [Epoch AI found](https://epoch.ai/data-insights/llm-inference-price-trends) that the price of reaching a fixed score on AI tests had fallen by between 9 and 900 times a year, depending on the test, and cautioned that the fastest falls might not last. A credit for a fixed computing task, or for an hour on a named chip, could steadily buy less housing, food and human care. That makes it a poor long-term store of value or general unit of account.
 

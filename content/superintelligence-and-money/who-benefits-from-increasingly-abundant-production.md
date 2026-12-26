@@ -72,7 +72,7 @@ A cheaper loaf can leave people with less. Take ten other households with £100 
 | 50p, with £14 and £6 each | 50 | 50 | 100 |
 | 50p, with £18 and £2 each | 50 | 20 | 70 |
 
-In the last row the price has halved and the poorer households' budgets have fallen by two thirds. They end up with four loaves each instead of six, although every pound buys twice as much.
+In the last row the price has halved and the poorer households' budgets have fallen by two thirds. They end up with four loaves each instead of six, although the same money buys twice as much.
 
 Timing matters as well. A baker who finds an equally good job after twelve weeks has still lost £6,000 in wages. With £900 in savings and £300 a week of essential bills, the gap is £2,700. Support of £225 a week from the start covers it. The same £2,700 paid after four weeks leaves a bill unpaid in week four, since £900 in savings covers only the first three weeks.
 

@@ -1,12 +1,12 @@
 ---
-description: "A pound buys different amounts as prices change. Which prices matter depends on what the holder needs to buy."
+description: "Money buys different amounts as prices change. Which prices matter depends on what the holder needs to buy."
 ---
 
 # What determines the purchasing power of money?
 
 The purchasing power of money is what it buys. Prices move differently, so the answer depends on whose purchases are counted. A national average can be stable while some households fall behind.
 
-A loaf falls from £2 to £1.80 while the cost of heating a home rises from £40 to £50 a week. A pound buys more bread and less heat.
+A loaf falls from £2 to £1.80 while the cost of heating a home rises from £40 to £50 a week. The same money buys more bread and less heat.
 
 To judge whether money has lost purchasing power for one household, start with the things it buys. For a country, decide whose purchases to include and how much weight to give each one.
 

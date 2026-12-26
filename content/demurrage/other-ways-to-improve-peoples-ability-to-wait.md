@@ -28,7 +28,7 @@ If payment is **due** in 28 days and the tractor must be repaired today, a penal
 * A supplier accepts £1,010 in 28 days instead of £1,000 now. The extra £10 is cheaper for the farmer if the terms and risks otherwise match. The supplier needs enough money to keep its own business running.
 * A third party buys the invoice for £985 and bears the risk of non-payment. That also costs £15 before other terms, but leaves a £15 shortfall today. It fails if the repairer needs exactly £1,000 and the farmer has nothing else.
 
-The cheapest quoted finance can be useless if it falls short on the critical day. [Clearing offsetting obligations](../alternative-systems-of-exchange/clearing-obligations-between-participants.md) or [pooling commitments](../alternative-systems-of-exchange/commitment-pooling.md) can help where the repairer has a use for what others promise. If only pounds will buy an imported part, someone still needs those pounds.
+The cheapest quoted finance can be useless if it falls short on the critical day. [Clearing offsetting obligations](../alternative-systems-of-exchange/clearing-obligations-between-participants.md) or [pooling commitments](../alternative-systems-of-exchange/commitment-pooling.md) can help where the repairer has a use for what others promise. If only national currency will buy an imported part, someone still needs to obtain it.
 
 ## What if the farmer needs to keep the money?
 

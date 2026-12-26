@@ -4,7 +4,7 @@ description: "How conversion costs, dealer inventories and compulsory balances c
 
 # Monetary demand, velocity and avoidance
 
-A shop accepts 1,000 local units each week and immediately exchanges almost all of them for pounds. Its customers use the currency. The shop wants very little of it overnight. For the system to continue, someone must be willing to take the other side of that exchange.
+A shop accepts 1,000 local units each week and immediately exchanges almost all of them for national currency. Its customers use the currency. The shop wants very little of it overnight. For the system to continue, someone must be willing to take the other side of that exchange.
 
 How much a currency is used for payments, how much people choose to keep and how readily they can leave it are different questions. A holding charge can make the first number rise while the other two deteriorate.
 
@@ -47,7 +47,7 @@ Suppose the dealer sells £9,000 worth over the year and carries that £900 aver
 
 **The issuer redeems it.** If the issuer pays out £900 of assets and cancels the units, the chargeable stock falls. Check whether the assets are [available at the time of redemption](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md). Where lending creates deposits, a customer using them to [repay the lending bank](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) can also reduce the stock. Under [full backing](../choosing-a-monetary-system/who-should-create-money.md), a lender recovering existing units takes over the cost of holding them until the next transfer.
 
-**Nobody wants it at the old price.** With a fixed quantity, the price people offer may fall until someone is willing to hold it. A fixed stock of 1,000 tokens charged at 5% still yields 50 tokens if all remain covered. At £1 each those buy £50 of work priced in pounds. At 60p each they buy £30. For costs contracted in the token itself, examine what suppliers request at renewal and whether they continue supplying.
+**Nobody wants it at the old price.** With a fixed quantity, the price people offer may fall until someone is willing to hold it. A fixed stock of 1,000 tokens charged at 5% still yields 50 tokens if all remain covered. At £1 each those buy £50 of work priced in national currency. At 60p each they buy £30. For costs contracted in the token itself, examine what suppliers request at renewal and whether they continue supplying.
 
 If everyone faces the charge and all units must be held, an individual can reduce their share of the cost. Together they can change the prices at which they exchange money for other things. They cannot make the fixed stock disappear by trading it faster.
 

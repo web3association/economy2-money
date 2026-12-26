@@ -1,10 +1,10 @@
 ---
-description: "Why a pound in a bank account usually exchanges for a pound in notes, and what banks use to pay one another."
+description: "Why money in a bank account usually exchanges for the same amount in notes, and what banks use to pay one another."
 ---
 
 # Cash, reserves and central bank money
 
-A pound in a bank account usually exchanges for a pound in notes because customers can withdraw notes at face value and banks settle with one another in money issued by the central bank.
+Money in a bank account usually exchanges for the same amount in notes because customers can withdraw notes at face value and banks settle with one another in money issued by the central bank.
 
 Alice deposits a £20 note at her bank. A minute later she sends £20 to Bob at another bank. Bob withdraws a different £20 note.
 
@@ -43,9 +43,9 @@ On withdrawal, Bank B gives Bob a note from its own stock. Its assets and deposi
 
 Alice and Bob together had £20 available throughout, first in cash, then in deposits and finally in cash again. Counting their £20 deposit and the note held by the bank as £40 available to them would count purchasing power they cannot both exercise.
 
-## What keeps the different pounds equal?
+## What keeps different forms of money equal?
 
-To exchange **at par** means to trade one pound of one form for one pound of another. It is a practical achievement. Writing the same symbol on two promises cannot force a shopkeeper to value them equally.
+To exchange **at par** means to trade one form of money for the same amount of another. It is a practical achievement. Writing the same symbol on two promises cannot force a shopkeeper to value them equally.
 
 If people can reliably convert a deposit into notes, transfer it to another bank and pay bills at face value, there is little reason to sell £100 of deposits for £95. A rival willing to buy them at £96 and convert for £100 could earn £4 before costs. That opportunity depends on access, the right to transfer and confidence that conversion will finish in time.
 

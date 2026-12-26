@@ -76,7 +76,7 @@ In every row the valley gets the same warnings and rescue cover. Alice supplies 
 
 Publish the budget, invite competing bids where possible and report payments to related suppliers together. Compare the cost of buying the same service through other revenue. Count the value of the service once, allowing for the work and materials used. If a surplus remains after meeting commitments, compare the benefits of a wider project with other uses, including [sharing the surplus](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md). Review the [rate](how-should-the-rate-be-set.md#when-should-the-rate-change) against the reasons for charging balances even when the budget is in surplus.
 
-Retiring the proceeds would forgo the service or require another source of funding. It would also leave everyone with the same proportion of the money. Decide separately whether the currency needs to contract. Even when the total money supply stays unchanged, collecting from idle large balances (whose owners spend little of each extra pound) and spending on public services or equal payments (whose recipients spend promptly) raises active aggregate demand. In a downturn that shift can support orders; at full employment it adds inflationary pressure unless part of the proceeds is retired or offset elsewhere in the budget.
+Retiring the proceeds would forgo the service or require another source of funding. It would also leave everyone with the same proportion of the money. Decide separately whether the currency needs to contract. Even when the total money supply stays unchanged, collecting from idle large balances (whose owners spend little of any extra money) and spending on public services or equal payments (whose recipients spend promptly) raises active aggregate demand. In a downturn that shift can support orders; at full employment it adds inflationary pressure unless part of the proceeds is retired or offset elsewhere in the budget.
 
 ## Follow all £50
 
@@ -105,7 +105,7 @@ Leaving the proceeds in a treasury can have the same immediate effect on private
 
 ## Does returning the proceeds undo the incentive?
 
-If Alice knows she will immediately receive back exactly what she pays, holding an extra pound costs her nothing through the scheme. Collecting and refunding the same amount still takes work. A long delay before refund can itself impose a financing cost.
+If Alice knows she will immediately receive back exactly what she pays, holding extra money costs her nothing through the scheme. Collecting and refunding the same amount still takes work. A long delay before refund can itself impose a financing cost.
 
 Change the basis of the refund. At the start of a year record the original £800 and £200. Fix the eventual refunds at £40 and £10, regardless of what happens next. Now charge 5% on the average balance each person keeps during the year. Alice pays Bob £300 for work immediately after the opening record. Both keep £500 for the year. Ignore the instant before payment.
 

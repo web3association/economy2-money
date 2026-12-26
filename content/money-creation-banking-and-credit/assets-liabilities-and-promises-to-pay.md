@@ -69,7 +69,7 @@ Each solves the immediate shortage. The cost, whose funds are committed and who 
 
 ## When is a claim money?
 
-The £200 invoice promises twice as many pounds as the deposit. Yet a flour supplier may accept a bank payment without asking anything about the school and decline the invoice at any price. The supplier may be unable to check the delivery, enforce the claim or wait for payment.
+The £200 invoice promises twice as much money as the deposit. Yet a flour supplier may accept a bank payment without asking anything about the school and decline the invoice at any price. The supplier may be unable to check the delivery, enforce the claim or wait for payment.
 
 **Liquidity** describes how readily an asset can be used for payment or turned into a means of payment without a large loss. A widely accepted bank balance is liquid because the bank normally acts on instructions at face value. Even a highly valuable claim may be illiquid at the moment it is needed.
 

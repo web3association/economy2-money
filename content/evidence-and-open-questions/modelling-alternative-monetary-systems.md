@@ -10,7 +10,7 @@ A proposal can balance to the penny and still fail. A bank may convert every acc
 
 Take [a bank converting to public money](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md). It has £1,000 of sound loans and £100 of settlement balances at the public issuer. It owes customers £1,000 on demand and has £100 of equity. A £100 government bond backs the issuer's original £100 liability to the bank. Set aside interest, losses and costs for one lending cycle.
 
-The issuer lends the bank the extra £900 needed to match all its deposits. The bank then transfers £1,000 of settlement balances to the issuer in exchange for the issuer crediting customers directly. Every pound of the original deposits is discharged. The bank still owns its £1,000 loan book and owes the issuer £900. A public advance is a loan to the bank. Counting it again as new household income would create a different policy.
+The issuer lends the bank the extra £900 needed to match all its deposits. The bank then transfers £1,000 of settlement balances to the issuer in exchange for the issuer crediting customers directly. The original deposits are discharged in full. The bank still owns its £1,000 loan book and owes the issuer £900. A public advance is a loan to the bank. Counting it again as new household income would create a different policy.
 
 Now suppose borrowers repay £100 from their public accounts. The issuer requires £80 of its advance back immediately. Savers will tie up at most £40 in term claims. New borrowers seek £100 on terms the bank considers sound.
 
@@ -48,7 +48,7 @@ In each row below, borrowers repay £100 and ask for £100 of new loans.
 | £80 | £80 | £80 | £100 | £0 | £920 |
 | £100 | £0 | £0 | £0 | £100 | £900 |
 
-The middle rows leave customers with the same spendable total and give borrowers different access to credit. When all available cash is lent, taking an extra pound of saving removes a pound from one person's account and lending it restores a pound to another. Repaying the issuer reduces the total. **Watching the money stock alone would miss the credit shortage.**
+The middle rows leave customers with the same spendable total and give borrowers different access to credit. When all available cash is lent, taking in extra saving removes money from one person's account and lending it restores the same amount to another. Repaying the issuer reduces the total. **Watching the money stock alone would miss the credit shortage.**
 
 If only £10 is requested in the second row, the bank takes no term funding, lends £10 and keeps £10. Customer public money ends at £910. If £80 falls due before a single borrower repays, the bank needs a rollover or another source of funding. The rule above cannot be used with negative available cash. If loans go bad, charge the loss against equity and identify who covers any excess before modelling new lending.
 
@@ -58,7 +58,7 @@ A bank able to create deposits could make a new loan without waiting for those s
 
 Keep £80 due to the issuer. Of the £80 sought from savers, £40 is already available. A second saver can commit another £40 for a year in exchange for £38.80 at the end. Assume the lender offers the saver the entire repayment and covers its own costs separately. A 5% effective holding charge would leave £38. The offer beats holding the money if waiting, administration and expected losses together cost this saver less than the 80p difference. An equally convenient alternative worth £39 would beat both.
 
-If prices fall 3%, £38.80 buys what £40 bought originally. The saver can preserve purchasing power and the borrower can repay fewer pounds. With 60p of costs and no better alternative the offer wins by 20p. With £1 of costs it loses by 20p. Holding the money costs something in both cases. The response can differ even with the same charge.
+If prices fall 3%, £38.80 buys what £40 bought originally. The saver can preserve purchasing power and the borrower can repay less money. With 60p of costs and no better alternative the offer wins by 20p. With £1 of costs it loses by 20p. Holding the money costs something in both cases. The response can differ even with the same charge.
 
 Now suppose only £50 of loans are worth taking at the terms offered. With £20 left from repayments, the lender needs £30 of saving, even if £80 is offered. Spendable money closes at £1,000 − £100 − £30 + £50 = £920 again. Distinguish a refusal to lend from a refusal to borrow. Ask what borrowers expect to sell, who can offer better terms and when funds are needed. These calculations concern today's funding. The annual charge and agreed repayments fall later.
 

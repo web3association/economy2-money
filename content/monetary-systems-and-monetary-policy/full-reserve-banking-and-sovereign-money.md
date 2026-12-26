@@ -18,7 +18,7 @@ Compare four changes. Terminology varies, so specify the rule in each case.
 | --- | --- | --- |
 | Regulated banking with deposit protection | A bank deposit | Capital, funding, supervision and the need to settle withdrawals |
 | Narrow payment bank | A claim backed by a restricted pool of liquid assets | The payment bank cannot use those assets for ordinary business loans. A separate lender must find funds. |
-| Full reserves for transaction deposits | A private claim matched pound for pound by settlement money | Creating another covered deposit requires matching reserves, even while it stays at the same bank |
+| Full reserves for transaction deposits | A private claim matched one for one by settlement money | Creating another covered deposit requires matching reserves, even while it stays at the same bank |
 | Sovereign money | Public money in a transaction account, possibly administered privately | Only the public authority can create the designated money. Lenders transfer funds they obtain from savers, investors or public advances. |
 
 A narrow bank holding short government bonds can face a loss selling them early. Full reserves in the settlement asset remove that particular risk. A private provider can issue a new fully backed receipt when a customer hands over existing public money. Whether the customer owns public money directly is a separate question.
@@ -27,7 +27,7 @@ A lender funding loans with term investments can still grow quickly if savers wa
 
 ## Can the existing bank convert without calling in its loans?
 
-Yes. Take a simplified bank with £1,000 of sound loans, £100 of reserves, £1,000 of deposits and £100 of owners' equity. The issuer backed those reserves with a £100 bond. It now lends the bank another £900, so that reserves match every pound of deposits.
+Yes. Take a simplified bank with £1,000 of sound loans, £100 of reserves, £1,000 of deposits and £100 of owners' equity. The issuer backed those reserves with a £100 bond. It now lends the bank another £900, so that reserves match deposits in full.
 
 Stop there and the deposits are fully reserved. If customers go on to switch to public accounts, the bank hands over its £1,000 of reserves to discharge the £1,000 of deposits. Customers now have £1,000 of public money. The bank still has its £1,000 of loans and owes the issuer £900, and the bakery still owes its loan. [The full accounts of the bank and the issuer](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md#convert-one-bank) balance at each stage.
 

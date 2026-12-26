@@ -4,7 +4,7 @@ description: "How to carry wages, savings and debts across a change of currency,
 
 # What happens to existing savings, wages and debts?
 
-A new provider can take over a payment service without changing the unit. A bank deposit can become [a direct public balance in the same pounds](how-could-a-transition-to-sovereign-money-work.md). A currency can also be replaced entirely. Decide which promise is changing before announcing what every account will be worth.
+A new provider can take over a payment service without changing the unit. A bank deposit can become [a direct public balance in the same currency](how-could-a-transition-to-sovereign-money-work.md). A currency can also be replaced entirely. Decide which promise is changing before announcing what every account will be worth.
 
 ## What does conversion leave unchanged?
 

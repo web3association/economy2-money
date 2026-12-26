@@ -25,9 +25,9 @@ Now suppose Alice must still have £600 a year from today after a 5% deduction, 
 
 ## What would make a saver accept less than they lend?
 
-Suppose Alice can spare £1,000 for a year. Keeping the money idle costs 5% over the year. Prices fall 3%, so a basket costing £1 today costs 97p next year. Assume full repayment, no fees and no interim payments. Divide the final amount by 0.97 to compare what Alice can buy in today's pounds.
+Suppose Alice can spare £1,000 for a year. Keeping the money idle costs 5% over the year. Prices fall 3%, so a basket costing £1 today costs 97p next year. Assume full repayment, no fees and no interim payments. Divide the final amount by 0.97 to compare what Alice can buy at today's prices.
 
-| What Alice does | Amount after one year | Purchasing power in today's pounds |
+| What Alice does | Amount after one year | Purchasing power at today's prices |
 | --- | ---: | ---: |
 | Keeps the money available | £950 | £979.38 |
 | Lends at −3% | £970 | £1,000.00 |

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="660" height="493" viewBox="0 0 660 493" role="img" aria-labelledby="title desc">
   <title id="title">Where does the £500 go?</title>
-  <desc id="desc">The issuer takes £500 in exchange for 500 tokens. The customer pays the shop without moving the pounds. When the shop redeems the tokens the pounds leave the reserve.</desc>
+  <desc id="desc">The issuer takes £500 in exchange for 500 tokens. The customer pays the shop without moving the reserve. When the shop redeems the tokens the £500 leaves the reserve.</desc>
   <rect width="660" height="493" rx="16" fill="#f3f6f3"/>
   <g font-family="Arial,Helvetica,sans-serif" fill="#163e39">
     <text x="26" y="39" font-size="23" fill="#173d38" text-anchor="start" font-weight="bold">Where does the £500 go?</text>
@@ -18,7 +18,7 @@
     <text x="574" y="168" font-size="18" fill="#66847e" text-anchor="middle">—</text>
     <rect x="18" y="203" width="624" height="66" rx="9" fill="#ffffff"/>
     <text x="30" y="229" font-size="17" fill="#173d38" text-anchor="start" font-weight="bold">1   Issue</text>
-    <text x="30" y="252" font-size="15" fill="#405e58" text-anchor="start">Pounds enter</text>
+    <text x="30" y="252" font-size="15" fill="#405e58" text-anchor="start">Money enters</text>
     <rect x="227" y="214" width="118" height="44" rx="8" fill="#e0e9f9"/>
     <text x="286" y="242" font-size="18" fill="#375486" text-anchor="middle" font-weight="bold">500 tokens</text>
     <rect x="371" y="214" width="118" height="44" rx="8" fill="#d8eee4"/>
@@ -39,6 +39,6 @@
     <text x="430" y="390" font-size="18" fill="#66847e" text-anchor="middle">—</text>
     <rect x="515" y="362" width="118" height="44" rx="8" fill="#d8eee4"/>
     <text x="574" y="390" font-size="18" fill="#106858" text-anchor="middle" font-weight="bold">£500</text>
-    <text x="26" y="461" font-size="17" fill="#173d38" text-anchor="start" font-weight="bold">The shop needs a second payment to obtain the pounds.</text>
+    <text x="26" y="461" font-size="17" fill="#173d38" text-anchor="start" font-weight="bold">The shop needs a second payment to obtain the £500.</text>
   </g>
 </svg>

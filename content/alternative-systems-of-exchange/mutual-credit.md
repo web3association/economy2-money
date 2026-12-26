@@ -12,7 +12,7 @@ The hard part is finding someone who will provide what Maya needs when she needs
 
 ## Follow the first three sales
 
-Consider a group of three. Maya can repair the oven today, Bob can supply ten loaves tomorrow and Asha can supply flour next week. Each offer is worth 40 units by agreement. The group uses pounds as a guide to pricing. Nobody promises to convert a unit into a pound. There are no fees. Each member can go down to −40.
+Consider a group of three. Maya can repair the oven today, Bob can supply ten loaves tomorrow and Asha can supply flour next week. Each offer is worth 40 units by agreement. The group uses prices in national currency as a guide. Nobody promises to convert units into that currency. There are no fees. Each member can go down to −40.
 
 | Completed sale | Maya | Bob | Asha |
 | --- | ---: | ---: | ---: |
@@ -53,7 +53,7 @@ A low limit can exclude a newcomer who needs materials before making a first sal
 
 There is a reason to watch positive balances too. If the one shop everyone needs keeps accepting credits but can buy very little locally, it absorbs the group's sales until it stops accepting them. Charging the shop for holding credits may prompt a quicker purchase. It may equally prompt the shop to refuse the next sale. Ask what it could actually buy first.
 
-Two further real-world frictions constrain local mutual credit. First, taxes remain due in national currency: a sale paid in credits can still create a tax bill in pounds or euros, draining outside cash from net sellers. Members of Sardex in Sardinia [pay value added tax on the whole sale in euros](https://researchonline.lse.ac.uk/id/eprint/68262/8/Dini_From%20an%20idea%20of%20a%20scalable%20working_author_2016%20LSERO.pdf#page=13).
+Two further real-world frictions constrain local mutual credit. First, taxes remain due in national currency: a sale paid in credits can still create a tax bill in that currency, draining outside cash from net sellers. Members of Sardex in Sardinia [pay value added tax on the whole sale in euros](https://researchonline.lse.ac.uk/id/eprint/68262/8/Dini_From%20an%20idea%20of%20a%20scalable%20working_author_2016%20LSERO.pdf#page=13).
 
 Second, price markups and dual pricing: when members doubt they can spend credits easily, sellers quote higher prices in mutual credit, relegate credits to slow-moving stock or trade credits at an informal discount. In the Swiss WIR network, advertised prices were [often higher in WIR than in francs](https://base.socioeco.org/docs/stodder_wir_paper2009.pdf#page=28) and [unused credits sold at a discount](https://base.socioeco.org/docs/stodder_wir_paper2009.pdf#page=19). Sardex limits the build-up of debts by giving members [12 months to recover a negative balance](https://researchonline.lse.ac.uk/id/eprint/68262/8/Dini_From%20an%20idea%20of%20a%20scalable%20working_author_2016%20LSERO.pdf#page=12), after which they owe the amount in euros.
 
@@ -70,7 +70,7 @@ Restore the original 40-unit limits. Suppose Bob closes after the original repai
 | Share the loss across eight solvent members of a larger group. | Debit each by 5 and credit Bob's account by 40. | Members lose spending power or have to supply more. |
 | Use a reserve built from earlier member fees. | A reserve account with at least +40 pays 40 into Bob's account. | The fee payers funded the reserve, which now covers less of the next loss. |
 
-The first two rows fit the original three people. The last two require a larger group or earlier trading. Where did a reserve of +40 come from? In a ledger that started at zero it must have a counterpart. Suppose other members had a combined debit of 40 after paying fees. After the reserve clears Bob's account, those members still owe 40 against Maya's +40. A reserve in local units can cancel a debit. It cannot pay an outside supplier demanding pounds. Even after a loss has been allocated, Maya still needs willing sellers for her remaining credits.
+The first two rows fit the original three people. The last two require a larger group or earlier trading. Where did a reserve of +40 come from? In a ledger that started at zero it must have a counterpart. Suppose other members had a combined debit of 40 after paying fees. After the reserve clears Bob's account, those members still owe 40 against Maya's +40. A reserve in local units can cancel a debit. It cannot pay an outside supplier demanding national currency. Even after a loss has been allocated, Maya still needs willing sellers for her remaining credits.
 
 Sharing losses gives members a reason to check whom the group admits. It can also invite insiders to approve generous limits for one another. Publish the criteria, report overdue amounts and concentrations, separate approval from personal benefit and give applicants an appeal. Reveal individual trading histories only where needed for a decision. A member leaving with a positive balance needs a fair chance to spend or transfer it before acceptance ends.
 

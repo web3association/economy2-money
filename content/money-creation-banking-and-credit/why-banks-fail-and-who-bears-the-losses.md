@@ -42,7 +42,7 @@ Why might a run begin even when the loans are sound? A depositor who expects oth
 
 ## What if the bank has to sell?
 
-Return to the opening figures. The bank cannot borrow. Buyers will pay 80p immediately for each pound of loans on the books. Selling £750 of loans brings in £600 and realises a £150 loss. With the original £200 the bank can pay the £800. It now owns £4,050 of loans against £3,700 of deposits. Equity has fallen to £350.
+Return to the opening figures. The bank cannot borrow. Buyers will pay 80p immediately for each £1 of loans on the books. Selling £750 of loans brings in £600 and realises a £150 loss. With the original £200 the bank can pay the £800. It now owns £4,050 of loans against £3,700 of deposits. Equity has fallen to £350.
 
 At the same discount, raising £2,000 would mean selling £2,500 of loans and exhausting all £500 of equity. A larger forced sale at that price could turn a shortage of liquidity into insolvency.
 
@@ -95,7 +95,7 @@ The failure also affected [people holding a dollar token](../exchange-and-the-na
 Bank A rarely fails in isolation. Three contagion channels can turn one failure into a systemic crisis:
 
 * **Direct counterparty losses.** Other banks, payment providers or money market funds holding uninsured claims on Bank A take immediate losses when it closes.
-* **Fire-sale mark-to-market contagion.** When Bank A dumps loans or bonds at 80p on the pound, Banks B and C holding similar assets see their market valuations fall too, eroding both their equity and the value of their collateral.
+* **Fire-sale mark-to-market contagion.** When Bank A dumps loans or bonds at 80% of their book value, Banks B and C holding similar assets see their market valuations fall too, eroding both their equity and the value of their collateral.
 * **Confidence runs.** Depositors and wholesale repo or money-market-fund lenders pull funds from other institutions with similar business models or asset exposures, triggering parallel runs across both banks and shadow-bank near-moneys.
 
 ## Which protection addresses which failure?

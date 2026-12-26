@@ -18,7 +18,7 @@ Suppose 40 people each need a £30 advance in the last hour. The operator has th
 
 ## Is the problem time or a loss?
 
-A redeemable local currency has 1,000 units outstanding, each promised one pound. The issuer has £200 available immediately and investments recorded at £800. Holders ask for £400 today. Compare three states before authorising payment.
+A redeemable local currency has 1,000 units outstanding, each promised £1. The issuer has £200 available immediately and investments recorded at £800. Holders ask for £400 today. Compare three states before authorising payment.
 
 | Value available from investments | Assets including cash | Problem | Possible response |
 | --- | ---: | --- | --- |

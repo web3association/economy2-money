@@ -49,7 +49,7 @@ A lender with few rivals might also keep a margin because Bob lacks alternatives
 
 ## Where does the benchmark come from?
 
-A **risk-free rate** describes the return on a promise treated as certain, in a particular unit of account over a particular term. A government bill can approximate that benchmark while carrying uncertainty about inflation or its resale price. A claim to pounds due tomorrow, dollars due in a year and inflation-adjusted pounds due in ten years answer different questions.
+A **risk-free rate** describes the return on a promise treated as certain, in a particular unit of account over a particular term. A government bill can approximate that benchmark while carrying uncertainty about inflation or its resale price. A claim to money due tomorrow, foreign currency due in a year and an inflation-adjusted amount due in ten years answer different questions.
 
 A sequence of one-day loans exposes Alice to tomorrow's rate. A fixed one-year loan removes that uncertainty if held to maturity but could be awkward to sell. Expectations of future policy rates, the value of easy resale and compensation for uncertainty can all affect the comparison.
 

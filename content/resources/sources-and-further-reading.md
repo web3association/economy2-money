@@ -6,7 +6,7 @@ Start with what money lets people do and how a loan changes two accounts. Gesell
 
 [**What is money?**](https://www.bankofengland.co.uk/explainers/what-is-money) **(2025), Bank of England**
 
-A short introduction to cash, bank deposits and the functions people expect from money in the UK. Follow [a loaf priced in pounds and paid for in euros](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md), then consider [transferable credits and promises to supply goods](../superintelligence-and-money/will-superintelligence-make-money-unnecessary.md).
+A short introduction to cash, bank deposits and the functions people expect from money in the UK. Follow [a loaf priced in one currency and paid for in another](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md), then consider [transferable credits and promises to supply goods](../superintelligence-and-money/will-superintelligence-make-money-unnecessary.md).
 
 [**Money creation in the modern economy**](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy) **(2014), Michael McLeay, Amar Radia and Ryland Thomas (Bank of England)**
 
@@ -130,7 +130,7 @@ Models a shift away from bank deposits and a change in how banks fund loans. Com
 
 [**Stablecoins versus tokenised deposits**](https://www.bis.org/publications/bulletin-73-stablecoins-versus-tokenised-deposits-implications-singleness-money) **(2023), Rodney Garratt and Hyun Song Shin**
 
-Compares tokens that change hands directly with claims settled between banks in central bank money. [Trace a redemption](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md) to see why a token priced at one pound might fetch less from a dealer. The settlement arrangement helps explain the risk. Its size depends on the issuer and market.
+Compares tokens that change hands directly with claims settled between banks in central bank money. [Trace a redemption](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md) to see why a token priced at £1 might fetch less from a dealer. The settlement arrangement helps explain the risk. Its size depends on the issuer and market.
 
 [**The Chicago Plan Revisited**](https://www.imf.org/en/publications/wp/issues/2016/12/31/the-chicago-plan-revisited-26178) **(2012), Jaromir Benes and Michael Kumhof**
 

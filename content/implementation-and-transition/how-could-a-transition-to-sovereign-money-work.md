@@ -16,7 +16,7 @@ First identify transaction money, time deposits, investment accounts, joint and 
 
 ## Convert one bank
 
-Use pounds throughout. Ignore interest, operating costs and losses for the opening entries. The bank has £100 at the public issuer and £1,000 of loans. Customers hold £1,000 of deposits. Bank owners have £100 of equity. The public issuer holds a £100 government bond and owes the bank £100. Its equity in this simplified example is zero.
+Use the same currency throughout. Ignore interest, operating costs and losses for the opening entries. The bank has £100 at the public issuer and £1,000 of loans. Customers hold £1,000 of deposits. Bank owners have £100 of equity. The public issuer holds a £100 government bond and owes the bank £100. Its equity in this simplified example is zero.
 
 To move all the deposits at once, the issuer lends the bank £900, crediting its account. The bank transfers £1,000 from that account in return for the issuer crediting customers directly. The transfer discharges the old deposits. Customers still owe their loans.
 

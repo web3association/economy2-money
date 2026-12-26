@@ -10,11 +10,11 @@ Sometimes a promise is enough. A neighbour lends you a ladder and you return it.
 
 ## Why would someone accept money with little value of its own?
 
-A worker can use a £20 note to pay the grocer, who can use it to pay a supplier. A bank promises to honour a £20 deposit. An authority can accept pounds for public bills. Each reason can [reinforce the others](../exchange-and-the-nature-of-money/why-do-people-accept-money.md). The amount of food £20 will buy still depends on what people offer for sale and how much buyers are willing and able to pay.
+A worker can use a £20 note to pay the grocer, who can use it to pay a supplier. A bank promises to honour a £20 deposit. An authority can accept its currency for public bills. Each reason can [reinforce the others](../exchange-and-the-nature-of-money/why-do-people-accept-money.md). The amount of food £20 will buy still depends on what people offer for sale and how much buyers are willing and able to pay.
 
 ## Is my money safe if I can always get the balance back?
 
-You might recover every pound on Monday and still miss Friday's rent. Ask [who owes the balance](../monetary-systems-and-monetary-policy/protecting-everyday-payment-balances.md), what happens if the provider fails and how quickly you can use the money. Two cards that rely on the same account can fail together. [Cash and an independent payment service](../choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md) can protect against different interruptions. Rising prices pose a further risk even if the account works.
+You might recover all your money on Monday and still miss Friday's rent. Ask [who owes the balance](../monetary-systems-and-monetary-policy/protecting-everyday-payment-balances.md), what happens if the provider fails and how quickly you can use the money. Two cards that rely on the same account can fail together. [Cash and an independent payment service](../choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md) can protect against different interruptions. Rising prices pose a further risk even if the account works.
 
 ## How can I avoid paying the wrong person?
 
@@ -26,7 +26,7 @@ Where deposit creation is permitted, a bank can [credit Bob's account](../money-
 
 ## Why favour fully backed accounts?
 
-Set aside one pound for each pound people can spend on demand. If a bank loses money on a bakery loan, the baker's suppliers can still claim the money set aside for them. Banks can compete to lend committed savings and their own funds. Whoever issues the currency can [judge how much is needed](../choosing-a-monetary-system/who-should-create-money.md) independently of those lending decisions. Keep supervised deposit creation where needed while [replacing the funding for existing loans](../implementation-and-transition/how-can-access-to-credit-be-maintained.md).
+Set aside enough money to cover everything people can spend on demand. If a bank loses money on a bakery loan, the baker's suppliers can still claim the money set aside for them. Banks can compete to lend committed savings and their own funds. Whoever issues the currency can [judge how much is needed](../choosing-a-monetary-system/who-should-create-money.md) independently of those lending decisions. Keep supervised deposit creation where needed while [replacing the funding for existing loans](../implementation-and-transition/how-can-access-to-credit-be-maintained.md).
 
 This would not end bank failures. A lender could still lose money and fail, and a payment service could still go offline. It would stop those losses reaching the money people use to pay their bills. [Holding money directly with the central bank](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md) is a separate choice, which changes who owes the balance.
 
@@ -44,7 +44,7 @@ No. Someone can leave a larger balance in an account. If spending rises, a baker
 
 ## Why worry about falling prices?
 
-When cheaper production cuts the price of a loaf, a family on the same income can buy more. When cancelled orders force the bakery to cut prices and dismiss staff, a family losing its wage can afford less. Debts fixed in pounds can become harder to pay. Compare [the causes of falling prices](../prices-debt-and-monetary-stability/what-causes-deflation.md) before choosing [a monetary response](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md).
+When cheaper production cuts the price of a loaf, a family on the same income can buy more. When cancelled orders force the bakery to cut prices and dismiss staff, a family losing its wage can afford less. Debts of a fixed amount can become harder to pay. Compare [the causes of falling prices](../prices-debt-and-monetary-stability/what-causes-deflation.md) before choosing [a monetary response](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md).
 
 ## What is demurrage?
 
@@ -118,7 +118,7 @@ Often it can start without one. In [mutual credit](../alternative-systems-of-exc
 
 ## Does a network need its own money?
 
-No. A network can record payments in another currency, such as pounds. If its own coin becomes [shared money](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage), check whether large holders can dictate terms or gain a growing share at little risk, even when fees cover the bills. Check a coin used only to secure the network for the same low-risk gain. A holding charge on the coin does not apply to other money on the same network unless that money's rules include it. If both charges apply, the [receipts go to separate treasuries](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#which-treasury-receives-the-charge).
+No. A network can record payments in an existing national currency. If its own coin becomes [shared money](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#when-should-a-coin-carry-demurrage), check whether large holders can dictate terms or gain a growing share at little risk, even when fees cover the bills. Check a coin used only to secure the network for the same low-risk gain. A holding charge on the coin does not apply to other money on the same network unless that money's rules include it. If both charges apply, the [receipts go to separate treasuries](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#which-treasury-receives-the-charge).
 
 ## What would change the recommendations?
 
