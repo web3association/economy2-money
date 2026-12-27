@@ -4,21 +4,15 @@ description: "Track the same £100 through a loan, purchase, grant, tax and rede
 
 # Issuing money and withdrawing it from circulation
 
-The same £100 can reach someone as a loan, a purchase, payment for work or a grant. Each has a different effect on who is richer, who owes what and how the money can later be withdrawn.
-
-A baker opens an account and finds an extra £100. It might be a new loan, the sale of a government bond, payment for school meals or a grant. Each entry lets the baker place a £100 order. Only some increase the financial wealth of the private sector.
-
-To compare ways of issuing money, keep three records: how much households and firms can spend, what financial claims they have after subtracting debts and what goods, income or risk the issuer obtained in exchange.
+A £100 increase in a customer's balance can come from a loan, a sale or a grant. To distinguish them, record what customers can spend, what banks can use for settlement and what the public sector owes the private sector after offsetting claims.
 
 ## Where is the boundary?
 
-In this example households and non-bank firms use bank deposits and cash. Banks hold settlement balances at a central bank. The treasury has its own account there. Count the deposits and cash held by customers as spending balances. Count bank reserves separately so money backing a deposit is not counted again as another customer balance.
-
-For net financial claims, group the treasury and central bank together, and group domestic banks, businesses and households together on the other side. A household's deposit and its bank's liability cancel within the private group. A bank's reserve at the central bank remains a claim on the public group. Set aside foreign trade, changes in valuation and interest for now.
+Count customer cash and deposits separately from bank reserves. Group the treasury and central bank together. On the private side, deposits cancel against banks' liabilities, while reserves remain claims on the public sector. Ignore foreign trade, interest and revaluation.
 
 ## Which £100 operation changes what?
 
-Start each row afresh. For government spending assume an authorised payment from an existing treasury balance. Assume the obligation to pay for meals, make the grant or pay the tax arises on the day it is settled. Measure only the event named.
+Start each row afresh. Assume spending comes from an existing treasury account at the central bank and claims for meals, grants and taxes arise on settlement day.
 
 | Operation | Customer spending balances | Banks' reserves | Private net financial claims on the public sector |
 | --- | ---: | ---: | ---: |
@@ -30,19 +24,22 @@ Start each row afresh. For government spending assume an authorised payment from
 | Household pays tax to the treasury from a deposit | −£100 | −£100 | −£100 |
 | Household buys a new treasury bond using a deposit | −£100 | −£100 | £0 |
 
-In the second row the bank owes the lender £100. In the next two a private holder gives up a public bond worth £100. This is how **quantitative easing (QE)** works. The purchase from a household creates a deposit because its bank has to credit the seller. [Who benefits from the purchase](../the-distribution-of-purchasing-power/who-benefits-from-the-creation-of-money.md) depends also on expectations, subsequent prices and who can now borrow more cheaply.
+Lending to a bank creates a matching debt. In **quantitative easing (QE)** a central bank buys assets such as bonds. In the two purchase rows a private holder gives up a £100 public claim. Only a sale by the household requires a new customer deposit. [Who benefits from the purchase](../the-distribution-of-purchasing-power/who-benefits-from-the-creation-of-money.md) depends on prices and financing conditions too.
 
-If the government had already accepted a £100 invoice for meals last week, the baker acquired a £100 claim on the public sector then. Today the baker exchanges that claim for a deposit. The bank acquires £100 of reserves and owes the baker £100. Recording a £100 gain in private net claims on each date would count the sale twice.
-
-When settled at once, the meals and the grant make the same financial entries. The public obtains meals in one case. The baker uses labour and ingredients. Net financial claims measure neither the baker's profit nor the value of the meals to children.
+If the treasury accepted the baker's invoice last week, the baker gained the claim then. Settlement exchanges it for a deposit. Recording a gain twice would overstate private wealth. Buying meals and making a grant can also produce identical entries while delivering different benefits.
 
 ## Does it matter how the spending was financed?
 
-Combine a £100 payment with one prior operation. A tax collected from someone else leaves total customer balances unchanged across the pair. A bond sold to a household also leaves those balances unchanged, but the household group now owns an extra bond. If a bank buys the new bond using reserves, the payment restores those reserves and customers have an extra £100 of deposits. The bank holds the bond against them.
+Combine a £100 payment with its funding.
 
-Suppose an issuer is allowed to finance a transfer directly by creating settlement money, known as **monetary financing**. That leaves banks with £100 more reserves and sells no bonds to the public. If reserves earn the same rate as short public debt, exchanging one for the other can change public financing costs very little. A claim that creating money saves all future interest depends on how that money is held and remunerated.
+| What happened first? | Result after the payment |
+| --- | --- |
+| Someone paid £100 tax | Total customer balances return to their starting point. |
+| A household bought a new treasury bond | Balances recover and the household sector owns another bond. |
+| A bank bought the bond with reserves | Reserves recover. Customers have £100 more in deposits and the bank holds the bond. |
+| The issuer created settlement money directly (**monetary financing**) | Banks gain £100 of reserves. No bond goes to the public. |
 
-People anticipating higher future taxes may save part of a grant. A customer selling a bond may already have intended to spend the proceeds. Equal changes in deposits need not have equal effects on orders. Compare [who has unfilled needs and what suppliers can deliver](../the-distribution-of-purchasing-power/can-production-outgrow-purchasing-power.md) before estimating the extra spending.
+Paying the same interest on reserves and short public debt can leave similar financing costs. Recipients may save against future taxes. Check [who has unfilled needs and what suppliers can deliver](../the-distribution-of-purchasing-power/can-production-outgrow-purchasing-power.md).
 
 ## How much does the issuer gain?
 
@@ -52,15 +49,15 @@ Suppose people willingly keep £1,000 of additional non-interest-bearing notes. 
 
 Now pay 3% on a digital balance of £1,000 in place of the notes. With the same asset and costs, net income is £5. At 5% it is minus £15. This negative seigniorage can [leave a central bank recording accounting losses](what-happens-when-a-currency-fails.md#separate-a-delay-from-a-permanent-loss) and reduce transfers to the treasury. The [European Central Bank explains the income from issuing money](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/seigniorage.en.html), and the [Bank of England describes how production costs are deducted](https://www.bankofengland.co.uk/bank-insights/2026/the-promise-to-pay-what-backs-banknotes). The illustration holds yields and expenses fixed. Long-term assets may continue earning the old rate after policy rates change.
 
-An issuer that buys goods directly can command resources at issue. Counting the face value spent and the income on an asset it could have bought instead would claim the same opportunity twice. Likewise a commercial bank gaining a £1,000 loan asset incurs a deposit liability. Its gain depends on interest, funding, costs and credit losses.
+An issuer buying goods directly obtains resources now. Counting both those goods and income on an asset it could have bought instead counts the same opportunity twice.
 
 ## How can money leave circulation?
 
-Repayment of principal on [a loan still held by the deposit-creating bank](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) reduces the loan and deposits. A loan default behaves differently: when a bank writes off an unrecoverable £100 loan against its own equity, the £100 deposit that the borrower already spent into someone else's account stays in circulation while bank capital absorbs the loss. Paying a non-bank lender moves a deposit to the lender instead. If a central bank sells a bond to a household, customer deposits and reserves fall while the household acquires the bond. A sale to a bank can reduce reserves alone. Tax can remove deposits until the public authority spends again.
+- Repaying principal on [a loan still held by the deposit-creating bank](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) cancels deposits. A default reduces bank capital and leaves the deposit with whoever received it. Paying a non-bank lender moves a deposit.
+- When the central bank sells a bond to a household paying from a deposit, both deposits and reserves fall. A bank buying the bond with its own reserves leaves customer deposits unchanged.
+- Redemption can replace a token with a deposit of equal value. Transferring units to the treasury changes who holds them. Retirement reduces the stock.
 
-A customer redeeming a private token can receive an ordinary deposit as the token is cancelled. Spendable value can remain exactly the same. A provider retiring 100 charged units reduces that issue by 100. Transferring 100 to a treasury and distributing them to residents changes ownership instead. Even a transfer to an inactive account can interrupt spending for a time.
-
-A grant carries no repayment date. Withdrawing £100 later requires someone willing to buy an asset, someone liable for a payment or another explicit rule. Recipients may already have [used the grant to repay a deposit-creating bank](../choosing-a-monetary-system/should-everyone-receive-a-dividend.md#should-the-issuer-pay-everyone-when-more-money-is-wanted), reducing deposits before any withdrawal. Test the withdrawal with different people holding the money and with the issuer's assets worth less than expected.
+Grants have no repayment date. Withdrawing money later requires an asset sale, a payment due or an explicit rule. Recipients may already have [used the grant to repay a deposit-creating bank](../choosing-a-monetary-system/should-everyone-receive-a-dividend.md#should-the-issuer-pay-everyone-when-more-money-is-wanted).
 
 ## Which operations change a fully backed currency?
 

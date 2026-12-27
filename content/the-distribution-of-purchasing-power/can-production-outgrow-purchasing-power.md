@@ -4,23 +4,19 @@ description: "How unsold goods, idle equipment and unmet needs can coexist even 
 
 # Can production outgrow purchasing power?
 
-Yes, at least for a time. Production can exceed what people are willing and able to buy. Unsold goods alone do not show how large the shortage is or what caused it, and each cause needs a different response.
+Yes. Producers can make more than people will buy at prices that cover costs, while households still go without goods they want.
 
-A bakery can make 1,200 loaves a day. It plans to sell 1,000 at £1, bakes 900 after seeing the orders and sells 800.
-
-One hundred loaves are left. Sales are £200 below the original plan. Four hundred potential loaves never reach a buyer, including 300 that were never made. Each figure answers a different question. None tells us how much more bread people wanted.
+A bakery can make 1,200 loaves. It plans to sell 1,000 at £1, bakes 900 and sells 800. That leaves 100 unsold, sales £200 below plan and 300 loaves of unused capacity. None of those figures measures unmet need.
 
 ## What could a customer have bought?
 
-Begin with the people who did not buy. Some may already have enough bread. Others may want a different kind, live too far away or be waiting for payday. A school may need 100 loaves before breakfast while the bakery's extra shift finishes at noon. A maximum measured over a day says little about supply at breakfast.
+Some households may be waiting for payday. Others want different bread or cannot reach the shop. Suppose customers could use 250 more loaves at £1 but lack the money. The first 100 are ready. If staff can bake only 50 more before closing, £250 of extra spending power cannot secure all 250.
 
-Suppose households would take another 250 loaves at £1 if they had the means. The first 100 are available now. Producing the next 150 requires flour, staff and time. If only 50 more can be made before the shop closes, a payment of £250 cannot secure all the requested bread today. Changing the day of the order might.
-
-There is also a price at which the bakery can afford to keep supplying. If it costs £900 to make today's 900 loaves, selling all 900 for £800 would clear the shelves at about 89p each. That leaves £100 of costs unrecovered. Repeating the cut requires cheaper production, a contribution from elsewhere or someone willing to keep taking a loss.
+Selling all 900 for £800 would clear the shelves at about 89p each. If production costs £900, repeating that price needs cheaper production or someone to cover £100.
 
 ## How can output equal expenditure with goods left over?
 
-Take a simpler economy for one period. It produces £1,000 of finished goods at cost, all intended for households. No government or foreign trade is involved. Households spend £800. Suppose the remainder can be stored and is still worth £200.
+Take an economy without government or foreign trade. Firms make £1,000 of goods at cost for households. The unsold goods keep their value.
 
 | Use of this period's output | Amount |
 | --- | ---: |
@@ -28,37 +24,34 @@ Take a simpler economy for one period. It produces £1,000 of finished goods at 
 | Increase in businesses' unsold inventories | £200 |
 | Total | £1,000 |
 
-[National accounts include changes in inventories in investment](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/methodologies/glossaryofeconomicterms). The £200 records goods the businesses still hold. Nobody paid the sellers £200 for that stock. If it cannot be sold and spoils, it cannot keep appearing as a valuable asset. The firms have to recognise the loss and find money to cover their bills.
+[National accounts include changes in inventories in investment](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/methodologies/glossaryofeconomicterms). The £200 records stock firms still hold. It brings in no cash.
 
-If businesses expect sales to remain at £800 they might plan only £800 of production next period. They can cut orders and leave machinery idle long before anyone sees another unsold item. If the lower wage bill then reduces spending further, today's prediction helps bring about tomorrow's weaker demand.
-
-This is the force of [Keynes's account of effective demand](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch03.htm). It directly challenges **Say's law**, the older view that producing goods automatically generates enough income and spending to buy them all. That identity holds only if every recipient spends all their income promptly. In a monetary economy people can hold money back instead. When many households cut spending at once to build precautionary savings, the resulting fall in sales and wages can leave aggregate income and saving lower than before. This is the **paradox of thrift**.
-
-Firms decide how many people to employ in light of expected receipts and can settle on a scale of production below what available workers and equipment could sustain.
+In [Keynes's account of effective demand](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch03.htm), expected receipts guide hiring. Firms expecting £800 in sales may cut production and wages. This challenges the interpretation of **Say's law** that production assures sufficient spending. If households all try to build reserves, incomes may fall so far that total saving falls too. This is the **paradox of thrift**.
 
 ## What could replace £200 of spending?
 
-Keep the £1,000 of goods and the initial £800 of household purchases. Vary one response at a time.
+- Past savings or borrowing can bring purchases forward. Check who can repay.
+- Firms can buy suitable goods as equipment. Ordering machinery creates income but does little for perishable stock today.
+- A public kitchen could buy food, or households could receive transfers. Deduct spending displaced by the taxes or borrowing involved.
+- Exports bring other buyers. All countries cannot run trade surpluses together.
+- Lower costs may permit lower prices. Where tastes have changed, switch production.
 
-* **Use past savings or borrow.** Families with reserves can use £200 saved earlier. With a new loan they can bring purchases forward. Ask what will support spending when the instalments fall due. A seasonal income gap and a permanent loss of work call for different terms.
-* **Bring forward investment.** If £200 of the goods are suitable as business equipment, firms can buy them directly. With unsold bread they cannot. Ordering a machine could instead pay workers who then buy bread, provided the wages arrive in time and the workers want it. In later periods the machine may add capacity or displace paid work.
-* **Use public spending.** A public kitchen can buy £200 of the goods to serve meals. A transfer gives households more discretion. If funded by taxes, subtract what taxpayers would otherwise have bought. A tax falling on money that would have stayed unspent can have a different immediate effect from one on this week's food budget.
-* **Find buyers elsewhere.** Exports can fill the gap for one country. For the world together, one country's exports are another's imports. Every country cannot run an export surplus at the same time. Imports can also relieve a shortage of inputs or give families a cheaper option.
-* **Change prices or the mix of goods.** A fall in costs can let producers profitably sell more at lower prices. If people already have enough bread, switching to a different product may be the only useful expansion. Cutting pay to reduce costs may also reduce customers' means.
-
-These responses interact. [The order for next week's flour](a-mill-a-bakery-and-the-timing-of-payments.md) creates wages this week. Cancelling it changes the availability of bread next week. An increase in saving finances extra investment only if someone undertakes it and pays for it.
+Each response affects later sales. [The order for next week's flour](a-mill-a-bakery-and-the-timing-of-payments.md) pays wages today.
 
 ## Could a gap persist?
 
-Compare two towns. In each, the mill and bakery together can now make twice as much bread per hour. Suppose the mill sells the flour at cost and all costs ultimately pay for work in these two businesses. At unchanged hourly pay, the cost of a loaf falls from £1 to 50p.
+Suppose the mill supplies flour at cost and all costs ultimately pay the mill and bakery workers. Both firms double their output per hour. At unchanged hourly pay the cost of a loaf falls from £1 to 50p. Start with weekly sales of 1,000 loaves at £1.
 
-In the first town, customers buy 2,000 loaves at 50p instead of 1,000 at £1. The businesses still receive £1,000 and pay the same people the same weekly wages. But what if customers want only 1,000 loaves? They would spend just £500 on bread. To earn the other £500, workers would need another source of income, perhaps making something else those customers want. People might also prefer to work half the hours if their lower earnings still cover what they need.
+| Sales | Where the gain goes |
+| --- | --- |
+| 2,000 loaves at 50p | Customers get twice the bread. Receipts and the wage bill stay at £1,000. |
+| 1,000 loaves at £1 | Fewer shifts cut wages to £500. If all the bread sells, the owner keeps £500 before other uses. |
 
-In the second town, the bakery owner keeps the price at £1 and cuts shifts. If all 1,000 loaves still sell, the owner has £500 after costs and can use it to buy existing land. Displaced workers have less income. The land seller might place the proceeds in a deposit. Without other customers, lower prices or another source of income, the bakery could sell less bread while more families want it.
+Even at 50p, customers might still want only 1,000 loaves. Then workers need another source of income to replace £500 in lost wages.
 
-Superintelligence and widespread automation could scale up this second town across many sectors at once, raising output while shrinking the wage bill that ordinary households rely on to buy it. See [who benefits from increasingly abundant production](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md).
+In the second case, if the owner buys land and the seller saves the proceeds, former workers may struggle to buy even the original output. This can recur when [ownership and access to credit](the-concentration-of-wealth-and-economic-power.md) direct gains to people whose needs are met. New work, lower prices or spending by owners can reverse it.
 
-The second outcome can recur if [ownership and access to credit](the-concentration-of-wealth-and-economic-power.md) keep directing additional income to people already able to meet their needs. It might also reverse if sellers spend, new work appears, prices fall far enough or owners finance new production. A [payment to a supplier in Douglas's group B](douglas-social-credit-and-the-a-plus-b-theorem.md) occurs in both prosperous and struggling towns.
+A [payment to a supplier in Douglas's group B](douglas-social-credit-and-the-a-plus-b-theorem.md) occurs in both cases. Wider automation makes it especially important to ask [who benefits from increasingly abundant production](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md).
 
 ## How could we tell which explanation fits?
 

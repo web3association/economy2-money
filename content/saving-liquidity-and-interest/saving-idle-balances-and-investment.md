@@ -4,15 +4,11 @@ description: "Follow a household's saving through a bank account, a land sale, a
 
 # Saving, idle balances and investment
 
-Saving is the part of income left after consumption. It helps pay for new production only when somebody uses it that way. Keeping money, lending it and buying something that already exists have different effects on everyone else.
-
-Alice earns £2,000 this month after tax and spends £1,600 on goods and services. She saves £400. A month later she still has the £400 in her account. The balance alone does not show whether the money has helped anyone produce more.
-
-Saving is measured over a period. A bank balance records how much someone holds at a particular moment. Alice could also have £400 left from selling a bicycle or taking out a loan. Neither receipt would establish that she had saved £400 out of this month's income.
+**Saving** is income left after consumption over a period. **A balance** is what someone holds at a particular moment. Alice earns £2,000 after tax, spends £1,600 on consumption and saves £400. Borrowing £400 would leave her with as much cash and an extra debt.
 
 ## Where could the £400 go?
 
-Suppose Alice was considering a £400 holiday. Follow what happens if she decides against it.
+Alice decides against a £400 holiday. Follow the money to see whether her saving helps pay for new production.
 
 | Alice's decision | Who has the spendable balance afterwards? | What has changed so far? |
 | --- | --- | --- |
@@ -22,35 +18,31 @@ Suppose Alice was considering a £400 holiday. Follow what happens if she decide
 | Lend to Bob for a second-hand oven | The seller once Bob pays | The oven changes hands. Bob might put it to better use. |
 | Prepay for bread so Bob can order a newly made oven | The oven maker once Bob pays | Bob owes bread. Making and installing the oven adds equipment. |
 
-The table stops at different points in a sequence. A seller of land could use the proceeds to build a workshop. The oven maker could have had a full order book, so another baker has to wait. Follow the next payments and ask what people would have done otherwise before attributing extra production to Alice.
-
-Buying a financial asset is often called investing. In measuring production, **investment** includes making equipment, adding buildings and accumulating stocks of goods. Replacing a worn-out oven counts as gross investment. How much productive capital has been added depends on what wore out and what the replacement can do.
+**Investment** in production includes new equipment, buildings and stocks of goods. Replacing an oven counts as gross investment. To find the net addition, allow for what wore out. A land seller might use the proceeds for a new workshop, while a fully booked oven maker might simply delay another order.
 
 ## Can everyone save more at once?
 
-Imagine a closed economy with households and businesses, no government and no trade abroad. Ignore depreciation. In one week it produces £1,000 of final goods, all intended for consumption. Households spend £900. If businesses carry the remaining £100 as saleable stock, measured output is still £1,000. The £100 of saving across the economy has a counterpart in £100 of investment in inventories.
+Suppose households and businesses produce £1,000 of final goods in a week. There is no government, foreign trade or depreciation. Households spend £900.
 
-The shopkeepers never intended to invest in stock. If they order £100 less next week and suppliers reduce hours, income could fall to £900. Spending £900 out of that income leaves no new saving in total. Individual families still saving more must have a counterpart somewhere, perhaps a business making a loss.
+| What businesses do | Income | Consumption | Investment |
+| --- | --- | --- | --- |
+| Carry unsold goods as saleable stock | £1,000 | £900 | £100 of unintended inventories |
+| Cut production next week to match spending | £900 | £900 | £0 of new investment |
+| Switch £100 of production to equipment instead | £1,000 | £900 | £100 of planned equipment |
 
-Alternatively, Bob could order £100 of equipment and the suppliers could switch to making it. Income could stay at £1,000 while consumption falls to £900 and planned investment rises to £100. The accounting equality holds in both cases. It tells us little about the jobs lost during a switch or whether anyone wanted the unsold stock.
-
-Public borrowing and trade add other possibilities. A household can accumulate a financial claim while a government spends more than its revenue or a customer abroad buys more than they sell to the domestic economy. One person's financial surplus has to be matched by someone else's deficit when all parties are included.
+Saving equals investment across this economy in each row. An attempt to save more can reduce income if nobody orders new work. With government and foreign trade, a household financial surplus can also match a public or overseas deficit.
 
 ## What if the bank puts the deposit to work?
 
-A bank that keeps Alice's deposit may have less need for other funding. It can still decline Bob's application if it doubts his sales. And a bank that expects repayment may [create a deposit for Bob](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) even if Alice goes on holiday. A deposit can help fund a bank while its owner retains the right to spend it. The bank's choice of borrower still matters.
+Alice's deposit can reduce a bank's funding needs without securing Bob a loan. The bank may [create a deposit for Bob](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) even if Alice takes the holiday.
 
-The answer changes with [fully backed payment accounts](../choosing-a-monetary-system/who-should-create-money.md). The bank must set aside the whole spendable balance. Alice can choose how much to commit to a lending pool and how long she is prepared to wait. A charge on the spending balance makes that choice more attractive at a given repayment only to the extent that committing the funds reduces what Alice pays. If the pool passes on the same charge or offers that much less back, the incentive disappears. Alice still needs enough money available for emergencies.
-
-A non-bank fund might instead pool household savings and buy newly issued business bonds. Follow the issuer too. Repaying an old bond, buying a rival and expanding a factory have different consequences for production.
+With [fully backed payment accounts](../choosing-a-monetary-system/who-should-create-money.md), the provider sets spendable balances aside. Alice can commit funds separately. A charge encourages lending only if the saving on charges survives fees and changes in repayment terms. Follow the borrower too. A bond issue can refinance old debt, buy a rival or expand a factory.
 
 ## When does holding money harm others?
 
-Alice might be saving for a deposit on a home, keeping a reserve in case she loses her job or simply waiting for an opportunity. The £400 may stay idle in her account in all three cases. **Hoarding** implies deliberate withholding. A record of the amount and time held cannot establish her intention.
+An idle balance could protect a worker refusing unsafe work or let a buyer wait for fruit to spoil. **Hoarding** implies deliberate withholding. Account records alone cannot establish that motive.
 
-A reserve can help a worker refuse an unsafe job or spare a family a costly emergency loan. The same freedom to wait can let a buyer hold out for a low price as fruit spoils. And if many people build reserves together and other spending fails to replace the orders, firms may cut production and wages.
-
-There is a further question even when every sale goes ahead. Can one household keep a large share of the means of payment indefinitely, perhaps even increase it simply by leaving money in a protected account? [Compare the effect of different holding rules](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-every-payment-is-on-time) before assuming that [faster payments](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md) resolve that problem.
+Even when every sale succeeds, a protected return may increase one household's share of wealth. [Compare the effect of different holding rules](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-every-payment-is-on-time) separately from the benefits of [faster payments](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md).
 
 ## How much does it cost to save in money?
 

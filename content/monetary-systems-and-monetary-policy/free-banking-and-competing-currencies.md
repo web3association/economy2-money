@@ -4,17 +4,13 @@ description: "How competition between banks differs from competition between uni
 
 # Free banking and competing currencies
 
-Several banks can compete using one unit, or several units can compete with one another. The first gives people a choice of provider while prices stay easy to compare. The second adds an exchange rate to every purchase and protects people only if they can really switch.
-
-Two bakeries take payments through different banks. Both sell a loaf for two crowns. Now imagine that one charges two blue units and the other charges three green units. Nobody can say which loaf is cheaper without an exchange rate.
-
-Changing banks in the first market can leave every price, wage and debt unchanged. Deciding who may issue money and deciding which unit people use are separate choices.
+Banks can compete to issue promises in one unit or offer different currencies. With a common crown, changing banks leaves wages, prices and debts comparable. Competing units add an exchange rate to each comparison.
 
 ## Competing promises in one unit
 
-Under one version of **free banking**, banks can enter the market and issue redeemable notes and deposits on their own responsibility. Customers choose among the banks. A common asset such as gold provides the final means of settlement. The banks may form a clearing association to exchange claims and arrange emergency support. Compare that with a system in which licensed banks settle in public reserves and an authority supervises them and insures specified deposits.
+Under one form of **free banking**, banks issue redeemable notes and deposits on their own responsibility. They settle in a common asset such as gold and can form a clearing association.
 
-The case for freedom of issue starts with local information. A bank whose customers need more notes at harvest can meet that demand. If people willingly keep the notes, the bank has funding. If they immediately return them, issuing more can become expensive. [George Selgin develops this argument about clearings between rival banks](https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2307/Selgin_1544_Bk.pdf#page=59).
+A bank meeting seasonal demand for notes gains funding while customers hold them. If recipients present them for redemption, further issue becomes costly. [George Selgin develops this argument about clearings between rival banks](https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2307/Selgin_1544_Bk.pdf#page=59).
 
 A mill borrows 100 crowns from North Bank. North starts with 30 crowns of settlement assets. Compare three uses of the new money. Assume other payments already scheduled balance exactly.
 
@@ -24,15 +20,13 @@ A mill borrows 100 crowns from North Bank. North starts with 30 crowns of settle
 | Workers deposit the full 100 at South | 100 | 0 | 100 |
 | The same 100 goes to South and a new South loan sends 90 to North | 100 | 90 | 10 |
 
-In the first case North has ten left. In the second it needs another 70 before settlement. It can borrow, sell assets, attract deposits or ask South to wait. If South doubts the mill can repay, South may refuse. The cost of [settling with another bank](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md) constrains what North will offer next time.
+North has ten left in the first case. In the second it needs 70 more, forcing it to borrow, attract deposits, sell assets or negotiate a delay. The cost of [settling with another bank](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md) constrains lending.
 
 ## What if all banks expand?
 
-The third row leaves North with 20. The two banks have made 190 of new loans and very little settlement money has moved. A test based on net payments between these banks can miss a common deterioration in loan quality or an expansion that customers do not want to hold.
+In the third case North retains 20. Banks have lent 190 between them with little net settlement. Both could be lending against the same rising land prices.
 
-A defender of free banking has a further answer. People can redeem notes for the common asset, payments vary unpredictably from day to day and banks need reserves against those variations. A clearing association that risks its own capital can demand security, inspect members and suspend a reckless participant. Matched payments on one day give no assurance of matched payments tomorrow.
-
-How strong is that discipline if the banks own the clearing association, expect a rescue or lend against the same rising land prices? Members might avoid taking one another's losses. They might equally keep out a safe new competitor or delay recognition of a shared loss. If the public redeems together, a mutual fund made up of claims on the same banks can be of little help.
+Redemption and unpredictable withdrawals still require reserves. A clearing association risking its own funds can inspect members, demand security or suspend them. Shared interests or an expected rescue may weaken that discipline.
 
 A study of [US free bank notes in the nineteenth century](https://www.minneapolisfed.org/research/staff-reports/explaining-the-demand-for-free-bank-notes) found that notes in New York, Wisconsin and Indiana circulated at face value while weak backing in Minnesota went with substantial discounts. Buyers could value promises differently. Some places managed a common price despite competing issuers.
 
@@ -40,11 +34,11 @@ Advocates also point to Scotland before 1845 and Canada before its central bank 
 
 ## Competing units
 
-[Hayek's case for competing currencies](https://iea.org.uk/publications/research/denationalisation-of-money-0/) goes further. A private issuer could offer a unit managed to keep its purchasing power dependable. If it issues too much, its unit falls against rivals. Customers can leave, cutting the issuer's future income and damaging its reputation. Freedom to choose may constrain a government issuer as well. Critics point to an end-game problem: if a private issuer faces insolvency or expects rivals to take its market anyway, its long-run reputation ceases to constrain it, creating a temptation to over-issue rapidly for short-term profit before holders realise.
+In [Hayek's case for competing currencies](https://iea.org.uk/publications/research/denationalisation-of-money-0/), customers can abandon an issuer that lets purchasing power fall. Lost business and reputation discourage excessive issue. An issuer expecting imminent failure may have little future income to protect.
 
-Suppose one blue unit costs £1 and one green unit costs 60p. The blue loaf costs £2 and the green loaf £1.80. If the only exchange desk charges 30p per conversion, a buyer holding blue units buying a single green loaf pays £2.10 in total. Two green loaves bought together cost £3.90 against £4 for two blue loaves. Buying ten in one transaction costs £18.30. A large trader and a household can face opposite incentives.
+A loaf costs two blue units at £1 each or three green units at 60p each. With a 30p conversion fee a holder of blue pays £2.10 for one green loaf but £3.90 for two, against £2 and £4 locally.
 
-An automatic wallet can reduce the task of comparing prices. It still needs a dealer willing to buy the old currency. If that dealer also sets the default route and ranks competing issuers, control can shift to the wallet. And a borrower who changes where they save may still owe the original units for twenty years.
+A wallet can compare offers, but whoever ranks issuers and routes conversions may control access. Existing debts may still require the old currency for years.
 
 ## Who can actually leave?
 

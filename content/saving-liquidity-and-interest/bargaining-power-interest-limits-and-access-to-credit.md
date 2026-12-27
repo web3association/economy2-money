@@ -4,32 +4,26 @@ description: "When cheaper credit reaches a borrower, when a ceiling removes an 
 
 # Bargaining power, interest limits and access to credit
 
-A limit on interest helps where lenders charge well above their costs and borrowers have nowhere else to go. Where the rate reflects costs or risk, the same limit can end the loan. Find out which applies before setting one, and improve access to competing offers either way.
-
-Bob needs £1,000 for an oven. The only lender in town offers 12% for a year. A law limits the rate to 8%. Bob might get the oven for £40 less, face a new fee or lose the offer altogether.
+An interest ceiling can cut a lender's margin or remove the offer altogether. Bob is quoted 12% for a £1,000 oven loan. An 8% ceiling saves him £40 if the lender still offers the loan without new fees.
 
 ## How far could another lender cut the price?
 
-Suppose a lender could earn £30 on a safe alternative. Assessing the bakery and administering the loan costs £20. Allow £10 for bearing uncertainty beyond the average expected loss. For simplicity, keep all three figures fixed across the examples and count them at year end.
+Suppose a safe alternative earns £30, administration costs £20 and the lender needs £10 for uncertainty. Add the expected loss.
 
 | Expected loss on a £1,000 loan | Interest needed to cover all four amounts | Room left at 12% | Room left at 8% |
 | --- | ---: | ---: | ---: |
 | £10 | £70 | £50 | £10 |
 | £40 | £100 | £20 | −£20 |
 
-In the first case, a rival offering 8% could still cover its costs. A ceiling could secure a similar result if customers cannot readily switch. In the second case a lender may require security, approve only safer customers or stop making small loans. The borrower willing to pay 10% might lose a profitable opportunity. Equally, someone likely to roll over an unaffordable debt may benefit from losing access.
-
-These are estimates, open to challenge. A lower payment might itself reduce defaults. Conversely, raising rates can drive out safer borrowers (adverse selection) and encourage riskier bets, leading lenders to ration credit even with no legal cap in place. A lender that knows the bakery's orders might assess the risk more accurately. A co-operative with shared records could cut administration costs. Any of these could move Bob from the second case towards the first.
+With a £10 loss, a competitor could offer 8%. With a £40 loss, a lender may want security or refuse. Lower payments could reduce defaults. High rates can drive safer borrowers away and encourage riskier bets, so lenders may ration loans even without a ceiling.
 
 ## Who can afford to refuse?
 
-An oven supplier might let Bob pay in instalments. Customers could pay in advance for bread. Either gives him another offer to take to the bank. A supplier with exclusive rights to maintain the oven could instead use the credit agreement to lock him into expensive repairs.
-
-Alice might also have another borrower offering 10%. Charging her 5% on unspent money makes holding it less attractive, but leaves that competing loan available. Bob gains most if many lenders switch into financing bakeries and compete for his order. If he needs the money this afternoon, a rival that takes two weeks to approve him offers little bargaining power. This is the force of [Gesell's objection to controlling the quoted rate alone](gesells-theory-of-basic-interest.md). A ceiling limits what Alice can charge if she lends to Bob. She can still wait or use the money elsewhere.
+Supplier instalments or customer advances give Bob alternatives. A sole supplier may attach costly conditions. A 5% charge on a lender's idle money matters little to Bob if another borrower offers 10%. He gains when lenders compete for his business. If the oven must be ordered today, a cheaper loan approved next month gives him little [bargaining power](gesells-theory-of-basic-interest.md).
 
 ## What counts as interest-free finance?
 
-Historical usury laws and modern Islamic finance (using instruments such as deferred sale or *murabaha*, leasing or *ijara*, and profit-sharing or *mudaraba*) prohibit explicit interest while permitting other financing structures. Compare ways to acquire the same £1,000 oven. Assume the oven will have the same value at year end under each arrangement.
+Restrictions on interest have encouraged other contracts. Islamic finance includes sales at a disclosed mark-up (*murabaha*), leasing (*ijara*) and profit-sharing (*mudaraba*). Compare what each agreement costs and which risks it transfers.
 
 * **An interest-free loan** returning £1,000 after a year can be a gift of the use of money, a reciprocal favour or a subsidised loan. With a £60 compulsory fee paid at year end, the cost becomes 6%.
 * **A deferred sale** at £1,080 due in a year costs £80 more than the cash price. If the seller also insures the oven or takes responsibility for faults, value those services before attributing the whole difference to finance.
@@ -40,13 +34,11 @@ A public guarantee could make a capped loan affordable by moving part of the exp
 
 ## What happened when prices were capped?
 
-One of the strongest cases for capping total cost comes from loans that are repeatedly renewed. The US [Consumer Financial Protection Bureau found](https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-four-out-of-five-payday-loans-are-rolled-over-or-renewed/) that more than 80% of payday loans were rolled over or renewed within two weeks. At a typical 15% fee, a borrower who renews six times pays more in fees than they first borrowed. Competition between lenders does not reliably protect someone who cannot afford to stop renewing.
+The US [Consumer Financial Protection Bureau found](https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-four-out-of-five-payday-loans-are-rolled-over-or-renewed/) over 80% of payday loans rolled over or renewed within two weeks. At 15% each time, the original fee plus six renewals exceeds the sum borrowed.
 
-The UK [Financial Conduct Authority's review of high-cost short-term credit](https://www.fca.org.uk/firms/high-cost-credit-consumer-credit/high-cost-short-term-credit) found cheaper loans, better affordability checks and fewer customers with repayment problems after its reforms. The authority [estimated annual savings of about £150 million for 760,000 borrowers](https://www.fca.org.uk/publication/annual-reports/annual-report-2018-19.pdf#page=36). The reforms included more than the price cap. That makes the separate effect of the ceiling harder to identify.
+The UK [Financial Conduct Authority's review of high-cost short-term credit](https://www.fca.org.uk/firms/high-cost-credit-consumer-credit/high-cost-short-term-credit) found lower costs and fewer repayment problems. It [estimated annual savings of about £150 million for 760,000 borrowers](https://www.fca.org.uk/publication/annual-reports/annual-report-2018-19.pdf#page=36). Affordability checks changed too, making the cap's separate effect hard to identify.
 
-Chile reduced its maximum rates for certain consumer loans in stages after a 2013 reform. [Carlos Madeira compared households near the limit](https://www.bcentral.cl/en/content/-/details/documento-de-trabajo-n-840) and modelled how many potential borrowers the ceilings excluded. [Table 9 of the published study](https://www.bcentral.cl/documents/33528/3660586/The_impact_of_interest_rate_ceilings_on_households.pdf/44336130-3ed5-3b43-a7a8-439644a470f7?t=1660650945113&version=1.0#page=12) puts the estimated exclusion rate for new bank consumer loans at 12.7% in the third quarter of 2013 and 22.4% in the last quarter of 2015, an increase of 9.7 percentage points. This estimate depends on which households the model predicts would otherwise have borrowed.
-
-Both findings could hold in the same market. Those who still qualify pay less while some others lose access. The Chilean estimate cannot establish how many excluded households avoided damaging debt or lost a worthwhile loan.
+In Chile, [Carlos Madeira compared households near the limit](https://www.bcentral.cl/en/content/-/details/documento-de-trabajo-n-840). [Table 9 of the published study](https://www.bcentral.cl/documents/33528/3660586/The_impact_of_interest_rate_ceilings_on_households.pdf/44336130-3ed5-3b43-a7a8-439644a470f7?t=1660650945113&version=1.0#page=12) estimates exclusion from new bank consumer loans rose from 12.7% to 22.4% between the third quarter of 2013 and the last of 2015. The estimate depends on who would otherwise have borrowed. Cheaper loans for those approved can coexist with more refusals.
 
 ## Which intervention fits the problem?
 

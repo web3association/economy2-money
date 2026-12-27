@@ -4,15 +4,11 @@ description: "How balances, ownership, collateral and decision rights can concen
 
 # The concentration of wealth and economic power
 
-Money can be shared equally while power is not. Whoever controls the land, the only mill or the network others depend on can set terms for everyone else. Spreading money more evenly helps, but it may not reach that control.
-
-Every person in a town has £100 in a payment account. One person also owns the only mill, the site beside the railway and the right to decide who can use the grain store. The balances are equal and the power is not.
-
-The owner has less power if they must serve every customer on published terms, if another site is available or if residents can replace the mill's operator. A census of balances would give the same answer in each town.
+Give every resident £100 and one of them the only mill and the site beside the railway. The mill owner can still refuse access or set the terms. A rival site, published terms of service or the power to replace the operator can change that.
 
 ## What is concentrated?
 
-A claim on income, a vote and practical control can belong to different people. A pension fund may receive dividends on behalf of thousands of workers. A handful of managers may exercise the votes. A supplier can have little financial wealth and still control the only replacement part a town needs before harvest.
+Income, votes and control can belong to different people. A fund may collect dividends for thousands of pensioners while a few managers exercise the votes.
 
 | Question | What to examine |
 | --- | --- |
@@ -21,23 +17,24 @@ A claim on income, a vote and practical control can belong to different people. 
 | Who receives future gains? | Rent, profit shares, interest, beneficial ownership and the duration of each claim |
 | Who can refuse access or set the rules? | Votes, contracts, scarce inputs, control of payment systems and the cost of switching |
 
-Concentration matters most when people depend on decisions they cannot contest. A large producer with a cheap, reliable substitute may have less power over customers than a small local supplier no one can replace in time.
-
 ## How can a lead compound?
 
-Two bakers have equally promising plans. One owns a site worth £200,000 free of debt. The other rents. A lender willing to advance half the recoverable site value can offer the first baker £100,000 against the site. The renter may have to offer someone a share of the business or pay more for an unsecured loan.
+Two bakers each expect £8,000 a year after operating costs, including the value of the site in its next best use. Each needs £100,000.
 
-Suppose each bakery could earn £8,000 a year after running costs and before finance. Allow the same cost for the use of the site, including what the owner could get by letting it. Borrowing £100,000 at 5% leaves £3,000 before principal repayments. At 9% the same project falls £1,000 short. The first baker can add equipment, build a delivery route and use the resulting income to acquire another site. The second might never open.
+| Security | Annual financing cost | Left before principal repayments |
+| --- | --- | --- |
+| A £200,000 site, borrowing half its value at 5% | £5,000 | £3,000 |
+| No site, borrowing at 9% | £9,000 | −£1,000 |
 
-Some of the difference can reflect a real cost of bearing losses. Removing the lender's right to recover property could reduce lending to both bakers. Compare a guarantee, a lease or an advance against confirmed orders. Look for cases where better information or a new way of sharing risk allows an equally capable entrant to compete.
+The owner can expand and acquire more security. The renter may never open. Some of the difference could reflect real losses on unsecured loans. Compare guarantees or shared investment with removing a lender's security and risking fewer offers.
 
 A study using [two decades of Norwegian tax records](https://www.nber.org/papers/w22822) found that returns varied considerably even within asset classes and were positively related to wealth. Exposure to risk accounts for part of the pattern. The data leave room for differences in skill, opportunity and terms of finance.
 
-Thomas Piketty made a related macroeconomic argument in *Capital in the Twenty-First Century*: when the after-tax return on capital `r` persistently exceeds the economy's growth rate `g`, inherited wealth tends to grow faster than earned income. Consumption out of wealth, taxes, depreciation and division across heirs can slow or reverse that drift, so `r > g` is not automatic. Together with unequal returns it still gives little reason to assume [all households can reinvest at the same rate](../saving-liquidity-and-interest/compound-interest-and-the-accumulation-of-wealth.md).
+In *Capital in the Twenty-First Century*, Thomas Piketty argues that inherited wealth can outpace income when returns on capital persistently exceed economic growth. Spending, taxation, wear and division among heirs can reverse that tendency. Even where two households earn the same return, [one may need to spend more of it](../saving-liquidity-and-interest/compound-interest-and-the-accumulation-of-wealth.md).
 
 ## Could money spread while wealth concentrates?
 
-Consider ten households with £1,000 of money between them. One owns £550 and a site worth £1,000. The other nine each hold £50. Count just those assets, with no household debt. The issuer is outside these ten households. The calculation measures their portfolios, excluding the issuer's matching obligations. Deduct 10% of all money once and return the entire £100 equally, £10 per household. This deliberately large charge makes the arithmetic easy to see.
+One household owns £550 and a £1,000 site. Nine others each hold £50. Count only these assets, with no household debt and the issuer outside the group. Deduct 10% of balances once and distribute the £100 equally.
 
 | Position | Owner's money | Each other household's money | Owner's share of money |
 | --- | ---: | ---: | ---: |
@@ -54,11 +51,9 @@ Now include the site. Initially the owner has £1,550 of the £2,000 of wealth, 
 | £1,200 | £1,705 | £2,200 | 77.5% |
 | £1,300 | £1,805 | £2,300 | 78.48% |
 
-A £200 rise in the site's valuation exactly offsets the fall in the owner's wealth share. The owner gained the full £200, but the total being divided also rose. The town still has one site and the same owner decides who can use it.
+A £200 rise in site value exactly offsets the fall in the owner's share. This tests sensitivity. Predicting the price response would require evidence on rents, borrowing and asset purchases.
 
-These are sensitivity tests. Nothing in the deduction implies that site prices will rise £200. It would take evidence on how holders switch assets, what potential buyers can borrow and how rents change to assess that possibility. A revaluation can still matter before a sale if it [changes what a lender accepts as collateral](../prices-debt-and-monetary-stability/credit-creation-asset-prices-and-speculation.md).
-
-At the earlier 50% lending limit a £200 rise gives room to borrow £100 more if the repayments are affordable. The owner's own money fell £45, yet the amount available to bid for another site rose from £550 + £500 = £1,050 to £505 + £600 = £1,105. Drawing the loan adds a debt alongside the funds. The owner can bid £55 more without a further increase in net wealth.
+A revaluation matters even before sale if it [changes what a lender accepts as collateral](../prices-debt-and-monetary-stability/credit-creation-asset-prices-and-speculation.md). At 50% lending against the site, the owner could bid £505 + £600 = £1,105 instead of £550 + £500 = £1,050, subject to affordability. The new borrowing adds equal debt.
 
 ## How much wealth is held outside money?
 
@@ -74,8 +69,6 @@ A [review of 25 studies of political responsiveness](https://www.cambridge.org/c
 
 ## Which change reaches the source of power?
 
-Where the obstacle is a shortage of acceptable security, public lenders can test ways to finance entrants. Where it is control over an essential site or network, the competition authority can test open access, competing provision and a right to challenge a refusal. The [Land documentation](https://land.economy2.org/) addresses concentrated control over scarce locations directly. Where the concern is a claim to income or votes long after a contribution ended, examine [how long those rights should last](who-should-benefit-from-inherited-knowledge-and-productive-capacity.md), alongside [Contributionism](https://docs.contributionism.io) on organisational ownership and the [Taxation documentation](https://tax.economy2.org) on taxing concentrated wealth and rents.
+For entrants short of security, test alternative finance. For a monopoly over a site or network, compare open access, competing provision and appeals against refusal. The [Land documentation](https://land.economy2.org/) deals with scarce locations. For income and voting rights, examine [how long those rights should last](who-should-benefit-from-inherited-knowledge-and-productive-capacity.md), [Contributionism](https://docs.contributionism.io) and the [Taxation documentation](https://tax.economy2.org).
 
-A charge with broadly distributed proceeds can reduce concentration of the charged balances. [Repeated rent receipts can restore the largest balance every round](../demurrage/what-should-happen-to-the-proceeds.md#does-the-largest-balance-keep-falling). Judge its wider effect by following control and income after people adjust. Can a new bakery open, can households change supplier and can contributors influence decisions without first buying a large stake? These questions remain important even when the money is evenly divided.
-
-A check on concentration is whether a rival can make a payment, finance an order or challenge exclusion without the permission of the person it is trying to replace. [Who can change those terms?](../choosing-a-monetary-system/who-should-govern-monetary-systems.md)
+A charge can disperse balances until [the next rent payments restore the largest balance](../demurrage/what-should-happen-to-the-proceeds.md#does-the-largest-balance-keep-falling). Can a rival pay, finance an order and challenge exclusion without the incumbent's permission? [Who can change those terms?](../choosing-a-monetary-system/who-should-govern-monetary-systems.md)

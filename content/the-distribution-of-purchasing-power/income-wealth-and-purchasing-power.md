@@ -4,25 +4,17 @@ description: "What a household can afford depends on which resources it can use,
 
 # Income, wealth and purchasing power
 
-What people can buy this week depends on the money they can use now. A household can have a good income and own valuable things and still be unable to pay. Look at all three before deciding who needs help and what kind.
-
-The market closes on Saturday. A household needs £60 of food. It earns £500 a week after tax, owns part of its home and has £100 in the bank.
-
-A lender will collect £70 on Friday. The next payday is Monday. Unless the household can change a payment date, borrow or get help, it has only £30 to spend. Selling the home by Saturday is hardly an answer.
+A household needs £60 of food before the market closes on Saturday. It earns £500 a week after tax and has £100 in the bank. A lender collects £70 on Friday. Payday is Monday. The household can spend only £30 unless it can move a payment, borrow or get help.
 
 ## Which figure tells us what people can buy?
 
-**Income** measures what someone receives over a period through earnings, income from assets and transfers. Specify whether tax has been deducted. Borrowing £100 puts money in an account and creates a debt. It gives the borrower spending power today without adding £100 to income.
-
-**Net wealth** is the value of assets less debts on a particular date. A home worth £200,000 with £150,000 still owing adds £50,000 to net wealth. What the owner could raise against it by Friday depends on the lender, the owner's income and the costs and risks of borrowing.
-
-**Purchasing power** can refer to [what one unit of money buys](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) or to what a person can afford. The same sum buys the same loaf for two customers facing the same price. One may have much less money available after paying the rent.
-
-For a bill due on Saturday, start with spendable balances. Add receipts that will clear by then and subtract other commitments due first. Show separately what an advance, asset sale or postponed bill would make possible and what the household would owe afterwards. The figure depends on which commitments take priority. Someone who skips rent to eat has met one need by putting another at risk.
+- **Income** measures earnings, income from assets and transfers over a period. State whether tax has been deducted. Borrowing increases cash and debt together.
+- **Net wealth** is assets less debts on a particular date. A £200,000 home with a £150,000 mortgage contributes £50,000, little of which may be available by Saturday.
+- **Purchasing power** can mean [what one unit of money buys](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) or what someone can afford. For a particular bill, add receipts available by the deadline to spendable balances, then subtract commitments due first.
 
 ## What can the same £200 buy?
 
-Two households each need £60 of food this weekend. Across both accounts there is £200. They owe a total of £80 before the market opens. Assume both have enough to pay their own bills and neither can borrow. Each buys up to £60 of food.
+Two households each want £60 of food. They have £200 between them, owe £80 before the market opens and cannot borrow.
 
 | Position on Saturday | First household | Second household | Total food purchased |
 | --- | ---: | ---: | ---: |
@@ -30,15 +22,13 @@ Two households each need £60 of food this weekend. Across both accounts there i
 | Each starts with £100, the first owes £70 and the second £10 | £30 left | £90 left | £90 |
 | The first starts with £130 and owes £70, the second has £70 and owes £10 | £60 left | £60 left | £120 |
 
-In the middle row the bank balances were equal. The first household went short while the second had £30 left after buying all the food it wanted. Equalising balances in the last row would recreate the problem.
+In the middle row one family goes short while the other has £30 unspent. Unequal opening balances in the last row let both eat. If their needs differ, £80 and £40 for example, even £60 each leaves one family short.
 
-Now give the first household a larger family. It needs £80 of food and the second needs £40. The same £120 is still enough in total. With £60 each, purchases reach £100. A rule that worked for equal needs leaves a £20 gap.
-
-Money paid to a creditor may reach a shop later. The creditor could also choose to spend it on something the first household would never have bought. A record of all spending can therefore miss both the unmet need and the reason it arose.
+The creditor may spend the £80 later. Total spending could look healthy despite a missed meal.
 
 ## How much does the payment date matter?
 
-If the first household in the middle row can move £30 of Friday's repayment to Monday without a fee, both can eat. The debt is still due. Check Monday's other bills before treating the change as a lasting solution. If the same gap recurs on every payday, bridging it with a new loan can leave less for food each week.
+Moving £30 of the first household's Friday payment to Monday without a fee closes the gap. Check Monday's other bills too. The debt remains.
 
 [Melvin Stephens's study of US Social Security payments](https://www.nber.org/papers/w9135) found increases in some spending, including meals away from home, around a predictable payment date. The response was strongest among households relying on those payments for much of their income. The pattern is consistent with limited access to cash between payments. Timing alone cannot tell us whether families went hungry.
 

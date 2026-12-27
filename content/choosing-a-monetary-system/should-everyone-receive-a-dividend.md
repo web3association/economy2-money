@@ -4,7 +4,7 @@ description: "When equal payments are justified by shared ownership, economic se
 
 # Should everyone receive a dividend?
 
-A dividend is compelling when people share a genuine claim to a surplus and can use the proceeds freely. Give everyone entitled to that claim their share, subject to an explicit rule for keeping enough to maintain it. Secure a dependable minimum separately. Neither the need to support spending nor the existence of a convenient way to issue money establishes a continuing right to a fixed payment from new money.
+Share a surplus among those entitled to it after allowing for upkeep and future users. Secure a dependable minimum separately. Issuing money can sometimes fund a dividend. In a year when no new money is needed, that source of income disappears.
 
 ## Which claim is being made?
 
@@ -22,31 +22,29 @@ A child may have the same claim as an adult to the proceeds of a shared asset, a
 
 Suppose a community of 100 people owns an enterprise earning £12,000 this year after operating costs. Replacing equipment needs £4,000 and a prudent addition to reserves takes £2,000. Sharing the remaining £6,000 pays £60 each. If next year's receipts after operating costs are £4,000 and replacement still costs £4,000, nothing remains for distribution before drawing on reserves.
 
-Define the beneficiaries, treatment of children, residence changes, competing claims of past contributors and the share kept for future users. A reserve can smooth payments against a temporary fall. Paying the same amount forever from a shrinking asset gives today's members a larger claim than tomorrow's. [Shared funds](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-can-a-wealth-fund-promise) also concentrate voting and investment power. Separate control of managers from entitlement to income and compare a direct right to use the asset.
+Define eligibility, children's entitlements, changes of residence and claims of past contributors. Reserves can smooth a bad year. Paying out a shrinking asset favours today's members. [Shared funds](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-can-a-wealth-fund-promise) also concentrate votes, so separate control of managers from entitlement to income.
 
-Douglas's argument from [inherited knowledge and productive capacity](../the-distribution-of-purchasing-power/who-should-benefit-from-inherited-knowledge-and-productive-capacity.md) has force even when the [A+B calculation](../the-distribution-of-purchasing-power/douglas-social-credit-and-the-a-plus-b-theorem.md) fails to establish a permanent shortfall. Much that makes work productive was inherited. Equal access to useful designs, licences or infrastructure can distribute that inheritance more directly than cash. Where a common return can be collected and people have different needs, an equal share can preserve more choice. This judgement requires a basis for the public claim and a way to collect it. Arithmetic about prices alone supplies neither.
+Douglas's case from [inherited knowledge and productive capacity](../the-distribution-of-purchasing-power/who-should-benefit-from-inherited-knowledge-and-productive-capacity.md) survives even if the [A+B calculation](../the-distribution-of-purchasing-power/douglas-social-credit-and-the-a-plus-b-theorem.md) fails to prove a permanent gap. Open designs and licences can spread the benefit directly. Cash gives people more choice where a common return can be collected.
 
 ## Would a universal payment reach people a targeted one misses?
 
-Yes, and that can decide the choice. In [the bakery comparison](../dividends-and-access-to-production/comparing-approaches-in-the-bakery-economy.md), a £20 budget can pay £2 to each of ten families or £4 to each of the five who are short of bread. Paying everyone brings the poorest families to eight loaves each. Accurate targeting brings them to ten.
+In [the bakery comparison](../dividends-and-access-to-production/comparing-approaches-in-the-bakery-economy.md), £20 pays £2 to each of ten families or £4 to each of the five short of bread. Paying everyone brings the poorest families to eight loaves. Accurate targeting brings them to ten.
 
-Suppose one poorer family cannot prove eligibility. Paying £4 to the other four leaves that family at six. Only £16 has gone out. If the fund can use the remaining £4 to guarantee a meal while the family appeals, it could still reach everyone today. If it has already paid the wrong family, or an appeal takes longer than the bread will keep, that option may be lost. The universal payment buys fewer loaves than accurate targeting but leaves nobody below eight. Add the cost of checking incomes and the time to correct a refusal. Where bread itself is scarce, the decision is about production and rationing as well as income.
+Miss one eligible family and it gets only six. If £4 remains, a meal during appeal could protect it. A mistaken payment elsewhere or a slow appeal could exhaust that option.
 
-Now let a service automatically credit all ten, but the baker cannot accept [one poorer family's £2 payment](../superintelligence-and-money/what-if-digital-money-loses-trust.md). If the family can still spend its original £6 in cash, it still gets only six loaves. Reserving two loaves for that family restores the minimum of eight. With their agreement, let the baker claim the corresponding £2 from the fund and set the unused credit aside before paying the baker, then cancel it once the baker is paid.
+Even a universal payment can fail if the shop cannot accept [one poorer family's £2 payment](../superintelligence-and-money/what-if-digital-money-loses-trust.md). Reserve two loaves, pay the baker with consent and cancel the unused credit to avoid double payment.
 
-In an economy able to collect according to income after payment, a universal amount recovered progressively can approximate a targeted net payment. The timing differs for people with fluctuating earnings. Collecting later also needs interim funding, reliable records and protection from sudden repayment demands. Compare local prices and access under [cash and direct provision](../evidence-and-open-questions/dividends-income-support-and-automation.md). Provide goods or guarantee places where cash is likely to bid up the price of a fixed supply. Where everyone needs a minimum, judge success first by [what the last family can obtain](../evidence-and-open-questions/modelling-alternative-monetary-systems.md#can-a-simpler-arrangement-match-the-benefit). More sales to those already served cannot make up for a family going without.
+A universal payment recovered progressively can approximate targeting. It needs interim funding, reliable records and protection against sudden bills. With scarce goods, compare [cash and direct provision](../evidence-and-open-questions/dividends-income-support-and-automation.md). Judge a minimum by [what the last family can obtain](../evidence-and-open-questions/modelling-alternative-monetary-systems.md#can-a-simpler-arrangement-match-the-benefit).
 
 ## Should the issuer pay everyone when more money is wanted?
 
-Suppose people want to hold £1,000 more of the currency at current prices. With [fully backed accounts](who-should-create-money.md), lending existing units transfers them between people. It cannot by itself supply the extra £1,000. Check first whether the treasury or lenders have money returning to use, what other issue is planned and whether the extra demand will last.
+Suppose desired balances rise by £1,000. Check unused public funds, planned issue and how long the need will last. A loan comes with repayment. A purchased asset can be sold. Giving 100 people £10 each spreads the first use but leaves no automatic way to withdraw it.
 
-If the issuer grants £10 each to 100 people, it creates £1,000. A recipient paying an existing lender passes the money on. Even if £600 goes to lenders, the additional £1,000 still exists unless someone returns units to the issuer for cancellation. If desired holdings across all these users later settle only £400 above their starting point, the issuer may need to withdraw £600. Deduct any units already cancelled before calculating a further withdrawal.
+With [fully backed accounts](who-should-create-money.md), ordinary loan repayments pass money to the lender. If demand later settles only £400 higher, the issuer may need to withdraw £600 less any units already retired.
 
-During transition, banks may still create deposits. If new deposit creation less repayments would already add £1,000, the initial need for spending balances may be met. Some households may still be unable to borrow. Compare a funded payment to them with a grant that replaces some borrowing. The case then turns on who gets the money and who takes on a debt.
+During transition, new deposits less repayments may already cover the whole need. Reaching excluded households then becomes a distribution decision.
 
-Now suppose the full £1,000 is still needed. A loan gives the issuer a claim to repayment. An asset purchase gives it something to sell. A grant of £10 to each of 100 people spreads the first use widely and leaves recipients free of any obligation to repay the grant. How would the issuer reverse it?
-
-Assume an authorised public grant adds £1,000 to customer deposits and £1,000 to the reserves banks hold with the central bank. People later want to keep only £400 more in deposits than at the start. Follow three possible paths from the same grant in a banking system that permits deposit creation. Ignore all other transactions.
+Suppose instead an authorised grant adds £1,000 each to deposits and reserves. In a system allowing bank deposit creation, how much remains to withdraw if the desired deposit increase falls to £400?
 
 | What recipients and banks do next | Change in customer deposits since the start | Change in bank reserves since the start | Deposits above the extra £400 wanted |
 | --- | ---: | ---: | ---: |
@@ -56,11 +54,11 @@ Assume an authorised public grant adds £1,000 to customer deposits and £1,000 
 
 Paying another household moves a deposit. [Repaying the lending bank](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf) reduces both a deposit and the bank's loan asset. Reserves may move between banks, but their total stays the same in all three cases.
 
-Suppose the public issuer sells a £600 bond to a household and leaves the proceeds in its central bank account. Customer deposits and bank reserves each fall by £600. In the first and third cases, deposits end £400 above their starting level. In the second they end £200 below it. Selling the bond to a bank that pays with reserves could leave customer deposits unchanged in all three cases.
+Selling a £600 bond to a household and retaining the proceeds removes £600 of deposits and reserves. Deposits finish £400 above their starting level in the first and third cases but £200 below it in the second. Selling to a bank can remove reserves alone.
 
-The example assumes we know how much people want to hold. In practice, check what people are trying to buy, what suppliers can deliver and how prices respond. Specify which balance needs to change. Compare the cost of paying interest on reserves with the cost of issuing debt. Reducing next year's issue helps only if another issue would otherwise have been warranted.
+Desired balances are uncertain. Watch orders, supply and prices. Compare interest on reserves with debt costs. Reducing future issue helps only where issue was otherwise warranted.
 
-Prefer a broad distribution where a persistent need for more currency remains after accounting for other changes in supply, the distribution is authorised, supply can respond to spending, withdrawal is feasible and the comparison with [other ways of issuing money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) favours it. Use a temporary instrument for temporary demand. Where the intention is redistribution, fund the transfer openly.
+Prefer broad distribution where the need persists, issue is authorised, production can respond, reversal is feasible and [other ways of issuing money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) perform worse. Use temporary instruments for temporary needs and fund redistribution openly.
 
 ## What if paid work becomes less important?
 

@@ -4,15 +4,11 @@ description: "What an asset will buy later depends on how much survives storage 
 
 # Storing value and the cost of storage
 
-A grower stores 100 sacks of grain. After a year, ten have spoiled. If the price of grain has risen enough, the grower might still be able to buy as many tools as before. A neighbour who kept the proceeds of an earlier sale in cash might have every penny left and be unable to replace the tools.
-
-Both tried to carry purchasing power into the future. Which succeeded depends on what each planned to buy.
+A **store of value** carries [purchasing power](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) forward. **Storability** describes how easily and cheaply the asset itself keeps. A grower who loses ten sacks out of a hundred could still buy as many tools as before if grain rises enough in price relative to tools.
 
 ## What survives a year?
 
-A **store of value** lets someone transfer purchasing power from one date to another. **Storability** concerns how easily and cheaply they can keep the asset itself. Count what remains after loss and charges, then ask what each unit buys.
-
-Suppose £100 buys a basket of supplies. Alice puts aside £1,000, enough for ten baskets. She earns no interest and makes no purchases over the year.
+Alice sets aside £1,000, enough for ten £100 baskets of supplies. She earns no interest. Divide what remains after charges by the new price.
 
 | Terms of storage | Balance after a year | New price per basket | Baskets she can buy |
 | --- | ---: | ---: | ---: |
@@ -27,18 +23,12 @@ For a fraction **d** deducted and a proportional gain **g** in what each remaini
 
 ## What does it cost to keep different assets?
 
-Grain needs dry space, protection and inspection. Gold can survive centuries with little physical change. Protecting it against theft, checking its purity and converting a small portion into spendable funds can still be expensive. Its future price in grain or hours of labour is uncertain.
+Grain needs dry storage and inspection. Gold keeps well but needs protection, testing and conversion before spending. Land can yield rent while its owner pays taxes and maintains buildings. The site and the building can change in value independently.
 
-A plot of land stays in place. An owner might collect rent while waiting, pay tax on the site and spend money maintaining a building. The site and building can change in value independently. A motorway could make a shop site more desirable even as its roof deteriorates. Selling part of the site by Friday to pay a bill may be impossible.
-
-A banknote can be ready for use at very little cost. A large amount of cash may need secure storage. A deposit may pay interest but relies on the bank and the arrangements that protect access to the account. The purchasing power of either form of fiat money depends on [the prices people have to pay](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md).
-
-A currency with **demurrage** imposes a cost on keeping a balance. Even a charge large enough to discourage holding the currency for years could have little influence on whether a shopkeeper keeps a day's takings overnight.
+Cash needs protection against theft. A deposit may earn interest but depends on reliable access. **Demurrage** charges holders for keeping money. A rate that matters over a decade may cost a shopkeeper little overnight.
 
 ## What is given up by holding it?
 
-A safe, accessible account pays Alice nothing. A one-year deposit would pay £30 on £1,000 but she cannot withdraw early. The £30 is income she forgoes to keep immediate access. It never appears as a debit. If both accounts carry the same £50 charge, their difference is still £30, assuming the charge applies to the same opening balances. If only the accessible account is charged, the difference becomes £80.
-
-The choice depends on the next best option Alice can actually use. Someone who has no access to the term deposit faces a different incentive. Someone with an urgent bill may [value immediate access](why-do-people-hold-money.md) at more than £80.
+Keeping £1,000 accessible at zero interest costs £30 in forgone income if a one-year deposit is available at 3%. Charging both accounts £50 leaves that gap unchanged. Charging only the accessible account widens it to £80. Someone facing an urgent bill may [value immediate access](why-do-people-hold-money.md) even more.
 
 An effective medium of exchange has to carry enough value from receipt to payment. How well it should preserve wealth for decades is a separate design choice. It depends in part on whether people have [safe, affordable ways of saving](saving-idle-balances-and-investment.md) that match [what they need to buy and when](liquidity-and-the-value-of-holding-money.md#what-will-alice-need-to-buy-in-five-years) and can get back into the currency when they need it.

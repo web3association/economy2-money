@@ -4,25 +4,19 @@ description: "How to recognise shared inheritance, reward present contributions 
 
 # Who should benefit from inherited knowledge and productive capacity?
 
-Every advance relies on knowledge nobody alive created. That supports broad access to it and a share of its gains for everyone, alongside real rewards for the people who add to it. Nobody can calculate each contributor's exact share.
-
-A team develops an oven that uses half the energy of the old one. The design combines generations of work on insulation, public research into materials, a technician's new control system and years of trials paid for by a local investor. Bakers find a way to use it without spoiling the bread.
-
-Remove any one contribution and there might be no saving. Giving each contributor the full saving would promise the same gain several times over.
+Every generation builds on knowledge it inherited. That gives everyone a reason to share in the gains alongside those who develop, test and finance new ideas. How can we reward both without promising the same gain twice?
 
 ## What has each generation inherited?
 
-[Douglas described a cultural inheritance](https://www.socred.org/images/douglas-archives/Social-Credit-by-Major-Clifford-Hugh-Douglas.pdf#page=78) that included knowledge and techniques accumulated by earlier generations. He also stressed the extra output made possible when people work together. A mill, a railway, a shared standard for flour and the ability to settle payments can be much more valuable together than in isolation.
+[Douglas described a cultural inheritance](https://www.socred.org/images/douglas-archives/Social-Credit-by-Major-Clifford-Hugh-Douglas.pdf#page=78) of knowledge and techniques built over generations. Cooperation adds further value. A mill, railway, common standard for flour and payment system are more useful together.
 
-The strongest case for a common claim begins with two observations. No living individual created the entire stock of knowledge on which production depends. And people who lack a paying job can still be members of the society that sustained that inheritance. If machines do more of the work, distributing gains only through wages could exclude more people from benefits made possible by a common past.
+People without paid work helped sustain that inheritance too. Knowledge crosses borders even where public funds serve local taxpayers. Paying for a laboratory gives a community a claim on its use. Exclusive rights to every idea developed there need a further justification.
 
-That establishes a reason to consider broad access. It leaves open what should be shared, with whom and on what terms. Knowledge may have crossed dozens of borders. That creates a tension between a genuinely global cultural inheritance and dividends or public funds bounded by national citizenship and local tax bases. A local fund paid for one laboratory. A household took a risk on an experiment. A community can have a strong claim on the use of that laboratory without having an exclusive claim on every idea anyone develops there.
-
-Critics of a separate dividend for inherited knowledge raise a sharp counterpoint. Ideas are non-rival: one bakery using an open recipe does not stop another using it. Competitive markets therefore already spread the gains from shared knowledge through lower prices and higher real wages, without anyone needing to pay a dividend. That reply is strongest where markets are open, entry is cheap and most households earn rising wages. It weakens where patents, trade secrets, network effects or scarce land and computing infrastructure let a few owners capture the gain, or where automation erodes wage income faster than prices fall.
+One objection to a dividend is that many people can use the same open design. Competition can spread savings through lower prices and higher real wages. This works best with cheap entry and widespread employment. Patents, scarce land or computing capacity may restrict entry, and automation may cut income faster than prices fall.
 
 ## Can we put a price on each contribution?
 
-Suppose a shared design archive saves a bakery £100 a year on its own. A new controller saves £200 without the archive. Together they save £1,000. Hold output and all other costs fixed.
+A bakery wants to cut the cost of heating its oven. Insulation plans from a shared design archive would save £100 a year. A technician's new temperature controller would save £200 on its own. Together they save £1,000. Hold output and all other costs fixed.
 
 | Order in which the improvements arrive | Saving attributed to the archive | Saving attributed to the controller |
 | --- | ---: | ---: |
@@ -36,21 +30,17 @@ The calculation helps identify where a judgement enters. Why give both orders eq
 
 ## What do inventors, workers and investors have at stake?
 
-A technician can spend years on a design competitors can reproduce in days. If others capture all the benefit, the next design may never be attempted. A promised fee, temporary exclusivity, a prize or a share of future savings can reward the work. Each requires someone to judge quality or bear the risk that the design proves useless.
+A technician can spend years on a design others copy in days. Without a reward the next design may never be attempted. Workers may accept lower pay, users contribute test data and investors cover failed trials.
 
-An investor puts £10,000 into each of ten independent trials. Imagine only one succeeds. Recovering £10,000 on that one success leaves the portfolio £90,000 short. A receipt of £100,000 from the success would only recover the original outlay across all ten, before waiting costs. A large payment for a success can therefore be consistent with a modest overall return. Ask which failed projects the investor actually financed and whether others also absorbed losses.
-
-Workers may have accepted lower pay during the trials or developed practical knowledge that makes the invention usable. Users may have supplied test data, and public laboratories may have borne much of the early risk. Their claims deserve examination alongside the most visible investment. If the public guarantees the downside and a private investor keeps every gain, the agreed reward may bear little relation to the risk remaining.
+Ten trials at £10,000 each cost £100,000. If only one succeeds, a £100,000 receipt merely recovers the portfolio's cost before allowing for time. Ask which failures each investor funded and what losses others bore.
 
 ## Why allow rights to last, and when should they end?
 
-A durable ownership right can let people plan, save for dependants, finance an uncertain project and resist an official who wants to redirect it. A tradable stake lets a founder leave while a successor takes responsibility. A right that expires just before a difficult project succeeds may attract little investment.
+Durable rights help people plan, finance uncertain work and resist arbitrary interference. An indefinite right to exclude can block rivals long after costs are recovered.
 
-A continuing claim also has costs. Once the investment has paid for itself many times over, an exclusive right to a necessary technique may block new producers and steer later improvements towards one owner's interests. Inheriting a payment and inheriting a veto over every future use of the technique have different consequences.
+Separate repayment, income, votes and access. A team could receive a share of verified savings for ten years, release the design and earn further payments for maintenance. For slow gains, start the term at first use or cap total payment. A low cap may leave failed trials unfunded.
 
-Separate rights to repayment, income, a vote, use of equipment and exclusion of competitors. A design team might receive a share of verified savings for ten years, release the design for wider use and earn further payments for maintenance it actually supplies. If gains arrive very late, a term measured from first use or a capped total payment could work better. A cap that is too low can leave unsuccessful trials unfunded. An indefinite right can make later contributors pay for access long after any original obligation has been met.
-
-[Contributionism](https://docs.contributionism.io) examines how rights in organisations can be tied to contributions over time. A community can apply the narrower distinction here independently by separating compensation for a past investment from control over future access.
+[Contributionism](https://docs.contributionism.io) explores linking rights to contributions over time. Separating compensation for past work from control of future access is possible under existing arrangements.
 
 ## How could a common claim reach people?
 
@@ -67,4 +57,6 @@ A successful open design might leave very little profit to distribute. Counting 
 
 A separate question is whether a common payment discourages paid work. [Jones and Marinescu's study of Alaska's annual dividend](https://www.nber.org/papers/w24312) compared employment with a weighted combination of other US states. It found no detectable fall in overall employment and estimated a rise of 1.8 percentage points in part-time work. A modest dividend paid from an established fund leaves open what would happen with a payment large enough to replace most wages.
 
-The most defensible starting point is broad access to inherited knowledge, reliable provision for people who cannot convert that knowledge into income and explicit rewards for work and risk that make further gains possible. Give lasting control over an essential facility a separate justification and a way to challenge abuse. Where releasing a design immediately would prevent it being financed, compare a limited right with buying the design for common use. Superintelligence trained on the collective output of human science, writing and craft sharpens both questions at once: who owns systems built on that shared inheritance, and [who keeps an income as work disappears](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md)?
+Start with broad access, dependable provision for people without income and explicit rewards for work and risk. If immediate release prevents financing, compare a limited right with buying the design for common use. Give people a way to challenge control over essential facilities.
+
+Superintelligence draws on generations of science, writing and craft. Who owns the resulting systems, and [who keeps an income as work disappears](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md)?

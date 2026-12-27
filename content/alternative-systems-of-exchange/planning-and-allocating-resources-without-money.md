@@ -4,15 +4,11 @@ description: "How to match requests, decide who waits and plan future supply whe
 
 # Planning and allocating resources without money
 
-People can share scarce equipment without paying for each use. First look for a schedule that serves everyone. If there is none, use a rule agreed in advance to decide who waits. Then work out whether another machine is worth providing.
-
-Two farmers need a tractor this morning. Only one is available. Before asking who deserves it more, ask whether both really need the morning slot. One farmer may be able to sow after lunch if someone brings the seed forward.
-
-A plan can reveal a way to serve both.
+A community allocating scarce equipment needs to answer three questions. Can a better schedule serve everyone? If someone must wait, whose claim comes first? Would another machine justify the resources it would use?
 
 ## Can a better match remove the shortage?
 
-Suppose the club has three half-day slots before rain stops work. Each farm needs one slot. Assume travel is already allowed for and each request can be completed in half a day.
+A tractor club has three half-day slots before rain stops work. Each farm needs one, including travel.
 
 | Farm | First choice | Other workable slots | Why the deadline matters |
 | --- | --- | --- | --- |
@@ -20,13 +16,9 @@ Suppose the club has three half-day slots before rain stops work. Each farm need
 | Hill | Monday morning | None | The available operator leaves at noon. |
 | River | Monday afternoon | Tuesday morning | Seed arrives at lunchtime on Monday. |
 
-If Orchard books first and River second, Hill loses out and Tuesday morning goes unused. Move River to Tuesday, Orchard to Monday afternoon and give Hill Monday morning. Three farms can sow. Orchard and River each gave up their favourite time, so ask whether the alternatives really are acceptable.
+If Orchard and River book their first choices, Hill loses out and Tuesday goes unused. Give Hill Monday morning, move Orchard to the afternoon and River to Tuesday. All three can sow.
 
-The group needs to learn about second choices. If early bookings are final, Orchard may grab the first slot before checking its delivery. Holding requests provisionally until a short deadline lets the organiser consider them together. Waiting for that deadline also has a cost if crews need notice.
-
-[Alvin Roth describes deferred acceptance in school admissions](https://www.nobelprize.org/uploads/2018/06/roth-lecture.pdf#page=4). Applicants try choices in preference order. A school provisionally holds the highest-priority applicants it can fit, and those turned away can try their next choice. Later applicants can displace earlier ones under the school's priorities. A club could use a similar process with a priority list for each slot. For the schedule above, give Hill priority on Monday morning and Orchard priority on Monday afternoon.
-
-The priorities do real work. Giving Orchard first claim on Monday morning regardless of alternatives can still leave Hill out. A procedure that respects a chosen priority order need not serve the greatest number of farms. Decide which outcome matters before choosing the procedure.
+Collect workable alternatives before confirming bookings. [Alvin Roth describes deferred acceptance in school admissions](https://www.nobelprize.org/uploads/2018/06/roth-lecture.pdf#page=4), where places are held provisionally while applicants try their next choices. Priorities still matter. Giving Orchard first claim on Monday morning could leave Hill out.
 
 ## When there really is only one slot
 
@@ -41,43 +33,33 @@ Change one fact. Heavy rain now arrives at noon on Monday. River cannot sow in t
 | A negotiated exchange | A neighbour can offer another machine, a later favour or compensation. | Someone in a weak bargaining position or unable to promise a return. |
 | A money price or auction | People can express how much they will give up for this slot. | Someone unable to pay even when the benefit is large. |
 
-If there are repeated clashes, holding a fresh fair draw each time still gives Hill a one-in-four chance of losing both of two independent draws. Giving last time's loser priority removes that possibility for the same two applicants. It can also award the second slot to a farmer who has since found another option. Ask again who needs it.
+A fresh draw gives Hill a one-in-four chance of losing twice in two independent rounds. Rotation avoids that risk for the same pair but may ignore a change in urgency.
 
 ## Whose loss counts?
 
-Suppose Hill would lose £1,200 of output after saved expenses and Orchard £800. All other effects are equal for now. A fair draw gives an expected avoided loss of half of £1,200 plus half of £800, or £1,000. Giving Hill priority saves £200 more on average if those figures are reliable.
+Hill stands to lose £1,200 after saved expenses and Orchard £800. A fair draw saves £1,000 on average. Giving Hill priority saves £200 more, if the estimates are reliable and other effects are equal.
 
-Hill can lay hands on only £300. Orchard can bid £700. A cash auction requiring immediate payment can give the tractor to Orchard even if Hill would gladly pay £900 after harvest. [Short-term credit](trade-credit-and-transferable-promises.md) might reverse the result if Hill can repay. If Hill is already heavily indebted, more credit could put the farm at risk.
+Hill has only £300 available. Orchard can bid £700. [Short-term credit](trade-credit-and-transferable-promises.md) might change the auction result if Hill could pay £900 after harvest. But if Orchard's £800 feeds a household and Hill can absorb the loss, protecting essentials may matter more. The farms could also share the extra output.
 
-Now suppose the £800 is the entire income keeping Orchard's household fed and Hill can absorb the larger loss. Protecting the household might take priority. The group could also send the tractor to Hill and share some of the gain. Compared with sending the tractor to Orchard, the gain is £1,200 − £800 = £400. Paying Orchard £900 after harvest leaves Hill £300 better off (£1,200 − £900) and Orchard £100 better off (£900 − £800). A £1,000 payment would share the gain equally. Notice that this compromise reintroduces a monetary transfer (or requires an equivalent credible in-kind transfer if money is excluded), alongside a way to support Orchard until payment.
-
-A workable rule for a club committed to minimum access is to protect agreed essentials first, use credible differences in avoided loss next and draw lots among close cases. A club whose members prefer equal chances even when consequences differ has a reason to choose differently. A precise estimate of tonnage cannot settle that disagreement.
+A club committed to minimum access could protect essentials first, compare avoidable losses next and draw lots among close cases.
 
 ## Who tells the organiser what is possible?
 
-Orchard knows when the delivery arrives. A mechanic knows which machine can handle a slope. A central dispatcher can see clashes across the district that neither farmer sees. Forecasting improves the value of a plan when these facts change quickly, provided someone can correct it before the tractor leaves.
+Farmers know their deadlines. Mechanics know which machines suit a slope. A dispatcher can spot spare slots across clubs. Let clubs arrange local schedules and send unresolved clashes to someone who can hire backup.
 
-A farmer who declares only one acceptable time might receive priority over a more flexible neighbour. Rewarding flexibility with first choice next round can help. It also encourages people to begin with a narrow request and then offer a concession. Avoid rewarding a stated sacrifice that cannot be checked. Ask for actual constraints, confirm substitutions and record which requests repeatedly go unmet.
-
-An alternative is to let each farm plan its work and report demand at several possible hiring prices. A higher price for Monday morning may persuade a flexible farm to move and encourage a contractor to supply another machine. The price communicates something useful without requiring every farmer to disclose the reason. It may conceal a great deal of unmet need among people who cannot afford even the lowest offer.
-
-A district can combine both approaches. Clubs decide local schedules, exchange spare slots and send unresolved clashes to a dispatcher who can hire outside capacity. The dispatcher needs the relevant dates, travel times and constraints. It rarely needs the accounts of every household. Keep a route for a farm to say that an apparently feasible job cannot be done.
+People may hide flexibility to win priority. Rewarding a change of slot can invite inflated initial requests. Higher hire prices can draw in contractors and persuade people to move, but reveal little about the needs of people unable to pay.
 
 ## How much should be produced?
 
-An annual quota can ration existing machines without telling anyone whether to build a new one. Compare the next machine with the other uses of its steel, workshop time, skilled operators and fuel.
+Quotas ration existing equipment. To decide whether to expand it, compare competing uses of materials, skilled work and fuel.
 
-Suppose a workshop has twelve spare hours. It can restore one backup tractor in twelve hours or repair three seed drills in four hours each. For the forecast season, the tractor would protect eight hectares and the drills three hectares each. If hectares are equally valuable and all equipment can be used independently, the drills protect nine hectares and come first.
+A workshop can spend twelve hours restoring one tractor or four hours each on three drills. The tractor protects eight hectares with existing implements. Each drill protects three. If the land is equally valuable and the drills work independently, nine hectares beat eight. If two drills need the missing tractor, the drills alone protect just three. Restore the tractor first.
 
-Now learn that two drills depend on having that tractor available. With no spare tractor they add nothing. Repairing all three protects only three hectares. The tractor's eight hectares, achievable with existing working implements, now come first. An inventory of individual projects missed the dependence between them.
-
-The workshop can use hectares, expected food output or other measures to compare plans. It can ask how much more the best plan would achieve if the workshop gained another hour. When small changes are possible, the gain per extra hour gives a **shadow price** for this constraint. It helps compare uses even if no farmer pays it. With jobs that must be completed in blocks, one extra hour may do nothing while four make a whole repair possible. Compare feasible combinations as well as averages.
+The extra output possible with a little more workshop time gives a **shadow price** per additional hour. Where jobs come in blocks, an extra hour may achieve nothing while four allow a whole repair. Compare feasible combinations.
 
 ## Why does planning work inside a firm yet struggle across an economy?
 
-Modern economies already run vast amounts of allocation without internal prices *inside* households, hospitals and large corporations. [Ronald Coase's explanation of why firms exist](https://doi.org/10.1111/j.1468-0335.1937.tb00002.x) is that directing work can cost less than negotiating a price and contract for every step.
-
-Scaling that model across an entire economy meets three classic obstacles:
+[Ronald Coase's explanation of why firms exist](https://doi.org/10.1111/j.1468-0335.1937.tb00002.x) helps explain why directing work within a firm can cost less than negotiating each exchange. Extending that approach across an economy raises three difficulties.
 
 1. **Dispersed knowledge.** This is the problem [Friedrich Hayek set out in 1945](https://www.econlib.org/library/Essays/hykKnw.html). Millions of local conditions and preferences shift continuously and are hard to articulate before a choice arises.
 2. **Comparing the cost of capital goods.** Without market prices for inputs that depend on one another, it is hard to tell what using steel, workshops or long-lived equipment in one place costs elsewhere. Firms inside a market economy can still rely on external prices for those inputs.
@@ -87,8 +69,6 @@ Scaling that model across an entire economy meets three classic obstacles:
 
 ## Who can change a decision?
 
-Tell applicants which facts and priorities determined the allocation. Provide a quick second decision by someone outside the original dispute, a way to offer a substitute and a remedy for mistakes discovered too late. An appeal heard after harvest cannot rescue the crop. Where a wrong decision could destroy a livelihood, reserve some capacity or agree compensation before the season begins.
+Explain the facts and priorities behind a decision. Allow prompt independent review, substitutes and compensation for errors discovered too late. [Superintelligence](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md) can find better schedules, while those affected retain authority to set priorities and challenge mistakes.
 
-A personal, non-transferable right to one machine day can remain a ration. Allow people to exchange unused days for food, transport and other work, and those claims may begin to [perform the functions of money](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md). Transferability can improve use while letting people with more purchasing power acquire most of the scarce slots. Protect a minimum share separately if it must remain available.
-
-[Superintelligence](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md) can find combinations people miss and revise a plan as conditions change. The people affected still need authority to set the priorities, challenge bad information and decide when an outside offer is preferable to the plan.
+A personal right to one machine day can ration access. If members can trade unused days for food, transport and other work, the claims may start to [perform the functions of money](../exchange-and-the-nature-of-money/what-functions-does-money-perform.md).

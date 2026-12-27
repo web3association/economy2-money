@@ -4,21 +4,9 @@ description: "Test Douglas's A+B argument by following two batches of flour and 
 
 # A mill, a bakery and the timing of payments
 
-One firm's accounts cannot show whether customers can afford what it sells. If other producers keep paying people this week, their customers can buy all the bread. If orders stop, a shortfall can appear even though nothing changed at the bakery.
+A bakery pays £60 in wages and £40 for flour. Can households buy £100 of bread? The mill may have paid its workers last week and those wages may already be spent. The answer depends on who gets paid **this week**.
 
-A bakery sells a week's bread for £100. It pays £60 to its workers and £40 to a flour mill. The workers have received £60.
-
-It is tempting to look to the mill's workers for the other £40. But they made the flour last week and may already have spent their wages. Counting the same wages again would give a misleading impression of what people can afford today.
-
-The answer depends on what the mill and other producers are doing **this week**. Following the payments shows how the whole £100 can be available, how a £40 shortfall can arise and why neither result follows from the bakery's accounts alone.
-
-## Douglas's question
-
-In [The Monopoly of Credit](https://www.socred.org/images/douglas-archives/MonopolyOfCredit.pdf#page=50), C. H. Douglas divides a producer's payments into two groups. Group A goes to individuals, including wages, salaries and dividends. Group B goes to other organisations, for example to pay for raw materials or bank charges.
-
-The bakery's A payments are £60 and its B payments £40. If it recovers all those costs, its customers must pay £100. Douglas argued that the rate at which prices build up across industry can systematically exceed the rate at which people receive the purchasing power needed to meet them.
-
-The [A+B theorem](douglas-social-credit-and-the-a-plus-b-theorem.md) concerns a *rate*. Showing that someone received £40 at some point in the past leaves open whether that money is available to buy today's bread. Equally, finding a £40 payment between two businesses leaves open what the recipient does with it.
+In [The Monopoly of Credit](https://www.socred.org/images/douglas-archives/MonopolyOfCredit.pdf#page=50), Douglas classifies the bakery's wages as A and the flour payment as B. To test the [A+B theorem](douglas-social-credit-and-the-a-plus-b-theorem.md), follow both firms through a new order, a cancelled order and the final sale.
 
 ## Follow one week
 
@@ -36,19 +24,9 @@ The mill supplies flour on credit. The bakery pays for a batch the following wee
 
 ![The flour in today's bread came from last week. This week's £40 mill wages pay for work on the next batch. Together with £60 in baking wages they can buy today's £100 of bread.](../../assets/images/flour-and-wages.svg)
 
-At the end, the bakery once again has £100 and a new batch of flour for which it owes £40. The mill has supplied the batch and holds the corresponding claim. The next week can begin on the same terms.
+The bakery ends with its original £100 and a new £40 invoice. This week's mill wages paid for **next week's flour**. They let households buy today's bread without spending last week's wages twice.
 
-There are two different £40 wage payments across the two weeks. Last week's mill workers were paid for the flour in today's bread. This week's mill workers are paid for flour that has yet to go into bread. Only the second payment finances purchases this week.
-
-A rolling sequence of orders can therefore support the sale of all the bread even though the bakery itself pays households only £60 and the mill's original wages have already been spent.
-
-## Why adding every sale gives the wrong target
-
-The mill supplies £40 of flour and the bakery offers £100 of bread. Does that mean households need £140?
-
-The bakery is the customer for the flour. Households buy the bread containing it. The mill adds £40 of value and the bakery adds £100 − £40 = £60. In a steady week the combined value added is £100. The [Office for National Statistics explains this treatment of intermediate inputs](https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/bluebook2024advancedaggregateestimates/2024-08-07).
-
-This avoids counting the flour twice. It says little about the date people get paid or their willingness to spend. To see why that distinction matters, leave today's bread unchanged and cancel one order.
+The bakery buys the £40 flour. The two sales total £140, but households need only £100 to buy the bread. The mill adds £40 of value and the bakery adds £100 − £40 = £60. The [Office for National Statistics explains this treatment of intermediate inputs](https://www.ons.gov.uk/economy/grossdomesticproductgdp/articles/bluebook2024advancedaggregateestimates/2024-08-07).
 
 ## The bakery cancels next week's flour
 
@@ -63,17 +41,11 @@ The bakery plans to close for a week. It still has to pay for flour already deli
 | Unsold bread at asking prices | £0 | £40 |
 | Money in the mill's account | £0 | £40 |
 
-The £100 of money still exists. The bakery has £60 and the mill has £40. There is no new flour, supplier invoice or claim on the bakery at the close. The mill has turned last week's claim into money. A payment for a past delivery has ceased to finance new household income.
-
-If the mill distributes its £40 to its owners and they buy the remaining bread, the gap closes. If they save the proceeds, it remains. If the bakery cuts prices so £60 buys all the bread, people can eat it, but the bakery falls £40 short of recovering this week's bills.
-
-An expected break could also lead workers to save wages in advance. That might support purchases in the final week while reducing earlier spending. We would have to check what replaced the earlier spending. Moving a shortfall between weeks does little for the bakery if it still cannot meet payroll.
+The £100 still exists. The bakery has £60 and the mill £40. If the mill distributes its balance to owners who buy the bread, all of it sells. A price cut to £60 also clears the shelves but leaves the bakery £40 short of its costs.
 
 ## What if only payday changes?
 
-Cancelling the order changes both employment and income. To isolate the effect of timing, keep production running and pay exactly the same wages every week. Give the bakery £140 at the start of each version of this experiment so that one poor market day need not interrupt next week's orders. Households start with nothing. The market opens once a week and unsold bread spoils.
-
-The bakery pays the mill £40 and its own workers £60 before the market opens. Only the mill's payday differs. In one version the mill pays £40 just before the market, in the other just after it closes.
+Restore the order. The bakery pays the mill and bakers before the weekly market. The mill pays its workers either just before or just after the market. Unsold bread spoils. Give the bakery £140 initially so it can survive a poor first week. Households start with nothing.
 
 | Mill payday | Households bring and spend | Households keep at close | Bakery keeps at close |
 | --- | ---: | ---: | ---: |
@@ -82,41 +54,36 @@ The bakery pays the mill £40 and its own workers £60 before the market opens. 
 | After market, week 2 | £100 | £40 | £100 |
 | After market, week 3 | £100 | £40 | £100 |
 
-In week two the mill workers bring last week's £40 and the bakers bring this week's £60. The next late payment restores the households' £40 balance. The same delay continues, yet the loss of sales happens once. The first week's lost bread and the bakery's £40 loss remain real.
-
-The opening funds made that recovery possible. With the original £100 the bakery would finish the first week with £60. It would need another £40 before the next sale. A short loan or the mill accepting later payment might keep production going. If neither is available, a single missed sale could lead to cancelled orders and further lost wages. Check who can bridge the delay before inferring how long its effects last.
+From week two, last week's £40 joins this week's £60. The continuing delay costs one week's lost sales. With only the original £100, the bakery would have finished week one with £60. Unless the mill accepted later payment or someone lent £40, the delay could have cost further orders and wages.
 
 ## What if the bakery borrowed the £100?
 
-Return to the first comparison, with the mill paying before the market when it has an order. Replace the bakery's original £100 with a bank loan drawn on Monday and repayable after the sale.
+Return to the original £100, now borrowed on Monday and due after the sale. The mill pays before market whenever it has an order.
 
-In the continuous case the bakery receives £100 and repays £100. [Repayment cancels the deposit and the loan](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md). The next week's loan can recreate the spending balances. Outstanding bank debt can return to zero each week even though the operation depends on continued access to credit.
+| Source of the £100 | With a new flour order | With the order cancelled |
+| --- | --- | --- |
+| Bank creating a deposit | The bakery repays £100. [Repayment cancels the deposit and the loan](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md). | After a £60 repayment the bank is owed £40. The mill holds a £40 deposit. |
+| Saver lending existing money | The saver gets £100 back. | The saver holds £60 and a £40 claim. The mill holds £40. |
 
-In the interrupted case the bakery has £60 to repay. If the bank accepts a partial payment, £40 of debt remains and the mill holds the remaining £40 deposit. An extension of the loan gives the bakery time but creates no new customer for the bread. Demand could recover, or the bakery might lose the stock and still have to repay.
-
-Both cases use the same method of creating and cancelling money. Their outcomes differ because the next order and the use of the proceeds differ.
-
-Now let a saver advance £100 of existing money. In the continuous case the saver gets £100 back after the sale. In the interrupted case the saver has £60, a claim for £40 and a decision about next week's loan. The mill has the other £40. All £100 still exists in either case. Even if demurrage makes both holders keen to use the money, a buyer of bread must still have it in time. [Keeping money available for exchange](../demurrage/money-as-a-shared-resource.md) and getting income to customers are separate problems.
+A fresh bank loan can restart the cycle without debt growing. Renewal still matters. Extending an unpaid loan buys time but brings no customer to the bakery. [Keeping money available for exchange](../demurrage/money-as-a-shared-resource.md) and getting it to buyers in time are separate problems.
 
 ## Follow the first batch through to the last
 
-The continuous example started with flour already delivered and no savings. Where did the first mill wages come from? Start a separate, self-contained run with £100 of working money at the bakery and £40 at the mill. The two businesses own these funds. Neither borrows from a bank. The mill still lets the bakery pay a week after delivery. Only two batches of bread will be made.
+Run just two batches. The bakery owns £100 and the mill £40. There is no bank loan. The mill delivers on a week's credit.
 
 * **Before the first sale**, the mill pays out its £40 to make the first batch of flour. It delivers on credit. Households keep the £40 because there is no bread yet. The bakery owes £40 and the mill has an equal claim.
 * **In the first selling week**, the bakery settles the £40 invoice and pays £60 in wages. The mill pays its £40 out again to make the second batch, also delivered on credit. Households now have £140. They buy £100 of bread and carry £40 forward. The bakery ends with £100 and owes £40 for the second batch.
 * **In the final week**, the bakery pays its last £40 invoice and £60 of wages. There is no next order. The mill keeps £40. Households add the £60 to their earlier £40 and buy the last £100 of bread.
 
-The bakery finishes with £100, the mill with £40 and households with nothing left to spend. No flour, bread, unpaid invoice or debt remains. Across the run, mill workers earned £80 and bakers £120. Households spent £200. The example requires £140 of starting funds and workers willing and able to keep the first £40 for later.
-
-This explains the difference from the cancelled order. With no savings carried into the last week, households could buy only £60. If they had used the initial £40 to buy other goods, we would have to follow that seller's receipts too. The ending balance of a short sequence depends on how it began.
+The firms recover their opening balances. Households earned £80 at the mill and £120 at the bakery, then spent £200. Nothing remains unpaid. Unlike the surprise cancellation, the final week began with £40 of savings. Had those savings been spent earlier, we would need to trace where they went.
 
 ## A harder test with machinery
 
-A [Social Credit defence of the theorem](https://www.socred.org/s-c-action/social-credit-views/the-a-b-theorem/the-core-of-the-core-of-douglas-a-b-theorem-and-hence-of-social-credit-s-economic-diagnosis) accepts that repeated payments can balance in a simple labour economy. The harder question is what happens when businesses recover the cost of machines years after the people who built them have spent their wages. Bank loans used to acquire the machines may also have been repaid.
+A [Social Credit defence of the theorem](https://www.socred.org/s-c-action/social-credit-views/the-a-b-theorem/the-core-of-the-core-of-douglas-a-b-theorem-and-hence-of-social-credit-s-economic-diagnosis) accepts the simple labour case. What if an oven's cost enters bread prices years after the maker spent the wages and the bank loan was repaid?
 
-Consider ten bakeries in a separate annual example. Each sells £100 of bread a year, pays £90 in wages across the whole bread supply chain and uses an oven costing £100 that lasts ten years. Each allocates £10 a year to the cost of using up the oven. This allocation is **depreciation**. It enters the calculation of cost even in a year when nobody builds that bakery a new oven.
+Ten bakeries each sell £100 of bread annually. Each pays £90 in wages across the supply chain and allocates £10 for using up a £100 oven over ten years. This cost is **depreciation**.
 
-Suppose the ten ovens are of different ages, so one needs replacing each year. An oven maker pays out the entire £100 price in wages that year. As before, assume all wages go towards bread, there is no interest or profit and firms have working funds for payments that come before sales.
+Start with ovens of different ages. One needs replacing each year. Its maker pays the whole £100 in wages. Assume wages go towards bread, firms have working funds and there is no interest or profit.
 
 | Annual flows across ten bakeries | Amount |
 | --- | ---: |
@@ -126,23 +93,24 @@ Suppose the ten ovens are of different ages, so one needs replacing each year. A
 | Wages to build one replacement oven | £100 |
 | Total wages available to buy bread | £900 + £100 = £1,000 |
 
-Suppose each oven is bought with a £100 bank loan repaid in ten annual instalments of £10, starting in its first year. The current replacement brings £100 of new borrowing. The ten bakeries together repay £100 of principal from sales. Over the year the outstanding stock of oven debt is unchanged.
+Each bakery repays £10 of its oven loan annually for ten years from the first year. Across ten bakeries, £100 of new borrowing replaces £100 of principal repaid each year. Outstanding debt stays level.
 
-Final expenditure in this steady year includes £1,000 of bread and £100 of new equipment. The equipment buyer is a business. Subtracting £100 of wear leaves £1,000 of net product available without running down capacity. Households need only pay for the bread.
+Businesses buy the £100 of equipment. Households buy the £1,000 of bread. Subtracting £100 of wear from £1,100 of final output leaves £1,000 of net product. Depreciation measures wear. Using the receipts to repay principal adds no second £10 to the cost of bread.
 
-The £10 depreciation allowance and the £10 principal payment perform different jobs. Depreciation records the use of the oven. The cash recovered through the selling price can service the loan that financed it. Adding another £10 to the price merely because the loan must be repaid would charge twice for the same £100 purchase in this example.
-
-The result can also hold without new bank lending. Suppose the bakeries own their ovens outright and have built up replacement funds. One spends £100 from its accumulated fund at the start of the year. Together the ten put £100 back into their funds from bread sales. The oven maker can still pay £100 in wages. The timing and ownership of the funds determine whether the bakery due to replace its oven can actually pay.
+The same wages could come from replacement funds. One bakery spends £100 accumulated earlier and the ten put £100 back from sales. The right bakery needs the funds when its oven wears out.
 
 ## What if the loan disappears before the bread is sold?
 
-Keep one replacement a year. Start with the older ovens owned outright and £900 in working funds for wages. Households start with no spendable savings. The bank advances £100 for the oven and the maker pays £100 of wages. Households now use the entire £100 to buy newly issued shares in the bakeries. The bakeries immediately use the proceeds to repay the oven loan. This is the order of events in the strongest version of the cancellation objection.
+Keep one replacement each year. The older ovens are owned outright. Bakeries have £900 for wages. Households start without savings.
 
-The £100 deposit has gone. Households hold shares, plus £900 of ordinary wages in money. With no other receipts or earlier savings they can buy only £900 of bread. A £100 difference remains even though the oven order went ahead. A household buying those shares made a genuine investment decision. It cannot also spend the same £100 at the bakery.
+1. A bank lends £100 for the new oven. The maker pays £100 in wages.
+2. Households spend that £100 buying new bakery shares.
+3. The bakeries immediately repay the loan. The £100 deposit disappears.
+4. Households have shares and £900 in wages left to buy £1,000 of bread.
 
-Change one further condition. Suppose the bakeries have a separate £100 reserve built up from earlier sales. They use it to buy back £100 of older shares from households before the market opens. If sellers spend the money, households can buy £1,000 of bread. The businesses recover £900 of wage costs and restore the £100 reserve from sales. Old claims have been retired as new ones were issued. The same scale of operations could continue.
+Now give the bakeries a separate £100 reserve from earlier sales. They buy back £100 of older shares before market. If households spend the proceeds, all the bread sells and the bakeries restore their reserve.
 
-The reserve has to come from somewhere. A working loan could bridge the dates, but access to it might fail. If shareholders want to keep increasing their holdings, they might save the proceeds of the buy-back too. Check the **net** amount households put into financial claims, the source of payments back to them and their willingness to spend. The cancellation of the original oven loan is identical in the two cases.
+Cancellation was identical. The difference was the **net** amount households put into shares. A buy-back needs funding and cannot close the gap if sellers save the proceeds too.
 
 ## Change the replacement schedule
 
@@ -164,15 +132,13 @@ Each year the bakeries use £900 from sales to cover bread production and £100 
 
 Divide the £900 of annual bread wages equally among ten households. Each wants at most £100 of bread a year. If each also earned £100 making ovens in year one, each saved £90 and can spend an extra £10 a year for nine years. The table works for every household.
 
-Suppose one household earned all £1,000 of the oven wages. In year one the other nine have only £90 each. Even if the household with the extra income buys its full £100 of bread, total sales reach only 9 × £90 + £100 = £910. The remaining £990 belongs to the one household. If the bakeries restore their £900 of working funds first, only £10 is available for the £100 principal payment. The bank would have to agree to carry £990 of debt instead of the scheduled £900. The bakeries are £90 short of covering production and the scheduled repayment. Assuming they can carry on unchanged now requires an explanation.
+If one household earns all £1,000 of oven wages, the others each have only £90. Sales reach 9 × £90 + £100 = £910. One family keeps £990. Restoring £900 of working funds leaves £10 for debt service. The bank must agree to carry £990 of debt instead of £900 for production to continue unchanged.
 
-Lending, sharing ownership of the ovens or distributing income differently could alter the result. A loan helps only if the borrowers can eventually service it. A price cut may let more people eat while leaving a bakery unable to pay its debts. [How gains reach households](who-can-afford-the-available-bread.md) matters as much here as when the ovens are built.
+[How gains reach households](who-can-afford-the-available-bread.md) matters. A loan helps where the borrower can eventually repay. A price cut may feed more people but leave the bakeries short.
 
-Even the equal distribution depends on what happens to savings between markets. Suppose the issuer deducts 5% from the £900 just once, at the end of year one, and holds the £45. Households now have £855 for nine years of £100 gaps. After eight full withdrawals they have £55. In year ten wages and savings cover £955 of bread, leaving £45 missing. The shortfall arrives years after the deduction.
+Even with equal earnings, deducting 5% of the £900 savings just once after year one leaves £855. Eight withdrawals of £100 leave £55. In year ten, £900 of wages plus £55 of savings leave £45 of bread unsold.
 
-If instead the issuer buys £45 of the last year's bread for those same families, the bakeries recover their costs and can finish repaying the loans. The families must be willing to spend their remaining £955 as well. Spending the £45 on a different service may be worthwhile too, but the supplier would have to buy bread or pass the money to someone who does for this particular gap to close.
-
-The timing objection has real force. It takes evidence about the distribution and use of income over successive years to establish how widespread or persistent the problem is.
+If the issuer buys that £45 of bread for the families and they spend the other £955, the bakeries can finish repaying. Spending the £45 on another service closes this gap only if the money reaches bread buyers in time.
 
 ## What follows for a dividend?
 

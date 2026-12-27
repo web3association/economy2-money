@@ -4,27 +4,21 @@ description: "Work from a borrower's promised payments to a lender's expected re
 
 # What makes up an interest rate?
 
-An interest rate can cover the return on a very safe loan, the losses the lender expects, the cost of arranging the loan, compensation for uncertainty and extra profit. Competition can squeeze the profit. It cannot remove expected losses or necessary costs.
-
-Bob borrows £1,000 for a bakery oven. He promises £1,080 in a year. Alice can earn 3% on a very safe one-year claim in the same currency. The rest of Bob's 8% pays for several different things.
+Bob borrows £1,000 for an oven and promises £1,080 in a year. His 8% rate tells us what he owes. To estimate what the lender earns, allow for fees, losses, costs and changes in purchasing power.
 
 ## Start with the contract
 
-The £1,000 Bob borrows is the **principal**. With a single payment at the end and no fees, the promised interest is £80. The nominal rate for the year is £80 ÷ £1,000 = 8%.
-
-If the lender withholds a £20 fee but still requires £1,080, Bob receives only £980. His cost for that year becomes £100 ÷ £980, about 10.20%. A loan repaid in monthly instalments needs another calculation. Bob has the use of less money after each payment. Compare offers by putting every receipt and payment on its actual date and finding the **effective annual rate** (or **APR** including compulsory fees) that gives them equal value at the start.
+The £1,000 borrowed is the **principal**. With one payment and no fees, nominal interest is £80. Withhold a £20 fee and Bob receives £980. His annual cost becomes £100 ÷ £980, about 10.20%. With instalments, Bob owes less after each payment. The **effective annual rate** is the rate that gives the advance and the repayments equal value today, allowing for their dates. Include compulsory fees when comparing annual percentage rates (APRs).
 
 ## How much is the repayment worth?
 
-If a basket costing £100 now costs £103 next year, £1,080 will buy about 10.485 baskets. The original £1,000 bought ten. The **real return** on full repayment is 1.08 ÷ 1.03 − 1, about 4.85%. Subtracting 3% from 8% gives a useful approximation.
+The **real return** allows for prices. At 3% inflation, full repayment buys 1.08 ÷ 1.03 − 1, or 4.85% more than the sum lent. If the lender expects 3% inflation but prices actually rise by 10%, the realised return falls to −1.82%. A fixed rate leaves both parties exposed to unexpected changes in [purchasing power](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md).
 
-A lender expecting 3% inflation can use that calculation as a forecast conditional on repayment and that price change. If prices actually rise 10%, the realised return is about −1.82%. If prices fall 2%, it is about 10.20%. A fixed contract leaves the parties exposed to unexpected changes in [purchasing power](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md). A rate that resets each month moves some uncertainty to Bob's payment schedule.
-
-Even zero nominal interest gives a real gain of 1 ÷ 0.97 − 1, about 3.09%, when prices fall 3%. A saver facing a 5% holding charge can [lend at a negative rate](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend) and still come out ahead of keeping the money. The advantage depends on what the saver gives up and whether the borrower repays.
+If prices fall 3%, even zero interest gives a real gain of about 3.09%. A saver facing a 5% holding charge could [lend at a negative rate](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend) and still beat holding money if repaid.
 
 ## Follow the £80
 
-Return to the original loan without fees. Suppose 95 out of 100 similar borrowers pay £1,080 and five pay only £680 each after recoveries. Each shortfall is £400, including any unpaid interest. Across the loans the expected shortfall is £20 per £1,000 advanced.
+Suppose 95 of 100 borrowers repay £1,080 and five repay £680. The average shortfall is 5% of £400, or £20. The lender could earn 3% on a very safe one-year claim in the same currency.
 
 | One-year calculation per loan | Amount |
 | --- | ---: |
@@ -35,26 +29,22 @@ Return to the original loan without fees. Suppose 95 out of 100 similar borrower
 | Less what the same £1,000 could earn on the 3% benchmark | −£30 |
 | Expected advantage over the benchmark | £20 |
 
-All figures are illustrative. How low could a competing offer go? Holding the £20 shortfall and £10 cost fixed as a simple approximation, promising £1,060 leaves £1,030 on average, matching the safe alternative. Keeping recoveries on the five defaulting loans fixed at £680 instead lowers unpaid interest on default slightly too, putting the exact break-even promise at about £1,058.95 (5.89%, since 95% × £1,058.95 + 5% × £680 − £10 = £1,030). A lender who also needs compensation for risk would stop short of cutting the rate that far.
-
-The £30 benchmark is already nominal. Deducting expected inflation from the £20 again would compare returns on different bases. To compare their purchasing power under a common 3% price increase, divide **both** expected payments after costs, £1,050 and £1,030, by 1.03. The difference is about £19.42 in today's money.
+With recoveries fixed at £680, a promise of about £1,058.95 matches the safe return. On average, 95% × £1,058.95 + 5% × £680 − £10 gives £1,030. To compare purchasing power at 3% inflation, divide both returns by 1.03. The original £20 advantage is worth £19.42 today.
 
 ## Risk premium
 
-Expected losses are an average. If nearly all bakeries fail together when other income is scarce, a lender may require an extra return for bearing losses at the worst time. That **risk premium** is distinct from the £20 of expected missed payments already deducted. A guarantee changes who faces the losses. Its price and the guarantor's ability to pay belong in the comparison.
+A **risk premium** compensates for uncertainty beyond average losses, especially when failures coincide with other losses. A bank also needs reliable funding and capital. Count the cost of tying up money only once.
 
-An illiquid loan can be expensive to sell in a hurry. A bank may need funding that will last the year and capital to absorb unexpected losses. If the funding comparison already includes the cost of locking up funds for a year, adding a second allowance for the same restriction counts it twice.
-
-A lender with few rivals might also keep a margin because Bob lacks alternatives. To test that explanation, compare [similar borrowers who gain another lender](bargaining-power-interest-limits-and-access-to-credit.md), including borrowers refused altogether. A lower advertised rate for a safer group tells us little about the same bakery's offer.
+A lender facing little competition may keep an extra margin. Compare [similar borrowers who gain another lender](bargaining-power-interest-limits-and-access-to-credit.md), including those refused credit.
 
 ## Where does the benchmark come from?
 
 A **risk-free rate** describes the return on a promise treated as certain, in a particular unit of account over a particular term. A government bill can approximate that benchmark while carrying uncertainty about inflation or its resale price. A claim to money due tomorrow, foreign currency due in a year and an inflation-adjusted amount due in ten years answer different questions.
 
-A sequence of one-day loans exposes Alice to tomorrow's rate. A fixed one-year loan removes that uncertainty if held to maturity but could be awkward to sell. Expectations of future policy rates, the value of easy resale and compensation for uncertainty can all affect the comparison.
+Rolling over overnight loans exposes the lender to changes in rates. A fixed one-year loan protects against those changes if held to maturity but may be costly to sell.
 
-Even perfect measurement of that benchmark would leave its origin open. [Present needs and productive opportunities](waiting-productivity-and-time-preference.md), [the value of ready money](liquidity-and-the-value-of-holding-money.md) and [Gesell's account of bargaining in exchange](gesells-theory-of-basic-interest.md) make different predictions about what could bring it down. Calling the £30 basic interest would assume the answer.
+[Present needs and productive opportunities](waiting-productivity-and-time-preference.md), [the value of ready money](liquidity-and-the-value-of-holding-money.md) and [Gesell's account of bargaining in exchange](gesells-theory-of-basic-interest.md) offer different explanations for the benchmark.
 
-In modern fiat economies, Knut Wicksell's distinction between the **market (or policy) rate** and the **natural (or neutral) rate** bridges those views. The central bank sets the short-term nominal policy rate directly, while real productivity, time preference and expected growth determine the underlying real rate consistent with full capacity and stable prices. If policy or a holding charge on money pushes market lending rates below that natural rate when capacity is already full, the result is inflation or asset-price booms rather than extra ovens.
+A distinction associated with Knut Wicksell separates market rates from the **natural rate** or neutral rate, the real rate consistent with stable prices at full capacity. Central banks influence market rates through their short-term policy rate. If cheaper credit stimulates spending when production cannot expand, prices may rise.
 
 For a longer loan, follow [who reinvests each payment](compound-interest-and-the-accumulation-of-wealth.md) and [how borrowers find the money to pay interest](../prices-debt-and-monetary-stability/does-interest-require-economic-growth.md). Growth of a claim and growth of the economy are different questions.

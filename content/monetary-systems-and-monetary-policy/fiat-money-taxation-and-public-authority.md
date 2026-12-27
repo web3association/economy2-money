@@ -4,43 +4,40 @@ description: "How a public obligation creates demand for a currency and which li
 
 # Fiat money, taxation and public authority
 
-A public authority that issues its own money can keep making payments in it, if the law allows. It cannot create the workers and materials it wants to pay for. What limits useful public spending is how much the economy can supply without raising prices or displacing more important work.
-
-A council needs a bridge repaired. It offers the builders 1,000 crowns and says it will accept crowns for local taxes. A neighbouring council makes exactly the same offer. The first issues crowns. The second has to obtain them. Both need steel.
-
-The difference decides who can be sure of making the payment. It does not decide whether the payment will bring in the steel.
+A public authority able and authorised to issue crowns can pay a domestic builder in crowns. A council that uses someone else's currency must obtain it first. Both still need steel and workers for the bridge.
 
 ## Why would the builders want crowns?
 
-A **fiat currency** has no general promise to deliver a fixed quantity of a commodity such as gold. A government can define a crown, keep accounts in crowns and require payment of taxes in them. It might accept transfers from banks whose balances can be exchanged for public money at face value.
+A **fiat currency** carries no general promise of a fixed quantity of gold or another commodity. The **chartalist** account starts with what the public authority accepts for taxes. A builder can spend crowns with people who need them for tax, even before many shops accept them. [L. Randall Wray traces the connection to Modern Monetary Theory](https://www.levyinstitute.org/publications/from-the-state-theory-of-money-to-modern-money-theory/).
 
-The **chartalist** account starts with the unit used by public authority and what its pay offices will take. [L. Randall Wray traces the connection to Modern Monetary Theory](https://www.levyinstitute.org/publications/from-the-state-theory-of-money-to-modern-money-theory/). If a tax must be settled in crowns, a household has a reason to supply work for them. A builder who owes no tax can sell crowns to someone who does. An enforceable obligation can get demand started before a network of traders exists.
+Ten households each owe 100 crowns on Friday. The issuer pays one of them 1,000 to build the bridge. Nobody had crowns before.
 
-Suppose ten households each owe 100 crowns on Friday. Nobody has any crowns to begin with. The authority hires one of the ten households to build the bridge and pays that builder 1,000 crowns. The total issued matches the tax due. The other nine households must still obtain 900. If the builder buys 100 crowns of work from each, everyone can pay. If the builder keeps 600 until Friday and then pays 100 in tax, that leaves 500 unused. The other nine have 400 against 900 of bills. If the authority waits until after the deadline to spend again, their combined shortfall is at least 500. Spending the first 500 of tax receipts on work by the households still short could let them settle without increasing the peak stock of crowns. That requires time and useful work available on those terms. The authority could spend more, lend, accept instalments or change who owes what. Each changes the distribution of risk.
+| What the builder does | Can the other nine pay? |
+| --- | --- |
+| Buys 100 crowns of work from each | All nine can pay. |
+| Spends only 400 before Friday | They have 400 against bills of 900. The builder keeps 500 after tax. |
 
-What if the authority offers one crown per hour of work and stands ready to hire? An eligible worker then has a route to 100 crowns through 100 hours. Paying ten crowns per hour changes the work required to meet the same bill. What the issuer pays for work can matter as much to the purchasing power of the unit as what it demands in tax. The offer provides little help to someone unable to work.
+The authority could spend the first 500 collected on work from households still short. That takes time and suitable work. Lending or allowing instalments changes who waits and bears the risk.
 
-[The job guarantee proposed by Pavlina Tcherneva](https://www.levyinstitute.org/publications/the-job-guarantee-mmts-proposal/) develops the idea of a standing offer of employment as a way to support incomes and anchor the price of labour. A fixed wage gives employers a known offer to beat. As private hiring expands, participants can leave and public expenditure fall without waiting for a new budget decision. The case is strongest where worthwhile work can expand and contract locally. If a project needs scarce supervisors, imported materials or a permanent skilled team, promising a wage does little to make the project flexible. Compare the work actually delivered and the options available to carers and people unable to take a job with those under a cash guarantee.
+A standing wage offer also affects the value of money. A 100-crown bill takes 100 hours at one crown an hour or ten hours at ten.
+
+[The job guarantee proposed by Pavlina Tcherneva](https://www.levyinstitute.org/publications/the-job-guarantee-mmts-proposal/) offers a wage employers can compete with. As private hiring rises, participants can leave and public spending fall. Compare it with a cash guarantee where work needs scarce supervisors or permanent teams, and for carers or people unable to take a job.
 
 ## What does the conventional account add?
 
-An established currency also benefits from prices, private contracts and bank settlement already denominated in it. People may willingly hold it abroad without owing its issuer a tax. A merchant can keep accounts in another unit even while meeting local taxes in crowns.
+Private contracts, prices and settlement sustain demand even among people owing no local tax. The [Bank of England explains how policy reaches households and firms](https://www.bankofengland.co.uk/quarterly-bulletin/2024/2024/about-a-rate-of-general-interest-how-monetary-policy-transmits) through interest rates and expectations. Two states collecting taxes can have very different inflation.
 
-In an inflation-targeting system the central bank adjusts the terms on which banks hold or obtain settlement money to influence spending and expectations. The treasury's ability to raise revenue helps people believe it can honour its obligations without pressing for excessive creation of money. The [Bank of England explains how policy reaches households and firms](https://www.bankofengland.co.uk/quarterly-bulletin/2024/2024/about-a-rate-of-general-interest-how-monetary-policy-transmits). This account helps explain why two governments that both levy taxes might see very different price behaviour.
-
-A further question concerns the backing of public debt. Suppose households expect to receive 1,000 crowns from the government. They are likely to value that promise differently if they also expect to pay 1,000 in additional taxes to meet it. In one version of the **fiscal theory of the price level**, prices adjust so the real value of outstanding nominal public claims is consistent with the expected resources the government will devote to them. [Gordon and Leeper](https://www.nber.org/papers/w9084) show how different assumptions about the response of fiscal and monetary policy lead to different accounts of price determination. A government might instead change future taxes or spending, or default. The level of debt alone gives no unique prediction.
-
-These explanations answer overlapping questions. To test the importance of taxes to initial uptake, look at where the money first circulates when a new obligation is introduced. To explain a later fall in value, check what has changed in public spending, private credit, expected policy, imports and available production. An unchanged tax bill is compatible with a large movement in prices.
+In one version of the **fiscal theory of the price level**, prices adjust the real value of nominal public claims to the resources the government is expected to devote to them. [Gordon and Leeper](https://www.nber.org/papers/w9084) show why the response of fiscal and monetary policy matters. Taxes, spending or repayment terms may change instead. Debt alone gives no unique price prediction.
 
 ## Can the issuer run out?
 
-Modern Monetary Theory draws a sharp distinction between a user of currency and an authority able to issue the final means of settlement. Consider [Wray's argument about taxes and spending](https://www.levyinstitute.org/blog/what-are-taxes-for-the-mmt-approach/) under favourable conditions. The treasury and central bank cooperate, payments are authorised, liabilities fall due in domestic money and there is no promise to deliver foreign exchange at a fixed rate.
+For [Wray's argument about taxes and spending](https://www.levyinstitute.org/blog/what-are-taxes-for-the-mmt-approach/), suppose the treasury and central bank cooperate, payments are authorised, debts are domestic and there is no fixed exchange promise. Treat the two institutions together.
 
-Combine the two public institutions for a moment. The public sector can pay a domestic contractor 1,000 crowns by crediting the contractor's bank with reserves. The bank credits the contractor's deposit. No other household first has to surrender 1,000 crowns. When households subsequently pay 800 in taxes, bank deposits and reserves each fall by 800. The rest of the economy holds 200 more in net financial claims on the public sector, ignoring other transactions.
+1. Paying the builder 1,000 adds 1,000 to the bank's reserves and the builder's deposit.
+2. Collecting 800 in taxes removes 800 from deposits and reserves. The rest of the economy holds 200 more in net claims on the public sector.
+3. Selling the builder a bond can replace a deposit with a term claim. Where reserves already earn policy interest in an [abundant-reserve floor system](issuing-money-and-withdrawing-it-from-circulation.md), this changes the timing and exposure to rates.
 
-A public bond sold to the contractor can replace a deposit with a fixed-term interest-bearing claim. Where the central bank already pays policy interest on reserves in an [abundant-reserve floor system](issuing-money-and-withdrawing-it-from-circulation.md), issuing a bond changes maturity and interest-rate exposure rather than removing interest payments altogether. Neither step recovers the steel.
-
-Under these assumptions an issuer can settle a domestic bill even when tax receipts disappoint. Taxes can create demand for the unit, release resources for public use and affect distribution. A government can still decline to pay. A subnational government with no power to issue, a member of a currency union and a state promising to convert every crown into foreign money face different constraints.
+The issuer can settle domestic bills despite weak tax receipts. Taxes help sustain demand for crowns, release resources and change distribution. Local governments, currency union members and issuers promising foreign currency face different constraints.
 
 ## Why separate the treasury from the central bank again?
 
@@ -52,12 +49,12 @@ Consolidating the institutions reveals which claims cancel within the public sec
 
 ## What if half the steel has to come from abroad?
 
-Of the 1,000 crowns, allow 600 for local labour and 400 for a shipment costing 200 foreign units at two crowns each. Local workers are available. The overseas supplier wants payment in its own currency. If the exchange rate moves to three crowns per foreign unit the shipment costs 600 crowns. The original budget now falls 200 short.
+The bridge needs 600 crowns of labour and 200 foreign units of steel. At two crowns per foreign unit it costs 1,000 crowns. At three it costs 1,200.
 
-Authorising 200 more crowns covers the difference only if someone will exchange them at that rate. The country can earn foreign currency by exporting, spend reserves, sell assets or borrow. Borrowing in the outside unit creates a future need for it. [Sardoni and Wray on exchange rates and sovereignty](https://www.levyinstitute.org/publications/fixed-and-flexible-exchange-rates-and-currency-sovereignty/) explain why defending a fixed rate constrains policy. Floating lets the price move. It leaves the steel requirement in place.
+Issuing the extra 200 helps only if someone will exchange them. Exports, reserves, asset sales or foreign loans can supply currency. A loan leaves another foreign bill later. [Sardoni and Wray on exchange rates and sovereignty](https://www.levyinstitute.org/publications/fixed-and-flexible-exchange-rates-and-currency-sovereignty/) explain the cost of defending a fixed rate. Floating still leaves the steel to buy.
 
 ## When should the public order go ahead?
 
 If the crew and steel would otherwise sit idle, the extra demand can yield a bridge with little displacement. If the same crew is repairing a hospital, the government must decide which job to postpone, attract other workers or reduce competing demand. Raising a tax on money that would have stayed in an account may do little to free the crew. Raising rates may delay an unrelated housing project long before it makes a specialist welder available.
 
-The strongest reason for giving an issuer room to expand is the damage of leaving useful capacity idle for lack of payment. The strongest reason to constrain that discretion is political and practical asymmetry: legislatures can pass new spending far faster than they can raise taxes or cut popular programmes once inflation rises, while keeping interest rates permanently low to accommodate public budgets can fuel private credit booms and asset inflation. The legislature should require an account of the labour, inputs, external commitments and purchasing power displaced, alongside the [financial entries](issuing-money-and-withdrawing-it-from-circulation.md). It should agree in advance who can change the programme if either account turns out to be wrong.
+Discretion helps put idle resources to work. Spending can also be easier to approve than to withdraw when prices rise. Keeping rates low for the treasury may fuel private borrowing. Alongside the [financial entries](issuing-money-and-withdrawing-it-from-circulation.md), publish the inputs required, uses displaced and who can change course.

@@ -6,29 +6,24 @@ description: "Why people will take a currency, how much they will give for it an
 
 A currency keeps its value when people have lasting reasons to want it and its issuer keeps the supply in line with that demand. Scarcity alone is not enough.
 
-The supplier will take local credits for a £100 tractor part. The supplier might ask for 100 credits or for 125. [Finding someone willing to accept money](../exchange-and-the-nature-of-money/why-do-people-accept-money.md) still leaves the price to agree.
-
-Three values can move separately. A credit might discharge one credit of council debt, exchange for 80p and buy half a loaf. If bread becomes scarce it could buy less bread tomorrow while the first two values stay exactly the same.
+[Finding someone willing to accept money](../exchange-and-the-nature-of-money/why-do-people-accept-money.md) leaves the price open. A credit can settle £1 of council debt, exchange for 80p and buy half a loaf. A bread shortage could change only the last of those values.
 
 ## What gives someone a reason to hold the next credit?
 
-Suppose the supplier owes the council £30. Each credit discharges £1 of that bill. A dealer offers 80p for any credits the supplier cannot use. There are no fees. Assume first that the supplier has no way to buy credits from anyone else. Suppose the farmer offers 100 credits. If the credits arrive in time, the first 30 save £30 and selling the remaining 70 brings in £56. That makes £86 in all.
+A supplier selling a £100 tractor part owes the council £30. Each credit clears £1 of the bill. A dealer buys spare credits for 80p. Assume no fees and payment on time.
 
-Now let the supplier buy credits from the dealer for 81p as well. The supplier could have settled the bill by buying 30 for £24.30. Taking 30 from the farmer saves that much. Add £56 for the remaining 70 and the offer is worth £80.30 against the best available alternative. What changed? The council still takes a credit for £1. The supplier has gained another way to obtain it.
+| Supplier's alternative | Value of the first 30 credits | Value of 100 credits | Whole credits needed for the part |
+| --- | --- | --- | --- |
+| Pay the council in pounds | £30 | £30 + £56 = £86 | 30 + 88 = 118 |
+| Buy credits for 81p each | £24.30 | £24.30 + £56 = £80.30 | 30 + 95 = 125 |
 
-How many whole credits would cover the part? With no way to buy credits, the supplier needs 30 for the council and another £70 ÷ £0.80 = 87.5 to sell. Round up to 118 credits. With the two-way quote, the supplier needs 30 plus £75.70 ÷ £0.80 = 94.625, or 125 credits in all after rounding. The right to settle a bill can be unchanged while the number of credits needed to persuade a seller rises.
-
-A dealer who can sell to many taxpayers may bid more than 80p. If the entire town owes £30 and hundreds of credits are offered today, the last seller may have difficulty finding any such buyer. Looking at the total tax bill alone misses who can acquire credits, on what terms and by when.
+The first 30 save whatever the supplier would otherwise pay. Each further credit brings only 80p. Divide the remaining cost by 80p and round up. A dealer with many taxpayers to sell to may offer more.
 
 ## Can scarcity do the job?
 
-Issue only 100 numbered discs. Announce that there can never be any more. If nobody needs them, the limit gives no one a reason to give up a loaf. Let each disc admit its holder to one of 100 seats at a concert. Demand now depends on the performance, the chance of cancellation and the alternatives. After the performance the same scarce discs may have little value.
+Limiting supply to 100 units gives nobody a reason to want one. Convenient payments, emergency reserves and expected acceptance can all create demand. Northern Iraq's old "Swiss" dinars circulated for a decade after 1993, [backed by no government, central bank or legal tender law](https://www.bis.org/speeches/20040202-institutions-monetary-policy.pdf#page=8). Their value rose partly because people [expected a future authority to honour them](https://www.bis.org/speeches/20040202-institutions-monetary-policy.pdf#page=9).
 
-A transferable balance can also be useful because it saves people time, lets them trade with strangers and keeps them ready for uncertain bills. Someone who expects to spend it next month has a reason to hold it today.
-
-An unbacked unit can even keep its value mainly because people expect others to accept it. Northern Iraq's old "Swiss" dinars went on circulating for ten years after 1993, [backed by no government, central bank or legal tender law](https://www.bis.org/speeches/20040202-institutions-monetary-policy.pdf#page=8). No new notes were being issued. Their value rose in 2002 and 2003 partly because people [expected a future authority to honour them](https://www.bis.org/speeches/20040202-institutions-monetary-policy.pdf#page=9). Value that rests on expectations alone is fragile, since people can come to expect the opposite. The amount people keep also depends partly on how quickly they can obtain more. A reliable credit line could reduce desired balances even as payments increase.
-
-Consider a market with exactly 100 credits and no borrowing. Sellers offer 100 identical baskets. Buyers together spend every credit once and all baskets sell at one price. Each costs one credit. Start again with the same stock and baskets. This time the first sellers spend their receipts buying other sellers' baskets before the market closes. With 200 credits of expenditure on the same 100 baskets, the average price paid is two credits. The stock was fixed throughout. The [rate at which balances are spent](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md) changed. This calculation describes transactions that fit together. It leaves open why sellers would change prices or quantities.
+Even with a fixed supply, the [rate at which balances are spent](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md) matters. Spending 100 credits once on 100 baskets gives an average price of one. Spending them twice on the same quantity gives two. This describes the transactions without explaining why spending or output changed.
 
 ## What can keep the value near a chosen point?
 
@@ -41,9 +36,7 @@ A **monetary anchor** gives people a reference for the future value of the unit 
 | [A path for domestic prices](price-stability-inflation-and-nominal-spending-targets.md) | A policy response to departures from the path | Spending conditions, output or the time allowed to return |
 | A predetermined quantity of units | Protection against extra issue beyond the rule | Goods prices, wages and the exchange value of the unit |
 
-Suppose a store sells credits for £1 and buys them back for £1 on demand. When a credit sells for 95p elsewhere, a buyer can make 5p by returning it. Above £1 a dealer can obtain new credits from the store and sell them. Both actions tend to bring the price back. If the store charges 2p each way, buying at 99p to redeem for 98p loses money. Fees, delays and limited eligibility widen the range within which a difference can persist.
-
-Now make the store promise only to buy them back. Holders have a way out, but if credits become essential for admission somewhere, nothing here stops a buyer paying £1.20. A promise in one direction supports only one side of the price.
+A store selling and redeeming credits at £1 gives traders a reason to buy at 95p and redeem, or buy from the store and resell above £1. A 2p redemption fee removes the gain at 99p. Delays and eligibility rules matter too. A store offering redemption alone supports a lower price limit but cannot stop buyers bidding above £1.
 
 ## Why rely on a public unit without redemption?
 

@@ -4,13 +4,13 @@ description: "How reinvestment changes a claim, who pays the return and when the
 
 # Compound interest and the accumulation of wealth
 
-Alice lends £1,000 to a bakery at 5% a year. Bob pays £50 at the end of the first year. What happens in the second year depends on what Alice does with the £50, what Bob can afford and who is prepared to borrow again.
+**Compound interest** arises when earlier interest earns further interest. Alice lends Bob's bakery £1,000 at 5%. Who pays the extra £2.50 in year two depends on what happens to the first £50.
 
 ## Where does the next £2.50 come from?
 
-If Alice spends the interest, her original loan can keep paying £50 a year without getting any larger. If she lends the £50 to a mill at 5%, the mill owes £2.50 of interest next year. Bob still owes only £50 a year. Alice has increased her total claim by finding a second borrower.
-
-Alternatively, Bob and Alice could agree to add the first £50 to his loan. His principal rises to £1,050 without a payment changing hands. Interest in year two is £52.50. Alice has the same promised return in both cases but a greater exposure to the bakery in the second.
+- If Alice spends the £50, Bob still owes £50 a year.
+- If she lends it to a mill at 5%, the mill owes the extra £2.50.
+- If they add it to Bob's principal, Bob owes £52.50 next year on £1,050. No cash has to change hands today.
 
 | Years at 5% | Original loan if Alice spends each payment | Total payments spent | Claim if she reinvests every payment |
 | --- | ---: | ---: | ---: |
@@ -25,15 +25,15 @@ Assume annual payments, constant prices, no tax or default and no principal repa
 
 With principal **P**, a quoted annual rate **r** divided into **m** equal compounding periods each year and **n** years, the ending claim is **P × (1 + r ÷ m)^(m × n)**. The exponent m × n counts how many times interest is credited. Each period's interest joins the balance that earns the next period's interest.
 
-Start with one penny. At 1% a year compounded monthly over 2,000 years, £0.01 × (1 + 0.01 ÷ 12)^24,000 gives about £4.81 million. At 2% it gives about £2.28 quadrillion. This allows fractions of a penny to earn interest from the first month. Rounding each month's payment to the nearest penny would leave the account at one penny forever.
+For Alice's £1,000 at 5% over 40 years, crediting interest monthly gives £1,000 × (1 + 0.05 ÷ 12)^480, or £7,358.42. The quoted annual rate is the same. The extra £318.43 comes from earning interest on payments within each year.
 
-The striking figures assume uninterrupted reinvestment on the same terms across civilisations. They establish what a contract can promise on paper. To collect the last payment, someone must still be able and willing to supply the goods, income or assets behind it. If prices rise by exactly 2% once a year while interest at a quoted 2% compounds monthly, divide the final balance by 1.02^2,000. In the first year's money the penny grows to about 1.44p. Even the small gain depends on the difference in compounding.
+Long projections require someone to pay every return and Alice to reinvest it on the same terms. The formula gives the claim on paper. Collection depends on borrowers' incomes, assets and continued ability to pay.
 
 ## Does a larger claim mean a larger share of wealth?
 
-A debt is an asset to the creditor and a liability to the debtor. Adding the £50 to Bob's debt increases Alice's claim and reduces Bob's net worth by the same amount, all else equal. Summing their positions cancels the loan. A newly built oven could add to their combined wealth. Writing a bigger number into the loan contract cannot bake more bread.
+Deduct debts on both sides. Adding £50 to Bob's debt raises Alice's claim and reduces Bob's net worth by £50, leaving their combined wealth unchanged.
 
-For a separate illustration, suppose Alice owns £1,000 of net wealth and everyone else together owns £9,000. Measure both after debts. Assume each group's wealth grows at the stated annual rate after spending, losses, tax and transfers. Prices stay constant.
+Now suppose Alice owns £1,000 of net wealth and everyone else together owns £9,000. Alice earns and reinvests 5% annually for forty years.
 
 ![Over 40 years Alice's £1,000 grows to £7,040 at 5% a year. Her 10% share stays at 10% if all wealth grows at 5%, but rises to 26.2% if everyone else's grows at 2%.](../../assets/images/wealth-shares.svg)
 
@@ -43,20 +43,14 @@ Living costs widen the gap even when everyone earns the same return. Someone wit
 
 ## Can money grow simply by being held?
 
-Change Alice's contract. She keeps £1,000 available to spend at any moment. A provider guarantees the balance and credits 5% each year. She performs no work and, for this example, faces no risk of loss. After 40 years the same calculation gives £7,039.99, even though she has never had to find a borrower or commit to a project.
+Suppose an account guarantees 5% and remains instantly accessible. Fees paid by other users could fund that return. If the issuer creates units instead, compare growth in Alice's balance with growth in the total. If all balances grow 5% and nobody spends, shares stay fixed. If the total grows 2%, Alice's share multiplies by 1.05 ÷ 1.02 in a year.
 
-Who makes this possible? If fees paid by other users fund the reward, trace the transfer from their balances. If the issuer creates units for the reward, compare Alice's growth with growth in the total stock. If every balance grows by 5% and nobody spends, everyone's share stays the same. If Alice's balance grows by 5% and the total by 2%, her share after one year is her opening share multiplied by 1.05 ÷ 1.02. That pattern cannot continue once there is no share left to transfer.
-
-The same £1,000 could also grow in purchasing power while the balance stays fixed. [Changes in prices](../demurrage/demurrage-and-inflation.md) affect what a balance buys. A guarantee, a fee paid by other people and cheaper production have different sources and call for different responses.
-
-To prevent a lasting reward for ownership alone, examine what the owner keeps after [charges, concessions and service costs](../demurrage/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership). A bank may have financed productive work. The question for its depositor is what the depositor supplied, for how long and whose wealth was actually at risk.
+[Changes in prices](../demurrage/demurrage-and-inflation.md) can raise purchasing power even with a fixed balance. To identify a lasting reward for ownership, trace who funds it and what remains after [charges, concessions and service costs](../demurrage/exemptions-thresholds-and-reduced-rates.md#can-a-useful-service-still-reward-passive-ownership).
 
 ## Who ultimately pays?
 
-A productive oven might generate enough extra sales to pay interest, improve wages and leave Bob better off. A bakery with little competition might raise prices. A heavily indebted one might cut staff, negotiate lower rent or default. A household can receive interest through a pension fund while paying more on a mortgage. Counting the interest on only one side can reverse the answer about who gains.
+An oven may generate enough output to pay interest and raise wages. Other borrowers may raise prices or cut spending. The US [Distributional Financial Accounts](https://www.federalreserve.gov/releases/z1/dataviz/dfa/compare/chart/) compare assets and debts across wealth groups. Separate income reinvested from price gains, transfers and new borrowing before attributing a change in shares to compounding.
 
-The US [Distributional Financial Accounts](https://www.federalreserve.gov/releases/z1/dataviz/dfa/compare/chart/) allow comparisons of the assets and liabilities held by different wealth groups. To explain changes in their shares, separate interest received and paid from saving out of earnings, inheritances, business profits and revaluations of land or shares. The people in a wealth group also change over time.
-
-[Concentration can reinforce itself](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md) if asset owners obtain cheaper finance, buy competing businesses or gain influence over rules that protect their returns. Establishing that political effect requires evidence about who influenced which decisions and how the decisions changed entry or returns. A rising balance alone cannot show it.
+[Concentration can reinforce itself](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md) if owners get cheaper finance, buy rivals or influence the rules protecting their returns.
 
 A holding charge can affect the first decision to lend or spend. If Alice can move straight into an uncharged income-bearing asset while someone on a low income must hold cash for rent, the charge may leave the source of concentration intact. Compare who can acquire productive assets and [on what terms](bargaining-power-interest-limits-and-access-to-credit.md), as well as who pays the charge.
