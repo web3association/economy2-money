@@ -1,86 +1,51 @@
 ---
-description: "What changes when people pay with a commodity, a redeemable claim, cash, a deposit or a digital token."
+description: "How the rights and risks of holding money depend on its form and who issued it."
 ---
 
 # What forms can money take?
 
-Money can be a useful good, a claim on someone who must deliver something or a unit people accept because others will. To tell them apart, ask what the holder can do with it, who owes them something and how they can transfer it.
+A sack of wheat is a good. A warehouse receipt is a claim to that good. Either can circulate as money. A digital record might transfer the claim or simply identify the owner. To tell forms of money apart, ask what holders can do with them and who owes them what.
 
-A grain merchant offers a miller a sack of wheat. A second merchant offers a receipt entitling its holder to collect a sack. A third sends a digital record that says "one sack". The offers sound alike and protect the miller very differently.
+## Goods and claims on goods
 
-With the wheat, the miller can inspect it and start milling. With the receipt, the miller needs to know where the wheat is and whether the warehouse will release it. With the digital record, the same questions arise. It could be a transferable warehouse receipt, proof that someone else owns the wheat or simply a unit called a sack.
+**Commodity money** is a good people accept in payment and can also use directly. Grain can feed people and silver can be made into jewellery. Both cost money to check, move and protect. Grain can spoil, giving its owner less time to negotiate. A trusted mint saves buyers the work of checking each coin's weight and purity.
 
-An instrument can belong to several familiar categories because the categories answer different questions.
+Costly production limits how easily anyone can increase the supply. If demand to hold it grows faster than supply, prices in that unit may fall. The units still circulating may change hands faster or people may issue [claims on the commodity](../monetary-systems-and-monetary-policy/commodity-money-and-commodity-standards.md).
 
-## When the thing itself is useful
+**Representative money** consists of claims that circulate in payment and can be redeemed for a specified good. Transferring receipts saves moving the wheat. Traders can divide claims, though they may have to combine them again if the warehouse releases only whole sacks.
 
-A good serves as **commodity money** when people regularly accept it in exchange and can also use the good itself. Grain can be eaten, silver can be worked and a standard weight of either can be used to quote prices.
-
-Suppose a market accepts sacks of grain. A seller can check the weight and quality of a sack and keep it without relying on a promise to pay. The seller still bears storage costs, spoilage, theft and changes in what grain will buy. A wet harvest could damage the stock and make the surviving grain much more valuable relative to other goods.
-
-A durable metal reduces some storage problems. Checking purity, transporting it and guarding it cost resources. A trusted mint can save buyers from repeating the same checks. Trust has shifted towards the quality of the coinage. A holder of sound metal may also be able to wait longer than a seller of perishable goods.
-
-Costly production makes it harder for one person to increase the stock at will. It also makes extra units harder to supply when more people want to hold them. Prices can adjust, each unit can circulate more often or people can issue claims against the commodity. Each response changes who can obtain payment and on what terms.
-
-## When a receipt circulates instead
-
-Imagine a warehouse holds 100 standard sacks. It issues 100 transferable receipts, each good for one sack on demand. No storage fee applies in this example. A farmer can now pay a supplier by handing over ten receipts. The wheat stays in the warehouse.
-
-This is **representative money** if the receipts circulate as payment. They save transport and can be divided into smaller claims. The warehouse still has to weigh the wheat, keep it safe and recognise the holder. If the warehouse releases only whole sacks, a person holding half a receipt must find someone willing to combine claims or buy the fraction.
-
-Suppose water damages 20 sacks and the operator has no substitute, insurance or other assets. The rules now matter as much as the amount in the store.
+Suppose a warehouse holds 100 sacks of wheat and issues 100 receipts, each redeemable for one sack. Water ruins 20 sacks. The warehouse has no insurance or other assets. How much can holders collect?
 
 | Rule for the remaining 80 sacks | First holder of ten receipts | Last holder of ten receipts |
-| --- | --- | --- |
-| Pay in order until exhausted | Gets ten sacks | Gets none |
-| Share the loss proportionately | Gets eight sacks | Gets eight sacks |
-| A solvent guarantor delivers the missing 20 | Gets ten sacks | Gets ten sacks |
+| --- | ---: | ---: |
+| Pay in order until exhausted | Ten sacks | None |
+| Share the loss proportionately | Eight sacks | Eight sacks |
+| A solvent guarantor supplies the missing 20 | Ten sacks | Ten sacks |
 
-In the first case, even a holder who expects others to wait has a reason to collect early if they fear a rush. In the second, waiting no longer causes that particular disadvantage. In the third, someone else has to produce or buy 20 sacks.
+Paying in order gives each holder a reason to rush. Sharing the loss removes the advantage of arriving first. A guarantee shifts the cost of replacing 20 sacks to the guarantor.
 
-The warehouse could hold 100 good sacks and allow collection of only ten a day. Everyone might eventually receive the full amount, yet a miller needing wheat tomorrow might still pay less for a receipt than for wheat on site. Backing, access and the price people offer today can differ.
+Even with all 100 sacks intact, a daily collection limit can make a receipt worth less to a miller who needs wheat today.
 
-## Cash in a fiat currency
+## Cash, deposits and electronic money
 
-In a **fiat** system the issuer makes no promise to exchange the unit for a fixed quantity of gold, wheat or another commodity. A current Bank of England note is central bank money. Its usefulness depends on what others will accept for it and what it will buy. [The Bank of England describes the change from commodity backing](https://www.bankofengland.co.uk/explainers/what-is-money).
+Holders of a **fiat currency** have no general right to exchange it for a fixed quantity of a commodity. The issuer can expand supply without acquiring more metal. It must decide how much to issue and to whom. Extra spending can raise output where workers and materials are available or raise prices where supply is limited.
 
-Someone with a £10 note can hand it to a shopkeeper directly. A £10 price can remain unchanged while the weight of metal in a coin, the material used for notes or the technology used to make payments changes. Calling a currency fiat tells us little about who may issue claims denominated in it or how quickly the stock changes.
+- **Cash** passes directly between holders. A [Bank of England note](https://www.bankofengland.co.uk/explainers/what-is-money) is central bank money.
+- A **bank deposit** is a claim on a commercial bank. Depositing cash changes the form of money the public holds. [Bank lending](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) can create additional money. A withdrawal reduces both the bank's cash and its debt to the customer. A transfer to a different bank requires [settlement between banks](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md).
+- **Electronic money** issued by a non-bank is a claim on that issuer. UK e-money institutions must [safeguard customer funds](https://www.fca.org.uk/consumers/using-payment-service-providers), for instance in a separate bank account, and cannot lend those funds out. [Deposit insurance](../monetary-systems-and-monetary-policy/protecting-everyday-payment-balances.md) does not cover the issuer's failure. Customers may face delays or deductions.
 
-An issuer can respond to an increased demand for money without waiting for more metal to be mined. That flexibility brings a decision about how much to issue, for whom and on what terms. If extra spending meets a fixed supply of goods, buyers may bid up prices. If idle workers and materials are available, suppliers may fill additional orders. The ability to issue units alone cannot settle which response will dominate.
+## Near-money
 
-## A commercial bank deposit
+**Near-money** is an asset that can usually be converted quickly into spendable money with little loss. Treasury bills and shares in money market funds can earn a return while the holder waits. Neither carries deposit insurance.
 
-A bank balance of £10 is a claim on a particular bank. The customer can ordinarily ask the bank to provide cash or pay someone else. The bank may hold loans that mature years later alongside balances it can use for settlement today.
+Funding longer-term assets with short-term claims is **maturity transformation**. A rush to withdraw can force a fund to sell assets quickly or suspend withdrawals. In September 2008 a US money market fund, the [Reserve Primary Fund](https://www.sec.gov/divisions/investment/guidance/reservefundmmffaq.htm), valued its shares at 97 cents each and suspended redemptions. Investors counting on immediate access to a dollar per share faced both a loss and a wait.
 
-A bank that pays out £10 in notes reduces both its cash holdings and what it owes the customer. When a customer transfers £10 to another bank, the banks need an arrangement to settle with one another. [Cash, reserves and central bank money](../money-creation-banking-and-credit/cash-reserves-and-central-bank-money.md) explains why customers can usually treat these forms of money as interchangeable.
+This risk can survive outside the banking system even if [banks fully back deposits](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md). Switching to near-money may also let holders [avoid a charge on money](../demurrage/which-balances-are-charged-and-who-pays.md).
 
-A deposit can arise when someone brings cash in or when [a bank makes a new loan](../money-creation-banking-and-credit/how-commercial-banks-create-money.md). Those operations can leave the same number on a customer's screen and change the total amount of spendable money in different ways.
+## Digital tokens
 
-Non-bank payment and **electronic money (e-money)** providers (such as digital wallets and transfer services) sit between commercial bank deposits and fully backed public accounts. They cannot lend out customer funds directly and are typically required to safeguard customer money in segregated bank accounts or high-quality liquid assets, though customers generally lack bank deposit insurance and still depend on the underlying safeguarding bank and timely administration if the provider fails. See [protecting everyday payment balances](../monetary-systems-and-monetary-policy/protecting-everyday-payment-balances.md).
+A **token** is a digital unit transferable under a system's rules. It can represent a warehouse receipt, a deposit or a claim on a separate issuer. A **network coin** is native to the network. It can pay for recording transfers without giving holders any right to redemption.
 
-## Near-money and short-term institutional claims
+A [tokenised deposit](https://www.bis.org/publ/bisbull73.htm) can still rely on banks settling in central bank money. A **stablecoin** aims to track a reference value. Holders unable to redeem directly may need to find a buyer. Dealers who can redeem at face value have an incentive to buy at a discount, supporting the price. Fees, delays and restrictions on who can redeem and how much can weaken that incentive.
 
-Large businesses, pension funds and financial firms hold much of their liquid cash outside ordinary bank accounts in **near-money** instruments: money market funds (MMFs), overnight repurchase agreements (repos), short-dated Treasury bills and commercial paper. In calm conditions these claims trade near face value and convert to bank deposits within hours, so treasuries treat them as cash-like while earning market interest.
-
-They are not insured deposits or central bank money. When a money market fund or repo dealer funds longer-term or risky securities with overnight claims, a practice known as maturity transformation, a sudden rush to withdraw can force fire sales or freeze redemptions (as [happened to US money market funds in 2008](https://elischolar.library.yale.edu/journal-of-financial-crises/vol4/iss2/30/)). Because near-moneys can replicate deposit-like convenience outside banking rules, they pose one of the sharpest challenges to both [full-reserve banking](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md) and [a holding charge on money](../demurrage/which-balances-are-charged-and-who-pays.md).
-
-## What does a token represent?
-
-A **token** is a digital unit recorded and transferred under the rules of a system (on Web3 networks, a native **network coin** that pays ledger fees is usually distinguished from **tokens** issued on top of the network with their own rules). The digital form leaves several possibilities open.
-
-- A warehouse token could grant exactly the collection right described above. Losing access to the warehouse would still matter.
-- A tokenised bank deposit could remain a claim on a commercial bank. Transferring it may require coordination between banks.
-- An issuer might offer to redeem each token for £1 from a pool of assets. Holders need to know who can redeem, when, in what minimum quantity and at what fee.
-- A network might accept its own coin in payment for recording transactions without promising to redeem it for anything else. A holder needing national currency then depends on someone willing to buy it.
-
-A market price near £1 can arise in several ways. Suppose authorised dealers can reliably buy a token for 98p and redeem it for £1 at a cost of 1p. They can earn 1p per token, giving them a reason to buy and push up its price. If redemption closes for the weekend or the cost rises to 3p, that reason disappears at 98p.
-
-The [Bank for International Settlements compares stablecoins with tokenised deposits](https://www.bis.org/publ/bisbull73.htm). A key difference is whether payments settle between issuers in common central bank money or leave recipients holding instruments they must value separately.
-
-## When the backing is itself a bank deposit
-
-When Silicon Valley Bank closed in March 2023, [Circle reported](https://www.circle.com/pressroom/3-3-billion-of-usdc-reserve-risk-removed-dollar-de-peg-closes) that $3.3 billion, about 8% of the reserves for its dollar token USDC, was tied up there. On 12 March the company said it expected full access the following morning after the authorities agreed to protect all depositors. In the meantime USDC had traded below one dollar. The [Federal Reserve study of the episode](https://www.federalreserve.gov/econres/notes/feds-notes/primary-and-secondary-markets-for-stablecoins-20240223.html) distinguishes trading between holders from issuing and redeeming tokens.
-
-A holder able to sell a token at a discount had a different choice from one able to wait for redemption. The discount reflected the terms on which people would trade amid uncertainty. [Follow a shop needing £500 on the same day](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md) to see how a forced sale can create a loss and when waiting would help. A trader who took 95 cents and spent them would still be out five cents against a dollar even if the issuer recovered every cent.
-
-For any proposed form of money, trace the claim until someone delivers an asset or service, accepts it against a debt or buys it voluntarily. Then interrupt the chain at its weakest point. [Completing a transfer](how-does-a-payment-work.md) and obtaining what the recipient ultimately needs can be different events.
+In March 2023 [the stablecoin USDC traded below a dollar](https://www.federalreserve.gov/econres/notes/feds-notes/primary-and-secondary-markets-for-stablecoins-20240223.html) when its issuer lost access to $3.3 billion held at Silicon Valley Bank. [Access was restored](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md#what-happened-when-a-reserve-bank-failed), but anyone who had already sold at a discount to face value missed the recovery. A [completed transfer](how-does-a-payment-work.md) guarantees neither redemption nor a buyer at face value.

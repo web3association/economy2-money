@@ -1,66 +1,52 @@
 ---
-description: "Why people take money from strangers and what can make them refuse it."
+description: "What gives money value to the first person who accepts it and to those who follow."
 ---
 
 # Why do people accept money?
 
-People accept money because they expect to use it again, to buy goods, pay a tax or settle a debt. They refuse it, or ask for more of it, when they doubt that the next person will take it on good terms.
+People accept money because they expect to use it again to buy goods, repay a loan or pay a tax. A seller who doubts what it will buy may ask for more or refuse it altogether.
 
-A farmer who has delivered grain needs a spare part before sowing. The wholesaler offers 100 local credits immediately or £100 next week. The part costs £100 and cannot wait.
+Anything people commonly accept in payment for later use can serve as **money**. Even a repair voucher can play that role if traders accept it for unrelated purchases.
 
-If the supplier accepts 100 credits today, the farmer can fix the tractor. If the supplier refuses, a balance showing 100 may be of little use. The supplier has never met the farmer. What matters is where the supplier can spend the credits next.
+A **currency** is a system of money with a particular unit. The more sellers accept it, the more useful it becomes. This **network effect** helps an established currency persist.
 
-## Who will take it next?
+## Reasons to accept a new currency
 
-Suppose the supplier needs to pay a mechanic who will accept the credits. The mechanic can spend them at the market. Most market traders want them because a wholesaler takes them for deliveries. Each person can point to someone willing to accept the payment next.
+- **Redemption** lets the holder return a claim to its issuer for a specified asset. The issuer must have the asset and release it when promised.
+- **Loan repayment** gives borrowers a reason to obtain credits if their lender accepts them at face value towards what they owe.
+- **Payment of a tax or public charge** cancels an obligation to an authority. The benefit depends on how much the holder owes, when it falls due and how else they could pay.
+- **Access to goods or services** gives people a reason to accept credits they can spend directly with the issuer, provided its prices and supply are reliable.
 
-In this sense **money** is something people commonly accept in payment because they expect to be able to use it again. Acceptance is a matter of degree. A voucher that buys one specified repair is useful to a tractor owner. If dozens of suppliers take it for unrelated purchases, it begins to function as money within that group. Outside it, the same voucher may buy nothing.
+These uses can reinforce each other. People may start quoting prices and agreeing wages in the unit they need for taxes. Widespread acceptance can persist [after redemption ends](https://www.bankofengland.co.uk/explainers/why-does-money-depend-on-trust).
 
-Why would anyone start accepting it? The argument that others already do explains how an established currency can persist. To explain how the first trader benefits, find a use they can rely on even if a second trader refuses.
+## Acceptance at what price?
 
-## What can give the first credit value?
+A seller may accept a currency at a discount. Suppose a farmer offers 100 local credits for a £100 tractor part. The supplier can clear a £30 council bill with 30 credits and sell the rest for 80p each. With no fees or cheaper way to pay the bill, the offer is worth £30 + 70 × £0.80 = £86.
 
-Imagine three different issues of 100 credits. Keep the farmer and spare part the same.
+If the supplier could [buy credits for less than £1](../monetary-systems-and-monetary-policy/what-gives-a-currency-its-value.md#what-gives-someone-a-reason-to-hold-the-next-credit), the first 30 would save less than £30. Changing the [unit on the price tag](what-functions-does-money-perform.md) leaves those options unchanged.
 
-| Rule | Why the supplier might accept | What could go wrong |
-| --- | --- | --- |
-| A warehouse gives the holder a sack of grain for 100 credits. | The supplier can use the grain or sell it elsewhere. | The grain may be poor, difficult to collect or already promised to another holder. |
-| A lender accepts the credits at face value on loans it has made. | The supplier owes the lender 100 next week. | The supplier has paid off the loan and can find no other borrower willing to take the credits. |
-| The local authority accepts them against a charge the supplier owes. | The supplier can extinguish a public obligation. | The charge is small, falls due much later or can be paid more cheaply another way. |
-| An essential supplier or platform accepts its own credits for its goods or services. | The holder can buy power, transport or network access directly from the issuer. | The issuer can raise prices, restrict supply or go out of business. |
+## What does the seller have to trust?
 
-The first is **redemption**. A holder can surrender credits for something specified. The next two rely on an existing obligation. The creditor gives up its claim when it accepts payment. A borrower whose debt falls by 100 has obtained something valuable without receiving a sack of grain.
+With cash, the seller checks that the note is genuine. With a personal promise, the seller has to judge whether the buyer will pay. A token network can [confirm a transfer](how-does-a-payment-work.md) even if the issuer cannot redeem the token.
 
-These mechanisms can reinforce one another. Traders might quote prices in the unit used for public payments, lenders might write contracts in it and suppliers might then prefer it for ordinary sales. An established market can keep working even after the original right to redeem disappears. The [Bank of England's account of trust in money](https://www.bankofengland.co.uk/explainers/why-does-money-depend-on-trust) describes the end of the right to convert its notes into gold.
-
-## How much will someone accept?
-
-Suppose the supplier can use 30 credits to pay a £30 bill due to the authority tomorrow, and a dealer offers 80p for each of the rest. The first 30 credits save £30 and selling the other 70 brings in £56. The 100 credits are worth £86 to this supplier, £14 less than the part costs. They are worth less still [if the supplier could buy credits cheaply elsewhere to pay the bill](../monetary-systems-and-monetary-policy/what-gives-a-currency-its-value.md#what-gives-someone-a-reason-to-hold-the-next-credit).
-
-A different supplier who owes £100 tomorrow might take the entire payment. The first supplier could also take 30 credits and ask for £70. A public obligation gives people a reason to obtain the currency. Whether the reason is strong enough to support each proposed sale at the quoted price depends on the amount, the date and the alternatives.
-
-Changing the name on every price label to credits would still leave the farmer £14 short if the first supplier required the equivalent of £100 and the dealer's offer held. [The unit in which a price is stated](what-functions-does-money-perform.md) is only one part of the agreement.
+A bank transfer gives the seller a claim on a bank. Has the payment arrived? Can the seller spend it now and [transfer the full amount to another bank](../money-creation-banking-and-credit/cash-reserves-and-central-bank-money.md#why-do-deposits-usually-exchange-at-face-value)? Who [keeps payments working if the bank fails](../money-creation-banking-and-credit/why-banks-fail-and-who-bears-the-losses.md#keeping-accounts-working)?
 
 ## Can a shop refuse legal tender?
 
-In the UK, a shop can decline a valid banknote when deciding whether to make a sale. A customer offering to settle an existing debt in full is in a narrower legal position: in England and Wales, offering exact legal tender does not erase the debt or override a contract specifying another method, but gives the debtor a defence against being sued for non-payment if the creditor refuses it (and Bank of England notes are not legal tender in Scotland or Northern Ireland). The [Bank of England explains the narrow meaning of legal tender](https://www.bankofengland.co.uk/explainers/what-is-legal-tender), including limits on coins and regional differences within the UK.
+A UK shop can refuse cash for a new sale. It might decline cash for security reasons or cards during an outage. Neither decision tells us much about the shop's confidence in sterling.
 
-A debit card can be welcome in a shop that refuses a £50 note. A trader may want sterling while declining cash because of security costs, or want cash because a card terminal has failed. Refusing one way of transferring a currency tells us little by itself about confidence in it.
+[Legal tender](https://www.bankofengland.co.uk/explainers/what-is-legal-tender) concerns existing debts. Royal Mint coins qualify across the UK, subject to limits for smaller coins. Bank of England notes qualify only in England and Wales.
 
-## Whom does the supplier have to trust?
+In England and Wales, offering the exact amount owed in legal tender can provide a defence against a claim for non-payment unless the contract specifies another method. Refusal leaves the debt outstanding. Using [that defence](https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part37) requires paying the amount into court.
 
-If the farmer hands over a genuine note, the supplier need know little about the farmer's creditworthiness. If the farmer writes a personal promise, the supplier needs to know whether the farmer will pay. A bank transfer substitutes a claim on a bank for that personal promise.
+## When confidence falls
 
-The supplier still needs answers to several questions. Has the payment actually arrived? Can the account be used immediately? Can another bank take the money at face value? Who will act if the bank fails? [How a payment works](how-does-a-payment-work.md) and [what keeps bank money exchangeable at par](../money-creation-banking-and-credit/cash-reserves-and-central-bank-money.md) are closely related to acceptance.
+Sellers who expect prices to rise may keep offers open for less time, ask for more or convert receipts immediately. Conversion passes the balance to someone else. Payment volumes can stay high even as fewer people want to hold the money and dealers cut their offers.
 
-A network can make it easier to verify that a token moved. Confidence in the seller's ability to turn that token into national currency still depends on the token's terms, backing and buyers. A dependable record can coexist with an unreliable promise.
+When wages, rents and accounts use the same currency, switching is costly. People may keep using it even as it gradually loses purchasing power. This makes it hard to launch a [competing currency](../monetary-systems-and-monetary-policy/free-banking-and-competing-currencies.md).
 
-## What happens as confidence falls?
+Once enough people switch, the network effect can work in the other direction. In [one model](https://www.federalreserve.gov/econres/ifdp/hysteresis-in-a-simple-model-of-currency-substitution.htm), a temporary burst of inflation can lead to lasting use of a foreign currency. [Loan records from one informal credit market in Bolivia](https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/1997/wp97-21.pdf#page=3) are consistent with borrowers and lenders continuing to use dollars because others did.
 
-Suppose a supplier can replace today's part for 100 credits. If next week's replacement is expected to cost 125, keeping 100 credits until then will buy four fifths of a replacement. The supplier could quote 125 today, accept 100 only with immediate conversion, shorten the life of the quote or refuse credits altogether.
+Where sellers must accept two currencies at a fixed rate, buyers tend to spend the one worth less elsewhere and keep the other (**Gresham's law**). Where sellers can refuse the weaker currency or charge more for using it, the stronger one may displace it (**Thiers' law**).
 
-Immediate conversion makes acceptance possible for the supplier. It passes the task of holding the balance to someone else. If many traders try to sell at once, the dealer may cut the offer or run out of national currency. High payment volumes could therefore accompany declining willingness to hold the currency.
-
-Strong network effects and switching costs work in the opposite direction while inflation stays moderate. Because wages, rents, tax bills and accounting software all use the incumbent unit, households and businesses keep accepting a gradually eroding currency long after a theoretically better alternative appears. Only once erosion crosses a tipping point do traders switch to pricing and settling in a stronger outside currency, a pattern called **currency substitution** (or Thiers' law, the opposite of Gresham's law, where fixed par rules make people spend weak money and hoard strong money). That lock-in explains why launching a rival currency is difficult even when the incumbent has clear flaws.
-
-For the farmer, the practical test is whether a suitable supplier will part with the component on usable terms before the sowing window closes. To assess the currency more broadly, look at the prices people quote, what they accept without a discount, what they keep voluntarily and what they use to settle longer contracts. Each reveals a different part of the answer.
+Switching to another currency is called [currency substitution](../demurrage/monetary-demand-velocity-and-avoidance.md). It can happen at different speeds for prices, payments, savings and long contracts.

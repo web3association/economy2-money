@@ -1,94 +1,49 @@
 ---
-description: "Follow a £2 payment in cash, by card and with a token, from the buyer's instruction to what the seller can spend."
+description: "When a payment settles, what the seller can spend and who bears the risk if it goes wrong."
 ---
 
 # How does a payment work?
 
-Approval, receipt of the money and the point at which nobody can take it back can come at three different times. Cash combines them. Cards and tokens often separate them, and somebody carries the risk in between.
+A **payment** is a transfer that settles all or part of an obligation. A card payment can be approved before the seller can spend the money. Even after the banks settle, a dispute can lead to a separate debit from the seller's account.
 
-Alice buys a loaf from Bob for £2. A message on his till says "Approved".
-
-He can reasonably hand over the bread even if he cannot spend the £2 yet and the payment could still be reversed. He may trust a promise that he will be paid later. How much that trust costs him depends on the route Alice uses to pay.
-
-## What has to happen?
-
-Consider four steps. Some can happen together and some systems can dispense with a step altogether.
-
-| Step | Question it answers |
+| Term | What happens |
 | --- | --- |
-| Authorisation | Has the payer consented and has the provider approved the instruction under the applicable rules? |
-| Clearing | Which payments have the participants accepted and how much do they owe one another? |
-| Settlement | What transfer of money or other agreed asset discharges those obligations? |
-| Availability | When can the recipient use the proceeds for another payment? |
+| Authorisation | The payer consents and the provider approves the instruction where required. |
+| Clearing | Participants establish which payments they have accepted and how much they owe each other. |
+| Settlement | A transfer of money or another agreed asset discharges the obligation. |
+| [Finality](https://www.bis.org/committees/cpmi/glossary?selection=30) | Settlement becomes unconditional and irrevocable under the system's rules. |
+| Availability | The recipient can spend the proceeds. |
 
-**Finality** concerns the point at which settlement becomes unconditional and irrevocable under the rules of the system. Identify the particular obligation. Alice's debt for the loaf, the card provider's obligation to Bob and one bank's obligation to another can all have different terms.
+These events can coincide or come in a different order. The buyer's debt to the seller, the provider's obligation to the seller and the debts between banks have separate terms. A provider can advance the seller money before [the banks settle](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md).
 
-## Alice hands over a £2 coin
+## Three ways to pay for a £2 loaf
 
-Alice starts with one genuine £2 coin. Bob starts with none. They agree to exchange the coin for the loaf. Bob accepts the coin and hands over the bread. Alice has no coin left and Bob has £2 immediately available.
-
-No bank has to approve or reconcile that handover. Bob can hand the coin to a flour supplier even during a network outage. He still needs a way to check that the coin is genuine, keep it safe and get it to the supplier. If the supplier accepts only transfers, Bob may need to deposit it first.
-
-Alice cannot take the coin back by cancelling an instruction on her phone. If the loaf proves unsafe, Bob might still have to refund her. Returning the coin or paying her another £2 would be a new transfer.
-
-## Alice uses a debit card
-
-Suppose Alice starts with a £10 bank deposit and Bob's account is empty. In this simplified example Alice's bank approves a £2 purchase and sets aside £2. She now has £8 available. Her statement may show the purchase as pending. Bob has an approved sale but no new balance he can spend yet.
+Suppose Alice buys bread from Bob. He needs £2 for flour this afternoon.
 
 ![Bob can use the coin at once. In this card example he waits for a payout of £1.98. Two tokens can be transferred before they are redeemed for national currency.](../../assets/images/three-ways-to-pay.svg)
 
-The card system passes on the information needed to calculate what the providers owe. A typical four-party card network connects Alice's bank (the issuer), the card scheme, Bob's payment processor (the acquirer) and Bob. The fees are split between the **interchange fee** paid to Alice's bank, scheme fees and the acquirer's margin. Suppose the purchase goes through, the providers settle and Bob's provider credits him after deducting a fee of 1% of the sale. Ignore every other payment and cost.
+With **cash**, Bob accepts a genuine £2 coin and the sale settles immediately, even during an outage. Bob must check the coin and keep it safe. He can spend it at once if his supplier accepts cash. A refund would be a new payment.
 
-| Recipient of the original £10 of purchasing power | Amount |
-| --- | ---: |
-| Alice retains | £8.00 |
-| Bob receives | £2 × 0.99 = £1.98 |
-| The provider receives as its fee | £2 × 0.01 = £0.02 |
+For a **debit card** payment, suppose Alice's bank sets aside £2 when it approves the purchase. Of her £10 balance, £8 remains available. If the approval expires unused, the bank can release the £2. If the sale goes through, [the card scheme](https://www.bankofengland.co.uk/explainers/how-do-card-payments-work) helps Alice's bank (the issuer) and Bob's provider (the acquirer) calculate and settle what they owe.
 
-Alice has paid the full price. Bob has accepted a separate cost to collect it. If the provider is a bank and retains the fee as income, the 2p need not remain a customer deposit. [What happens to a bank fee](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) depends on the recipient and what it does next.
+Suppose Bob pays a 1% fee on the £2 sale. He gets £2 − 2p = £1.98. The fee can cover the acquirer's costs and margin, scheme fees and an **interchange fee** paid to the issuer. A [fee retained by a bank](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) can reduce total customer deposits.
 
-The [Bank of England's account of card payments](https://www.bankofengland.co.uk/explainers/how-do-card-payments-work) illustrates the gap between what a customer sees and what moves between banks. Bob's provider could make funds available before interbank settlement, advancing them on the strength of the payment instruction. Alternatively Bob might have to wait for a scheduled payout.
+Bob pays the provider, but if he raises the price of every loaf to cover card fees, his cash customers bear some of the cost too.
 
-Suppose instead that Alice agrees to pay a separate 2p service fee on the £2, where that arrangement is allowed. Her balance falls to £7.98 and Bob receives £2. If all sellers raise prices to recover the cost of accepting cards, cash customers might bear part of it too. The account charged initially tells us who pays the provider. It takes a comparison of prices and alternatives to establish who ultimately bears the cost.
+If Bob accepts **tokens** redeemable for £1 each, Alice can send two and pay the [network fee in a separate coin](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md). Bob can spend both tokens if his supplier takes them. Otherwise he needs redemption or a buyer.
 
-## What if the payment is challenged?
+Suppose redemption costs 10p per request and a dealer offers 96p per token. If both routes are equally quick and accessible, selling two brings £1.92 against £1.90 from redemption. With three, redemption pays £2.90 and the dealer pays £2.88. Waiting spreads the fixed fee but leaves Bob exposed to [the issuer](what-forms-can-money-take.md), who may be able to freeze tokens or restrict redemption even after a final transfer.
 
-Suppose the approval expires without a completed purchase. The bank can release the amount set aside for Alice. No completed interbank payment needs to be undone.
+## Who can challenge a payment?
 
-Now suppose the sale was completed and Alice later disputes it. Card payments are **pull** instructions backed by formal **chargeback** rules: under a valid claim, her provider may reimburse her and seek recovery from Bob's provider through a new payment or deduction from a later payout, leaving the original [interbank settlement](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md) final.
+A card purchase is a **pull payment**. The seller requests payment with the buyer's consent. Under [chargeback rules](https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/credit-borrowing-money/goods-services-bought-credit), buyers can challenge a debit or credit card payment through their bank. The seller's provider can [deduct the disputed amount](https://docs.stripe.com/disputes/how-disputes-work) when the dispute opens. This separate debit leaves the original settlement between banks intact. The seller can contest the claim, for example by providing proof of delivery. The rules determine who bears any unrecovered loss.
 
-Direct bank transfers between accounts work differently. They include UK Faster Payments and Bacs, euro SEPA transfers and US ACH, and they are the main route for wages, rent and supplier invoices. They skip card schemes and merchant percentage fees, crediting Bob directly once banks settle, and they are **push** payments initiated by the payer. Because push payments lack card chargebacks, reversing an authorised transfer made to a fraudster is far harder and relies on separate reimbursement rules. See [how to protect payments from fraud](../superintelligence-and-money/how-can-people-protect-payments-from-fraud.md).
+When Alice instructs her bank to send Bob £2 through [Faster Payments](https://www.wearepay.uk/what-we-do/payment-systems/faster-payment-system/types-of-faster-payment-transactions/), she initiates a **push payment**. Card chargebacks do not apply. Providers may still [charge fees](https://stripe.com/gb/pricing/local-payment-methods). If someone is tricked into paying, [separate reimbursement rules](../superintelligence-and-money/how-can-people-protect-payments-from-fraud.md#who-should-bear-the-loss) may apply.
 
-Agreeing to give buyers a remedy can encourage them to buy from unfamiliar sellers. It also creates a risk that Bob has delivered the bread and loses the proceeds. The evidence required, who decides a dispute and which provider absorbs an unrecovered refund all affect the value of that protection.
+## Privacy and access
 
-## Alice sends two tokens
+Cash can change hands privately and cannot be frozen remotely. Banks and card providers can see and sometimes block transactions. A public ledger can let people pay without a bank while exposing a lasting record of transfers between addresses that others may link to individuals.
 
-Assume Bob accepts a token whose issuer offers £1 on redemption. Alice has ten tokens (plus network coins for fees) and sends two tokens to Bob, paying a 0.01-coin network fee. After the network has accepted the transfer as final under its rules, Alice holds eight tokens and Bob holds two tokens.
+A backup must work when the first method fails. Two apps depending on the same bank or connection can fail together. People also need a way to pay with the devices, accounts and identification available to them.
 
-If Bob started with one network coin for future fees and zero tokens, he now has one coin and two tokens. A later transfer costing 0.01 coin would leave him with 0.99 coins before any other changes. The coin pays for use of the network. The token carries the value the customers agreed to transfer.
-
-Bob's wholesaler might take the two tokens directly. If it wants national currency instead, what can Bob obtain?
-
-| How Bob obtains national currency | Proceeds from the two tokens before network costs |
-| --- | ---: |
-| Immediate redemption at £1 with no fee | £2.00 |
-| Redemption with a fixed 10p fee for this request | £1.90 |
-| Sale to a dealer at 96p each | £1.92 |
-
-At this size Bob would get 2p more from the dealer than by paying the redemption fee. Each extra token costs another 4p to sell at a discount. At three tokens the dealer pays £2.88 and redemption brings £2.90, reversing the choice if both are equally quick and accessible. If he collects 100 tokens first, one redemption nets £99.90 and the same dealer price gives £96. Waiting saves on fees while exposing him longer to [changes in the issuer's ability to redeem](what-forms-can-money-take.md).
-
-The payment record may be final while the issuer can still freeze future transfers or refuse redemption under its terms. A shared network changes how participants agree on a transfer. The promise attached to the asset needs its own examination.
-
-## Which arrangement serves the people making the payment?
-
-Suppose Bob has to pay £2 for flour this afternoon. Cash works if the supplier takes the coin. An approved card sale paying £1.98 tomorrow leaves both a shortfall and a delay. A token payment works now if the supplier accepts the two tokens, even when redemption is expensive. Changing only the supplier's terms can reverse the ranking.
-
-For a small local purchase, immediate use, financial privacy and a way to pay through an outage may matter most. For a distant order, proof of delivery and a route to recover a mistaken payment can be worth the fee. Someone who lacks a particular device, account or form of identification needs an accessible alternative. A second payment app offers little protection from an outage if it depends on the same bank, connection and approval service.
-
-Privacy and control also differ between the routes:
-
-* **Cash** passes directly between two people and cannot be frozen remotely, but it has to be handed over in person.
-* **Cards and bank transfers** show intermediaries a full transaction history and can be frozen or blocked under legal or provider rules.
-* **Tokens on a public ledger** need no bank to route the payment. Transfers are recorded permanently under pseudonyms, which exchanges can often link to an identity. Some issuers can also freeze their tokens.
-
-Follow the payment through the recipient's next purchase. Count the time, the fees, any need for an advance and what each party can do when a step fails. That gives a more useful comparison than the time it takes a screen to report success.
+Bob needs flour today, so a £1.98 card payout tomorrow is both late and 2p short. He can pay on time with the coin or the two tokens if his supplier accepts them. A buyer ordering from an unfamiliar seller may value the right to challenge a card payment more.
