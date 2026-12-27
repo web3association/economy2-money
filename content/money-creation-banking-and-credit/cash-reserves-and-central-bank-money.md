@@ -1,72 +1,43 @@
 ---
-description: "Why money in a bank account usually exchanges for the same amount in notes, and what banks use to pay one another."
+description: "Who issues each form of sterling and why a pound in a bank account usually exchanges for a pound in cash."
 ---
 
 # Cash, reserves and central bank money
 
-Money in a bank account usually exchanges for the same amount in notes because customers can withdraw notes at face value and banks settle with one another in money issued by the central bank.
+Cash, bank deposits and reserves can all be measured in pounds. They differ in who issues them and who can use them.
 
-Alice deposits a £20 note at her bank. A minute later she sends £20 to Bob at another bank. Bob withdraws a different £20 note.
+| Form of sterling | Who owes the holder? | How the holder pays |
+| --- | --- | --- |
+| Bank of England note | Bank of England | Hand over the note. |
+| Commercial bank deposit | The customer's bank | Instruct the bank to pay. |
+| Reserves | Bank of England | An eligible institution transfers balances at the central bank. |
 
-The two notes can remain in different towns. To see how Bob's bank was paid, separate the money people carry, the money banks owe their customers and the money banks use to settle with one another.
+Bank of England notes and **reserves** are [central bank money](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-in-the-modern-economy-an-introduction.pdf). Other notes and coins have different issuing arrangements. A Bank of England note carries no right to gold. A debit card lets the customer spend a deposit. Only [eligible institutions](https://www.bankofengland.co.uk/payments/payment-settlement) have direct access to central bank settlement.
 
-## Three forms of the same unit
+## What changes when £20 moves?
 
-Consider sterling in the UK. For the cash example use Bank of England notes. Coins and notes issued under other arrangements need their own account of the issuer.
+Suppose Alice deposits a £20 note at Bank A, pays Bob at Bank B and Bob withdraws cash. Assume the banks settle this payment individually.
 
-| Form | Who owes the holder? | Who can hold it directly? | How a payment can be made |
-| --- | --- | --- | --- |
-| Bank of England note | Bank of England | Individuals, businesses and banks, among others | Hand over the note. |
-| Commercial bank deposit | The commercial bank | Customers accepted by that bank | Instruct the bank to pay. |
-| Reserve balance | Bank of England | Institutions with eligible accounts at the central bank | Settle by transferring balances on the central bank's books. |
+1. **Deposit.** A gains the note and owes Alice £20. Both sides of [its balance sheet](assets-liabilities-and-promises-to-pay.md) rise equally. Reserves stay put.
+2. **Transfer.** A reduces Alice's deposit by £20. The central bank moves £20 of reserves from A to B. B credits Bob £20.
+3. **Withdrawal.** B gives Bob a note from its own stock and reduces his deposit by £20.
 
-Bank of England notes and reserves are **central bank money**. A note gives its holder no right to demand gold. Reserves are electronic balances. A member of the public cannot spend a bank's reserves by presenting a debit card. The card gives instructions concerning a commercial bank account.
+A ends up with £20 more in notes and £20 less in reserves. B has the opposite change. Total reserves are unchanged. At each stage Alice and Bob hold £20 between them from this transaction. Counting the note inside A as well as Alice's deposit would count the same spending power twice.
 
-The [Bank of England's introduction to money](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-in-the-modern-economy-an-introduction.pdf) sets out the three types of money. Its [account of sterling settlement](https://www.bankofengland.co.uk/payments/payment-settlement) explains which institutions access the settlement service. An institution can also arrange for another institution to settle on its behalf.
+## Why do deposits usually exchange at face value?
 
-## Follow the £20
+Exchanging **at par** means getting £1 in one form for £1 in another. If someone can buy a £100 deposit for £96 and convert it immediately into £100 in cash, they stand to earn £4 before costs. Competition for that gain helps close the discount.
 
-Suppose Bank A has £70 of reserves and £10 in notes. Bank B has £30 of reserves and £50 in notes. Alice holds her £20 note and Bob has nothing. Count just their two deposits and the banks' notes and reserves. The banks have other customers and assets that remain unchanged.
+Withdrawal limits, blocked transfers or doubts about repayment can sustain a discount. Common [settlement arrangements](how-payments-between-banks-are-settled.md), supervision, deposit insurance and [plans for bank failure](why-banks-fail-and-who-bears-the-losses.md) support parity. A promise of eventual repayment can still leave a bill unpaid today.
 
-| Stage | Alice's deposit at A | Bob's deposit at B | A's notes | B's notes | A's reserves | B's reserves |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Before deposit | £0 | £0 | £10 | £50 | £70 | £30 |
-| Alice deposits the note | £20 | £0 | £30 | £50 | £70 | £30 |
-| Payment settles | £0 | £20 | £30 | £50 | £50 | £50 |
-| Bob withdraws cash | £0 | £0 | £30 | £30 | £50 | £50 |
+## Who supplies reserves?
 
-On deposit, Bank A acquires the note and owes Alice £20. Both sides of [its balance sheet](assets-liabilities-and-promises-to-pay.md) rise by £20. There has been no transfer between central bank accounts.
+An interbank loan moves existing reserves. A central bank creates reserves when it lends by crediting a bank's reserve account. In return it acquires a claim on that bank. Neither operation gives a household a new deposit. Banks need [eligible collateral and access to the facility](https://www.bankofengland.co.uk/markets/bank-of-england-market-operations-guide/our-tools) in time to settle.
 
-On payment, Bank A gives up £20 of reserves and ceases to owe Alice £20. Bank B gains the reserves and owes Bob £20. The central bank owes less to A and more to B. Its total reserve liability is still £100.
-
-On withdrawal, Bank B gives Bob a note from its own stock. Its assets and deposit liabilities fall together. It now has £20 more in reserves and £20 less in notes than when it started. Bank A has the opposite change. The banks might later exchange reserves for notes or return surplus notes to the central bank.
-
-Alice and Bob together had £20 available throughout, first in cash, then in deposits and finally in cash again. Counting their £20 deposit and the note held by the bank as £40 available to them would count purchasing power they cannot both exercise.
-
-## What keeps different forms of money equal?
-
-To exchange **at par** means to trade one form of money for the same amount of another. It is a practical achievement. Writing the same symbol on two promises cannot force a shopkeeper to value them equally.
-
-If people can reliably convert a deposit into notes, transfer it to another bank and pay bills at face value, there is little reason to sell £100 of deposits for £95. A rival willing to buy them at £96 and convert for £100 could earn £4 before costs. That opportunity depends on access, the right to transfer and confidence that conversion will finish in time.
-
-Now suppose Bob's bank restricts withdrawals to £10 a week and other banks will no longer accept transfers from it. Suppose Bob can still transfer his claim to another customer of the bank. He needs £100 of notes today and has £5 at home. Even if eventual payment is certain, he may sell the £100 claim for £95 in cash to someone able to wait. Without the £5, even that sale would leave him short. If he also doubts the bank will survive, the discount may be larger.
-
-Common settlement, reliable conversion, supervision, protection for eligible deposits and arrangements for [handling bank failure](why-banks-fail-and-who-bears-the-losses.md) support parity in different ways. A guarantee of eventual payment can protect Bob's wealth and still leave him unable to pay a supplier this afternoon.
-
-## Can a central bank make reserves available?
-
-Suppose Bank A expects to send £90 and has £70 of reserves. Another bank can lend it £20 of reserves. That redistributes the existing £100. If the central bank instead makes a new £20 loan to A and credits its reserve account, total reserves rise to £120. The central bank acquires a claim on A, and A owes the central bank £20.
-
-The [Bank of England's guide to market operations](https://www.bankofengland.co.uk/markets/bank-of-england-market-operations-guide/our-tools) describes facilities with different terms, maturities and collateral requirements. A bank needs the right access, acceptable assets and the operational ability to use the facility in time.
-
-The new reserves enable a settlement. Alice has received no extra deposit. If A makes a separate loan to Alice, that creates a new claim on her and can create a deposit for her. The two decisions have different borrowers and risks.
-
-In practice, reserve supply also depends on the central bank's operating regime. In a **scarce-reserve (corridor) system**, banks hold small reserve buffers and regularly borrow reserves from one another to settle payments. Since the 2008 financial crisis, major central banks including the Bank of England, the Federal Reserve and the European Central Bank have largely operated **abundant-reserve (floor) systems**, holding far more reserves in the banking system than daily settlement requires and paying interest on reserves (such as Bank Rate) to steer short-term market interest rates directly. Paying interest on central bank reserves sets a safe, publicly backed return floor across the financial system. See [where low-risk returns come from today](../demurrage/where-can-people-earn-a-low-risk-return-today.md).
+The supply of reserves also affects overnight interest rates. In a [corridor system](https://www.bis.org/publications/qr-202509/monetary-policy-operational-frameworks-new-taxonomy), reserves are relatively scarce, so banks usually lend to one another at rates between the central bank's deposit and lending rates. In a **floor system**, plentiful reserves keep overnight rates close to the rate paid on reserves. That rate offers eligible banks a [low-risk return](../demurrage/where-can-people-earn-a-low-risk-return-today.md) against which to compare lending.
 
 ## How much money is there?
 
-For a question about customer spending, count the cash and spendable bank balances of the people and organisations in scope. For a question about interbank settlement, examine reserve balances, available credit and the payments due. Broader statistical measures include a wider set of deposits and specify whose balances count.
+To measure what the public holds for immediate use, count the cash and spendable deposits held by the households and organisations in question. Broader measures include other balances. For interbank settlement, examine reserves, available credit and payments due.
 
-In its 2014 introductory paper using UK figures for December 2013, the [Bank of England reported a deposit share of about 97%](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-in-the-modern-economy-an-introduction.pdf#page=2) for money held by the public. A calculation including banks' reserves in the denominator answers a different question. The figure describes the form of an outstanding stock at that time. It does not measure the fraction created by any single transaction or tell us what share of new loans financed extra production.
-
-When [a commercial bank creates a deposit by lending](how-commercial-banks-create-money.md), it can increase the money available to customers without first increasing total reserves. Once the borrower spends, the location of those reserves matters a great deal.
+In December 2013 deposits accounted for [about 97% of the money held by the UK public](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-in-the-modern-economy-an-introduction.pdf#page=2). That figure describes the stock on that date. It tells us neither how much came from [new lending](how-commercial-banks-create-money.md) nor what the borrowers financed.
