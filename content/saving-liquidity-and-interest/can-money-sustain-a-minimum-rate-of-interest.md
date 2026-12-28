@@ -18,11 +18,36 @@ A second merchant offering £990 would leave the first only £10 if they matched
 
 ## How a bargaining advantage could become interest
 
-[Gesell's argument](https://www.community-exchange.org/docs/Gesell/en/neo/part5/2.htm) starts with specialisation. A grower who needs shoes must sell fruit or find a shoemaker willing to take it. A money holder who declines the fruit can still buy thousands of other things. Even if merchants compete fiercely, they all have that choice.
+The merchant has earned £40 from purchasing and reselling the fruit. No money has been borrowed, so what does this have to do with interest?
 
-A merchant who can repeatedly earn £40 over costs could offer part of it to borrow the purchase money. Others could bid for the same funds. Gesell called the underlying return **basic interest** and traced its cost [through the prices paid to producers and charged to customers](https://www.community-exchange.org/docs/Gesell/en/neo/part5/3.htm).
+[Gesell argued](https://www.community-exchange.org/docs/Gesell/en/neo/part5/2.htm) that people who specialise in producing goods depend on selling them to obtain the money they need to purchase other goods and services.
 
-Dividing £40 by £960 gives a return on one trade. To turn it into an annual rate we need to know how often the merchant can repeat the trade, how long the money is tied up and whether rivals will leave any margin. To explain the rate across the economy we also need to know why a lender cannot profit by offering cheaper terms elsewhere.
+The grower needs to sell the fruit before it spoils. The merchant can keep their money and wait for a more favourable opportunity. This difference gives the merchant a bargaining advantage.
+
+Now suppose the merchant does not have the £960 needed to purchase the fruit and must borrow it from someone else.
+
+Knowing that the transaction could generate £40 in profit, the merchant offers to pay the lender £10 in interest.
+
+| Transaction | Amount |
+| --- | ---: |
+| Revenue from selling the fruit | £1,100 |
+| Cost of purchasing the fruit | −£960 |
+| Transport, labour and other costs | −£100 |
+| Profit before interest | £40 |
+| Interest paid to the lender | −£10 |
+| Profit retained by the merchant | £30 |
+
+Both the merchant and the lender benefit from the transaction. The merchant earns £30 from a trade they could not otherwise have undertaken, and the lender earns £10 by providing the money needed to complete it.
+
+Gesell argued that the ability of money to earn a return through exchange also gives it the ability to earn interest through lending. Someone who borrows money to take advantage of profitable trading opportunities may be willing to share part of the expected profit with its owner.
+
+He called the underlying return arising from money's bargaining advantage **basic interest**. He argued that [its cost ultimately falls on producers](https://www.community-exchange.org/docs/Gesell/en/neo/part5/3.htm) through lower selling prices, consumers through higher purchasing prices or a combination of both.
+
+If merchants can repeatedly earn such profits, they have a continuing incentive to borrow money. Competition among merchants seeking finance could then increase the interest they are willing to offer.
+
+But this raises an important question. If merchants compete with one another to borrow money, why wouldn't lenders also compete with one another to lend it?
+
+If one lender is willing to provide the £960 for £10 in interest, another might offer the same loan for £5. What would prevent this competition from gradually reducing interest towards zero?
 
 ## Can competing lenders eliminate basic interest?
 
