@@ -4,75 +4,192 @@ description: "Why a farmer might repay 105 measures of seed for 100 borrowed, an
 
 # Theories of interest
 
-A farmer borrows 100 measures of seed and promises to return 105 after a year. The interest rate is 5% in seed. No money has changed hands.
+Why should someone who lends £1,000 expect to receive more than £1,000 in return?
 
-Why would the farmer agree to pay the extra five? Why would the neighbour insist on getting them? And if more farmers start lending, what could stop the rate falling to zero?
+Even if prices remain stable, repayment is guaranteed and arranging the loan costs nothing, there may still be reasons for interest to exist.
 
-## Abstinence
+Economists have proposed several explanations. Some focus on what the lender gives up, others on what the borrower gains and others on the characteristics of money itself.
 
-If the neighbour would have eaten the grain today, lending means postponing a meal. In [Nassau Senior's account of abstinence](https://www.econlib.org/library/Senior/snP.html?chapter_num=7), someone forgoes the immediate use of resources so they can be used in production. Some people will only do that for a reward.
+To compare these explanations, consider a farmer who borrows 100 measures of grain to plant and agrees to return 105 measures after the harvest. The interest rate is 5%. No money has changed hands.
 
-Now suppose the neighbour has enough to eat and wants to keep the grain for winter. Ten measures would spoil in storage. A certain repayment of 98 leaves the neighbour eight measures better off than storing the grain, even though the interest rate is −2%.
+What explains the additional five measures?
 
-Giving up a meal can be costly. Someone who has already decided to save may welcome a borrower who can keep most of the grain safe. We need to know what the lender would otherwise do.
+## Abstinence theory
 
-## Fructification
+**Abstinence theory describes interest as a reward for postponing consumption.**
 
-A lender could buy land and collect rent. [Turgot](https://en.wikisource.org/wiki/Reflections_on_the_Formation_and_the_Distribution_of_Riches) used the income from land to explain why a loan would have to pay interest. This became known as the theory of **fructification**.
+Someone who possesses wealth can choose to consume it immediately or save it for future use. By postponing consumption, they make resources available for others to use in production. Interest compensates them for making that sacrifice.
 
-A site renting for £50 a year after costs yields 5% at a price of £1,000. Why accept 2% on a loan if the site is equally safe, equally easy to sell and likely to keep its price?
+This explanation is particularly associated with the economist [Nassau Senior](https://www.econlib.org/library/Senior/snP.html?chapter_num=7).
 
-Other buyers can bid up the price of the site. At £2,500 the same rent yields 2%. The option to buy land helps explain why yields on comparable assets tend to move together. To explain the level of interest we also have to explain what buyers will pay for the rent.
+Consider the farmer borrowing 100 measures of grain. If the neighbour lending the grain would otherwise have used it to feed their family, receiving five additional measures after the harvest may persuade them to postpone some of their consumption.
 
-## Productivity
+But what happens if the neighbour already has enough food and intends to store the grain for winter?
 
-Return to the seed. Suppose planting the extra 100 measures produces 118 at harvest after allowing for labour, land and other inputs. Repaying 105 leaves the farmer 13 measures ahead. If the field yields only 102 on the same basis, the farmer stands to lose three.
+Suppose ten measures would spoil during storage. Lending all 100 measures and receiving 98 after the harvest would leave the neighbour eight measures better off than storing the grain themselves. They would benefit from lending at a negative interest rate of 2%.
 
-Productivity explains how much the farmer can afford to offer from the harvest. It leaves room for many bargains. Why should the lender receive five of the 18 extra measures? A scarce field might let the landowner capture most of the gain in rent. A baker who could earn more with a new oven might have to pay most of the gain to the oven maker.
+Abstinence theory helps explain why some people require compensation to postpone consumption. It leaves open why someone who has already decided to save should necessarily receive a positive return.
 
-## Time preference
+## Fructification theory
 
-**Time preference** concerns how people value consumption at different dates. A hungry farmer expecting a plentiful harvest may gladly promise more food later for less today. A neighbour worried about a hard winter may prefer the reverse.
+**Fructification theory explains interest through the income a lender could earn by purchasing productive land.**
 
-[Böhm-Bawerk](https://mises.org/online-book/positive-theory-capital/chapter-v-co-operation-three-factors) distinguished differences in present and future provision, a tendency to underestimate future needs and the productive uses of extra time. The first two can look alike. Even someone who cares equally about each year may value an extra meal more in the lean year.
+This explanation is associated with the French economist [Anne Robert Jacques Turgot](https://en.wikisource.org/wiki/Reflections_on_the_Formation_and_the_Distribution_of_Riches).
 
-If everyone prefers an extra meal today, it may take a reward to persuade anyone to wait. How large a reward depends on what people already have and the opportunities open to them. A fixed allowance for impatience misses those differences.
+Someone who possesses money can use it to purchase land and receive rental income. Lending that money means giving up the opportunity to earn that income elsewhere.
 
-## Fisher on the real rate of interest
+Suppose £1,000 can purchase land generating £50 in annual rent after expenses. The land provides a return of 5% a year.
 
-[Irving Fisher](https://www.econlib.org/library/YPDBooks/Fisher/fshToI.html?chapter_num=25) brought the two sides together. People choose when to consume and how much to invest. At a higher rate more neighbours may offer grain, while farmers with less productive fields drop out. In a competitive market the rate has to bring the amounts offered and wanted into line.
+Why would its prospective owner lend £1,000 at 2% if both investments offered comparable security and flexibility?
 
-Give the neighbour a dry barn that keeps all 100 measures. With no other use for the grain and no cost to storage, lending for 98 now makes little sense. That explains why the neighbour could refuse 98. What gets the offer up to 105?
+The difficulty with this explanation is that the price of land also responds to interest rates. If enough people compete to purchase the land, its price could rise to £2,500. The same £50 in annual rent would then provide a return of 2%.
 
-* If several neighbours compete to lend and few farmers need seed, one neighbour might accept 102.
-* If several farmers compete for the only 100 measures and each could harvest 118 after costs, one might offer 115.
+Fructification theory helps explain why the returns available from lending and land ownership influence one another. It leaves open what determines the underlying rate of return across both investments.
 
-Both bargains are possible with the same barn and the same harvest. To predict which terms prevail we would need to know how much everyone would borrow or lend at each rate.
+## Productivity theory
 
-Storage matters in Fisher's [examples of shipwrecked sailors](https://www.econlib.org/library/YPDBooks/Fisher/fshToI.html?chapter_num=12). The sailors can carry their entire stock of hard biscuits forward, only half their figs or, in a different example, a flock of sheep that grows by a tenth. With those as the only ways to move goods through time and some stock carried over, the implied rates in goods are zero, −50% and 10%.
+**Productivity theory explains interest through the additional wealth that capital enables people to produce.**
 
-Fisher explains how interest can arise without money. What if the neighbour can sell grain today and keep the proceeds available for any purchase, including one nobody has yet thought of?
+Access to tools, machinery, buildings and other productive resources can allow people to produce more than they could through their labour alone. A borrower may therefore be willing to pay interest to gain access to those resources.
 
-## Keynes on liquidity preference
+Suppose the farmer uses the 100 borrowed measures of grain to produce 118 measures after accounting for the additional labour, land and other resources required.
 
-Alice has already decided to save £1,000. A loan would certainly pay her £1,030 in a year. She might still turn it down if she could need the money tomorrow. [Keynes called the desire to keep wealth readily available **liquidity preference**](https://www.hetwebsite.net/het/texts/keynes/gt/chap13.htm). The interest needed to persuade people to give up access depends on how much money is available and how keen they are to hold it.
+The farmer can repay 105 measures and retain 13 measures of additional output.
 
-[Expectations about future rates](https://www.hetwebsite.net/het/texts/keynes/gt/chap15.htm) matter too. A bond promising £100 in a year costs about £98.04 at a yield of 2%. If comparable yields immediately rise to 5%, its price falls to about £95.24. The £100 payment is unchanged. Someone expecting that fall has a reason to wait in cash even if all their bills are covered.
+Both parties benefit from the arrangement.
 
-If many holders sell bonds for cash, the price can fall until a buyer finds the higher yield attractive. A central bank willing to buy at the old price can supply more money instead. And an [account paying interest on demand](why-do-people-hold-money.md#can-another-asset-do-the-same-job) lets Alice earn a return while keeping access. Her own reluctance to lend tells us little about the rate a borrower must pay elsewhere.
+But why should the lender receive five of the 18 additional measures?
 
-## Gesell on the monetary origin of basic interest
+If several neighbours compete to lend their grain, the farmer might find someone willing to accept 102 measures. If several farmers compete for a limited supply of grain, the lender might obtain 115.
 
-A grower with ripe fruit needs a sale soon. A merchant holding money can usually wait for another seller. [Silvio Gesell](https://www.community-exchange.org/docs/Gesell/en/neo/part5/2.htm) argued that this difference gives buyers a bargaining advantage. He called the return they could regularly obtain through exchange **basic interest**. A merchant able to repeat profitable trades could pay a lender for the money to make them.
+The productivity of the grain remains the same in each case.
 
-This goes beyond the dry barn. Gesell offered a reason why the holder might obtain a positive return. Other buyers could still bid away the merchant's margin. Even if some growers repeatedly accept poor terms, we need to explain why competition among lenders or other ways to pay would leave the same obstacle across the economy.
+Productivity explains where the additional wealth needed to pay interest can come from. How that wealth is divided between the borrower and lender depends on other factors.
+
+## Time-preference theory
+
+**Time-preference theory explains interest through the different values people place on present and future consumption.**
+
+People commonly prefer to receive goods and services sooner. Someone who values consumption today more highly than consumption next year may require a larger quantity in the future to persuade them to wait.
+
+Equally, someone who urgently needs resources today may be willing to repay a larger quantity later.
+
+Consider a farmer who has little food remaining but expects a plentiful harvest. Receiving 100 measures of grain today may be considerably more valuable to them than receiving 105 measures after the harvest.
+
+A neighbour with abundant food today who expects a difficult winter may have the opposite preference.
+
+[Eugen von Böhm-Bawerk](https://mises.org/online-book/positive-theory-capital/chapter-v-co-operation-three-factors) identified several reasons why people value present and future goods differently, including their circumstances, their expectations and their tendency to underestimate future needs.
+
+Time preference helps explain why people are willing to exchange different quantities of goods across time. Whether this produces positive, zero or negative interest depends on their circumstances and the alternatives available to them.
+
+## Fisher's real theory of interest
+
+**Fisher's real theory explains interest through the interaction between people's willingness to save and the opportunities available for productive investment.**
+
+[Irving Fisher](https://www.econlib.org/library/YPDBooks/Fisher/fshToI.html?chapter_num=25) brought together two of the strongest explanations considered so far.
+
+* **Time preference** influences how much people are willing to save at different rates of interest.
+* **Productivity** influences how much borrowers are willing to pay to obtain resources for investment.
+
+The interest rate helps bring these decisions into balance.
+
+Return to the farmer borrowing 100 measures of grain. Suppose an improved barn now allows the neighbour to store all 100 measures without deterioration or expense.
+
+The neighbour has little reason to lend 100 measures in exchange for 98. The farmer can produce 118 measures and therefore has a reason to offer more than 100.
+
+There is now a range of possible agreements that could benefit both parties.
+
+| Repayment | Interest rate | Lender's gain over storage | Farmer's surplus |
+| --- | ---: | ---: | ---: |
+| 100 measures | 0% | 0 | 18 |
+| 102 measures | 2% | 2 | 16 |
+| 105 measures | 5% | 5 | 13 |
+| 115 measures | 15% | 15 | 3 |
+| 118 measures | 18% | 18 | 0 |
+
+Competition among borrowers and lenders helps determine where within this range the interest rate settles.
+
+Fisher also recognised the importance of storage. In his [examples of shipwrecked sailors](https://www.econlib.org/library/YPDBooks/Fisher/fshToI.html?chapter_num=12), he demonstrated how goods that deteriorate, remain unchanged or reproduce over time could support negative, zero or positive interest rates.
+
+Fisher's theory provides a compelling explanation for how interest can arise in an economy without money.
+
+It also raises a further question. As an economy accumulates more productive capital and the opportunities for profitable investment gradually diminish, how far should interest rates fall?
+
+## Keynes's theory of liquidity preference
+
+**Keynes's theory describes interest as a reward for giving up immediate access to money.**
+
+[John Maynard Keynes](https://www.hetwebsite.net/het/texts/keynes/gt/chap13.htm) distinguished between two decisions that people make when managing their wealth.
+
+The first is how much of their income to consume and how much to save.
+
+The second is whether to keep those savings readily available or commit them to an investment.
+
+Suppose Alice has already decided to save £1,000. She can keep the money available in her account or lend it to Bob for one year in exchange for a guaranteed repayment of £1,030.
+
+Even though Alice has already postponed consumption, she may decline the loan.
+
+She might face an unexpected expense, lose her income or discover a better investment opportunity. Keeping her money available preserves her ability to respond to changing circumstances.
+
+Keynes called this desire to retain access to money **liquidity preference**.
+
+He argued that the rate of interest depends on the amount of money available and how strongly people prefer to hold it. Uncertainty about the future can increase the demand for liquidity and make people more reluctant to invest.
+
+This helps explain why interest rates might remain higher than the returns available from useful new investments, even when people are willing to save and resources are sitting idle.
+
+## Gesell's monetary theory of interest
+
+**Gesell's theory explains basic interest through the bargaining advantage that money gives its holder by allowing them to postpone exchange at little cost.**
+
+[Silvio Gesell](https://www.silvio-gesell.de/the-natural-economic-order.html) observed that the cost of waiting differs considerably between people who possess money and people who possess goods or have labour to offer.
+
+* Food spoils.
+* Inventory requires storage.
+* Machinery deteriorates and becomes obsolete.
+* An unused day of labour cannot be stored and sold tomorrow.
+
+Money can often be retained at comparatively little expense.
+
+Consider a grower attempting to sell a harvest of ripe fruit. Every additional day reduces the quantity that can be sold. A merchant holding money may be able to wait several days with almost no loss.
+
+The grower therefore faces greater pressure to complete the exchange.
+
+Gesell argued that this difference allows the holder of money to demand favourable terms before agreeing to purchase goods, finance production or lend money. He called the underlying return arising from this advantage **basic interest**.
+
+A merchant who can repeatedly obtain favourable terms when purchasing goods may be willing to share some of that return with someone who lends them the money to trade.
+
+Gesell believed this advantage could also restrict investment. If holding money allows its owner to demand a minimum return, productive investments offering less than that return may never receive finance.
+
+His theory raises two important questions. Can competition among money holders eliminate this advantage? And could changing the cost of holding money reduce the minimum return required for investment?
+
+These questions are examined in [Can money sustain a minimum rate of interest?](can-money-sustain-a-minimum-rate-of-interest.md).
 
 ## Which theory best explains interest?
 
-**Fisher gives the strongest starting point for explaining why interest exists.** The seed loan works even without a currency. The terms change when people's needs, storage or opportunities to produce change.
+Each theory identifies a different influence on the willingness of people to borrow, lend, save or invest.
 
-**In a monetary economy, the strongest explanation combines Fisher's account with the limits on investment that Gesell and Keynes identified.** [Ahmed Anwar calls this the Gesell–Keynes theory](https://onlinelibrary.wiley.com/doi/full/10.1111/ajes.70034). It is his reconstruction of what their arguments have in common. As useful equipment becomes plentiful, the next investment may earn very little. People who would save at that low return may prefer to hold money. If other finance fails to take their place, investment can stop while people and materials are still available.
+| Theory | What explains interest? |
+| --- | --- |
+| Abstinence | The sacrifice involved in postponing consumption. |
+| Fructification | The alternative income available from owning land. |
+| Productivity | The additional wealth that productive capital can generate. |
+| Time preference | The different values people place on present and future consumption. |
+| Fisher's real theory | The interaction between willingness to save and opportunities to invest. |
+| Keynes's liquidity preference | The value of retaining immediate access to money. |
+| Gesell's monetary theory | The bargaining advantage of being able to postpone exchange at little cost. |
 
-The distinction matters for reform. A holding charge could encourage lending where access to money is what people are reluctant to give up. It cannot make a poor field yield 118 measures or remove a family's need to eat today. Nor can we read the cost of liquidity straight off a [loan quote](what-makes-up-an-interest-rate.md).
+**Fisher's real theory provides the strongest starting point for explaining why interest exists.** The example of the farmer demonstrates how positive interest can arise even in an economy without money.
 
-[Can money sustain a minimum rate of interest?](can-money-sustain-a-minimum-rate-of-interest.md) The strongest test is what happens to the next investment when keeping money becomes less attractive.
+However, the existence of interest and its persistence as capital becomes increasingly abundant are two different questions.
+
+As an economy accumulates more homes, machinery and infrastructure, the additional return from producing another unit of capital may gradually decline. Under certain conditions, that return could approach zero.
+
+What could prevent interest rates from falling sufficiently to allow this accumulation to continue?
+
+[Ahmed Anwar's work on the Gesell–Keynes theory of interest](https://onlinelibrary.wiley.com/doi/full/10.1111/ajes.70034) provides a particularly compelling explanation. It combines a real theory of capital accumulation with a monetary constraint arising from the advantages of holding money.
+
+When productive opportunities offer high returns, those advantages may have little influence on investment. As productive returns decline, retaining access to money can become increasingly attractive. Investment may consequently stop before society has exhausted its opportunities to produce useful capital.
+
+The strength of this explanation is that it accommodates both the reasons interest can exist independently of money and the possibility that the design of money can sustain interest above the level that would otherwise prevail.
+
+The extent to which this happens, and whether monetary reform could overcome it, requires closer examination.
