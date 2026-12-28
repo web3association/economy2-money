@@ -70,7 +70,7 @@ A balance tells you how much someone has or owes on a date. A payment tells you 
 | Liability | An obligation owed to another party. A deposit is [a liability of the bank](../money-creation-banking-and-credit/assets-liabilities-and-promises-to-pay.md) and an asset of the customer. |
 | Liquidity | The ability to pay when needed or turn an asset into spendable money quickly with little loss. [A valuable asset can be hard to use today](../saving-liquidity-and-interest/why-do-people-hold-money.md#can-another-asset-do-the-same-job). |
 | Liquidity preference | The desire to keep wealth readily available. [Compare Keynes's explanation of interest with the other theories](../saving-liquidity-and-interest/theories-of-interest.md#which-theory-best-explains-interest). |
-| Liquidity premium | The value of being able to use an asset at short notice. A holder may [accept a lower yield for easier access](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#would-demurrage-remove-the-constraint). |
+| Liquidity premium | The value of being able to use an asset at short notice. A holder may [accept a lower yield for easier access](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#what-does-the-evidence-tell-us). |
 | Low-cost storability | Being able to keep an asset with little expense or physical loss. What that asset will buy later can still change. |
 | Medium of exchange | Something people accept in return for goods and services because they expect to use it in a later exchange. |
 | Monetary anchor | A reference for the future value or quantity of a currency and a mechanism intended to [keep it near that reference](../monetary-systems-and-monetary-policy/what-gives-a-currency-its-value.md). |

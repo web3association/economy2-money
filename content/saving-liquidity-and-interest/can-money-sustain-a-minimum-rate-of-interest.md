@@ -191,17 +191,17 @@ In [Chapter 23 of *The General Theory*, section VI](https://www.hetwebsite.net/h
 
 **Would people escape a charge by switching assets?** Keynes was right to raise the practical risk. Gesell already considered barter, bills and land. A payment account that turns fund holdings into money at checkout is a stronger substitute than gold that someone must sell before spending. If Alice buys gold, [the seller now holds the money](https://www.econ.ed.ac.uk/papers/id299_esedps.pdf#page=29). They may buy bread, finance an oven or simply bid for another existing asset. Following the money beyond Alice matters as much as identifying her escape route.
 
-## Would demurrage remove the constraint?
+## Could demurrage lower interest rates?
 
-[Keynes's comparison of assets](https://www.hetwebsite.net/het/texts/keynes/gt/chap17.htm) includes income, carrying costs, expected price changes and the value of ready access. That last benefit is the **liquidity premium**. A holding charge, or **demurrage**, makes one way of enjoying it more expensive.
+Demurrage is a charge on holding money. Gesell proposed introducing this charge to encourage people to spend, lend or invest their money.
 
-Cash normally pays zero **nominal** interest. If a deposit pays much less, customers can switch to notes. The expense and inconvenience of storing them help determine the **effective lower bound**, the point beyond which further cuts become difficult. At 2% annual inflation unchanged cash loses about 1.96% in purchasing power. At 2% deflation it gains about 2.04%. A limit near zero in money terms gives no fixed positive minimum in real terms.
+Suppose holding £1,000 costs £50 a year. Someone who could safely lend that money and receive the full £1,000 back a year later might be willing to do so without charging any interest.
 
-A 5% annual charge costs the merchant [about 13p to delay a £960 purchase overnight](../demurrage/gesells-diagnosis-of-the-monetary-system.md#how-much-pressure-does-a-charge-put-on-this-buyer). Waiting for a £10 discount still pays. Over a year, avoiding £50 on £1,000 could change a lender's offer. If a substitute offers equally good access for £5, the saving from lending shrinks to [just £5](../demurrage/gesells-diagnosis-of-the-monetary-system.md#what-would-a-saver-accept).
+However, the same annual charge of 5% would cost the merchant just 13p to delay purchasing the fruit for a day. If waiting allowed the merchant to purchase the fruit for £10 less, waiting would still be worthwhile.
 
-[Gesell proposed stamped money alongside management of the money supply](https://www.community-exchange.org/docs/Gesell/en/neo/part4/1.htm). [Keynes saw merit in testing a charge](https://www.hetwebsite.net/het/texts/keynes/gt/chap23.htm). He thought Gesell's proposed 5.2% a year was too high for conditions at the time and argued that the rate would need to change. He also saw a [role for public investment](https://www.hetwebsite.net/het/texts/keynes/gt/chap24.htm) when cheaper finance failed to restore employment. A bakery expecting losses needs customers before it needs another oven.
+[Keynes considered Gesell's proposal worth exploring](https://www.hetwebsite.net/het/texts/keynes/gt/chap23.htm), although he recognised that people could avoid the charge by moving their wealth into other assets.
 
-Compare a charge with [making reserves cheap to hold](why-do-people-hold-money.md#should-ready-money-be-cheaper-to-hold). If the wealthiest holders can switch assets while households lose emergency savings, the charge could leave those least able to wait in a weaker position.
+Demurrage could therefore reduce the interest people require to lend their money without necessarily eliminating the bargaining advantage of those who hold it.
 
 ## What does the evidence tell us?
 
@@ -251,8 +251,16 @@ The strongest evidence would be an increase in productive investment that would 
 
 ## What conclusions can we draw?
 
-Money can keep the cost of finance above the return on a useful investment. The case is strongest when resources are idle, people want liquid assets and alternative finance is scarce. Keynes was right to question whether one charge could overcome that constraint. Gesell deserves more credit for explaining why holders wait and how they might profit from it.
+Gesell made a convincing case that the ability to hold money at little cost can give its owners a bargaining advantage.
 
-Removing the constraint would still leave [real reasons to pay interest](theories-of-interest.md#which-theory-best-explains-interest). In [Anwar's account of a mature economy](https://onlinelibrary.wiley.com/doi/full/10.1111/ajes.70035), a net return approaching zero depends on enough accumulation, a stable population and people giving full weight to future needs. New opportunities to invest or a strong preference for consuming today could sustain positive returns.
+However, as the example of the merchant illustrates, this advantage can persist even when no interest is paid. Gesell's argument therefore leaves open whether this advantage is enough to sustain a minimum rate of interest.
 
-The [case for a charge on holding money](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#is-a-charge-necessary) can also rest on how purchasing power is distributed. Even if competing buyers and lenders eliminate every extra margin, someone who makes no purchase and no loan can still hold money for years. [Does that let them accumulate a growing share of wealth?](compound-interest-and-the-accumulation-of-wealth.md)
+The strongest argument shared by Gesell and Keynes is that people's preference for keeping money readily available can prevent interest rates from falling sufficiently for otherwise worthwhile investments to take place.
+
+Demurrage could help address this problem, although Keynes was right to question whether it would be sufficient on its own.
+
+Even if this problem were resolved, [other reasons for paying interest would remain](theories-of-interest.md#which-theory-best-explains-interest).
+
+As [Ahmed Anwar explains](https://onlinelibrary.wiley.com/doi/full/10.1111/ajes.70035), profitable investment opportunities and people's preference for consuming today rather than in the future could continue to sustain positive rates of interest.
+
+This raises a further question. If people can earn interest on their existing wealth and continually reinvest it, [can they accumulate an ever-growing share of society's wealth?](compound-interest-and-the-accumulation-of-wealth.md)
