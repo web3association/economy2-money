@@ -31,4 +31,24 @@ Cash needs protection against theft. A deposit may earn interest but depends on 
 
 Keeping £1,000 accessible at zero interest costs £30 in forgone income if a one-year deposit is available at 3%. Charging both accounts £50 leaves that gap unchanged. Charging only the accessible account widens it to £80. Someone facing an urgent bill may [value immediate access](why-do-people-hold-money.md) even more.
 
-An effective medium of exchange has to carry enough value from receipt to payment. How well it should preserve wealth for decades is a separate design choice. It depends in part on whether people have [safe, affordable ways of saving](saving-idle-balances-and-investment.md) that match [what they need to buy and when](liquidity-and-the-value-of-holding-money.md#what-will-alice-need-to-buy-in-five-years) and can get back into the currency when they need it.
+An effective medium of exchange has to carry enough value from receipt to payment. How well it should preserve wealth for decades is a separate design choice. It depends in part on whether people have [safe, affordable ways of saving](saving-idle-balances-and-investment.md) that match what they need to buy and when and can get back into the currency when they need it.
+
+## What will Alice need to buy in five years?
+
+£1,000 held without interest or charges covers a fixed £1,000 bill. A £1,000 machine rising in price by 6% annually will cost £1,000 × 1.06⁵, or £1,338.23. Compare a fixed 3% return with a claim linked to an index rising 4% a year. Assume full repayment and ignore taxes and fees.
+
+| Where Alice keeps £1,000 | Available in five years | Surplus over the fixed bill | Shortfall on the machine |
+| --- | ---: | ---: | ---: |
+| Instant access | £1,000.00 | £0.00 | £338.23 |
+| Fixed return | £1,159.27 | £159.27 | £178.95 |
+| Linked to the index | £1,216.65 | £216.65 | £121.57 |
+
+Each result is rounded to the nearest penny after calculation. If the index rises by only 2% a year, the linked claim pays £1,104.08 and the fixed contract pays £55.19 more. An index can lag or miss the price Alice needs. Fixing the machine price today shifts the risk to the supplier, who must still deliver.
+
+An emergency in year two could make instant access preferable. The fixed contract may lock up funds and the indexed claim may sell only at a discount. Check when the index updates, who backs the promise and how the issuer meets rising payments if its own income falls.
+
+## How much must Alice set aside under demurrage?
+
+Keep the fixed £1,000 bill. With a 5% effective annual charge and no other changes, £1,000 falls to £1,000 × 0.95⁵ = £773.78 after five years. Alice could set aside £1,000 ÷ 0.95⁵, about £1,292.36, at the start or add money as she earns it. If she already owes the bill and has just £1,000, she needs [notice and a way to meet the shortfall](../implementation-and-transition/what-happens-to-existing-savings-wages-and-debts.md#what-if-the-unit-stays-the-same).
+
+If the machine gets 3% cheaper annually, it costs £858.73. Alice's £773.78 buys about 90% of it. Lending at −3% each year would match the price if every borrower repaid without fees. She still needs a separate reserve for [payments that cannot wait](why-do-people-hold-money.md#which-payment-might-fail).

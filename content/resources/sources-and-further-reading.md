@@ -50,19 +50,63 @@ Explains the fees, brokers, credit limits and tax treatment behind Sardinia's mu
 
 Examines why a local currency fully backed by sterling and accepted for council tax still closed. Finch was its managing director. Useful for separating [confidence in a currency from a reason to use it](../evidence-and-open-questions/alternative-systems-of-exchange-in-practice.md).
 
-## Interest, prices and debt
+## Theories of interest
+
+Start with [the loan of seed](../saving-liquidity-and-interest/theories-of-interest.md) to see why interest can arise without money. For the question of [what keeps a fourth oven from being built](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#why-capital-accumulation-should-reduce-returns), read Anwar's comparison alongside Gesell and Keynes.
 
 [**The Theory of Interest**](https://www.econlib.org/library/YPDBooks/Fisher/fshToI.html?chapter_num=25) **(1930), Irving Fisher**
 
-Fisher connects the timing of people's needs with opportunities to invest. Compare [the loan of seed](../saving-liquidity-and-interest/waiting-productivity-and-time-preference.md) with [Gesell's account of the return from holding money](../saving-liquidity-and-interest/gesells-theory-of-basic-interest.md) and [Keynes on liquidity preference](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch13.htm).
+Chapter XXI brings together the timing of consumption and opportunities for investment. In [Chapter VIII, sections 4 to 6](https://www.econlib.org/library/YPDBooks/Fisher/fshToI.html?chapter_num=12), changing what sailors can carry forward changes the sign of interest.
 
-[**The General Theory of Employment, Interest and Money, chapter 23**](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm) **(1936), John Maynard Keynes**
+[**The Natural Economic Order, Part V**](https://www.community-exchange.org/docs/Gesell/en/neo/part5/2.htm) **(1916), Silvio Gesell**
 
-Keynes found merit in stamped money and argued that holders could switch to other assets. His discussion of [liquidity preference](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch13.htm) helps explain why someone might still keep money available. Compare [Alice's options when another asset is easy to sell](../demurrage/gesells-diagnosis-of-the-monetary-system.md#what-would-a-saver-accept).
+Read the argument about rivalry among lenders alongside [the effect on housebuilding](https://www.community-exchange.org/docs/Gesell/en/neo/part5/4.htm) and [the other parts of a loan rate](https://www.community-exchange.org/docs/Gesell/en/neo/part5/7.htm). [Part III, Chapter 13](https://www.community-exchange.org/docs/Gesell/en/neo/part3/13.htm) is particularly useful for judging Keynes's criticism about liquidity.
+
+[**The General Theory of Employment, Interest and Money**](https://www.hetwebsite.net/het/texts/keynes/gt/chap23.htm) **(1936), John Maynard Keynes**
+
+Chapter 23, section VI gives Keynes's assessment of Gesell. Compare his accounts of [why people hold money](https://www.hetwebsite.net/het/texts/keynes/gt/chap13.htm), [the returns on different assets](https://www.hetwebsite.net/het/texts/keynes/gt/chap17.htm) and [the limits of relying on interest rates to restore employment](https://www.hetwebsite.net/het/texts/keynes/gt/chap24.htm).
+
+[**Theories of Interest and Their Relation to the Gesell–Keynes Theory**](https://onlinelibrary.wiley.com/doi/full/10.1111/ajes.70034) **(2026), Ahmed Anwar**
+
+Sections 3 and 6 explain how the value of liquidity could interrupt the accumulation of capital as its return falls. Anwar's interpretation connects Fisher's account of investment with the monetary constraint. Compare its assumptions about preferences and growth with the conditions in [the bakery example](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#how-money-could-restrict-capital-accumulation).
+
+[**From Keynes' Liquidity Preference to Gesell's Basic Interest**](https://www.econ.ed.ac.uk/papers/id299_esedps.pdf) **(2020), Ahmed Anwar**
+
+Edinburgh School of Economics Discussion Paper 299. [Section 5](https://www.econ.ed.ac.uk/papers/id299_esedps.pdf#page=26) revisits Keynes's reading of Gesell. [Section 9](https://www.econ.ed.ac.uk/papers/id299_esedps.pdf#page=41) distinguishes wanting ready access to savings from the bargaining advantage of owning the means of payment.
+
+[**Begetting Silvio Gesell in the Modern Economy: A Marriage of Frederick Soddy and Kenneth Boulding**](https://onlinelibrary.wiley.com/doi/full/10.1111/ajes.70035) **(2026), Ahmed Anwar**
+
+Anwar distinguishes managing demand for liquidity from changing the cost of holding money. His proposal combines demurrage with [full reserves](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md). Each reform changes different choices for banks and savers.
+
+[**Keynes and Gesell: Political and Social Philosophy, Epistemology and Monetary Reform**](https://www.annalsfondazioneluigieinaudi.it/browse/keynes-and-gesell-political-and-social-philosophy-epistemology-and-monetary-reform/) **(2017), Sheila Dow**
+
+Dow explains why uncertainty and the development of new financial instruments mattered to Keynes. A useful counterargument to relying on a fixed rule for the cost of money.
+
+[**Silvio Gesell: "A strange, unduly neglected" monetary theorist**](https://doi.org/10.1080/01603477.2015.1099446) **(2015), Cordelius Ilgmann**
+
+Compares the role each economist gave to money and the scarcity of productive capital. An [earlier working paper](https://www.econstor.eu/bitstream/10419/51275/1/67178983X.pdf#page=24) also examines how their treatments of uncertainty differ.
+
+[**What to learn from the spirit of Gesell today? Keynes, Marx and the fundamentals of money**](https://doi.org/10.1590/3086-44612026-3784) **(2026), Tiago Camarinha Lopes and Everton Sotto Tibiriçá Rosa**
+
+Reconsiders how much Gesell understood about the demand for money. Compare the evidence for a shared insight with [the separate question of what fixes the rate](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#was-keynes-right-to-criticise-gesell).
+
+[**Gesell's half a theory of the rate of interest**](https://www.tandfonline.com/doi/abs/10.1080/09672567.2023.2208870) **(2023), Aldo Barba**
+
+The abstract introduces the correspondence between Keynes and Franz Hochstetter about the theory of interest and the practicality of stamped money. The full article may require a subscription.
+
+[**The Aggregate Demand for Treasury Debt**](https://doi.org/10.1086/666526) **(2012), Arvind Krishnamurthy and Annette Vissing-Jorgensen**
+
+Compares yields on US Treasury securities and other assets to separate the value of safety from the value of liquidity. Evidence that investors accept lower yields for these benefits leaves open how far this affects new investment.
+
+[**Eight centuries of global real interest rates, R-G, and the 'suprasecular' decline, 1311–2018**](https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018.pdf) **(2020), Paul Schmelzing**
+
+Bank of England Staff Working Paper 845. Compare the variation in these estimates with [Gesell's historical argument](https://www.community-exchange.org/docs/Gesell/en/neo/part5/8.htm). The instruments, borrowers and risks change across centuries, so the series cannot isolate basic interest.
 
 [**The Optimum Quantity of Money**](https://www.routledge.com/The-Optimum-Quantity-of-Money/Friedman/p/book/9781412804776) **(1969), Milton Friedman**
 
-Friedman asks how much people should pay for keeping an extra unit available when supplying it costs very little. [The comparison with Keynes and Gesell](../saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md) turns on what liquidity saves the holder and what it costs others. The link is to a later edition.
+Friedman asks how much people should pay for keeping an extra unit available when supplying it costs very little. [The comparison with Keynes and Gesell](../saving-liquidity-and-interest/why-do-people-hold-money.md#should-ready-money-be-cheaper-to-hold) turns on what liquidity saves the holder and what it costs others. The link is to a later edition.
+
+## Prices and debt
 
 [**The costs of deflations: a historical perspective**](https://www.bis.org/publications/costs-deflations-historical-perspective) **(2015), Claudio Borio, Magdalena Erdem, Andrew Filardo and Boris Hofmann**
 
@@ -74,7 +118,7 @@ Year-end loans and debt securities by sector. Compare with [household debt servi
 
 [**About gilts**](https://www.dmo.gov.uk/responsibilities/gilt-market/about-gilts/) **UK Debt Management Office**
 
-Explains how the Retail Prices Index affects interest and repayment on index-linked gilts and how the lag depends on the issue date. Compare [the return an owner can lock in today](../demurrage/where-can-people-earn-a-low-risk-return-today.md) with the [bill a saver needs to meet](../saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md#what-will-alice-need-to-buy-in-five-years).
+Explains how the Retail Prices Index affects interest and repayment on index-linked gilts and how the lag depends on the issue date. Compare [the return an owner can lock in today](../demurrage/where-can-people-earn-a-low-risk-return-today.md) with the [bill a saver needs to meet](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md#what-will-alice-need-to-buy-in-five-years).
 
 [**Household Costs Indices for UK household groups, July to September 2026**](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/householdcostsindicesforukhouseholdgroups/julytoseptember2026) **(2026), Office for National Statistics**
 

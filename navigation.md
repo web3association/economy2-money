@@ -49,9 +49,8 @@
 * [Why do people hold money?](content/saving-liquidity-and-interest/why-do-people-hold-money.md)
 * [Saving, idle balances and investment](content/saving-liquidity-and-interest/saving-idle-balances-and-investment.md)
 * [What makes up an interest rate?](content/saving-liquidity-and-interest/what-makes-up-an-interest-rate.md)
-* [Waiting, productivity and time preference](content/saving-liquidity-and-interest/waiting-productivity-and-time-preference.md)
-* [Liquidity and the value of holding money](content/saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md)
-* [Gesell's theory of basic interest](content/saving-liquidity-and-interest/gesells-theory-of-basic-interest.md)
+* [Theories of interest](content/saving-liquidity-and-interest/theories-of-interest.md)
+* [Can money sustain a minimum rate of interest?](content/saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md)
 * [Compound interest and the accumulation of wealth](content/saving-liquidity-and-interest/compound-interest-and-the-accumulation-of-wealth.md)
 * [Bargaining power, interest limits and access to credit](content/saving-liquidity-and-interest/bargaining-power-interest-limits-and-access-to-credit.md)
 

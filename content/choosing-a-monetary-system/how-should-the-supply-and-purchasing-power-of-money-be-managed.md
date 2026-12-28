@@ -58,7 +58,7 @@ Give employment explicit weight when rapid correction threatens jobs. A nominal 
 
 The [Bank of Canada's comparison](https://www.bankofcanada.ca/wp-content/uploads/2021/12/Monetary-Policy-Framework-Renewal-December-2021.pdf#page=34) found flexible inflation targeting competitive with the alternatives it modelled. Its results depend on institutions and expectations. The [Bank of England's discussion of its remit](https://www.bankofengland.co.uk/bank-insights/2026/the-mpcs-remit-and-trade-off-management) explains why the time allowed to return to target matters. Neither establishes one best rule for every country. Compare alternatives with the data actually available at each decision date and include forecast errors.
 
-Even a stable average price path can leave a family short. Keep a way to meet an unexpected bill without a forced sale. For [a purchase several years away](../saving-liquidity-and-interest/liquidity-and-the-value-of-holding-money.md#what-will-alice-need-to-buy-in-five-years), compare the amount and date promised with the likely bill, who bears the risk of price changes and what happens if the money is needed sooner.
+Even a stable average price path can leave a family short. Keep a way to meet an unexpected bill without a forced sale. For [a purchase several years away](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md#what-will-alice-need-to-buy-in-five-years), compare the amount and date promised with the likely bill, who bears the risk of price changes and what happens if the money is needed sooner.
 
 ## Which instrument reaches the problem?
 

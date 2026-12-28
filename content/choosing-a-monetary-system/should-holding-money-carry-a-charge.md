@@ -20,7 +20,7 @@ People who make money useful by accepting it also need reserves. A general rate 
 | Possible benefit | What success would look like | A useful comparison |
 | --- | --- | --- |
 | Better bargaining terms | Sellers obtain better terms and fewer viable orders fail through lack of timely payment. | Prompt payment, storage, working capital or another route to buyers. |
-| Cheaper finance | Savers compete to lend, as in [Gesell's theory of basic interest](../saving-liquidity-and-interest/gesells-theory-of-basic-interest.md), and more worthwhile projects go ahead. | More competition between lenders or better information about borrowers. |
+| Cheaper finance | Savers compete to lend, as in [Gesell's theory of basic interest](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md), and more worthwhile projects go ahead. | More competition between lenders or better information about borrowers. |
 | Steadier spending | Useful purchases and investment hold up during a contraction without destabilising normal spending. | Existing stabilisation policies or temporary transfers under the same shock. |
 | Funding for public services | People can count on the service even when receipts fall short. | The same costs met from other revenue, with who pays and what they give up. |
 

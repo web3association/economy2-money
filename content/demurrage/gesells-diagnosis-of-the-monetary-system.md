@@ -12,13 +12,13 @@ Under demurrage, anyone could still keep a balance. The longer they kept it, the
 
 ## How a bargain could become a source of income
 
-In [an example of a single sale](../saving-liquidity-and-interest/gesells-theory-of-basic-interest.md#a-sale-without-a-loan), a merchant could pay a grower up to £1,000 for a crop and still cover every cost. The grower's next best option would bring in £900. The merchant gets the crop for £960 and keeps an extra £40.
+In [an example of a single sale](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#how-money-gives-its-holder-the-power-to-wait), a merchant could pay a grower up to £1,000 for a crop and still cover every cost. The grower's next best option would bring in £900. The merchant gets the crop for £960 and keeps an extra £40.
 
 Why call any of that £40 interest? There is no loan. In [Gesell's account of basic interest](https://www.community-exchange.org/docs/Gesell/en/neo/part5/2.htm), the advantage begins in exchange. Money gives its owner a wide choice of purchases. A producer who needs the means to obtain other people's products must find someone willing to part with it. If spending money on goods repeatedly earns an extra margin, someone who borrows to trade can afford to share that margin with a lender. A charge for access to money can then appear in the terms of a loan.
 
 Rival merchants would bid away some of that margin. Gesell's reply concerns what all those merchants have in common. Even the last bidder can keep the money for a better opportunity. For competition to eliminate the advantage, someone must prefer to trade at a very small margin. Producing for oneself, [using trade credit](../alternative-systems-of-exchange/trade-credit-and-transferable-promises.md) and clearing mutual debts can also reduce dependence on the bidders.
 
-That gives us two questions. What allows the merchant to obtain a margin in this sale? What keeps the return on money high across markets even as new competitors enter? [The argument for basic interest](../saving-liquidity-and-interest/gesells-theory-of-basic-interest.md) examines why Gesell thought issuing more money and attracting more lenders would be insufficient. An alternative source of credit or a buyer with an urgent order can change the answer.
+That gives us two questions. What allows the merchant to obtain a margin in this sale? What keeps the return on money high across markets even as new competitors enter? [The argument for basic interest](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md) examines why Gesell thought issuing more money and attracting more lenders would be insufficient. An alternative source of credit or a buyer with an urgent order can change the answer.
 
 ## How much pressure does a charge put on this buyer?
 
@@ -44,7 +44,9 @@ In the middle case Alice avoids the £50 by lending. If her best alternative is 
 
 Give Alice another option. She can hold a readily saleable claim worth £995 after a year's fees, with risks and convenience comparable to money. Lending at zero now leaves her £25 worse off. Her minimum acceptable interest has fallen from £30 to £25. A £50 charge on one asset has reduced the price she needs for the loan by just £5. If the claim costs nothing to use, even that gain disappears.
 
-[Keynes's assessment of Gesell](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch23.htm) draws attention to this substitution and to why people value liquidity. As many savers try to buy the same alternative its price can rise and its prospective return fall. The result depends on how readily others can supply more of it. Following just the first saver could exaggerate how easily everyone can escape the charge. Keynes also noted a sharper limit during a deep slump: when expected business returns turn steeply negative, even a 5% annual charge on cash will not make investing look worthwhile. A baker who expects to lose 30% of the money invested would rather pay the charge.
+[Keynes's assessment of Gesell](https://www.hetwebsite.net/het/texts/keynes/gt/chap23.htm) draws attention to this substitution and to why people value liquidity. As many savers try to buy the same alternative its price can rise and its prospective return fall. The result depends on how readily others can supply more of it. Following just the first saver could exaggerate how easily everyone can escape the charge.
+
+[Keynes also explained how expected returns can collapse in a slump](https://www.hetwebsite.net/het/texts/keynes/gt/chap22.htm). Suppose a baker expects to lose 30% of the money invested in a year. Paying a 5% charge on cash looks attractive by comparison. [Anwar's modern proposal](https://onlinelibrary.wiley.com/doi/full/10.1111/ajes.70035) combines a holding charge with fully backed payment accounts. The case for changing [how accounts are backed](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md) needs separate evidence from the case for a charge.
 
 ## Why a cheaper loan might change more than interest payments
 
@@ -58,7 +60,7 @@ A single lender who knows how much Bob will pay could keep most of the benefit. 
 
 In [Gesell's theory of capital](https://www.community-exchange.org/docs/Gesell/en/neo/part5/4.htm), the return available through money keeps some additions to productive capacity from being built. That protects the income of existing owners. A lower threshold could allow competitors to build more ovens and homes. Customers could benefit from cheaper bread, tenants from more homes and workers from more employers competing for their time. Someone able to finance a bakery of their own may be in a better position to refuse low pay.
 
-Watch what happens to the **next** oven. As new bakeries open, the surplus from another oven may fall from £40 to £15. At 2% that oven no longer pays for itself. Falling returns alongside expanding capacity could indicate success. Falling returns because nobody can afford bread point to a different problem.
+Watch what happens to the [**next** oven](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#why-capital-accumulation-should-reduce-returns). As new bakeries open, the surplus from another oven may fall from £40 to £15. At 2% that oven no longer pays for itself. Falling returns alongside expanding capacity could indicate success. Falling returns because nobody can afford bread point to a different problem.
 
 ## When could an interruption become a crisis?
 

@@ -1,0 +1,121 @@
+---
+description: "Follow a grower's sale and a bakery's investment to see when the option to hold money might keep borrowing costs high."
+---
+
+# Can money sustain a minimum rate of interest?
+
+Suppose a town has the labour, materials and customers for another bakery. The bakery could earn 3% a year after covering all its costs except finance. Nobody will lend below 4%. What keeps the rate up?
+
+If the same resources could earn 6% building homes, the town has a good reason to build homes first. If the workers stand idle because everyone with money prefers to keep it available, the town forgoes bread and jobs. Silvio Gesell and John Maynard Keynes both took the second possibility seriously.
+
+## How money gives its holder the power to wait
+
+A merchant could resell a crop for £1,100. Transport, labour, expected losses and normal pay for organising the sale cost £100. That leaves £1,000 to offer the grower.
+
+The grower's best alternative brings in £900 after more travel and spoilage. At £960 the grower is £60 better off than taking that alternative. The merchant keeps £40 above costs. Nobody has borrowed.
+
+A second merchant offering £990 would leave the first only £10 if they matched the bid. A cold store, an advance from a customer or [another way to trade](../alternative-systems-of-exchange/trade-credit-and-transferable-promises.md) could also improve the grower's position. A merchant with an urgent order might be the one who cannot wait.
+
+## How a bargaining advantage could become interest
+
+[Gesell's argument](https://www.community-exchange.org/docs/Gesell/en/neo/part5/2.htm) starts with specialisation. A grower who needs shoes must sell fruit or find a shoemaker willing to take it. A money holder who declines the fruit can still buy thousands of other things. Even if merchants compete fiercely, they all have that choice.
+
+A merchant who can repeatedly earn £40 over costs could offer part of it to borrow the purchase money. Others could bid for the same funds. Gesell called the underlying return **basic interest** and traced its cost [through the prices paid to producers and charged to customers](https://www.community-exchange.org/docs/Gesell/en/neo/part5/3.htm).
+
+Dividing £40 by £960 gives a return on one trade. To turn it into an annual rate we need to know how often the merchant can repeat the trade, how long the money is tied up and whether rivals will leave any margin. To explain the rate across the economy we also need to know why a lender cannot profit by offering cheaper terms elsewhere.
+
+## Can competing lenders eliminate basic interest?
+
+[Gesell distinguished competition among lenders from competition with money itself](https://www.community-exchange.org/docs/Gesell/en/neo/part5/2.htm). He thought the second could erode basic interest. People could produce for themselves, barter or pass on bills promising future payment. He thought the first would leave basic interest intact. Consider two ways the supply of loans could grow.
+
+**A household cancels a £1,000 order and offers the money for loan.** The workshop still owes wages and might need to borrow £1,000. Gesell argued that the extra supply of loans would create matching demand.
+
+The workshop might cut orders or take less income instead. Even if it needs the full £1,000, it may be able to pay only 2%. An equally reliable borrower already paying 6% could switch to the new lender at 5%. Matching amounts do not guarantee matching bids.
+
+**A bank creates new money.** Gesell expected higher prices to raise the amount people needed to borrow. Two bakers bidding for the only oven may push up its price. A manufacturer with spare capacity could make another at the old price.
+
+A bank can [create a deposit by lending](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) without anyone cancelling an order. Capital, funding and the risk of loss still limit its offers. [Research on euro area banks](https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp885.pdf#page=5) associated stronger competition with smaller gaps between loan and market rates for most products studied. That helps explain lenders' margins. It leaves open what sets the market rate.
+
+## Why capital accumulation should reduce returns
+
+Imagine the town adding six ovens, one at a time. The first serves a queue of customers. By the sixth, few people want more bread. Each oven costs £1,000. The figures show what **one more oven** adds to annual earnings across the town's bakeries. They allow for labour, ingredients, maintenance, wear and any sales the other ovens lose.
+
+Assume stable prices, equal risk, no fees and that the £1,000 tied up in each oven can be recovered at the end. At 4% each oven costs £40 a year to finance. At 1% it costs £10.
+
+| Extra oven | Extra annual earnings | Return | After finance at 4% | After finance at 1% |
+| --- | ---: | ---: | ---: | ---: |
+| First | £100 | 10% | +£60 | +£90 |
+| Second | £70 | 7% | +£30 | +£60 |
+| Third | £50 | 5% | +£10 | +£40 |
+| Fourth | £30 | 3% | −£10 | +£20 |
+| Fifth | £20 | 2% | −£20 | +£10 |
+| Sixth | £5 | 0.5% | −£35 | −£5 |
+
+A bakery deciding how many to install would choose **three ovens at 4% and five at 1%**. The fourth and fifth become worth installing without any improvement in the ovens. The sixth still fails to cover the cost of finance.
+
+[Gesell used houses to make a similar argument](https://www.community-exchange.org/docs/Gesell/en/neo/part5/4.htm). More homes give tenants alternatives. Lower rents can reduce the incentive to build again. As [Keynes explained](https://www.hetwebsite.net/het/texts/keynes/gt/chap16.htm), equipment can remain useful long after its scarcity has ceased to earn the owner much income. A new invention or a growing town can make the next investment more valuable again.
+
+## How money could restrict capital accumulation
+
+Why would finance stay at 4% when the next oven earns 3%? Compare four possibilities.
+
+* **Better uses for the money.** The homes earning 6% attract the funds. The town may already be using all its builders and materials.
+* **A preference for access.** Savers turn down a certain 3% because they value the freedom to spend at short notice. If banks and other investors also want liquid assets, the bakery may find nobody willing to commit funds on those terms.
+* **Risk or limited access to credit.** A safe investment pays 1%, but a lender expects some bakeries to fail or faces little competition. The bakery pays 4% even though the safe rate is low.
+* **Too few customers.** Workers lose income and buy less bread. The bakery revises the fourth oven's expected earnings from £30 to £5. Even 1% finance now looks expensive.
+
+Of these four, only the second directly supports the claim that liquidity is restricting investment. A saver who turns down 3% can hold up the bakery only if other sources of finance fail to fill the gap. An owner spending their own savings also gives up access to the money.
+
+[Anwar explains why the constraint can appear only as rates fall](https://www.econ.ed.ac.uk/papers/id299_esedps.pdf#page=25). Imagine enough savers will give up access for £40 a year on £1,000, but too few will do so for £30. While new ovens earn £70, the bakery can readily offer £40. Once the next oven earns £30, the preference for access can stop expansion. The amount people require for giving up access can itself rise during a crisis.
+
+When fewer ovens are built, existing owners face less competition. Lower financing costs could bring in new bakers, improve workers' choice of employer and lower bread prices. Where sites or skills are scarce, much of the gain could go to landlords or skilled workers instead.
+
+## Where Gesell and Keynes agree
+
+Both distinguished the cost of finance from the expected return on a new investment. In the oven example, the fourth oven earns £30 on £1,000. At 3% the bakery would just break even. At 4% it would lose money.
+
+Keynes called this break-even rate the [**marginal efficiency of capital**](https://www.hetwebsite.net/het/texts/keynes/gt/chap11.htm). Where the receipts vary from year to year, it is the rate at which the present value of all the expected net receipts equals the cost of the new asset.
+
+Both saw a danger when the return on new capital falls faster than the cost of finance. [Gesell described interruptions to trade and investment](https://www.community-exchange.org/docs/Gesell/en/neo/part5/5.htm) that could restore scarcity. Keynes explained how [income and employment could settle at a low level](https://www.hetwebsite.net/het/texts/keynes/gt/chap03.htm). People trying to save more can reduce one another's income until [actual saving falls into line with investment](saving-idle-balances-and-investment.md#can-everyone-save-more-at-once).
+
+As [Cordelius Ilgmann explains](https://www.econstor.eu/bitstream/10419/51275/1/67178983X.pdf#page=24), they differed over what held finance back. Gesell put the power to postpone exchange at the centre. Keynes gave more weight to uncertainty about the future, including what assets could be sold for tomorrow. [Sheila Dow](https://www.annalsfondazioneluigieinaudi.it/browse/keynes-and-gesell-political-and-social-philosophy-epistemology-and-monetary-reform/) explains why this difference also matters for their remedies.
+
+## Was Keynes right to criticise Gesell?
+
+In [Chapter 23 of *The General Theory*, section VI](https://www.hetwebsite.net/het/texts/keynes/gt/chap23.htm), Keynes credited Gesell with seeing how interest could limit the growth of capital. He also judged Gesell's explanation incomplete. The criticisms have different strengths.
+
+**Did Gesell overlook why people value liquidity?** Keynes went too far. [Gesell describes savers](https://www.community-exchange.org/docs/Gesell/en/neo/part3/13.htm) choosing to keep money at home as interest falls, for convenience, security and access. [Ahmed Anwar](https://www.econ.ed.ac.uk/papers/id299_esedps.pdf#page=26) and [Tiago Camarinha Lopes and Everton Sotto Tibiriçá Rosa](https://doi.org/10.1590/3086-44612026-3784) trace the overlap. Keynes went further in explaining how changing expectations about bond prices could alter the demand for money even among people with no immediate need to spend.
+
+**Did Gesell explain why interest could be positive?** A free place to store £1,000 explains why someone might reject £980. Getting £1,030 requires a further argument. Gesell supplied one in the merchant's bargaining advantage. Keynes understated that contribution. His objection still has force because Gesell did not establish how much of the margin survives competition or why it sets a minimum for loans generally.
+
+**Could the return on productive capital set the rate instead?** Yes, in some circumstances. The homes earning 6% illustrate the point. But when money is especially attractive and resources are idle, the cost of finance can limit how much capital gets built. [Anwar's synthesis](https://onlinelibrary.wiley.com/doi/full/10.1111/ajes.70034) gives room to both directions of influence. The oven calculation alone cannot tell us which one dominates.
+
+**Would people escape a charge by switching assets?** Keynes was right to raise the practical risk. Gesell already considered barter, bills and land. A payment account that turns fund holdings into money at checkout is a stronger substitute than gold that someone must sell before spending. If Alice buys gold, [the seller now holds the money](https://www.econ.ed.ac.uk/papers/id299_esedps.pdf#page=29). They may buy bread, finance an oven or simply bid for another existing asset. Following the money beyond Alice matters as much as identifying her escape route.
+
+## Would demurrage remove the constraint?
+
+[Keynes's comparison of assets](https://www.hetwebsite.net/het/texts/keynes/gt/chap17.htm) includes income, carrying costs, expected price changes and the value of ready access. That last benefit is the **liquidity premium**. A holding charge, or **demurrage**, makes one way of enjoying it more expensive.
+
+Cash normally pays zero **nominal** interest. If a deposit pays much less, customers can switch to notes. The expense and inconvenience of storing them help determine the **effective lower bound**, the point beyond which further cuts become difficult. At 2% annual inflation unchanged cash loses about 1.96% in purchasing power. At 2% deflation it gains about 2.04%. A limit near zero in money terms gives no fixed positive minimum in real terms.
+
+A 5% annual charge costs the merchant [about 13p to delay a £960 purchase overnight](../demurrage/gesells-diagnosis-of-the-monetary-system.md#how-much-pressure-does-a-charge-put-on-this-buyer). Waiting for a £10 discount still pays. Over a year, avoiding £50 on £1,000 could change a lender's offer. If a substitute offers equally good access for £5, the saving from lending shrinks to [just £5](../demurrage/gesells-diagnosis-of-the-monetary-system.md#what-would-a-saver-accept).
+
+[Gesell proposed stamped money alongside management of the money supply](https://www.community-exchange.org/docs/Gesell/en/neo/part4/1.htm). [Keynes saw merit in testing a charge](https://www.hetwebsite.net/het/texts/keynes/gt/chap23.htm). He thought Gesell's proposed 5.2% a year was too high for conditions at the time and argued that the rate would need to change. He also saw a [role for public investment](https://www.hetwebsite.net/het/texts/keynes/gt/chap24.htm) when cheaper finance failed to restore employment. A bakery expecting losses needs customers before it needs another oven.
+
+Compare a charge with [making reserves cheap to hold](why-do-people-hold-money.md#should-ready-money-be-cheaper-to-hold). If the wealthiest holders can switch assets while households lose emergency savings, the charge could leave those least able to wait in a weaker position.
+
+## What evidence would distinguish the explanations?
+
+* **Do people pay for liquidity?** [US Treasury securities](https://doi.org/10.1086/666526) can pay less than other assets because investors value safety and liquidity. That is evidence that access has a price. It tells us little about how much a merchant can extract from a grower.
+* **Is there a fixed minimum?** [Long historical estimates of real rates](https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018.pdf) vary widely and include negative rates. They span different borrowers, maturities and risks. They challenge a simple claim of constancy without measuring Gesell's basic interest directly.
+* **Does a charge change behaviour?** A [study of Danish households facing negative deposit rates](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) found that people moved funds. The researchers also estimated that spending rose. To test the investment effect, track which balances people switch into, what sellers do with the proceeds and whether businesses add capacity.
+* **Who gains the power to wait?** Compare growers who gain storage, credit or another buyer with similar growers who do not. Separately compare buyers facing different costs of holding money. If only storage improves the grower's terms, there is a direct case for storage.
+* **Which ovens get built?** Compare otherwise similar bakeries before and after a change in the cost of holding money. Track expected orders, rejected loans, borrowing terms, new ovens and employment. Cheaper finance followed by extra production where workers were idle would support the monetary explanation. Higher prices for existing bakeries alone would be weak evidence.
+
+## What conclusions can we draw?
+
+**Money can keep the cost of finance above the return on a useful investment.** The case is strongest when resources are idle, people want liquid assets and alternative finance is scarce. Keynes was right to question whether one charge could overcome that constraint. Gesell deserves more credit for explaining why holders wait and how they might profit from it.
+
+Removing the constraint would still leave [real reasons to pay interest](theories-of-interest.md#fisher-on-the-real-rate-of-interest). In [Anwar's account of a mature economy](https://onlinelibrary.wiley.com/doi/full/10.1111/ajes.70035), a net return approaching zero depends on enough accumulation, a stable population and people giving full weight to future needs. New opportunities to invest or a strong preference for consuming today could sustain positive returns.
+
+The [case for a charge on holding money](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#is-a-charge-necessary) can also rest on how purchasing power is distributed. Even if competing buyers and lenders eliminate every extra margin, someone who makes no purchase and no loan can still hold money for years. [Does that let them accumulate a growing share of wealth?](compound-interest-and-the-accumulation-of-wealth.md)

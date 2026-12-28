@@ -70,7 +70,9 @@ Yes, once. The same money should not be charged both in the customer's account a
 
 ## Would a holding charge remove interest?
 
-It could reduce what some lenders demand, especially if keeping money is their best alternative. Expected losses, the cost of arranging a loan and other opportunities to invest would remain. [Gesell's basic interest](../saving-liquidity-and-interest/gesells-theory-of-basic-interest.md) is one explanation for part of the return. A safe market rate cannot tell us how much is due to that mechanism. With falling prices, a lender might even [accept less than they lent](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend) and still be better off than keeping the money.
+A farmer might [borrow 100 measures of seed and repay 105](../saving-liquidity-and-interest/theories-of-interest.md) even where nobody uses money. A holding charge could reduce the rate where lenders would otherwise keep their money available and competing lenders pass the saving on. It would leave other reasons to pay interest, including better uses for the funds, expected losses and the cost of arranging a loan.
+
+[Gesell and Keynes explained how money could hold back investment](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md). Knowing the safe market rate alone cannot tell us how far it would fall under a charge. With falling prices a lender might even [accept less than they lent](../choosing-a-monetary-system/how-should-lending-and-investment-be-financed.md#what-would-make-a-saver-accept-less-than-they-lend) and gain purchasing power.
 
 ## Would a holding charge make wealth less concentrated?
 

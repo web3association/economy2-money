@@ -19,7 +19,7 @@ With a £10 loss, a competitor could offer 8%. With a £40 loss, a lender may wa
 
 ## Who can afford to refuse?
 
-Supplier instalments or customer advances give Bob alternatives. A sole supplier may attach costly conditions. A 5% charge on a lender's idle money matters little to Bob if another borrower offers 10%. He gains when lenders compete for his business. If the oven must be ordered today, a cheaper loan approved next month gives him little [bargaining power](gesells-theory-of-basic-interest.md).
+Supplier instalments or customer advances give Bob alternatives. A sole supplier may attach costly conditions. A 5% charge on a lender's idle money matters little to Bob if another borrower offers 10%. He gains when lenders compete for his business. If the oven must be ordered today, a cheaper loan approved next month gives him little [bargaining power](can-money-sustain-a-minimum-rate-of-interest.md).
 
 ## What counts as interest-free finance?
 
