@@ -1,47 +1,69 @@
 ---
-description: "When cheaper credit reaches a borrower, when a ceiling removes an offer and who can bear the risk instead."
+description: "Why a limit on interest can make loans cheaper for some people and harder to get for others."
 ---
 
 # Bargaining power, interest limits and access to credit
 
-An interest ceiling can cut a lender's margin or remove the offer altogether. Bob is quoted 12% for a £1,000 oven loan. An 8% ceiling saves him £40 if the lender still offers the loan without new fees.
+Bob needs to borrow £1,000 to buy an oven for his bakery. His bank offers him a one-year loan at 12% interest. He would repay £1,120.
 
-## How far could another lender cut the price?
+An 8% cap on the interest rate would bring the repayment down to £1,080, saving Bob £40. But what if the bank adds a fee or refuses to lend at that rate?
 
-Suppose a safe alternative earns £30, administration costs £20 and the lender needs £10 for uncertainty. Add the expected loss.
+## What gives borrowers bargaining power?
 
-| Expected loss on a £1,000 loan | Interest needed to cover all four amounts | Room left at 12% | Room left at 8% |
-| --- | ---: | ---: | ---: |
-| £10 | £70 | £50 | £10 |
-| £40 | £100 | £20 | −£20 |
+Bob has more [bargaining power](can-money-sustain-a-minimum-rate-of-interest.md#how-money-gives-its-holder-the-power-to-wait) when he can turn down the bank's offer and still get the oven in time.
 
-With a £10 loss, a competitor could offer 8%. With a £40 loss, a lender may want security or refuse. Lower payments could reduce defaults. High rates can drive safer borrowers away and encourage riskier bets, so lenders may ration loans even without a ceiling.
+If another bank offers 8%, Bob can ask his bank to match it. A cheaper loan next month is little help if he needs to order today.
 
-## Who can afford to refuse?
+Customers might pay for bread in advance. The oven supplier might accept instalments, although it could insist on an expensive maintenance contract.
 
-Supplier instalments or customer advances give Bob alternatives. A sole supplier may attach costly conditions. A 5% charge on a lender's idle money matters little to Bob if another borrower offers 10%. He gains when lenders compete for his business. If the oven must be ordered today, a cheaper loan approved next month gives him little [bargaining power](can-money-sustain-a-minimum-rate-of-interest.md).
+Lenders have choices too. A [5% annual charge on holding money](can-money-sustain-a-minimum-rate-of-interest.md#could-demurrage-lower-interest-rates) may encourage lending. But why accept 8% from Bob if an equally reliable borrower offers 10%?
 
-## What counts as interest-free finance?
+## Would the bank still lend at 8%?
 
-Restrictions on interest have encouraged other contracts. Islamic finance includes sales at a disclosed mark-up (*murabaha*), leasing (*ijara*) and profit-sharing (*mudaraba*). Compare what each agreement costs and which risks it transfers.
+Suppose the bank could earn £30 on a safe loan. It costs £20 to manage Bob's loan. The bank wants another £10 in case losses exceed its estimates.
 
-* **An interest-free loan** returning £1,000 after a year can be a gift of the use of money, a reciprocal favour or a subsidised loan. With a £60 compulsory fee paid at year end, the cost becomes 6%.
-* **A deferred sale** at £1,080 due in a year costs £80 more than the cash price. If the seller also insures the oven or takes responsibility for faults, value those services before attributing the whole difference to finance.
-* **A lease** can put repair and resale risk on the owner. Compare rent, the purchase option and who owns the oven afterwards. A lower first payment may buy fewer rights.
-* **A share of the venture** can pay an investor 20% of additional profits. At £500 profit that is £100. At zero it is nothing. The terms must also say who bears losses, whether the investor can lose the original stake and when any right to future profits ends.
+That makes £60 before [allowing for missed repayments](what-makes-up-an-interest-rate.md). Compare two estimates of the average loss on loans like Bob's.
 
-A public guarantee could make a capped loan affordable by moving part of the expected loss to taxpayers. A mutual guarantee spreads it among members. Neither provides extra ovens if the real constraint is a shortage of equipment. [Working capital and investment](../money-creation-banking-and-credit/financing-working-capital-and-investment.md) require different commitments even when both are offered at zero interest.
+| Average loss per loan | Interest the bank needs | At 12% (£120) | At 8% (£80) |
+| --- | --- | --- | --- |
+| £10 | £60 + £10 = £70 | £50 to spare | £10 to spare |
+| £40 | £60 + £40 = £100 | £20 to spare | £20 short |
 
-## What happened when prices were capped?
+In the first case, £80 covers what the bank needs. Competition or a legal limit could save Bob £40.
 
-The US [Consumer Financial Protection Bureau found](https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-four-out-of-five-payday-loans-are-rolled-over-or-renewed/) over 80% of payday loans rolled over or renewed within two weeks. At 15% each time, the original fee plus six renewals exceeds the sum borrowed.
+In the second case, the bank is £20 short. It might ask Bob to [pledge the oven as security](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md) or refuse the loan.
 
-The UK [Financial Conduct Authority's review of high-cost short-term credit](https://www.fca.org.uk/firms/high-cost-credit-consumer-credit/high-cost-short-term-credit) found lower costs and fewer repayment problems. It [estimated annual savings of about £150 million for 760,000 borrowers](https://www.fca.org.uk/publication/annual-reports/annual-report-2018-19.pdf#page=36). Affordability checks changed too, making the cap's separate effect hard to identify.
+Lower rates can make repayment easier. High rates can drive cautious borrowers away and encourage others to take bigger risks. Banks may therefore limit lending even without a cap.
 
-In Chile, [Carlos Madeira compared households near the limit](https://www.bcentral.cl/en/content/-/details/documento-de-trabajo-n-840). [Table 9 of the published study](https://www.bcentral.cl/documents/33528/3660586/The_impact_of_interest_rate_ceilings_on_households.pdf/44336130-3ed5-3b43-a7a8-439644a470f7?t=1660650945113&version=1.0#page=12) estimates exclusion from new bank consumer loans rose from 12.7% to 22.4% between the third quarter of 2013 and the last of 2015. The estimate depends on who would otherwise have borrowed. Cheaper loans for those approved can coexist with more refusals.
+## What does interest-free finance cost?
 
-## Which intervention fits the problem?
+If Bob borrows £1,000 and repays exactly £1,000 a year later with no fees, borrowing costs him nothing. A friend might lend him the money as a favour, or a subsidy could cover the interest.
 
-Where lenders can charge well above costs and borrowers cannot switch, improve access to competing offers and consider an enforceable limit on total cost. Include compulsory fees, renewals and linked purchases. Where fixed costs or risk explain rejection, shared assessment, a guarantee or finance that absorbs losses may reach borrowers a cap would exclude. Where the borrower has no credible route to repayment, a grant, direct provision or debt relief may be cheaper than another loan.
+Bob can also finance the oven in other ways, each with its own costs.
 
-The regulator should follow comparable applicants through approval, refusal and the next year of payments. Include people who turned to informal credit, went without essentials or avoided a debt spiral. A fall in the average rate among successful applicants is compatible with any of those outcomes.
+* **A loan with a fee.** Bob repays £1,000 after a year and pays a compulsory £60 fee. Borrowing costs him 6%.
+* **Paying later.** The oven costs £1,000 today or £1,080 in a year. The extra £80 might also cover insurance or repairs.
+* **Leasing.** Bob pays rent. The owner may cover repairs and bear any fall in the oven's value. Bob may have to pay extra to own it.
+* **Sharing profits.** An investor pays for the oven in return for 20% of the extra profit it generates. If profits rise by £500, the investor gets £100. If profits stay the same, there is nothing to share.
+
+Bob and the investor must also agree who bears losses, whether the investor gets the £1,000 back and when profit sharing ends.
+
+## Do limits on borrowing costs work?
+
+A limit on interest can still leave borrowers paying high fees. A [US study of payday loans](https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-four-out-of-five-payday-loans-are-rolled-over-or-renewed/) found that borrowers renewed or replaced over 80% of loans within two weeks. At 15% per loan, the first fee plus six renewal fees comes to 105% of the amount borrowed.
+
+The UK [Financial Conduct Authority](https://www.fca.org.uk/firms/high-cost-credit-consumer-credit/high-cost-short-term-credit) found that borrowers paid less and had fewer repayment problems after it capped the cost of payday loans. It [estimated annual savings of around £150 million across 760,000 borrowers](https://www.fca.org.uk/publication/feedback/fs17-02.pdf#page=14). Checks on borrowers' ability to repay also improved, so the cap's effect is hard to measure separately.
+
+[Carlos Madeira](https://www.bcentral.cl/en/content/-/details/documento-de-trabajo-n-840) studied what happened when Chile lowered its interest rate caps. For every 100 households that received a new consumer loan from a bank, [he estimated that the cap excluded about 13 others](https://www.bcentral.cl/documents/33528/3660586/The_impact_of_interest_rate_ceilings_on_households.pdf/44336130-3ed5-3b43-a7a8-439644a470f7?t=1660650945113&version=1.0#page=12) in the third quarter of 2013. By the end of 2015, that estimate had risen to 22 per 100.
+
+## What would help borrowers most?
+
+A cap can make loans cheaper for some people while others lose access to credit. The best response depends on the problem.
+
+* **Too few lenders.** Help borrowers get competing offers. Consider a limit on the total cost, including fees, renewals and any purchases required to get the loan.
+* **High costs or risk.** Lenders could share the cost of checking applications. If Bob cannot repay, a public guarantee passes some of the loss to taxpayers. A mutual guarantee spreads it among members. An investor could also share the risk in return for a share of the profits.
+* **No realistic way to repay.** A grant, direct help or debt relief may cost less than another loan.
+
+Even an interest-free loan may be unsuitable if Bob has to [repay it before the oven earns enough to cover its cost](../money-creation-banking-and-credit/financing-working-capital-and-investment.md). And if there are no ovens available, a guarantee cannot supply one.
+
+To judge a cap, follow similar applicants for a year, including those turned down. Who saved money or avoided unmanageable debt? Who had to borrow elsewhere at a higher cost or go without essentials?
