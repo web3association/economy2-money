@@ -49,17 +49,89 @@ But this raises an important question. If merchants compete with one another to 
 
 If one lender is willing to provide the £960 for £10 in interest, another might offer the same loan for £5. What would prevent this competition from gradually reducing interest towards zero?
 
-## Can competing lenders eliminate basic interest?
+## Can competition drive interest down to zero?
 
-[Gesell distinguished competition among lenders from competition with money itself](https://www.community-exchange.org/docs/Gesell/en/neo/part5/2.htm). He thought the second could erode basic interest. People could produce for themselves, barter or pass on bills promising future payment. He thought the first would leave basic interest intact. Consider two ways the supply of loans could grow.
+Suppose the merchant accepts the second lender's offer and pays £5 in interest. The merchant now retains £35 of the £40 profit.
 
-**A household cancels a £1,000 order and offers the money for loan.** The workshop still owes wages and might need to borrow £1,000. Gesell argued that the extra supply of loans would create matching demand.
+A third lender might offer to provide the money for £4, another for £3 and another for £2.
 
-The workshop might cut orders or take less income instead. Even if it needs the full £1,000, it may be able to pay only 2%. An equally reliable borrower already paying 6% could switch to the new lender at 5%. Matching amounts do not guarantee matching bids.
+If there are enough people willing to lend, what prevents this competition from eventually reducing interest to zero, once the costs and risks of lending have been accounted for?
 
-**A bank creates new money.** Gesell expected higher prices to raise the amount people needed to borrow. Two bakers bidding for the only oven may push up its price. A manufacturer with spare capacity could make another at the old price.
+[Gesell considered this objection directly](https://www.community-exchange.org/docs/Gesell/en/neo/part5/2.htm). He argued that competition between lenders could not eliminate basic interest because an increase in the supply of money available for lending would also create an increase in the demand for borrowing.
 
-A bank can [create a deposit by lending](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) without anyone cancelling an order. Capital, funding and the risk of loss still limit its offers. [Research on euro area banks](https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp885.pdf#page=5) associated stronger competition with smaller gaps between loan and market rates for most products studied. That helps explain lenders' margins. It leaves open what sets the market rate.
+To understand his reasoning, consider two ways in which more money could become available for lending.
+
+**When people save more money**
+
+Suppose Alice intends to purchase £1,000 of furniture from a local workshop. She changes her mind and decides to lend the £1,000 instead.
+
+There is now an additional £1,000 available for someone to borrow. However, the workshop has also lost £1,000 of expected income.
+
+If the workshop still needs to pay its employees and suppliers, it may have to borrow £1,000 to cover the shortfall.
+
+| Effect of Alice's decision | Amount |
+| --- | ---: |
+| Additional money available for lending | £1,000 |
+| Reduction in the workshop's expected income | £1,000 |
+| Potential additional demand for borrowing | £1,000 |
+
+Gesell argued that the additional supply of loans would therefore be accompanied by an equivalent demand for loans, preventing interest rates from falling.
+
+There are, however, two difficulties with this argument.
+
+First, the workshop might respond to the lost sale by reducing production, cutting expenditure or accepting lower profits. It may never borrow the £1,000.
+
+Second, even if the workshop needs to borrow the full amount, it may only be able to afford an interest rate of 2%.
+
+Suppose another equally reliable borrower is currently paying 6% interest. Alice could offer that borrower a loan at 5%, allowing them to repay their existing lender and reduce their borrowing costs.
+
+Competition has reduced the interest rate available to that borrower, even though the additional supply of money was matched by an equivalent need for borrowing.
+
+The amount people need to borrow and the interest they are willing to pay are two separate questions.
+
+**When new money is created**
+
+Gesell also considered what would happen if additional money were created and made available for lending.
+
+He argued that increasing the quantity of money would raise prices. Businesses would consequently need to borrow more money to purchase the same equipment, materials and other resources.
+
+Suppose an oven costs £1,000. If the creation of additional money increases its price to £1,200, a baker who needs to borrow the entire purchase price must now borrow an additional £200.
+
+Once again, Gesell argued that the additional supply of money would generate additional demand for borrowing.
+
+Whether this happens depends on the economy's ability to increase production.
+
+If two bakers compete to purchase the only available oven, additional money may simply increase its price. If the manufacturer has spare materials, machinery and workers, it may be able to produce a second oven at the original price.
+
+Modern commercial banks can also [create new money through lending](../money-creation-banking-and-credit/how-commercial-banks-create-money.md), without requiring someone else to reduce their spending first. Their ability to do so is constrained by funding costs, capital requirements and the risk of borrowers failing to repay.
+
+**What can competition actually achieve?**
+
+There is evidence that competition between lenders can reduce borrowing costs.
+
+A [European Central Bank study of competition among banks](https://www.ecb.europa.eu/pub/pdf/scpwps/ecbwp885.pdf#page=5) found that stronger competition was associated with smaller differences between the interest rates banks charged borrowers and the prevailing market rates for most types of loans studied.
+
+However, competition reducing the amount a bank charges above the market rate still leaves an important question unanswered. What determines the market rate itself?
+
+Gesell believed that a more effective way to reduce basic interest was to introduce competition with money itself.
+
+People could produce more of what they needed themselves, exchange goods directly or use alternative payment arrangements such as transferable promises of future payment. Each alternative would reduce their dependence on those who controlled the existing money supply.
+
+Return to the merchant purchasing the fruit.
+
+Competition between lenders could reduce the merchant's interest payment from £10 to £5. The grower would still receive £960 for the fruit.
+
+Even if the merchant obtained an interest-free loan, the original bargaining advantage could remain. The merchant would simply retain the entire £40 profit.
+
+| Interest paid | Merchant's profit | Lender's income | Grower's income |
+| --- | ---: | ---: | ---: |
+| £10 | £30 | £10 | £960 |
+| £5 | £35 | £5 | £960 |
+| £0 | £40 | £0 | £960 |
+
+This distinction is central to Gesell's theory. Competition between lenders can change how the benefits of possessing money are distributed. Whether it can eliminate the underlying advantage of possessing money is a separate question.
+
+The example also reveals a limit to Gesell's argument. The merchant can retain the bargaining advantage even when the lender earns nothing. Showing that the advantage can persist therefore leaves open whether it can keep interest rates above zero.
 
 ## Why capital accumulation should reduce returns
 
