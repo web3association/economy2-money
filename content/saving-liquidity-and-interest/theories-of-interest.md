@@ -16,7 +16,7 @@ What explains the additional five measures?
 
 ## Abstinence theory
 
-**Abstinence theory describes interest as a reward for postponing consumption.**
+Abstinence theory describes interest as a reward for postponing consumption.
 
 Someone who possesses wealth can choose to consume it immediately or save it for future use. By postponing consumption, they make resources available for others to use in production. Interest compensates them for making that sacrifice.
 
@@ -32,7 +32,7 @@ Abstinence theory helps explain why some people require compensation to postpone
 
 ## Fructification theory
 
-**Fructification theory explains interest through the income a lender could earn by purchasing productive land.**
+Fructification theory explains interest through the income a lender could earn by purchasing productive land.
 
 This explanation is associated with the French economist [Anne Robert Jacques Turgot](https://en.wikisource.org/wiki/Reflections_on_the_Formation_and_the_Distribution_of_Riches).
 
@@ -48,7 +48,7 @@ Fructification theory helps explain why the returns available from lending and l
 
 ## Productivity theory
 
-**Productivity theory explains interest through the additional wealth that capital enables people to produce.**
+Productivity theory explains interest through the additional wealth that capital enables people to produce.
 
 Access to tools, machinery, buildings and other productive resources can allow people to produce more than they could through their labour alone. A borrower may therefore be willing to pay interest to gain access to those resources.
 
@@ -68,7 +68,7 @@ Productivity explains where the additional wealth needed to pay interest can com
 
 ## Time-preference theory
 
-**Time-preference theory explains interest through the different values people place on present and future consumption.**
+Time-preference theory explains interest through the different values people place on present and future consumption.
 
 People commonly prefer to receive goods and services sooner. Someone who values consumption today more highly than consumption next year may require a larger quantity in the future to persuade them to wait.
 
@@ -84,7 +84,7 @@ Time preference helps explain why people are willing to exchange different quant
 
 ## Fisher's real theory of interest
 
-**Fisher's real theory explains interest through the interaction between people's willingness to save and the opportunities available for productive investment.**
+Fisher's real theory explains interest through the interaction between people's willingness to save and the opportunities available for productive investment.
 
 [Irving Fisher](https://www.econlib.org/library/YPDBooks/Fisher/fshToI.html?chapter_num=25) brought together two of the strongest explanations considered so far.
 
@@ -117,7 +117,7 @@ It also raises a further question. As an economy accumulates more productive cap
 
 ## Keynes's theory of liquidity preference
 
-**Keynes's theory describes interest as a reward for giving up immediate access to money.**
+Keynes's theory describes interest as a reward for giving up immediate access to money.
 
 [John Maynard Keynes](https://www.hetwebsite.net/het/texts/keynes/gt/chap13.htm) distinguished between two decisions that people make when managing their wealth.
 
@@ -139,7 +139,7 @@ This helps explain why interest rates might remain higher than the returns avail
 
 ## Gesell's monetary theory of interest
 
-**Gesell's theory explains basic interest through the bargaining advantage that money gives its holder by allowing them to postpone exchange at little cost.**
+Gesell's theory explains basic interest through the bargaining advantage that money gives its holder by allowing them to postpone exchange at little cost.
 
 [Silvio Gesell](https://www.silvio-gesell.de/the-natural-economic-order.html) observed that the cost of waiting differs considerably between people who possess money and people who possess goods or have labour to offer.
 

@@ -114,7 +114,7 @@ Compare a charge with [making reserves cheap to hold](why-do-people-hold-money.m
 
 ## What conclusions can we draw?
 
-**Money can keep the cost of finance above the return on a useful investment.** The case is strongest when resources are idle, people want liquid assets and alternative finance is scarce. Keynes was right to question whether one charge could overcome that constraint. Gesell deserves more credit for explaining why holders wait and how they might profit from it.
+Money can keep the cost of finance above the return on a useful investment. The case is strongest when resources are idle, people want liquid assets and alternative finance is scarce. Keynes was right to question whether one charge could overcome that constraint. Gesell deserves more credit for explaining why holders wait and how they might profit from it.
 
 Removing the constraint would still leave [real reasons to pay interest](theories-of-interest.md#which-theory-best-explains-interest). In [Anwar's account of a mature economy](https://onlinelibrary.wiley.com/doi/full/10.1111/ajes.70035), a net return approaching zero depends on enough accumulation, a stable population and people giving full weight to future needs. New opportunities to invest or a strong preference for consuming today could sustain positive returns.
 
