@@ -16,6 +16,8 @@ The grower's best alternative brings in £900 after more travel and spoilage. At
 
 A second merchant offering £990 would leave the first only £10 if they matched the bid. A cold store, an advance from a customer or [another way to trade](../alternative-systems-of-exchange/trade-credit-and-transferable-promises.md) could also improve the grower's position. A merchant with an urgent order might be the one who cannot wait.
 
+To see what improves the grower's bargaining position, compare the prices received by growers who gain access to storage, credit or another buyer with those received by similar growers whose options stay the same. Separately, compare the offers made by buyers facing different costs of holding money. If only storage improves the grower's terms, there is a direct case for providing it.
+
 ## How a bargaining advantage could become interest
 
 The merchant has earned £40 from purchasing and reselling the fruit. No money has been borrowed, so what does this have to do with interest?
@@ -201,13 +203,51 @@ A 5% annual charge costs the merchant [about 13p to delay a £960 purchase overn
 
 Compare a charge with [making reserves cheap to hold](why-do-people-hold-money.md#should-ready-money-be-cheaper-to-hold). If the wealthiest holders can switch assets while households lose emergency savings, the charge could leave those least able to wait in a weaker position.
 
-## What evidence would distinguish the explanations?
+## What does the evidence tell us?
 
-* **Do people pay for liquidity?** [US Treasury securities](https://doi.org/10.1086/666526) can pay less than other assets because investors value safety and liquidity. That is evidence that access has a price. It tells us little about how much a merchant can extract from a grower.
-* **Is there a fixed minimum?** [Long historical estimates of real rates](https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018.pdf) vary widely and include negative rates. They span different borrowers, maturities and risks. They challenge a simple claim of constancy without measuring Gesell's basic interest directly.
-* **Does a charge change behaviour?** A [study of Danish households facing negative deposit rates](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) found that people moved funds. The researchers also estimated that spending rose. To test the investment effect, track which balances people switch into, what sellers do with the proceeds and whether businesses add capacity.
-* **Who gains the power to wait?** Compare growers who gain storage, credit or another buyer with similar growers who do not. Separately compare buyers facing different costs of holding money. If only storage improves the grower's terms, there is a direct case for storage.
-* **Which ovens get built?** Compare otherwise similar bakeries before and after a change in the cost of holding money. Track expected orders, rejected loans, borrowing terms, new ovens and employment. Cheaper finance followed by extra production where workers were idle would support the monetary explanation. Higher prices for existing bakeries alone would be weak evidence.
+If Gesell and Keynes were correct, the ability to hold money at little cost could discourage lending and prevent otherwise worthwhile investments from taking place.
+
+Several areas of research help us assess this argument.
+
+**Do people value the ability to hold money?**
+
+People are often willing to accept a lower financial return in exchange for greater security and easier access to their wealth.
+
+For example, [research into US government bonds](https://doi.org/10.1086/666526) found that investors were willing to accept lower returns because of the safety and liquidity these investments provided.
+
+This supports the argument that liquidity has an economic value and that people may require compensation for giving it up.
+
+**Is there a minimum rate of interest?**
+
+Gesell believed that the advantages of holding money sustained a minimum rate of basic interest.
+
+However, [research examining eight centuries of interest rates](https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018.pdf) shows that real interest rates have varied considerably throughout history and have sometimes fallen below zero.
+
+This challenges the idea of a permanent positive minimum rate of interest.
+
+However, historical lending rates reflect many different influences, making it difficult to isolate the component Gesell described as basic interest.
+
+**Does making money more expensive to hold change behaviour?**
+
+If holding money becomes more expensive, people have a greater incentive to spend, lend or invest it.
+
+A [study of Danish households facing negative interest rates](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) found that households moved money into other accounts and assets. The researchers also estimated that household spending increased.
+
+This supports the argument that changing the cost of holding money influences how people use it.
+
+The more important question is whether these changes lead to additional productive investment.
+
+**Would cheaper borrowing lead to more investment?**
+
+Lower interest rates can make it easier for businesses to expand and for people to finance the construction of homes, machinery and infrastructure.
+
+However, cheaper borrowing does not guarantee that these investments will take place. Businesses may still be reluctant to expand if they expect insufficient demand for their products.
+
+Additional lending could also be used to purchase existing assets, increasing their prices without increasing the economy's productive capacity.
+
+To assess Gesell's proposal, we would therefore need to establish whether making money more expensive to hold leads to lower borrowing costs and whether those lower costs result in additional productive investment.
+
+The strongest evidence would be an increase in productive investment that would otherwise have been unlikely to occur.
 
 ## What conclusions can we draw?
 
