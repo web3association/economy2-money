@@ -4,17 +4,23 @@ description: "How a deduction from a balance differs from a change in the prices
 
 # Demurrage and inflation
 
-**Demurrage** reduces the units someone holds. **Inflation** reduces what each unit buys. They can leave a saver with the same purchasing power while affecting wages, borrowers and the issuer differently.
+**Demurrage** is a charge for holding money. Deducting it from a balance reduces the number of units held. **Inflation** reduces what each unit buys. The two can have the same cost to a saver while affecting wages, debts and the issuer differently.
 
 ## Comparing purchasing power
 
-For an untouched balance earning no interest, divide the fraction left after the charge by the change in the price of a basket of goods. With a 5% charge and prices falling by 3%, £100 leaves £95, which buys what £95 ÷ 0.97, or £97.94, bought before.
+A [basket of goods](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md#balances-and-purchasing-power) costs £100. A 5% charge leaves £95 of a £100 balance, enough for 95% of the basket at unchanged prices. Without a charge, inflation of 1 ÷ 0.95 − 1, about 5.26%, has the same effect.
 
-A 5% charge at stable prices leaves 95% of the original purchasing power. Inflation of 1 ÷ 0.95 − 1, about 5.26%, does the same to an unchanged balance. At a 5% price fall and a 5% charge the effects cancel. If prices fall faster, holding money can still increase purchasing power.
+If the price falls to £95, the £95 left after the charge buys the whole basket. Each pound buys 100 ÷ 95 times as much as before, a gain of about 5.26%. A gain of just 5% per pound would leave 0.95 × 1.05 = 99.75% of the original purchasing power.
+
+If **d** is the fraction deducted and **g** the proportional gain in what each unit buys, the holder breaks even when **(1 − d) × (1 + g) = 1**. Faster price falls increase purchasing power even after the charge. This assumes one deduction and no income. Add any interest or share of the proceeds when received.
 
 ## Fixed promises
 
-A fixed wage and an existing debt buy less under inflation. A holding charge by itself changes neither sum due. The recipient starts paying the charge on receipt. A contract can [specify a lower repayment](../choosing-a-monetary-system/who-should-create-money.md#repayment-when-prices-fall) when prices are expected to fall. Existing borrowers cannot count on that concession.
+Inflation reduces what a fixed wage or repayment buys. A holding charge leaves the promised sum unchanged. The recipient pays the charge from the time they receive the money.
+
+With 5% deducted each year and no interest, £1,000 falls to £1,000 × 0.95⁵ = £773.78 after five years. To cover a £1,000 bill then, the saver could start with £1,000 ÷ 0.95⁵, about £1,292.36, or top up along the way.
+
+If prices are expected to fall, a new loan agreement can [specify a lower repayment](../choosing-a-monetary-system/who-should-create-money.md#repayment-when-prices-fall). Existing borrowers cannot count on that concession.
 
 A collector receives the charge. Rising prices alone create no equivalent fund. Where an issuer creates and spends money, the benefit depends on [who receives it first](../the-distribution-of-purchasing-power/who-benefits-from-the-creation-of-money.md) and how production and prices respond.
 

@@ -1,14 +1,26 @@
 ---
-description: "What an asset will buy later depends on how much survives storage and what each remaining unit can buy."
+description: "How the cost of keeping an asset and changes in prices affect what its owner can buy later."
 ---
 
-# Storing value and the cost of storage
+# Store of value and storability
 
-A **store of value** carries [purchasing power](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) forward. **Storability** describes how easily and cheaply the asset itself keeps. A grower who loses ten sacks out of a hundred could still buy as many tools as before if grain rises enough in price relative to tools.
+A **store of value** is an asset that carries [purchasing power](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) into the future. The test is how much it buys, after costs, on the day the owner needs it.
 
-## Physical loss and changes in price
+**Storability** describes how easily and cheaply someone can keep an asset. Even an asset that costs nothing to keep can lose value.
 
-Alice sets aside £1,000, enough for ten £100 baskets of supplies. She earns no interest. Divide what remains after charges by the new price.
+## Storage costs
+
+| Asset | Storability | Store of value |
+| --- | --- | --- |
+| Gold | Gold is compact and durable. Owners may pay for secure storage and insurance. | The same weight of gold can [buy more or less food](../monetary-systems-and-monetary-policy/commodity-money-and-commodity-standards.md#domestic-price-stability) over time. |
+| Fiat money in a bank account | With no fees or interest, £1,000 left untouched stays at £1,000. | The balance buys less when prices rise and more when they fall. |
+| The same account with demurrage | The bank deducts a recurring charge for holding money. | At stable prices each pound buys as much as before, but the balance buys less. |
+
+Vault fees accrue while someone holds the gold. Testing a coin when it changes hands is a cost of exchange.
+
+## Balances and purchasing power
+
+Alice sets aside £1,000, enough for ten £100 baskets of supplies. She earns no interest. After a year, divide her remaining balance by the new price per basket.
 
 | Terms of storage | Balance after a year | New price per basket | Baskets she can buy |
 | --- | ---: | ---: | ---: |
@@ -17,30 +29,16 @@ Alice sets aside £1,000, enough for ten £100 baskets of supplies. She earns no
 | 5% holding charge, stable prices | £950 | £100 | 9.50 |
 | 5% holding charge, prices fall by 5% | £950 | £95 | 10 |
 
-In the last row, each unit of money left buys 100 ÷ 95 times as much as before, a gain of about 5.263%. A 5% gain in the purchasing power of each unit would leave Alice slightly short. She would have 95% × 105% = 99.75% of her original purchasing power.
-
-For a fraction **d** deducted and a proportional gain **g** in what each remaining unit buys, the break-even condition is **(1 − d) × (1 + g) = 1**. This calculation assumes one deduction, with no refund or other income. If Alice receives a share of the proceeds, add it to her balance on the date she receives it.
-
-## Storage costs
-
-Grain needs dry storage and inspection. Gold keeps well but needs protection, testing and conversion before spending. Land can yield rent while its owner pays taxes and maintains buildings. The site and the building can change in value independently.
-
-Cash needs protection against theft. A deposit may earn interest but depends on reliable access. **Demurrage** charges holders for keeping money. A rate that matters over a decade may cost a shopkeeper little overnight.
-
-## Opportunity cost
-
-Keeping £1,000 accessible at zero interest costs £30 in forgone income if a one-year deposit is available at 3%. Charging both accounts £50 leaves that gap unchanged. Charging only the accessible account widens it to £80. Someone facing an urgent bill may [value immediate access](why-do-people-hold-money.md) even more.
-
-An effective medium of exchange has to carry enough value from receipt to payment. How well it should preserve wealth for decades is a separate design choice. It depends in part on whether people have [safe, affordable ways of saving](saving-idle-balances-and-investment.md) that match what they need to buy and when and can get back into the currency when they need it.
+At £110 per basket, Alice keeps every pound but loses purchasing power. At £95, she can still buy ten baskets with £950 because [prices and her balance fall in the same proportion](../demurrage/demurrage-and-inflation.md#comparing-purchasing-power).
 
 ## Matching an asset to a future bill
 
-A fixed £1,000 bill due in five years can be covered by £1,000 held without fees or interest. A £1,000 machine rising in price by 6% a year will cost £1,338.23. Even a claim tracking a general price index rising at 4% would leave Alice £121.57 short. Agreeing the price today shifts the risk to the supplier, who must still deliver.
+The same £950 leaves Alice £50 short of a [fixed £1,000 bill](../demurrage/demurrage-and-inflation.md#fixed-promises). Someone who has saved exactly enough to pay a debt needs [notice of a new charge](../implementation-and-transition/what-happens-to-existing-savings-wages-and-debts.md#promises-that-need-separate-treatment) and time to set aside more.
 
-An emergency in year two could make instant access preferable. The fixed contract may lock up funds and the indexed claim may sell only at a discount. Check when the index updates, who backs the promise and how the issuer meets rising payments if its own income falls.
+If Alice is saving for a machine, its price may rise faster than a general price index. Agreeing a price today shifts that risk to the supplier, who must still deliver. If the machine gets cheaper, even [lending at a negative interest rate](../choosing-a-monetary-system/who-should-create-money.md#repayment-when-prices-fall) could leave her enough to buy it.
 
-## Providing for a holding charge
+## Opportunity cost
 
-Keep the fixed £1,000 bill. With a 5% effective annual charge and no other changes, £1,000 falls to £1,000 × 0.95⁵ = £773.78 after five years. Alice could set aside £1,000 ÷ 0.95⁵, about £1,292.36, at the start or add money as she earns it. If she already owes the bill and has just £1,000, she needs [notice and a way to meet the shortfall](../implementation-and-transition/what-happens-to-existing-savings-wages-and-debts.md#promises-that-need-separate-treatment).
+A [reserve for unexpected bills](saving-idle-balances-and-investment.md#saving-reserves-and-hoarding) can spare Alice a forced sale. If her best alternative is a one-year deposit paying 3%, the **opportunity cost** of keeping £1,000 available at zero interest is £30.
 
-If the machine gets 3% cheaper annually, it costs £858.73. Alice's £773.78 buys about 90% of it. Lending at −3% each year would match the price if every borrower repaid without fees. She still needs a separate reserve for [payments that cannot wait](why-do-people-hold-money.md#payments-and-reserves).
+Charging both accounts £50 leaves the gap unchanged. Charging only the accessible account widens it to £80. Alice may [value immediate access](why-do-people-hold-money.md#the-value-of-a-reserve) even more.

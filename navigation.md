@@ -45,7 +45,7 @@
 
 ## Saving, liquidity and interest
 
-* [Storing value and the cost of storage](content/saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md)
+* [Store of value and storability](content/saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md)
 * [The demand for money](content/saving-liquidity-and-interest/why-do-people-hold-money.md)
 * [Saving, idle balances and investment](content/saving-liquidity-and-interest/saving-idle-balances-and-investment.md)
 * [The components of an interest rate](content/saving-liquidity-and-interest/what-makes-up-an-interest-rate.md)

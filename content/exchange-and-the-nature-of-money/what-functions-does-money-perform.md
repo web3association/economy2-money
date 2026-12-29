@@ -1,24 +1,26 @@
 ---
-description: "The four functions of money and how they can be separated."
+description: "How money connects exchange, saving, prices and future payments."
 ---
 
 # Functions of money
 
 | Function | Meaning |
 | --- | --- |
-| **Medium of exchange** | Something people can accept in payment from one person and spend with another. |
+| **Medium of exchange** | Something people accept in payment from one person and spend with another. |
 | **Unit of account** | A common unit for quoting prices and recording debts. |
 | **Store of value** | A way to carry purchasing power into the future. |
 | **Standard of deferred payment** | The basis for working out how much is due at a later date. |
 
+## Exchange and saving
+
+A payment transfers purchasing power from buyer to seller. Holding the money carries purchasing power forward in time. One reason sellers accept money today is that they expect it to [buy what they need later](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md).
+
+Money can hold its value well enough between payday and the next bill yet lose much of it over a working life. Whether a currency should also let people hold wealth at little cost for decades depends partly on what other [safe, affordable ways to save](../saving-liquidity-and-interest/saving-idle-balances-and-investment.md#saving-reserves-and-hoarding) they have.
+
 ## Pricing and payment
 
-A common unit lets people compare any two prices. The currency used to quote a price can differ from the one used to pay it.
+A common unit makes prices easy to compare. If a baker prices a loaf in pounds and accepts euros, the pound is the unit of account and the euro is the medium of exchange. The agreed [exchange rate](../monetary-systems-and-monetary-policy/exchange-rates-and-the-movement-of-capital.md) determines how many euros the buyer pays.
 
-If a baker prices a loaf in pounds and accepts euros, the pound is the unit of account and the euro is the medium of exchange. The [exchange rate](../monetary-systems-and-monetary-policy/exchange-rates-and-the-movement-of-capital.md) at the time of conversion determines how many pounds the baker receives.
+## Deferred payments
 
-## Saving and future payments
-
-Money lets sellers [postpone spending](../the-distribution-of-purchasing-power/can-production-outgrow-purchasing-power.md) the proceeds of a sale. How well it stores value depends on [what it will buy](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md) when they spend it.
-
-The standard for a future payment determines who bears the risk of price changes. Suppose a miller supplies the baker with flour on credit and flour becomes dearer before payment falls due. A fixed sum now buys the miller less flour. Linking the debt to the price of flour makes the baker pay more. Linking the debt to a [general price index](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) preserves the miller's purchasing power over a basket of goods. Flour can still rise in price faster than the basket.
+The terms of a debt determine who bears the risk of price changes. Suppose a miller sells flour to the baker on credit. If flour becomes dearer, a fixed payment buys the miller less flour. Linking the debt to the price of flour makes the baker pay more. Linking it to a [general price index](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) protects the miller's purchasing power over a basket of goods. Flour can still rise in price faster than the basket.
