@@ -12,7 +12,7 @@ First remove any guarantee or subsidy responsible for the advantage. If it persi
 
 An owner who reinvests a low-risk return gains a [larger share of wealth](../saving-liquidity-and-interest/compound-interest-and-the-accumulation-of-wealth.md#does-a-larger-claim-mean-a-larger-share-of-wealth) if their wealth grows faster than everyone's combined net wealth. A charge reduces how much the owner can reinvest. Compare the return after tax and costs with the growth rate of total net wealth. The [smallest effective charge](../demurrage/how-should-the-rate-be-set.md) closes the gap.
 
-An owner whose share stays the same may still have enough money to wait until a supplier has to accept a poor offer. Reducing an existing share requires a separate case. Show that this power persists, that it harms others and that a [higher charge](../demurrage/how-should-the-rate-be-set.md#when-should-the-rate-go-further) would weaken it.
+Even with a constant share, a large buyer may be able to wait until a supplier accepts a poor offer. A charge makes waiting more expensive. If a day's delay saves more than the day's charge, the buyer still gains by waiting. A [higher rate](../demurrage/how-should-the-rate-be-set.md#when-should-the-rate-go-further) needs evidence that the power persists, harms others and would weaken as a result.
 
 The effect on each person's share of the money depends on what happens to the proceeds. Suppose Alice holds 40,000 of the 100,000 units shared among 100 people. A 5% charge on opening balances collects 5,000 units, including 2,000 from Alice. Assume all other receipts and spending balance.
 

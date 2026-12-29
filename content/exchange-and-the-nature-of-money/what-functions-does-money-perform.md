@@ -4,8 +4,6 @@ description: "The four functions of money and how they can be separated."
 
 # Functions of money
 
-One currency can perform all four functions of money, but each can also be provided separately.
-
 | Function | Meaning |
 | --- | --- |
 | **Medium of exchange** | Something people can accept in payment from one person and spend with another. |
@@ -15,12 +13,12 @@ One currency can perform all four functions of money, but each can also be provi
 
 ## Pricing and payment
 
-Quoting prices in one unit lets people compare any two goods without agreeing a separate exchange rate for each pair.
+A common unit lets people compare any two prices. The currency used to quote a price can differ from the one used to pay it.
 
-A baker can price a loaf in pounds and accept euros. The pound is the unit of account and the euro is the medium of exchange. If the baker needs pounds, the value of the sale depends on the [exchange rate](../monetary-systems-and-monetary-policy/exchange-rates-and-the-movement-of-capital.md) available when the euros are converted.
+If a baker prices a loaf in pounds and accepts euros, the pound is the unit of account and the euro is the medium of exchange. The [exchange rate](../monetary-systems-and-monetary-policy/exchange-rates-and-the-movement-of-capital.md) at the time of conversion determines how many pounds the baker receives.
 
 ## Saving and future payments
 
-Money serves as a store of value even between payday and the next bill. How well it does this depends on [what it will buy](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md) when it is spent. The ability to store value lets sellers [postpone spending the proceeds](../the-distribution-of-purchasing-power/can-production-outgrow-purchasing-power.md) of a sale.
+Money lets sellers [postpone spending](../the-distribution-of-purchasing-power/can-production-outgrow-purchasing-power.md) the proceeds of a sale. How well it stores value depends on [what it will buy](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md) when they spend it.
 
-The standard for a future payment determines who bears the risk of price changes. If a miller sells flour to the baker on credit for a fixed sum, the miller bears the risk of flour becoming dearer. If the debt tracks the price of flour, the baker owes more when that price rises. Linking the debt to a [general price index](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) ties it to the cost of a basket of goods, which can move differently from the price of flour.
+The standard for a future payment determines who bears the risk of price changes. Suppose a miller supplies the baker with flour on credit and flour becomes dearer before payment falls due. A fixed sum now buys the miller less flour. Linking the debt to the price of flour makes the baker pay more. Linking the debt to a [general price index](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) preserves the miller's purchasing power over a basket of goods. Flour can still rise in price faster than the basket.

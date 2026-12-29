@@ -4,7 +4,7 @@ description: "How the option to hold money can limit investment and why a bargai
 
 # Can money sustain a minimum rate of interest?
 
-Yes, if enough lenders prefer to keep their money available and borrowers have no cheaper way to raise funds. Lenders may require compensation for giving up immediate access to their money. As the value of that access changes, the minimum can fall to zero or below.
+Yes. Lenders may require compensation for giving up immediate access to money. If too few will lend for less and borrowers have no other source of finance, that sets a minimum rate. It can fall as the value of immediate access falls or the cost of holding money rises.
 
 ## How money gives its holder the power to wait
 
@@ -52,13 +52,13 @@ Fewer orders for equipment can then reduce incomes and demand for other goods. [
 
 [Keynes credited Gesell](https://www.hetwebsite.net/het/texts/keynes/gt/chap23.htm) with recognising that the cost of finance could limit investment. His criticism that Gesell had overlooked people's reasons for holding money went too far. [Gesell described savers](https://www.community-exchange.org/docs/Gesell/en/neo/part3/13.htm) keeping money for convenience, security and ready access as interest fell. Keynes developed the role of uncertainty, including the risk of selling bonds at a loss.
 
-Keynes's deeper objection stands. The option of holding £1,000 at no cost explains why a lender might refuse £980. Explaining why borrowers must offer more than £1,000 requires a further step. A lender who values [immediate access](theories-of-interest.md#the-role-of-money) gives up something by lending, even when there is no profitable trade in sight. If enough lenders insist on compensation, borrowers have to pay for that loss of access.
+Keynes's deeper objection stands. Free storage explains why lenders might refuse to accept less than they lent. A positive rate needs a further explanation. A lender who values [immediate access](theories-of-interest.md#the-role-of-money) gives up something by lending, even when there is no profitable trade in sight. If enough lenders insist on compensation, borrowers have to pay for that loss of access.
 
 ## Evidence and implications for demurrage
 
 [US government bond research](https://doi.org/10.1086/666526) suggests investors accept lower returns for safety and liquidity. [Historical estimates of real interest rates](https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018.pdf) include periods below zero. They weigh against a permanent positive floor on real rates, although they cannot isolate the part of a rate attributable to liquidity.
 
-**Demurrage** charges people for holding money. A saver who would otherwise hold cash may accept less to lend it. Competition must pass the saving on for borrowers to benefit. A [close substitute for cash](../demurrage/gesells-diagnosis-of-the-monetary-system.md#what-would-a-saver-accept) can leave the lender's alternatives almost unchanged.
+**Demurrage** is a charge for holding money. If a loan escapes the charge, even lending at zero interest can leave the saver better off than holding cash. Borrowers benefit only if lenders pass on the saving. A [close substitute for cash](../demurrage/gesells-diagnosis-of-the-monetary-system.md#what-would-a-saver-accept) can leave the lender's alternatives almost unchanged.
 
 The time involved matters. At a simple annual rate of 5%, keeping £1,000 for a year costs £50. [Waiting one day to pay £960](../demurrage/gesells-diagnosis-of-the-monetary-system.md#how-much-pressure-does-a-charge-put-on-this-buyer) costs about 13p. A charge large enough to influence lending may do little for the grower facing a £10 cut in tomorrow's offer.
 
