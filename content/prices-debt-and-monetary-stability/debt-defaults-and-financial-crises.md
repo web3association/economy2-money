@@ -4,23 +4,13 @@ description: "How a missed payment spreads through lenders and suppliers, and wh
 
 # Debt, defaults and financial crises
 
-A bakery misses a £10,000 payment. Its lender has to decide whether to give it another month, reduce what it owes or sell the equipment. The answer depends on what the bakery can earn while open, what the equipment would fetch and how long the lender can wait.
+**Default** occurs when a borrower fails to meet the agreed terms. A new payment date can resolve a delay. Where expected receipts fall short of what is owed, the parties must decide who bears the loss.
 
-## Is the problem a date or a loss?
+## A temporary shortfall and a permanent loss
 
-Suppose the bakery owes £100,000 in total. A supermarket is late paying a confirmed invoice and the bakery will be able to pay in full when the invoice clears. A short extension could protect the workers, suppliers and lender at little cost. Verify the invoice and the other bills falling due before adding debt.
+A bakery owing £100,000 may be able to pay in full once a supermarket settles its invoice. If the supermarket fails and the bakery can now pay only £80,000 in present value, the loss is at least £20,000. Closing the bakery would cost the lender even more if the equipment sells for £60,000 after costs. Compare what can be recovered on the same date, allowing for risk.
 
-Now suppose the supermarket has closed. After allowing for wages, ingredients, maintenance and the risk of losing more customers, the future payments the bakery can make are worth £80,000 today. A sale of the equipment would yield £60,000 after costs. Assume one secured creditor and no other claims, and compare amounts valued at the same date.
-
-| Decision | Value the lender can recover | Loss against £100,000 |
-| --- | ---: | ---: |
-| Close and sell now | £60,000 | £40,000 |
-| Reduce the debt to sustainable payments worth £80,000 | £80,000 | £20,000 |
-| Keep the £100,000 promise on paper with no improvement in sales | At most £80,000 on these estimates | At least £20,000 |
-
-Keeping the bakery open preserves £20,000 of value over a sale. If a new operator could pay £90,000 for the equipment in a better use, the ranking reverses. An extension can be valuable while that uncertainty clears. Repeated extensions can also consume the value creditors hoped to preserve.
-
-## How does one loss reach someone else?
+## The spread of losses
 
 Suppose the creditor is a bank with £120,000 of assets including the £100,000 loan, £105,000 of deposits and £15,000 of equity. Recognising the £20,000 loss reduces assets to £100,000. The owners' £15,000 is exhausted and a further £5,000 is missing. The deposits remain on the bank's books whether or not the bank formally reduces the borrower's debt. The loss arose when the prospects of recovering the £100,000 deteriorated.
 
@@ -30,7 +20,7 @@ Yet even a solvent bank can fail if uninsured depositors or short-term wholesale
 
 Other firms can lose access to credit even when their own sales are healthy. If several banks try to reduce lending or sell similar equipment at once, sale prices fall. Lower [collateral values](credit-creation-asset-prices-and-speculation.md) weaken the next borrower. Suppliers who expected prompt payment may miss wages and cut orders elsewhere. [Irving Fisher's account of debt liquidation](https://fraser.stlouisfed.org/files/docs/publications/books/booms_fisher.pdf#page=36) follows how attempts to repay debts together can put other debtors under greater pressure. Separating everyday payment accounts into fully backed balances stops runs from freezing the payment system, though it does not by itself prevent solvency losses, credit freezes or fire sales among investment lenders.
 
-## How much debt is hard to carry?
+## Debt and the payments due
 
 A £100,000 interest-only loan at 2% needs £2,000 a year until maturity. The same balance at 6% needs £6,000. On £40,000 of annual disposable income the interest takes 5% or 15%. Neither calculation includes finding £100,000 at maturity. To estimate routine pressure, compare the payments actually due over a period with income available in that same period. Then check large maturities and refinancing separately.
 
@@ -58,7 +48,7 @@ Between 2007 and 2024 household sector debt rose by nearly $6 trillion while the
 
 Currency mismatch adds a sharper risk when borrowers owe money in a foreign currency while earning revenue at home. If a firm or government owes $100 million and its home currency falls 20% against the dollar, the domestic cost of servicing that debt jumps 25% overnight (1 ÷ 0.80 − 1) even if interest rates and dollar sales never move. [Exchange-rate swings and capital outflows](../monetary-systems-and-monetary-policy/exchange-rates-and-the-movement-of-capital.md) can turn manageable debts into sudden defaults.
 
-## How can a crisis be contained?
+## Containing a crisis
 
 A [study of 54 economies published by the Bank for International Settlements](https://www.bis.org/publications/working-paper-607-real-effects-household-debt-short-and-long-run) found higher household debt associated with stronger spending and growth in the short run and weaker growth later. A loan can bring purchases forward while committing future income. The estimates across countries cannot determine which particular borrower should lose access to credit.
 

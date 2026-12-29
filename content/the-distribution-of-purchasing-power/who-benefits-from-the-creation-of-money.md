@@ -2,11 +2,11 @@
 description: "Compare four ways £100 reaches an account and follow the gains, obligations and risks beyond the first recipient."
 ---
 
-# Who benefits from the creation of money?
+# The distribution of newly created money
 
-A borrower, a bond seller, a repairer and a grant recipient each see £100 arrive. Only the grant recipient owes no repayment and has supplied nothing in exchange.
+A new deposit gives its holder spending power. The gain in wealth depends on what they owe or have given up in exchange.
 
-## What changed hands?
+## The other side of the payment
 
 Count household and business deposits, excluding bank reserves and the public authority's central bank account. Assume a bank creates a deposit to lend, the central bank buys from a household through its bank and the authority spends from its existing account.
 
@@ -19,13 +19,13 @@ Count household and business deposits, excluding bank reserves and the public au
 
 Each payment adds £100 to deposits on its own. The change in wealth depends on what accompanied it and how it was financed.
 
-## Who gets the use of new bank money?
+## Access to bank credit
 
 Bob borrows £100 and pays an oven maker. The maker receives the deposit, [settlement between banks](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md) may move reserves and Bob keeps the debt. Earning £120 after other costs and repaying £105 leaves Bob £15 and the bank £5 before costs and losses.
 
 An order can bring an extra oven into production or win the last one from a baker who could have served more customers. Lending against existing sites can raise prices and give earlier owners [security for further loans](../prices-debt-and-monetary-stability/credit-creation-asset-prices-and-speculation.md).
 
-## What does buying an existing asset achieve?
+## Purchases of existing assets
 
 In a purchase from a household, the seller's bank gains £100 in reserves and credits the seller's deposit. Buying from the bank's own portfolio swaps its bond for reserves without creating a household deposit.
 
@@ -35,7 +35,7 @@ A later sale by the central bank to a household for £90 removes £90 of deposit
 
 The [Bank of England explains these channels for quantitative easing](https://www.bankofengland.co.uk/monetary-policy/quantitative-easing). A [study of UK monetary easing between 2008 and 2014](https://www.bankofengland.co.uk/working-paper/2018/the-distributional-impact-of-monetary-policy-easing-in-the-uk-between-2008-and-2014) estimated broadly similar proportional effects across much of the distribution alongside large differences in absolute gains. It considered the wider easing of monetary policy, including the effects on employment. Comparing asset prices before and after a purchase programme alone would miss what might have happened to jobs and debt payments without it.
 
-## What changes when a public authority spends?
+## Public spending
 
 A £100 repair order buys a working oven. A grant lets the recipient choose. Both raise bank reserves and the recipient's deposit as the authority's balance falls. What came before the payment?
 
@@ -45,13 +45,13 @@ A £100 repair order buys a working oven. A grant lets the recipient choose. Bot
 
 A later central bank purchase is a separate transaction. [Compare the entries for seven £100 operations](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md). With [one-for-one backing](../choosing-a-monetary-system/who-should-create-money.md), a bank buying bonds needs its own or committed funds. It cannot use money set aside for payments.
 
-## Who captures seigniorage and lending spreads?
+## Seigniorage and lending margins
 
 **Seigniorage** is the benefit an issuer gains from supplying money, after costs. A public issuer may earn income on assets financed with currency. Interest on reserves can absorb that income or exceed it.
 
 A bank owes the deposits it creates. Its lending spread must cover funding, operations, expected defaults and the cost of capital. Market power, depositors' difficulty switching or an expected public rescue can leave gains beyond those costs.
 
-## Can the first buyer benefit at other people's expense?
+## The advantage of spending first
 
 A customer with £20 buys 20 of the shop's 100 loaves at £1. Latecomers may go without. An auction could raise prices instead. With spare capacity the baker could produce more.
 

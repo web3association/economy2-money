@@ -2,7 +2,7 @@
 description: "Why repaying a bank can cancel deposits and how interest, fees, refinancing and losses change the accounts."
 ---
 
-# What happens when a loan is repaid?
+# Loan repayment and the money supply
 
 Repaying **principal**, the amount borrowed, reduces the debt. Whether it also reduces the amount of money in circulation depends on who owns the loan.
 
@@ -27,7 +27,7 @@ At A the first £1,000 replaces a loan asset with reserves. The other £60 adds 
 
 Total reserves stay at £2,000. While A retains the £60, customers have £60 less to spend than if A paid it out. A fee paid directly to an independent administrator would simply move between customer accounts.
 
-## Must someone borrow the interest?
+## Paying interest with existing money
 
 Bob can earn the £60 from people who already hold deposits. The difficulty is getting enough money to him by the deadline.
 

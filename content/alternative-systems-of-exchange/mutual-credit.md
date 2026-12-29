@@ -6,7 +6,7 @@ description: "How people can buy before selling, why a positive balance can be h
 
 In **mutual credit**, a purchase reduces the buyer's balance and increases the seller's by the same amount. Permission to go below zero lets a member buy before selling. A positive balance lets the seller buy from any willing member.
 
-## Follow the first three sales
+## How a balance arises
 
 Maya can repair Bob's oven today. Bob can bake ten loaves tomorrow. Asha wants the bread and can supply the flour Maya needs next week. Each offer costs 40 units. Members can go down to −40. They pay no fees and nobody promises conversion into national currency.
 
@@ -19,7 +19,7 @@ Maya can repair Bob's oven today. Bob can bake ten loaves tomorrow. Asha wants t
 
 Bob clears his debit by supplying Asha, who never repaired his oven. The group records 120 units of sales while positive balances peak at 40. With a [three-way agreement](barter-and-delayed-exchange.md) they could arrange all three deliveries directly. Credit gives Maya the freedom to decide later what to buy.
 
-## Does every sale create more credit?
+## Creating and cancelling credit
 
 The same rule can create credit, transfer it or repay it. Start just after the repair.
 
@@ -31,7 +31,7 @@ The same rule can create credit, transfer it or repay it. Start just after the r
 
 The balances always sum to zero. They would still do so if the only member willing to supply food left.
 
-## Who can go below zero?
+## Permission to borrow
 
 If Bob's limit is 25, Asha can advance 15 for bread. Bob can then pay Maya 40, leaving him at −25. Asha owes the group 15 even if the repair fails and Bob never delivers her bread.
 
@@ -47,22 +47,15 @@ Sardex members [pay value added tax on the whole sale in euros](https://research
 
 **Federated mutual credit** links groups through accounts with one another. Members gain more places to spend, but the groups must now limit and settle imbalances between regions too.
 
-## What happens when a debtor leaves?
+## Sharing a default
 
-Bob closes after the repair with a debit of 40 and no recoverable assets. Maya has +40. Whose balance changes when the group clears Bob's debt?
-
-| Rule agreed before trading | How the ledger balances | Who gives something up? |
-| --- | --- | --- |
-| Charge the loss to Maya. | Remove her 40 credits and clear Bob's debit. | Maya supplied the repair for nothing. |
-| Call on a guarantor. | Asha takes a debit of 40 and Bob's balance becomes zero. | Asha must sell 40 units or settle another agreed way. |
-| Share the loss across eight solvent members of a larger group. | Debit each by 5 and credit Bob's account by 40. | Members lose spending power or have to supply more. |
-| Use a reserve built from earlier member fees. | A reserve account with at least +40 pays 40 into Bob's account. | The fee payers funded the reserve, which now covers less of the next loss. |
+If Bob leaves with a debit of 40 and no assets, clearing his debit requires a matching entry. The group could cancel Maya's credit, debit a guarantor by 40, debit eight members by 5 each or use a reserve built up from fees.
 
 A reserve of +40 has a counterpart. If other members went into debit to pay the fees, they still owe 40 against Maya's credit after Bob leaves. A local reserve cannot pay an outside supplier demanding national currency.
 
 Sharing losses encourages scrutiny but also lets insiders approve generous limits for friends. Publish criteria, concentrations and overdue amounts. Separate approval from personal benefit, protect trading records and allow appeals. Give departing creditors time to spend or transfer their balances.
 
-## When is a common balance useful?
+## Conditions for using mutual credit
 
 Try [clearing the invoices](clearing-obligations-between-participants.md) for existing debts or supplier credit for a trusted pair. For a specific delivery by a deadline, consider a [voucher promising that delivery](commitment-pooling.md).
 

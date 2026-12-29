@@ -36,7 +36,7 @@ Suppose the lender can now [store the seed without loss](https://www.econlib.org
 
 **Gesell's monetary theory of interest** starts with bargaining power. [Silvio Gesell](https://www.community-exchange.org/docs/Gesell/en/neo/part5/2.htm) argued that a buyer who can wait at little cost can obtain better terms from a seller who cannot. He called the return from this advantage **basic interest**. A merchant borrowing to trade may be willing to share that return with a lender.
 
-## Which theory best explains interest?
+## Distinguishing the explanations
 
 Fisher's account gives us the strongest starting point. It explains how interest can arise even without money and why the rate depends on the alternatives open to both parties.
 

@@ -8,7 +8,7 @@ Foreign debts become harder to service when the money a borrower earns loses val
 
 A dollar rising from two crowns to three costs 50% more. The same change takes a crown from 50 cents to about 33 cents, a fall of one third.
 
-## Which payments are exposed?
+## Currency mismatches
 
 The bakery has 600 crowns left each month after paying its local costs. It owes 100 dollars for ingredients and a further 100 dollars in debt service. Both amounts are fixed this month. There is no cash reserve.
 
@@ -24,11 +24,11 @@ At three crowns per dollar, 600 crowns just cover the 200 dollars due. Now repla
 
 If exports pay a week late, it needs 700 crowns immediately. A 300-crown advance bridges the gap. A contract fixing the exchange rate protects the price but may require collateral. [Research on exchange rates and firms' borrowing](https://www.imf.org/en/publications/wp/issues/2020/12/11/exchange-rate-fluctuations-and-firm-leverage-49881) shows why offsetting assets and income matter alongside debt.
 
-## Who supplies the dollars?
+## Sources of foreign currency
 
 Exporters, foreign investors buying local assets and residents drawing on foreign savings can supply dollars. Under a **floating rate**, no authority promises a conversion price. A cheaper crown may encourage exports and discourage imports, but contracts take time to change.
 
-## What does defending a rate require?
+## Defending a fixed rate
 
 A **peg** commits an authority to a rate or range. At two crowns per dollar, selling 30 dollars daily to meet excess demand absorbs 60 crowns. A reserve of 300 dollars lasts ten days without replenishment, less if buyers rush to convert.
 
@@ -38,13 +38,13 @@ A fixed **nominal exchange rate** can conceal a rise in the **real exchange rate
 
 A **currency board** ties issue of the monetary base closely to foreign backing and specified conversion rules. Under [Hong Kong's Linked Exchange Rate System](https://www.hkma.gov.hk/eng/key-functions/money/linked-exchange-rate-system/how-does-the-lers-work), banks can obtain Hong Kong dollars at HK$7.75 per US dollar and sell them at HK$7.85. At the weak side the authority buys Hong Kong dollars. Banks' aggregate settlement balance falls and upward pressure on local rates helps discourage further outflows. The undertaking to banks leaves the prices and terms offered to retail customers to be checked separately.
 
-## Why does freedom to move capital constrain policy?
+## Capital mobility and monetary policy
 
 At 2% a year, 200 crowns grow to 204. Converted at two crowns per dollar and invested at 5%, they become $105. An assured conversion back gives 210 crowns, attracting funds abroad at equal risk and zero cost. At a floating rate of 1.90 they yield only 199.50 crowns.
 
 This is the **monetary trilemma**. A country cannot reliably combine a rigid exchange rate, unrestricted capital mobility and a freely chosen domestic interest rate under those conditions. A float restores room for policy while global credit conditions can still influence the rates local firms face. [The IMF discussion of global financial cycles](https://www.imf.org/en/news/articles/2018/05/07/sp050818-challenges-for-monetary-policy-from-global-financial-cycles) distinguishes the freedom to choose a rate from the power to achieve a domestic outcome.
 
-## Would restrictions help?
+## Capital controls
 
 Limits on short-term foreign borrowing, additional reserves against it or rules matching foreign debts and receipts can reduce exposure before a crisis. A temporary restriction on outflows can buy time to recognise losses or arrange financing. It can also trap household savings, delay imports and give officials valuable discretion over who gets dollars first. People may move funds in anticipation or disguise capital movements as trade payments.
 

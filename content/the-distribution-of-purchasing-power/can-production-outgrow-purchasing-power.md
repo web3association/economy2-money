@@ -2,19 +2,19 @@
 description: "How unsold goods, idle equipment and unmet needs can coexist even when measured income and output agree."
 ---
 
-# Can production outgrow purchasing power?
+# Production and effective demand
 
-Yes. Producers can make more than people will buy at prices that cover costs, while households still go without goods they want.
+Producers can make more than people will buy at prices that cover costs, while households still go without goods they want.
 
 A bakery can make 1,200 loaves. It plans to sell 1,000 at £1, bakes 900 and sells 800. That leaves 100 unsold, sales £200 below plan and 300 loaves of unused capacity. None of those figures measures unmet need.
 
-## What could a customer have bought?
+## Capacity, sales and unmet need
 
 Some households may be waiting for payday. Others want different bread or cannot reach the shop. Suppose customers could use 250 more loaves at £1 but lack the money. The first 100 are ready. If staff can bake only 50 more before closing, £250 of extra spending power cannot secure all 250.
 
 Selling all 900 for £800 would clear the shelves at about 89p each. If production costs £900, repeating that price needs cheaper production or someone to cover £100.
 
-## How can output equal expenditure with goods left over?
+## Unsold output in the accounts
 
 Take an economy without government or foreign trade. Firms make £1,000 of goods at cost for households. The unsold goods keep their value.
 
@@ -28,7 +28,7 @@ Take an economy without government or foreign trade. Firms make £1,000 of goods
 
 In [Keynes's account of effective demand](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch03.htm), expected receipts guide hiring. Firms expecting £800 in sales may cut production and wages. This challenges the interpretation of **Say's law** that production assures sufficient spending. If households all try to build reserves, incomes may fall so far that total saving falls too. This is the **paradox of thrift**.
 
-## What could replace £200 of spending?
+## Other sources of spending
 
 - Past savings or borrowing can bring purchases forward. Check who can repay.
 - Firms can buy suitable goods as equipment. Ordering machinery creates income but does little for perishable stock today.
@@ -38,7 +38,7 @@ In [Keynes's account of effective demand](https://www.marxists.org/reference/sub
 
 Each response affects later sales. [The order for next week's flour](a-mill-a-bakery-and-the-timing-of-payments.md) pays wages today.
 
-## Could a gap persist?
+## Persistent shortfalls
 
 Suppose the mill supplies flour at cost and all costs ultimately pay the mill and bakery workers. Both firms double their output per hour. At unchanged hourly pay the cost of a loaf falls from £1 to 50p. Start with weekly sales of 1,000 loaves at £1.
 
@@ -53,7 +53,7 @@ In the second case, if the owner buys land and the seller saves the proceeds, fo
 
 A [payment to a supplier in Douglas's group B](douglas-social-credit-and-the-a-plus-b-theorem.md) occurs in both cases. Wider automation makes it especially important to ask [who benefits from increasingly abundant production](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md).
 
-## How could we tell which explanation fits?
+## Evidence that distinguishes the causes
 
 Compare quantities offered, orders refused, discounting, spoilage and hours that could be added at current costs. Ask households what they went without and why. Separate a customer unable to pay from one who has chosen to spend elsewhere. Follow wages, retained profits, withdrawals of savings, debt payments and new borrowing over the same dates.
 

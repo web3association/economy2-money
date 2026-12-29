@@ -21,13 +21,13 @@ Early payment is simplest if the school has the money. If borrowing to pay early
 
 Before the school accepts the bread, the bakery lacks an agreed invoice to borrow against. A customer advance puts the customer at risk. Paying in stages limits that exposure. Supplier credit can delay the bill for flour but cannot pay wages. Making workers wait turns them into lenders who may have little choice and face higher borrowing costs.
 
-## How much working capital is enough?
+## Peak funding needs
 
 With £1,000 due every Friday and receipts four weeks behind, the first four payrolls require £4,000. If the first £1,100 arrives just before the fifth payroll, £100 can go towards the earlier borrowing. If the receipt arrives just afterwards, the bakery briefly needs another £1,000. Ignore interest here.
 
 An overdraft or revolving credit line lets the bakery draw and repay as needed, usually paying interest on the amount drawn. Many firms drawing at once can strain lenders. If each order brings in only £950 against £1,000 of wages, each adds a £50 deficit even before other costs. More credit only postpones the problem.
 
-## Can a long-lived oven finance itself?
+## The return on investment
 
 The [bakery's £1,000 oven](../introduction/a-simple-worked-example.md) lasts ten years with no resale value. Suppose it generates £180 a year after operating costs, just before each repayment. Ignore tax and inflation.
 
@@ -37,7 +37,7 @@ Repaying £100 of principal annually at 5% interest on the opening debt costs £
 
 If the first year brings only £100, present value falls by £80 ÷ 1.05 ≈ £76. The investment still has positive net present value, yet the bakery is £50 short at the first deadline.
 
-## Who can bear a bad year?
+## Sharing losses
 
 - **Debt** gives lenders priority over owners and ends on repayment. Missed payments can trigger default.
 - **Retained earnings** let owners keep control and future gains but may use up the payroll reserve.

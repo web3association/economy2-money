@@ -8,7 +8,7 @@ description: "How £400 can settle £2,200 of invoices, when seven payments can 
 
 Three invoices fall due today. The bakery owes the oven maker £1,000, the maker owes the inn £600 and the inn owes the bakery £600. The bakery has £400 and the others have nothing. Nobody can borrow.
 
-## Find the part that goes round in a circle
+## Overlapping debts
 
 ![The bakery owes the maker £1,000, the maker owes the inn £600 and the inn owes the bakery £600. Cancelling £600 on each side leaves the bakery owing the maker £400.](../../assets/images/circular-invoices.svg)
 
@@ -21,7 +21,7 @@ Three invoices fall due today. The bakery owes the oven maker £1,000, the maker
 
 No two businesses owe each other money directly. All three can cancel £600 on each side of the circle, the amount of the smallest invoice. This settles £1,800 and leaves the bakery owing the maker £400. The net positions sum to zero even if the bakery cannot pay.
 
-## Pay every invoice with the same £400
+## Reusing the same money
 
 Without cancellation, £400 still suffices if everyone accepts instalments and can reuse receipts immediately.
 
@@ -38,7 +38,7 @@ Without cancellation, £400 still suffices if everyone accepts instalments and c
 
 The maker receives £400 + £200 + £400. The others each receive £400 + £200. With only £400 available, paying £1,000 takes at least three transfers and each £600 takes two. Seven is the minimum.
 
-## Change the payment rules
+## Netting by agreement
 
 | Arrangement | Opening funds needed at the bakery | Value transferred in money | Transfers |
 | --- | ---: | ---: | ---: |
@@ -50,7 +50,7 @@ Netting saves £600 of opening funds if invoices must be paid in full. With inst
 
 At 20p per transfer payable later, saving £1.20 would hardly justify a £5 agreement unless delays were costly. Fees due immediately would require extra cash. Accepting £150 on credit reduces today's cash need to £250 but leaves a debt.
 
-## If the inn stops after the second payment
+## Failure between payments
 
 The inn's account freezes after receiving £400. Both transfers are final. The bakery has no cash, owes £600 and is owed £600. The maker still owes the inn £200.
 
@@ -58,13 +58,13 @@ A brief freeze might only delay payment. On insolvency, the bakery may recover l
 
 A binding cancellation that survives insolvency would have removed both invoices involving the inn. If cancellation depends on the final £400 transfer, failure could leave all three invoices open.
 
-## What if one invoice is disputed?
+## Disputed invoices
 
 If the inn accepts only £450, cancel £450 on each side. The bakery still owes £550, leaving a £150 gap. The maker owes the inn £150. The disputed £150 may arrive too late.
 
 Confirm ownership and amounts by a cut-off time, exclude claims sold for [finance elsewhere](trade-credit-and-transferable-promises.md) and allow corrections. An intermediary can keep customer lists private if participants can check its decisions.
 
-## How much can real firms clear?
+## Evidence from trading firms
 
 [Slovenia's AJPES reported](https://www.ajpes.si/novica/Rezultati_12._kroga_vecstranskega_pobota_v_letu_2026_%2817._12._2026%29?id=678) €3.88 million offset in one round, 1.8% of the €214.54 million submitted but 11.5% of the amount considered. Neither percentage measures borrowing avoided. [Fleischman, Dini and Littera](https://www.mdpi.com/1911-8074/13/12/295) modelled monthly clearing of recorded Sardex trades. They estimated about a quarter less internal debt, rising to half with credit lines. The [evidence](../evidence-and-open-questions/alternative-systems-of-exchange-in-practice.md) distinguishes simulated results from observed settlements.
 

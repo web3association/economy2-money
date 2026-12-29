@@ -2,9 +2,9 @@
 description: "How the option to hold money can limit investment and why a bargaining advantage alone cannot explain a minimum lending rate."
 ---
 
-# Can money sustain a minimum rate of interest?
+# A possible lower bound on interest
 
-Yes. Lenders may require compensation for giving up immediate access to money. If too few will lend for less and borrowers have no other source of finance, that sets a minimum rate. It can fall as the value of immediate access falls or the cost of holding money rises.
+Lenders may require compensation for giving up immediate access to money. If too few will lend for less and borrowers have no other source of finance, that sets a minimum rate. It can fall as the value of immediate access falls or the cost of holding money rises.
 
 ## How money gives its holder the power to wait
 
@@ -58,8 +58,8 @@ Keynes's deeper objection stands. Free storage explains why lenders might refuse
 
 [US government bond research](https://doi.org/10.1086/666526) suggests investors accept lower returns for safety and liquidity. [Historical estimates of real interest rates](https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018.pdf) include periods below zero. They weigh against a permanent positive floor on real rates, although they cannot isolate the part of a rate attributable to liquidity.
 
-**Demurrage** is a charge for holding money. If a loan escapes the charge, even lending at zero interest can leave the saver better off than holding cash. Borrowers benefit only if lenders pass on the saving. A [close substitute for cash](../demurrage/gesells-diagnosis-of-the-monetary-system.md#what-would-a-saver-accept) can leave the lender's alternatives almost unchanged.
+**Demurrage** is a charge for holding money. If a loan escapes the charge, even lending at zero interest can leave the saver better off than holding cash. Borrowers benefit only if lenders pass on the saving. A [close substitute for cash](../demurrage/gesells-diagnosis-of-the-monetary-system.md#the-return-needed-to-lend) can leave the lender's alternatives almost unchanged.
 
-The time involved matters. At a simple annual rate of 5%, keeping £1,000 for a year costs £50. [Waiting one day to pay £960](../demurrage/gesells-diagnosis-of-the-monetary-system.md#how-much-pressure-does-a-charge-put-on-this-buyer) costs about 13p. A charge large enough to influence lending may do little for the grower facing a £10 cut in tomorrow's offer.
+The time involved matters. At a simple annual rate of 5%, keeping £1,000 for a year costs £50. [Waiting one day to pay £960](../demurrage/gesells-diagnosis-of-the-monetary-system.md#bargaining-over-the-price) costs about 13p. A charge large enough to influence lending may do little for the grower facing a £10 cut in tomorrow's offer.
 
-[Evidence from negative deposit rates](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) suggests that some savers switch assets and some spend more. To establish a gain in productive investment, we would need to show that borrowing became cheaper and that worthwhile projects went ahead as a result. Buying existing assets at higher prices would leave productive capacity unchanged. Even if the charge worked, [other reasons for paying interest](theories-of-interest.md#which-theory-best-explains-interest) would remain.
+[Evidence from negative deposit rates](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) suggests that some savers switch assets and some spend more. To establish a gain in productive investment, we would need to show that borrowing became cheaper and that worthwhile projects went ahead as a result. Buying existing assets at higher prices would leave productive capacity unchanged. Even if the charge worked, [other reasons for paying interest](theories-of-interest.md#distinguishing-the-explanations) would remain.

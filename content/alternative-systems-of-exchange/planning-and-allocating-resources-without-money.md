@@ -4,9 +4,9 @@ description: "How to match requests, decide who waits and plan future supply whe
 
 # Planning and allocating resources without money
 
-A community allocating scarce equipment needs to answer three questions. Can a better schedule serve everyone? If someone must wait, whose claim comes first? Would another machine justify the resources it would use?
+**Planning** coordinates what to produce and how to allocate it. Matching requests to available time and equipment can reveal spare capacity. Only where requests still conflict does someone need to decide who goes without.
 
-## Can a better match remove the shortage?
+## Matching demand to spare capacity
 
 A tractor club has three half-day slots before rain stops work. Each farm needs one, including travel.
 
@@ -20,22 +20,11 @@ If Orchard and River book their first choices, Hill loses out and Tuesday goes u
 
 Collect workable alternatives before confirming bookings. [Alvin Roth describes deferred acceptance in school admissions](https://www.nobelprize.org/uploads/2018/06/roth-lecture.pdf#page=4), where places are held provisionally while applicants try their next choices. Priorities still matter. Giving Orchard first claim on Monday morning could leave Hill out.
 
-## When there really is only one slot
+## Allocating a scarce place
 
-Change one fact. Heavy rain now arrives at noon on Monday. River cannot sow in the morning. Orchard and Hill both can. The club has time for one.
+If rain leaves only Monday morning, Orchard and Hill can use the slot and River cannot. A queue favours whoever hears first. A lottery gives each eligible farm the same chance. Rotation shares repeated opportunities, while priority by need allows for unequal losses. An auction gives the slot to whoever is willing and able to pay most.
 
-| Rule | Reason to choose it | Who may lose out? |
-| --- | --- | --- |
-| A queue | A clear order can settle frequent, low-cost requests quickly. | A person with poor connectivity or no spare time to wait. |
-| A lottery | Equally placed applicants have equal chances. | A person facing a much larger loss if the draw goes against them. |
-| A quota or rotation | Everyone gets a share over repeated rounds. | A farmer whose turn falls after the ground is too wet. |
-| Priority by need or loss avoided | Protect a minimum livelihood or save the most output. | Someone whose loss is hard to document or whose needs are judged less important. |
-| A negotiated exchange | A neighbour can offer another machine, a later favour or compensation. | Someone in a weak bargaining position or unable to promise a return. |
-| A money price or auction | People can express how much they will give up for this slot. | Someone unable to pay even when the benefit is large. |
-
-A fresh draw gives Hill a one-in-four chance of losing twice in two independent rounds. Rotation avoids that risk for the same pair but may ignore a change in urgency.
-
-## Whose loss counts?
+## Need, ability to pay and avoidable loss
 
 Hill stands to lose £1,200 after saved expenses and Orchard £800. A fair draw saves £1,000 on average. Giving Hill priority saves £200 more, if the estimates are reliable and other effects are equal.
 
@@ -43,13 +32,13 @@ Hill has only £300 available. Orchard can bid £700. [Short-term credit](trade-
 
 A club committed to minimum access could protect essentials first, compare avoidable losses next and draw lots among close cases.
 
-## Who tells the organiser what is possible?
+## Information and incentives
 
 Farmers know their deadlines. Mechanics know which machines suit a slope. A dispatcher can spot spare slots across clubs. Let clubs arrange local schedules and send unresolved clashes to someone who can hire backup.
 
 People may hide flexibility to win priority. Rewarding a change of slot can invite inflated initial requests. Higher hire prices can draw in contractors and persuade people to move, but reveal little about the needs of people unable to pay.
 
-## How much should be produced?
+## Choosing output
 
 Quotas ration existing equipment. To decide whether to expand it, compare competing uses of materials, skilled work and fuel.
 
@@ -57,7 +46,7 @@ A workshop can spend twelve hours restoring one tractor or four hours each on th
 
 The extra output possible with a little more workshop time gives a **shadow price** per additional hour. Where jobs come in blocks, an extra hour may achieve nothing while four allow a whole repair. Compare feasible combinations.
 
-## Why does planning work inside a firm yet struggle across an economy?
+## The limits of central planning
 
 [Ronald Coase's explanation of why firms exist](https://doi.org/10.1111/j.1468-0335.1937.tb00002.x) helps explain why directing work within a firm can cost less than negotiating each exchange. Extending that approach across an economy raises three difficulties.
 
@@ -67,7 +56,7 @@ The extra output possible with a little more workshop time gives a **shadow pric
 
 [Could superintelligence coordinate an economy without money?](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md) tests which of these obstacles advanced computation reduces and which remain intact.
 
-## Who can change a decision?
+## Correction and appeal
 
 Explain the facts and priorities behind a decision. Allow prompt independent review, substitutes and compensation for errors discovered too late. [Superintelligence](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md) can find better schedules, while those affected retain authority to set priorities and challenge mistakes.
 

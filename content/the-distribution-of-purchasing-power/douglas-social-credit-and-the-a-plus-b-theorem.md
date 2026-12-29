@@ -8,7 +8,7 @@ C. H. Douglas argued that industry generates prices faster than it distributes i
 
 His proposals, known as **Social Credit**, address a genuine possibility. People can lack the means to obtain goods that industry could readily supply. The disputed step is whether a payment to another firm proves a persistent shortage.
 
-## What can the community deliver?
+## Productive capacity
 
 [Douglas used real credit](https://www.socred.org/images/douglas-archives/MonopolyOfCredit.pdf#page=51) for the capacity to deliver what people need at the right time and place. **Financial credit** concerns the claims people can exercise over production. A loan can unlock an idle mill but cannot supply missing grain.
 
@@ -33,7 +33,7 @@ If the mill pays £40 in wages, households receive £100 across the two firms. T
 
 Merge the firms and the flour invoice disappears. The same people can still make and buy the same bread. The value of transactions between firms cannot by itself measure the amount households lack.
 
-## What if the earlier money is gone?
+## Earlier wages and present spending
 
 Last week's mill wages may already have bought last week's bread. Suppose the mill borrowed £40 to pay those wages. When it uses the bakery's payment to repay the principal, the bank can [cancel £40 of deposit money](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md). With a loan of existing money under [fully backed payments](../choosing-a-monetary-system/who-should-create-money.md), the lender receives the funds but may have no use for bread.
 
@@ -49,11 +49,11 @@ Depreciation records the cost of using the oven. Repaying principal moves or can
 
 The [mill and bakery accounts](a-mill-a-bakery-and-the-timing-of-payments.md) test both orders of payment, a final batch and years without new ovens. A positive B can coexist with every loaf selling at cost. A genuine gap can also arise when orders stop, savings are inaccessible or incomes reach the wrong people.
 
-## What conclusion would justify a change?
+## The test for a persistent shortfall
 
-Does spending persistently fall short of the [output people want and could produce](can-production-outgrow-purchasing-power.md) without rising debt, forced investment or export surpluses? Test the timing of income, savings and refinancing. The [case for sharing productive gains](who-should-benefit-from-inherited-knowledge-and-productive-capacity.md) from inherited knowledge stands independently.
+A recurring gap matters if people cannot buy what they want and could produce without rising debt, forced investment or export surpluses. Test the timing of income, savings and refinancing. The case for [sharing gains from inherited knowledge](who-should-benefit-from-inherited-knowledge-and-productive-capacity.md) stands independently.
 
-## What did Douglas propose?
+## The national dividend and price adjustment
 
 A [national dividend](https://www.socred.org/images/douglas-archives/MonopolyOfCredit.pdf#page=52) would give individuals purchasing power increasingly independent of employment as productivity rose. A [compensated price](https://www.socred.org/images/douglas-archives/MonopolyOfCredit.pdf#page=57) would reduce the effective cost of purchases while allowing suppliers to recover agreed receipts. Douglas related the price adjustment to the community's consumption relative to production.
 

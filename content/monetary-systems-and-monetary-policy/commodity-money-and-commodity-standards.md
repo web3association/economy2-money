@@ -6,11 +6,11 @@ description: "What a promise to deliver a fixed weight of metal protects, what i
 
 A **commodity standard** defines the unit in terms of a good such as silver. The metal can circulate by weight, or people can pay with notes and deposits redeemable for it. A fixed silver content constrains issuance while conversion holds. It leaves the price of food in silver free to change.
 
-## What does the physical good contribute?
+## The value of the commodity
 
 A jeweller may want silver even if shops refuse it. That outside use helps sustain demand, but mining, checking and storing metal consume resources. A receipt saves the cost of carrying silver. Its value depends on who can demand delivery, where and in what quantity. Small holders relying on a wholesaler also need a fair exchange price.
 
-## What happens at the counter?
+## Convertibility
 
 A store has issued 100 receipts, each payable in one gram of silver. Ignore fees and assume holders alone have claims on the reserve.
 
@@ -26,7 +26,7 @@ In the last case borrowing ten lets early holders collect in full. The others ge
 
 The prospect of getting a full gram today while late holders share a loss gives people a reason to hurry. Temporary lending can prevent a forced sale. It cannot make a loan worth 50 deliver 70. [The same distinction arises with modern bank deposits](../money-creation-banking-and-credit/why-banks-fail-and-who-bears-the-losses.md) and with [tokens promising redemption](stablecoins-backing-and-redemption.md).
 
-## What must adjust under a gold standard?
+## Adjustment under a gold standard
 
 If a gram of gold converts both ways at ten crowns or five marks, each mark costs two crowns before expenses. A dealer charging three loses business to traders converting through gold. Transport, time and insurance limit that trade.
 
@@ -36,13 +36,13 @@ In October 1931, after Britain left gold, the New York Federal Reserve Bank rais
 
 Later, the post-war Bretton Woods gold-exchange standard (1944–71) pegged other major currencies to the US dollar and the dollar to gold, reducing day-to-day gold shipments. It lasted until foreign holdings of dollars outgrew US gold reserves and [the United States suspended convertibility in 1971](https://www.federalreservehistory.org/essays/gold-convertibility-ends). These episodes identify the structural conflict without measuring the cost of every possible commodity standard.
 
-## What would keep domestic prices stable?
+## Domestic price stability
 
 If new mines make gold cheaper relative to food, each fixed weight may buy less bread. If output grows faster than spending in gold units, goods prices can fall. A borrower owing ten grams will then have to sell more goods to repay. Stable metal content leaves an uncertain [real burden of debt](../prices-debt-and-monetary-stability/what-causes-deflation.md).
 
 Linking the unit to a basket of commodities spreads exposure to any one harvest. A warehouse promising delivery needs grades, locations, substitution rules and stocks. A promise to pay the published cash value avoids moving the goods but requires a reliable index and a source of cash. If the household mainly pays rent, neither basket need track its costs.
 
-## Would a fixed digital supply do better?
+## A fixed supply of digital units
 
 A credible digital limit avoids weighing metal and surprises from new mines. Without a promise to deliver a commodity, changes in demand can move the unit's value sharply. An issuance rule alone offers little assurance about future purchasing power.
 

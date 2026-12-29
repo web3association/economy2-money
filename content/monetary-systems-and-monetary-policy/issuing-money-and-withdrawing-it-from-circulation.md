@@ -6,11 +6,11 @@ description: "Track the same £100 through a loan, purchase, grant, tax and rede
 
 A £100 increase in a customer's balance can come from a loan, a sale or a grant. To distinguish them, record what customers can spend, what banks can use for settlement and what the public sector owes the private sector after offsetting claims.
 
-## Where is the boundary?
+## Balances included in the accounts
 
 Count customer cash and deposits separately from bank reserves. Group the treasury and central bank together. On the private side, deposits cancel against banks' liabilities, while reserves remain claims on the public sector. Ignore foreign trade, interest and revaluation.
 
-## Which £100 operation changes what?
+## The effect of each transaction
 
 Start each row afresh. Assume spending comes from an existing treasury account at the central bank and claims for meals, grants and taxes arise on settlement day.
 
@@ -28,7 +28,7 @@ Lending to a bank creates a matching debt. In **quantitative easing (QE)** a cen
 
 If the treasury accepted the baker's invoice last week, the baker gained the claim then. Settlement exchanges it for a deposit. Recording a gain twice would overstate private wealth. Buying meals and making a grant can also produce identical entries while delivering different benefits.
 
-## Does it matter how the spending was financed?
+## Financing public spending
 
 Combine a £100 payment with its funding.
 
@@ -41,25 +41,25 @@ Combine a £100 payment with its funding.
 
 Paying the same interest on reserves and short public debt can leave similar financing costs. Recipients may save against future taxes. Check [who has unfilled needs and what suppliers can deliver](../the-distribution-of-purchasing-power/can-production-outgrow-purchasing-power.md).
 
-## How much does the issuer gain?
+## Seigniorage
 
 **Seigniorage** is the benefit an issuer obtains from supplying money. Two useful measures answer different questions. How much purchasing power can new issue command today? What income does the issuer earn over time after paying for the liabilities and their operation?
 
 Suppose people willingly keep £1,000 of additional non-interest-bearing notes. The issuer obtains a £1,000 asset yielding 4% a year. If issue and administration cost £5 a year, annual net income is £40 − £5 = £35. The issuer still has a £1,000 note liability. If people return the notes next week for interest-bearing balances, the saving may be short-lived.
 
-Now pay 3% on a digital balance of £1,000 in place of the notes. With the same asset and costs, net income is £5. At 5% it is minus £15. This negative seigniorage can [leave a central bank recording accounting losses](what-happens-when-a-currency-fails.md#separate-a-delay-from-a-permanent-loss) and reduce transfers to the treasury. The [European Central Bank explains the income from issuing money](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/seigniorage.en.html), and the [Bank of England describes how production costs are deducted](https://www.bankofengland.co.uk/bank-insights/2026/the-promise-to-pay-what-backs-banknotes). The illustration holds yields and expenses fixed. Long-term assets may continue earning the old rate after policy rates change.
+Now pay 3% on a digital balance of £1,000 in place of the notes. With the same asset and costs, net income is £5. At 5% it is minus £15. This negative seigniorage can [leave a central bank recording accounting losses](what-happens-when-a-currency-fails.md#illiquidity-and-insolvency) and reduce transfers to the treasury. The [European Central Bank explains the income from issuing money](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/seigniorage.en.html), and the [Bank of England describes how production costs are deducted](https://www.bankofengland.co.uk/bank-insights/2026/the-promise-to-pay-what-backs-banknotes). The illustration holds yields and expenses fixed. Long-term assets may continue earning the old rate after policy rates change.
 
 An issuer buying goods directly obtains resources now. Counting both those goods and income on an asset it could have bought instead counts the same opportunity twice.
 
-## How can money leave circulation?
+## Withdrawing money
 
 - Repaying principal on [a loan still held by the deposit-creating bank](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md) cancels deposits. A default reduces bank capital and leaves the deposit with whoever received it. Paying a non-bank lender moves a deposit.
 - When the central bank sells a bond to a household paying from a deposit, both deposits and reserves fall. A bank buying the bond with its own reserves leaves customer deposits unchanged.
 - Redemption can replace a token with a deposit of equal value. Transferring units to the treasury changes who holds them. Retirement reduces the stock.
 
-Grants have no repayment date. Withdrawing money later requires an asset sale, a payment due or an explicit rule. Recipients may already have [used the grant to repay a deposit-creating bank](../choosing-a-monetary-system/should-everyone-receive-a-dividend.md#should-the-issuer-pay-everyone-when-more-money-is-wanted).
+Grants have no repayment date. Withdrawing money later requires an asset sale, a payment due or an explicit rule. Recipients may already have [used the grant to repay a deposit-creating bank](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply).
 
-## Which operations change a fully backed currency?
+## Fully backed currencies
 
 Count each unit once. A customer moves £100 of currency to a wallet provider and receives a £100 spendable balance. The provider holds the £100 for that customer. Counting both entries would suggest a £100 expansion when spending power has stayed the same.
 
@@ -69,7 +69,7 @@ Count each unit once. A customer moves £100 of currency to a wallet provider an
 
 Record money in the hands of households, firms, lenders and the treasury separately. A temporary shortage at the bank can call for a transfer or short advance. A sustained increase in desired balances across the economy can warrant [additional issue](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) even when borrowers want no new loans.
 
-## When is a direct payment preferable?
+## Direct payments and lending
 
 Where creditworthy firms need temporary finance, a loan can reach them and unwind as they repay. Where a market has stopped trading, an asset purchase can restore a route to cash. Where unwanted debt already weighs on households and suppliers have spare capacity, a grant may reach buyers a further loan would miss. If only some households lack access and others can easily pay, compare [a transfer of existing money](../the-distribution-of-purchasing-power/who-can-afford-the-available-bread.md) first.
 

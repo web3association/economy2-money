@@ -2,13 +2,9 @@
 description: "How dividing the work can save time and change who sets the terms of trade."
 ---
 
-# From self-sufficiency to specialisation
+# Specialisation and exchange
 
-Dividing the work can save time. It also makes people depend on one another to deliver goods and pay on time.
-
-Suppose a farmer delivers grain to a wholesaler. A week later the tractor breaks down. A mechanic has the part, but the farmer needs the proceeds of the grain sale to pay for it. By the time the wholesaler pays, the ground is too wet to sow.
-
-A village is **self-sufficient** in food if it grows all it needs. Individual households may still depend on a few farmers, and those farmers on a distant supplier of spare parts.
+**Self-sufficiency** means producing everything needed for a particular purpose. A village may grow all its own food while individual households depend on one another.
 
 The **division of labour** describes who does which tasks. **Specialisation** means concentrating on fewer of them. Practice, less time switching tasks and better equipment can all raise output. Dividing work can save time even before anyone gets better at it.
 
@@ -29,7 +25,7 @@ Growing two sacks costs the first household four hours, enough to sharpen four t
 
 The first household offers two sacks to have five tools sharpened. Five lies between four and six, so both gain. The first household saves an hour and the second saves two.
 
-## Who gains?
+## Sharing the gains
 
 Total work falls from 31 hours to 28. Giving every job to the faster household would take only 18 hours, but double its workload. It would need another reason to agree.
 
@@ -41,13 +37,6 @@ The first household has more bargaining power if it can still sharpen its own to
 
 Households can divide work without keeping accounts. A village can [share a workshop](../alternative-systems-of-exchange/sharing-gifts-and-direct-provision.md) and give urgent repairs priority. A dispatcher can combine trips, while farmers may know best which repairs can wait. Someone must maintain the equipment, resolve competing claims and correct mistakes.
 
-Money lets the farmer sell grain to a wholesaler and pay a mechanic who has no use for grain. But the farmer needs the part before sowing. What could get the tractor working in time?
+A farmer can sell grain to a wholesaler and use the proceeds to pay a mechanic who has no use for grain. If the tractor breaks down before the money arrives, the farmer could miss the sowing season.
 
-| What happened | What could help | Who takes on a cost or risk |
-| --- | --- | --- |
-| The wholesaler can pay but pays late | Payment on delivery or [enforcing a firm deadline](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md) | The wholesaler needs funds earlier |
-| Payment falls due after the last chance to sow | The mechanic accepts later payment or a lender extends [credit](what-makes-exchange-possible.md) | The mechanic or lender risks non-payment |
-| The wholesaler has failed | Credit insurance or a shared reserve of parts | Contributors fund the protection and agree who qualifies |
-| Two farmers need the last available part | A spare machine or a rule giving the more urgent repair priority | Someone pays for spare capacity or waits longer |
-
-If no one has the part, faster payment cannot supply it. Keeping spares can save a harvest, especially when several mechanics rely on the same supplier.
+An [enforceable payment date](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md) helps if the buyer pays late. If the invoice falls due after sowing, someone has to [advance the money or wait for payment](../alternative-systems-of-exchange/trade-credit-and-transferable-promises.md). Where no spare part exists, only another way of doing the work or a change in supply can save the crop.

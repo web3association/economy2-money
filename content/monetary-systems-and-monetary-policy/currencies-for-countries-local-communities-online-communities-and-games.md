@@ -2,9 +2,9 @@
 description: "How the obligations people cannot avoid change the case for introducing a currency and the terms on which they should be able to leave."
 ---
 
-# Currencies for countries, local communities, online communities and games
+# National, local and online currencies
 
-The usefulness of 500 units depends on the bills they must cover. A worker facing rent, a shop paying local suppliers and a player buying game items have different reasons to accept a currency.
+A currency is useful to the extent that it can settle the holder's bills. A country, a trading group and a game have different powers to create demand for their units.
 
 ## A country paying wages
 
@@ -14,22 +14,9 @@ Where benefits and rent require the unit, people have little choice. Protect old
 
 ## A voluntary trading scheme
 
-Suppose one local unit can be redeemed for £1 less a 1% fee. A shop has just taken 500 units and expects to pay a local supplier in a month. Assume a simple 1% annual charge on the original amount, no interest on national currency and no exchange risk.
-
-| Use of the 500 units | Equivalent cost in national currency | Remaining value |
-| --- | ---: | ---: |
-| Redeem immediately | 500 × 1% = £5 | £495 |
-| Keep a month and spend locally at face value | 500 × 1% ÷ 12 ≈ £0.42 | £499.58 |
-| Keep a month then redeem | About £0.4167 plus 1% of the remaining £499.5833 | £494.59 |
-| Keep a year and spend locally at face value | £5 | £495 |
-
-After a month the shop needs 0.42 extra units to pay a 500-unit bill. A local premium above £4.58 erases the saving over immediate redemption.
-
-For a £300 outside bill today it must sell at least 303.04 units at 99p, rounding units up to hundredths. A dealer takes on the holding cost. Redemption by the issuer draws on reserves. Check [whether the dealer can still settle when many wallets act together](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md).
+A shop can redeem 500 local units at 99p each for £495. Spending them with a local supplier at face value saves £5 before any holding cost or local price premium. If the shop needs national currency for rent, its ability to [redeem promptly](stablecoins-backing-and-redemption.md) may matter more.
 
 The [Bank of England's 2013 account of UK local vouchers](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2013/banknotes-local-currencies-and-central-bank-objectives.pdf#page=6) described retailer redemption fees of 3% in Bristol and 5% in Stroud, with restrictions on who could redeem. Those terms make the choice real. They tell us little about how much additional trade occurred. Compare completed orders, outside purchases displaced, supplier prices and the number of businesses willing to accept the next sale without a subsidy.
-
-[Research on the introduction of Bitcoin and the Chivo wallet in El Salvador](https://www.nber.org/papers/w29968) combined a representative survey with transaction data. Even with incentives to download the wallet, the researchers found use was limited, concentrated and declining in the period studied. The wallet could also transfer dollars. The case illustrates the distance between registration and habitual use. A national launch cannot tell us how a small group of regular suppliers would behave.
 
 If scarce working money prevents trade among people who already want one another's output, try [mutual credit](../alternative-systems-of-exchange/mutual-credit.md) or [pooling commitments to supply goods](../alternative-systems-of-exchange/commitment-pooling.md). Neither requires someone to deposit £500 first. Both need rules for members who fail to deliver. If the purpose is to support local shops, compare a straightforward purchasing agreement or discount before adding a currency.
 
@@ -45,11 +32,11 @@ Issuing 10,000 credits for tasks and cancelling 8,000 on purchases adds 2,000 to
 
 Seasonal scores can expire to keep a game challenging. Where people earn income, a reset can erase pay. Separate purchased rights from scores, clarify what survives closure and fund redemption. Conversion can also raise questions about tax and financial regulation.
 
-## What if the same person belongs to all four?
+## Overlapping memberships
 
-A designer earning several currencies still needs rent money on time. A state accepting tokens for tax gains exposure to their price and reliability too. [Compare dependence on one issuer with the cost of several currencies](network-coins-tokens-and-programmable-money.md#could-there-be-one-token-or-thousands).
+A designer earning several currencies still needs rent money on time. A state accepting tokens for tax gains exposure to their price and reliability too. [Compare dependence on one issuer with the cost of several currencies](network-coins-tokens-and-programmable-money.md#interchangeable-claims).
 
-## Who decides and who can leave?
+## Decision rights and exit
 
 A town might give each resident a vote. A trading association may include non-resident suppliers, while an online project must decide how a new contributor qualifies. A small group can dominate a lightly attended ballot. Publish proposed changes, give adequate time to redeem on the old terms and test whether reserves cover everyone entitled to leave together.
 

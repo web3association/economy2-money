@@ -2,7 +2,7 @@
 description: "How to distinguish a shortage of ready money from insolvency, allocate losses and keep payments working."
 ---
 
-# Why banks fail and who bears the losses
+# Bank failures and the allocation of losses
 
 **Liquidity** is the ability to pay on time. **Solvency** means assets are worth enough to cover liabilities. A solvent bank can run out of ready money. An insolvent bank may still be able to pay the first customers who leave. A bank can also breach [capital requirements](what-limits-money-creation-and-lending.md) while its equity is positive.
 
@@ -26,7 +26,7 @@ Start again. A £700 loss reduces the value of the loans to £4,100. Including t
 
 Paying out the reserves reduces assets and liabilities equally. Borrowing adds equal amounts to both. Neither closes the gap. New equity of £200 would restore net worth to zero. Restoring the original £500 cushion takes £700.
 
-## Who bears the remaining £200?
+## The order of losses
 
 Assume assets realise £4,300 after costs. The table compares illustrative rules for allocating losses.
 
@@ -54,6 +54,6 @@ Rising rates make existing fixed-rate securities less valuable because new ones 
 
 Other institutions can suffer direct losses on claims against a failed bank. Forced sales can depress the value of similar assets and collateral. Concern about common exposures can prompt depositors and short-term lenders to withdraw elsewhere.
 
-## Which protection fits?
+## Protection for different failures
 
 Test access to emergency funds against a run, capital against losses and payment arrangements against an interruption. [Full backing](../monetary-systems-and-monetary-policy/full-reserve-banking-and-sovereign-money.md) with separate, accessible central bank money can protect payment accounts from loan losses. Operational failures remain possible. Loans still need funding, and a new lender promising instant withdrawals against long loans can recreate the risk. Compare [insured bank deposits](../monetary-systems-and-monetary-policy/protecting-everyday-payment-balances.md) on the same terms.

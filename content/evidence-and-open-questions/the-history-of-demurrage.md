@@ -6,9 +6,7 @@ description: "Why people proposed a cost for waiting, how communities collected 
 
 A stamp on the back of a note can mean two opposite things. With a date on the stamp space, you might pay to keep the note another week. With a blank space for each sale, you might pay only when you spend it. Both arrangements raised funds. Only the first made waiting expensive.
 
-That difference runs through a century of experiments with demurrage, a charge for holding money over time. A second distinction matters just as much. A community can create a new means of payment, put people to work and accept the notes back without charging holders anything. To understand what the charge contributed we need to reconstruct what else the community did.
-
-## Was medieval recoinage an early form of demurrage?
+## Medieval recoinage
 
 In much of central, northern and eastern Europe between about 1000 and 1300, rulers [periodically declared local coins invalid](https://www.ifn.se/media/3hmbs0fi/wp973.pdf#page=7) and exchanged them for new ones. The fee could be four old coins for three new, and in some places the exchange came every year or even twice a year. As with stamped money, people who had spent their coins before the date avoided the cost.
 
@@ -56,7 +54,7 @@ Electronic accounts work differently. In [an interview for a 2020 student paper]
 
 The [Kenyan Sarafu ledger](https://pmc.ncbi.nlm.nih.gov/articles/PMC9298170/) records more than 400,000 transactions among over 40,000 regular accounts from January 2020 to June 2021. A trial of a weekly deduction in November 2020 preceded a regular monthly rule in February 2021. [Circles](https://docs.aboutcircles.com/overview/how-it-works/personal-currency) combines personal issuance with an annual reduction in balances. [A study of the project](https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2024.1362939/full) reports that the worldwide network grew to over 100,000 people after its October 2020 launch. That figure tells us little about how many could spend their receipts on everyday purchases in a particular town. In each case the route by which people first obtain units is central to understanding their response.
 
-## Why digital ledgers change the picture
+## Digital collection and avoidance
 
 A ledger can calculate a charge without asking the holder to buy a stamp. A deduction from a declining balance also compounds. Twelve monthly deductions of 2% leave 100 × 0.98¹², about 78.47, from an untouched 100. Twelve separate stamps costing two on a note that stays at 100 cost 24. Charging every transfer or cancelling an entire balance on a deadline creates different incentives again.
 

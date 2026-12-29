@@ -24,7 +24,7 @@ After each payment, subtract A's receipts so far from its payments so far. The l
 
 Reordering saves A £80 of opening funds. [Netting](../alternative-systems-of-exchange/clearing-obligations-between-participants.md) then cuts the value transferred by £160 without saving further opening funds. None of these transfers changes total reserves.
 
-## Who funds the wait?
+## Funding payments before settlement
 
 The banks can alternate only if they have instructions from both sides in time. Delaying payment can hold up a delivery. If each bank waits for the other, both can stall. An interbank loan or secured central bank credit repayable that day can keep payments moving.
 

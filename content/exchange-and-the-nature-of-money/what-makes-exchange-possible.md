@@ -2,9 +2,7 @@
 description: "How people can trade when their needs, quantities or delivery dates differ."
 ---
 
-# What makes exchange possible?
-
-When a direct swap is impossible, people can pass goods on, agree a three-way exchange or accept a promise of later delivery.
+# The conditions for exchange
 
 **Barter** is the direct exchange of goods or services for one another. For a simple swap, each person must want what the other offers on terms both accept. Economists call this a **double coincidence of wants**.
 
@@ -22,7 +20,7 @@ In the first arrangement, the eggs serve as a **medium of exchange** because Ali
 
 A list of available offers helps people find a three-way match. It must track expired and accepted offers and cannot guarantee delivery.
 
-## Who bears the risk of delay?
+## Credit and the risk of delay
 
 **Credit** means supplying something now in return for a promise of payment or delivery later. Suppose Charlie's eggs will be ready on Friday. Alice gives Charlie the apples today and Bob gives Alice the milk before it spoils.
 
@@ -31,7 +29,7 @@ If Charlie delivers only two eggs on Friday, who has to find the other two?
 - If Charlie promised Alice four eggs and she promised Bob four, Alice must make up the shortfall. Charlie still owes her two.
 - If Bob accepted Charlie's promise of four eggs in full settlement, Charlie owes Bob the other two. Bob bears the risk unless Alice guaranteed delivery.
 
-[Splitting the delivery or finding a guarantor](../alternative-systems-of-exchange/barter-and-delayed-exchange.md#what-has-delay-added) can reduce Bob's risk. A guarantor exposed to the same shortage may fail too.
+[Splitting the delivery or finding a guarantor](../alternative-systems-of-exchange/barter-and-delayed-exchange.md#credit-in-goods) can reduce Bob's risk. A guarantor exposed to the same shortage may fail too.
 
 Agree on quality, quantity, deadlines and who decides disputes. Repeat business rewards reliability. Credit limits, deposits or a third party releasing payment on delivery can reduce losses.
 

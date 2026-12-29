@@ -8,7 +8,7 @@ description: "How people can exchange promises of future goods and services, who
 
 A credit balance can buy from any willing seller. A **voucher** entitles its holder to a particular delivery from a named supplier. In the [Grassroots Economics account of commitment pooling](https://docs.grassecon.org/edu/faq/), contributing the first vouchers is called *seeding* the pool.
 
-## Follow three vouchers
+## Exchanging vouchers
 
 Take the same three people as in [mutual credit](mutual-credit.md). Maya can repair Bob's oven now. She wants flour, but Asha, the miller, may arrive only after Maya has gone. Each voucher specifies the work or goods, the date and what the supplier will cover.
 
@@ -34,7 +34,7 @@ Each person starts with their own voucher. Maya contributes hers without a guara
 
 The pool still holds Asha's flour voucher. If the rules allow the group to assign it to Maya, all three promises can be fulfilled on delivery. If the rules require another swap, someone must offer a new commitment, which will itself remain outstanding. Seeding a pool need not give Maya any right to withdraw from it.
 
-## What counts as repayment?
+## Delivery and repayment
 
 On [redemption](https://docs.grassecon.org/edu/faq/) the holder returns the voucher to its issuer in exchange for delivery. Once she has done the repair, Maya can commit another hour. Reissuing the voucher before she finishes could promise the same hour twice. The [training exercises](https://docs.grassecon.org/edu/training/) illustrate this with paper slips.
 
@@ -42,21 +42,13 @@ There can also be an obligation attached to the act of taking something out of a
 
 If delivering the bread settles Bob's advance, charging him again counts the same debt twice. If nobody takes the voucher, the terms must specify whether the pool accepts bread, finds a recipient or requires another asset.
 
-## Could the same three people manage without a pool?
+## Transferable promises and mutual credit
 
-If everyone can agree today, arrange the three deliveries directly. If Asha arrives later, compare what Maya receives for her work.
-
-| Arrangement | What does Maya get? | What if Bob cannot bake? |
-| --- | --- | --- |
-| A [transferable promise](trade-credit-and-transferable-promises.md) | Bob's bread voucher, which she can swap with Asha for flour. | Whoever holds the bread voucher has to pursue Bob. |
-| A pool promising Maya the remaining voucher | The pool can make the swap while she is away. If no one wants the bread, it returns that voucher before collection. | The holder relies on the remedy agreed with the pool. |
-| [Mutual credit](mutual-credit.md) | A balance spendable with any willing member, with no right to a particular sack of flour. | The group's rules decide who covers his debit. |
-
-Transferability lets Bob start before Asha arrives. Pooling lets someone else find and complete the swap. A shared list of offers with standing instructions might do that more cheaply. Compare like contributions, including any time Maya donates.
+A transferable bread voucher lets Maya trade with Asha later. A pool can complete that trade while Maya is away. A list of offers with standing instructions may do the same job more cheaply. A [mutual credit](mutual-credit.md) balance gives Maya spending power with willing members without guaranteeing any particular goods.
 
 Maya could also accept payment after Bob sells the bread. [Clearing](clearing-obligations-between-participants.md) might settle the resulting invoice if the firms already owe one another money. Ordinary payment works if Bob has cash or affordable credit.
 
-## When the pool fills with the wrong things
+## Unwanted commitments
 
 Ten bread vouchers cannot produce a second repair appointment. The group could prioritise need, draw lots, change prices or recruit another mechanic. Its rules on prices and quantities interact.
 
@@ -69,22 +61,13 @@ Ten bread vouchers cannot produce a second repair appointment. The group could p
 
 Raising the price can reduce access. Lifting the limit can leave mechanics with unwanted bread. At fixed prices people may take reliable offers first and deposit promises that are expensive to redeem. Reviewing issuers and prices takes work and creates disputes over value.
 
-## How much bread does Bob still owe?
+## Limits on outstanding promises
 
-Bob can bake 20 extra loaves by Friday. The pool can hold two of his ten-loaf vouchers at once. Its customers may collect the bread later.
+A limit on the pool's stock of vouchers leaves a gap. Once two vouchers for ten loaves each pass to customers, Bob could deposit two more. He would owe 40 loaves even if he could bake only 20.
 
-| Event | Loaves promised to the pool | Loaves promised to customers | Loaves Bob still owes |
-| --- | ---: | ---: | ---: |
-| Bob places two vouchers | 20 | 0 | 20 |
-| Two customers take them | 0 | 20 | 20 |
-| Bob places two more | 20 | 20 | 40 |
-| Bob delivers 20 loaves to the first customers on Friday | 20 | 0 | 20 overdue |
+Count every commitment until delivery or release, whoever holds it. Numbered vouchers returned on delivery can enforce a limit within one pool. For other sales, reserve separate slots or check a shared schedule without publishing customers' identities.
 
-The pool never exceeded its limit. Bob promised twice his capacity. Count each commitment once until delivery or release, whoever currently holds it. Track any separate loan too.
-
-Two numbered vouchers, returned on delivery, can enforce the limit within one pool. If Bob also sells directly or through other pools, reserve separate slots or check the same schedule without publishing customers' identities. A £30 part from an outside supplier still requires an acceptable payment. If the pool advances cash, agree who covers a shortfall.
-
-## Who bears a failure?
+## Sharing losses
 
 If Maya performs the repair and the oven breaks down again, Bob may be unable to supply the bread. Asha could be left with an unusable claim while someone else holds her flour voucher. Cancelling her promise unilaterally would transfer the loss to that holder.
 
@@ -92,7 +75,7 @@ A new date, substitute bread, a guarantee or a limited reserve can protect the h
 
 Publish admission rules, valuations, overdue deliveries and reasons for changing limits. Members should be able to challenge records, appeal a refusal and replace those in charge without revealing everyone's trading history.
 
-## Did useful exchange increase?
+## Measuring additional trade
 
 An [earlier randomised study in Nairobi](https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2021.739751/full) found higher spending within Sarafu among recipients of three transfers after two months. The transfers came with reminders to check balances. The study could not isolate the effect of pooling or show how much spending replaced purchases elsewhere.
 

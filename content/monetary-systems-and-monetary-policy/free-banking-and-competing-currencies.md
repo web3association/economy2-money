@@ -22,7 +22,7 @@ A mill borrows 100 crowns from North Bank. North starts with 30 crowns of settle
 
 North has ten left in the first case. In the second it needs 70 more, forcing it to borrow, attract deposits, sell assets or negotiate a delay. The cost of [settling with another bank](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md) constrains lending.
 
-## What if all banks expand?
+## Expansion across banks
 
 In the third case North retains 20. Banks have lent 190 between them with little net settlement. Both could be lending against the same rising land prices.
 
@@ -30,7 +30,7 @@ Redemption and unpredictable withdrawals still require reserves. A clearing asso
 
 A study of [US free bank notes in the nineteenth century](https://www.minneapolisfed.org/research/staff-reports/explaining-the-demand-for-free-bank-notes) found that notes in New York, Wisconsin and Indiana circulated at face value while weak backing in Minnesota went with substantial discounts. Buyers could value promises differently. Some places managed a common price despite competing issuers.
 
-Advocates also point to Scotland before 1845 and Canada before its central bank opened in 1935. [Vera Smith's history of Scottish banking](https://www.econlib.org/library/LFBooks/SmithV/smvRCB.html?chapter_num=6) describes banks clearing each other's notes twice a week and only one serious failure before 1826. In Canada, competing private banks issued notes convertible into gold, and [none failed in the early 1930s while a third of US banks did](https://www.bankofcanada.ca/wp-content/uploads/2010/06/redish.pdf#page=3). Both cases need qualifying. Shareholders in most Scottish banks were liable without limit for their bank's debts. Canada also had a public backstop: from 1914 its [Finance Act](https://www.thecanadianencyclopedia.ca/en/article/finance-act) allowed the government to lend to banks at their request. None of these episodes offers a clean test of removing all public rules and backstops.
+Advocates also point to Scotland before 1845 and Canada before its central bank opened in 1935. [Vera Smith's history of Scottish banking](https://www.econlib.org/library/LFBooks/SmithV/smvRCB.html?chapter_num=6) describes banks clearing each other's notes twice a week and only one serious failure before 1826. In Canada, competing private banks issued notes convertible into gold, and [none failed in the early 1930s while a third of US banks did](https://www.bankofcanada.ca/wp-content/uploads/2010/06/redish.pdf#page=3). Both cases need qualifying. Shareholders in most Scottish banks were liable without limit for their bank's debts. In Canada, from 1914 the [Finance Act](https://www.thecanadianencyclopedia.ca/en/article/finance-act) allowed the government to lend to banks at their request. None of these episodes offers a clean test of removing all public rules and backstops.
 
 ## Competing units
 
@@ -40,7 +40,7 @@ A loaf costs two blue units at £1 each or three green units at 60p each. With a
 
 A wallet can compare offers, but whoever ranks issuers and routes conversions may control access. Existing debts may still require the old currency for years.
 
-## Who can actually leave?
+## The practical cost of switching
 
 Competition constrains a provider most effectively when customers can see the consequences before accepting a promise, transfer small balances cheaply and keep receiving wages and paying bills elsewhere. The regulator should require a test transaction through an independent provider, a published exchange quote for the entire balance and a route to recover disputed funds. It should check the same things during a run.
 

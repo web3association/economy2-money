@@ -22,7 +22,7 @@ First published in 1931. The linked fourth edition (1979) includes [two formulat
 
 [**Independent Review of RTGS Outage on 20 October 2014**](https://www.bankofengland.co.uk/-/media/boe/files/report/2015/independent-review-of-rtgs-outage-on-20-october-2014.pdf#page=6) **(2015), Deloitte**
 
-Compare the settlement record with a survey of conveyancers in paragraphs 11–13 and 19–20. All submitted payments settled that day, yet some respondents reported delayed house purchases. The survey cannot establish how common delays were across all buyers. [Test a second way to pay](../evidence-and-open-questions/monetary-reform-and-the-security-of-payments.md#did-payments-finish-on-time) against the deadline the customer faces.
+Compare the settlement record with a survey of conveyancers in paragraphs 11–13 and 19–20. All submitted payments settled that day, yet some respondents reported delayed house purchases. The survey cannot establish how common delays were across all buyers. [Test a second way to pay](../evidence-and-open-questions/monetary-reform-and-the-security-of-payments.md#settlement-and-access) against the deadline the customer faces.
 
 ## Alternative systems of exchange
 
@@ -104,7 +104,24 @@ Bank of England Staff Working Paper 845. Compare the variation in these estimate
 
 [**The Optimum Quantity of Money**](https://www.routledge.com/The-Optimum-Quantity-of-Money/Friedman/p/book/9781412804776) **(1969), Milton Friedman**
 
-Friedman asks how much people should pay for keeping an extra unit available when supplying it costs very little. [The comparison with Keynes and Gesell](../saving-liquidity-and-interest/why-do-people-hold-money.md#should-ready-money-be-cheaper-to-hold) turns on what liquidity saves the holder and what it costs others. The link is to a later edition.
+Friedman asks how much people should pay for keeping an extra unit available when supplying it costs very little. [The comparison with Keynes and Gesell](../saving-liquidity-and-interest/why-do-people-hold-money.md#the-cost-of-providing-liquidity) turns on what liquidity saves the holder and what it costs others. The link is to a later edition.
+
+## Low-risk investment returns
+
+[**Financial Stability Report, December 2025**](https://www.bankofengland.co.uk/financial-stability-report/2025/december-2025), **Bank of England**
+Table 5.C and Chart 5.2 compare modelled credit losses and show how they change as house prices fall. Compare the portfolio with the [recovery on one small mortgage](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md#a-small-loan-against-an-insured-home).
+
+[**National balance sheet estimates for the UK, 2026**](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/nationalbalancesheet/2026), **Office for National Statistics**
+Sections 2 and 4 distinguish national from household net worth. Compare them with [returns after costs](../demurrage/where-can-people-earn-a-low-risk-return-today.md) over the same period.
+
+[**DeFi leverage (2024)**](https://www.bis.org/publications/working-paper-1171-defi-leverage), **BIS Working Papers**
+Uses lending transactions to study leverage and proximity to liquidation. Read alongside [the combined position of a staker and borrower](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md#staking-and-lending-together). A position approaching liquidation can recover before a sale.
+
+[**Secured Overnight Financing Rate**](https://fred.stlouisfed.org/data/SOFR), **Federal Reserve Bank of New York**
+The daily series shows how much the terms of [secured overnight borrowing](../demurrage/where-can-people-earn-a-low-risk-return-today.md#secured-markets-and-delegated-staking) can change between renewals.
+
+[**Quarterly report for June 2026**](https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm), **Grayscale Ethereum Staking Mini ETF**
+The statement of operations and note 8 separate staking income, expenses and the change in the value of the investment. Compare [the return on the coins and the return in dollars](../demurrage/where-can-people-earn-a-low-risk-return-today.md#secured-markets-and-delegated-staking).
 
 ## Prices and debt
 
@@ -118,7 +135,7 @@ Year-end loans and debt securities by sector. Compare with [household debt servi
 
 [**About gilts**](https://www.dmo.gov.uk/responsibilities/gilt-market/about-gilts/) **UK Debt Management Office**
 
-Explains how the Retail Prices Index affects interest and repayment on index-linked gilts and how the lag depends on the issue date. Compare [the return an owner can lock in today](../demurrage/where-can-people-earn-a-low-risk-return-today.md) with the [bill a saver needs to meet](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md#what-will-alice-need-to-buy-in-five-years).
+Explains how the Retail Prices Index affects interest and repayment on index-linked gilts and how the lag depends on the issue date. Compare [the return an owner can lock in today](../demurrage/where-can-people-earn-a-low-risk-return-today.md#returns-supported-by-public-policy) with the [bill a saver needs to meet](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md#matching-an-asset-to-a-future-bill).
 
 [**Household Costs Indices for UK household groups, July to September 2026**](https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/householdcostsindicesforukhouseholdgroups/julytoseptember2026) **(2026), Office for National Statistics**
 
@@ -182,7 +199,7 @@ Tests a version of full-reserve banking in a model of the US economy. Changing t
 
 [**Two per cent inflation target**](https://www.ecb.europa.eu/mopo/strategy/pricestab/html/index.en.html), **European Central Bank**
 
-Explains why room to cut rates, difficulties in reducing money wages and differences within a currency union can favour a positive inflation margin. [Compare these arguments under demurrage](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#why-pair-demurrage-with-stable-or-gently-falling-prices) where the cost of keeping a balance changes but existing debts remain due.
+Explains why room to cut rates, difficulties in reducing money wages and differences within a currency union can favour a positive inflation margin. [Compare these arguments under demurrage](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#price-stability-and-flexibility) where the cost of keeping a balance changes but existing debts remain due.
 
 [**Monetary Policy Framework Renewal**](https://www.bankofcanada.ca/wp-content/uploads/2021/12/Monetary-Policy-Framework-Renewal-December-2021.pdf#page=36) **(2021), Bank of Canada**
 
@@ -208,11 +225,11 @@ The authors find that small contractors paid sooner expanded employment while ot
 
 [**Longitudinal Small Business Survey 2025, SME employers**](https://www.gov.uk/government/statistics/small-business-survey-2025-businesses-with-employees/longitudinal-small-business-survey-2025-sme-employers-businesses-with-1-to-249-employees) **(2026), UK Government**
 
-Section 6.5 gives the proportion of employers offering trade credit and the share of that group reporting [late payment as a problem](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md#how-common-is-late-payment). The survey counts businesses, so it cannot tell us how many individual orders were lost.
+Section 6.5 gives the proportion of employers offering trade credit and the share of that group reporting [late payment as a problem](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md#evidence-on-credit-and-prompt-payment). The survey counts businesses, so it cannot tell us how many individual orders were lost.
 
 [**Late Payments Research**](https://assets.publishing.service.gov.uk/media/66eb01e7ba4b4b3f945016c8/late-payments-research-understanding-variations-in-payment-performance-and-practices-across-business-sectors-and-sizes.pdf#page=28) **(2024), Matt Barnes, Alex Pearson, Sarah Howell and Joe Gooding**
 
-Figure 3.7 records what businesses thought caused payment delays and long terms in their sector. Compare a buyer waiting to be paid with one who can [choose when to pay](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md#is-the-problem-a-broken-promise-or-an-agreed-delay).
+Figure 3.7 records what businesses thought caused payment delays and long terms in their sector. Compare a buyer waiting to be paid with one who can [choose when to pay](../demurrage/other-ways-to-improve-peoples-ability-to-wait.md#payment-dates-and-finance).
 
 [**Negative Nominal Interest Rates: Three Ways to Overcome the Zero Lower Bound**](https://www.nber.org/papers/w15118) **(2009), Willem Buiter**
 
@@ -232,13 +249,13 @@ Uses Swedish lending rates to show how policy cuts lost much of their effect on 
 
 [**The Rate of Return on Everything, 1870–2015**](https://fraser.stlouisfed.org/files/docs/historical/frbsf/workingpapers/frbsf_wp2017-25.pdf) **(2017), Òscar Jordà, Katharina Knoll, Dmitry Kuvshinov, Moritz Schularick and Alan M. Taylor**
 
-Compares returns on bills, bonds, shares and housing with growth across advanced economies. Safe returns were below growth on average but above it for long periods. Use it with [the test of who gains today](../demurrage/where-can-people-earn-a-low-risk-return-today.md). It does not measure what any owner kept after tax and spending.
+Compares returns on bills, bonds, shares and housing with growth across advanced economies. Safe returns were below growth on average but above it for long periods. Use it with [the test of who gains today](../demurrage/where-can-people-earn-a-low-risk-return-today.md#persistence-and-the-case-for-a-charge). It does not measure what any owner kept after tax and spending.
 
 ## Demurrage in practice
 
 [**The Bracteate as Economic Idea and Monetary Instrument**](https://www.ifn.se/media/3hmbs0fi/wp973.pdf) **(2013), Roger Svensson**
 
-Explains how medieval rulers withdrew coins and charged for replacing them, how people avoided the fee and why the practice ended. It provides [a much older case of a recurring charge on money](../evidence-and-open-questions/the-history-of-demurrage.md#was-medieval-recoinage-an-early-form-of-demurrage).
+Explains how medieval rulers withdrew coins and charged for replacing them, how people avoided the fee and why the practice ended. It provides [a much older case of a recurring charge on money](../evidence-and-open-questions/the-history-of-demurrage.md#medieval-recoinage).
 
 [**Stamp Scrip**](https://userpage.fu-berlin.de/~roehrigw/fisher/) **(1933), Irving Fisher**
 
@@ -250,15 +267,15 @@ Sceptical reassessment of Wörgl's 1932–33 stamped-scrip scheme, arguing that 
 
 [**On Velocity in Several Complementary Currencies**](https://www.ijccr.net/article/view/9192) **(2015), Josep Lluís De La Rosa and James Stodder**
 
-Compare the turnover and stock in [tables 2 and 3](https://www.ijccr.net/article/download/9192/8942/25166#page=10) with [the calculation for four currencies](../evidence-and-open-questions/what-have-experiments-with-demurrage-achieved.md#how-fast-did-regional-currencies-circulate). The listed figures for Palmas give a different ratio from the reported estimate.
+Compare the turnover and stock in [tables 2 and 3](https://www.ijccr.net/article/download/9192/8942/25166#page=10) with [the calculation for four currencies](../evidence-and-open-questions/what-have-experiments-with-demurrage-achieved.md#public-spending-and-regional-turnover). The listed figures for Palmas give a different ratio from the reported estimate.
 
 [**Sarafu Community Inclusion Currency 2020–2021**](https://pmc.ncbi.nlm.nih.gov/articles/PMC9298170/) **(2022), Carolina E. S. Mattsson, Teodoro Criscione and William O. Ruddick**
 
-Documents Kenya's mobile-phone community currency and [the operations recorded on the ledger](../evidence-and-open-questions/what-have-experiments-with-demurrage-achieved.md#which-sarafu-operation-are-we-measuring). A weekly test of 0.5% in November 2020 preceded the monthly 2% rule in February 2021. Read alongside [Mattsson, Luedtke and Takes (2023)](https://allisonluedtke.github.io/wobsite/VelocityofMoneyAug2023.pdf) on static balances and the October 2020 balance removal, [Criscione (2024)](https://arxiv.org/abs/2409.13674) on suspected fee avoidance and Grassroots Economics' later move to [commitment pooling](../alternative-systems-of-exchange/commitment-pooling.md).
+Documents Kenya's mobile-phone community currency and [the operations recorded on the ledger](../evidence-and-open-questions/what-have-experiments-with-demurrage-achieved.md#dormant-balances-and-repeated-charges-in-kenya). A weekly test of 0.5% in November 2020 preceded the monthly 2% rule in February 2021. Read alongside [Mattsson, Luedtke and Takes (2023)](https://allisonluedtke.github.io/wobsite/VelocityofMoneyAug2023.pdf) on static balances and the October 2020 balance removal, [Criscione (2024)](https://arxiv.org/abs/2409.13674) on suspected fee avoidance and Grassroots Economics' later move to [commitment pooling](../alternative-systems-of-exchange/commitment-pooling.md).
 
 [**Universal basic income on blockchain: the case of Circles UBI**](https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2024.1362939/full) **(2024), Vangelis Papadimitropoulos and Giannis Perperidis**
 
-Reviews [Circles](https://docs.aboutcircles.com/), a live blockchain currency whose balances fall by 7% a year, and the end of its Berlin pilot. Most participating businesses exchanged about 90% of the coins they received for euros, which makes it useful evidence on whether people keep a charged digital currency when they can switch. Read alongside [Longo and others (2025)](https://arxiv.org/abs/2504.02714), a survey of 25 participants, one of whose authors co-wrote a Circles white paper. Circles issues new coins to every member and its charge does not pay a treasury, so it does not test network funding. [What the evidence establishes](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md#what-circles-shows-about-switching) explains what can be learned from it.
+Reviews [Circles](https://docs.aboutcircles.com/), a live blockchain currency whose balances fall by 7% a year, and the end of its Berlin pilot. Most participating businesses exchanged about 90% of the coins they received for euros, which makes it useful evidence on whether people keep a charged digital currency when they can switch. Read alongside [Longo and others (2025)](https://arxiv.org/abs/2504.02714), a survey of 25 participants, one of whose authors co-wrote a Circles white paper. Circles issues new coins to every member and its charge does not pay a treasury, so it does not test network funding. [What the evidence establishes](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md#demurrage-and-the-ability-to-switch) explains what can be learned from it.
 
 [**Freicoin**](https://en.bitcoin.it/wiki/Freicoin) **(2012 launch), Bitcoin Wiki**
 
@@ -268,7 +285,7 @@ A community-maintained account of a currency based on Bitcoin that directs a hol
 
 [**The Labor Market Impacts of Universal and Permanent Cash Transfers**](https://pubs.aeaweb.org/doi/abs/10.1257/pol.20190299) **(2022), Damon Jones and Ioana Marinescu**
 
-Compares Alaska's employment with other US states after the introduction of its annual dividend. Read [how the fund is financed](https://apfc.org/the-fund/fund-structure/) before applying the result to [a newly established fund](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-can-a-wealth-fund-promise).
+Compares Alaska's employment with other US states after the introduction of its annual dividend. Read [how the fund is financed](https://apfc.org/the-fund/fund-structure/) before applying the result to [a newly established fund](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#a-social-wealth-fund).
 
 [**Universal Basic Income: Short-Term Results from a Long-Term Experiment in Kenya**](https://conference.nber.org/conf_papers/f192616.pdf) **(2023), Abhijit Banerjee, Michael Faye, Alan Krueger, Paul Niehaus and Tavneet Suri**
 
@@ -276,19 +293,19 @@ Compares a 12-year promise of monthly payments with two years of payments and a 
 
 [**The Employment Effects of a Guaranteed Income**](https://academic.oup.com/qje/article/141/4/2675/8761769) **(2026), Eva Vivalt and colleagues**
 
-A three-year comparison of monthly payments in two US states. Compare individual hours with employment across a whole state and consider who would finance [a continuing guarantee](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#must-a-universal-payment-cost-more).
+A three-year comparison of monthly payments in two US states. Compare individual hours with employment across a whole state and consider who would finance [a continuing guarantee](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#basic-income-and-a-guaranteed-minimum).
 
 [**Modernising Access to Social Protection**](https://www.oecd.org/en/publications/modernising-access-to-social-protection_af31746d-en/full-report/component-5.html) **(2024), OECD**
 
-Examines why people who qualify for help never receive it. Compare [community and administrative judgements in Indonesia](https://www.povertyactionlab.org/evaluation/effectively-targeting-anti-poverty-programs-indonesia) when assessing [who is missed](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-does-better-targeting-gain-and-risk).
+Examines why people who qualify for help never receive it. Compare [community and administrative judgements in Indonesia](https://www.povertyactionlab.org/evaluation/effectively-targeting-anti-poverty-programs-indonesia) when assessing [who is missed](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#targeting-and-exclusion).
 
 [**Cash, food, or vouchers?**](https://www.sciencedirect.com/science/article/pii/S0304387813001715) **(2014), Melissa Hidrobo and colleagues**
 
-Compares diets under three ways of providing help in Ecuador. Read alongside the [published Mexican study of price effects](https://academic.oup.com/restud/article-abstract/86/1/240/4962153) to distinguish [what households receive from what suppliers can deliver](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#when-is-supplying-the-service-better-than-cash).
+Compares diets under three ways of providing help in Ecuador. Read alongside the [published Mexican study of price effects](https://academic.oup.com/restud/article-abstract/86/1/240/4962153) to distinguish [what households receive from what suppliers can deliver](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#direct-provision).
 
 [**General Equilibrium Effects of (Improving) Public Employment Programs**](https://onlinelibrary.wiley.com/doi/full/10.3982/ECTA18181) **(2023), Karthik Muralidharan, Paul Niehaus and Sandip Sukhtankar**
 
-Follows private wages and employment after a reform in India. Compare the effects of improving [a public job offer](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-would-a-job-guarantee-add) with the income paid directly to its workers.
+Follows private wages and employment after a reform in India. Compare the effects of improving [a public job offer](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#a-job-guarantee) with the income paid directly to its workers.
 
 ## Money, ownership and networks
 
@@ -310,21 +327,21 @@ Proposes a network on which anyone can write smart contracts and create tokens. 
 
 [**Pooled staking**](https://ethereum.org/staking/pools/), **ethereum.org**
 
-Explains how people can participate through a pool and what a token representing their stake can do. [Separate the operator's work from the owner's return](../demurrage/exemptions-thresholds-and-reduced-rates.md#who-bears-the-loss) and check whose funds are at risk.
+Explains how people can participate through a pool and what a token representing their stake can do. [Separate the operator's work from the owner's return](../demurrage/exemptions-thresholds-and-reduced-rates.md#combined-rewards-and-discounts) and check whose funds are at risk.
 
 [**Liquidations**](https://aave.com/help/borrowing/liquidations), **Aave**
 
-Explains when a position can be liquidated and how the debt and collateral change hands. Compare the [value available to repay a lender](../demurrage/exemptions-thresholds-and-reduced-rates.md#who-bears-the-loss) before and after a price fall.
+Explains when a position can be liquidated and how the debt and collateral change hands. Compare the [value available to repay a lender](../demurrage/exemptions-thresholds-and-reduced-rates.md#combined-rewards-and-discounts) before and after a price fall.
 
 [**In the Shadow of Bank Runs**](https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html) **(2025), Chuan Du, Ria Sonawane and Cy Watsky**
 
-Traces the disruption to USDC and the separate exposure of Dai through exchange facilities. Use the [events of March 2023](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md#could-another-currency-lose-value-as-well) to test whether a second token actually gives its holder an independent way to pay. The episode cannot tell us how every issuer would fare without public intervention.
+Traces the disruption to USDC and the separate exposure of Dai through exchange facilities. Use the [events of March 2023](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md#dependence-on-other-assets) to test whether a second token actually gives its holder an independent way to pay. The episode cannot tell us how every issuer would fare without public intervention.
 
 ## Superintelligence and the future of money
 
 [**The next-generation monetary and financial system**](https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system) **(2025), Bank for International Settlements**
 
-Explains why people can accept payments at face value across different banks. [The farmer's repair](../superintelligence-and-money/what-if-digital-money-loses-trust.md) distinguishes a discount on a disputed claim from a lasting split between ways of paying.
+Explains why people can accept payments at face value across different banks. [The discussion of continuity](../superintelligence-and-money/what-if-digital-money-loses-trust.md) distinguishes a discount for delayed access from a lasting split between ways of paying.
 
 [**Thematic findings from the 2022 cyber stress test**](https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/letter/2023/thematic-findings-2022-cyber-stress-test.pdf#page=4) **(2023), Bank of England**
 
@@ -332,7 +349,7 @@ Examines how firms could provide emergency access to money and reconcile payment
 
 [**Independent evaluation of APP scam policies**](https://www.frontier-economics.com/media/2ctd3jq2/app-fraud-evaluation-final-summary-report-26-06-26.pdf) **(2026), Frontier Economics for the Payment Systems Regulator**
 
-Studies the first year of UK rules that make payment providers refund many victims of deception. Compare the fall in losses with the authors' cautions about delayed claims and fraud moving elsewhere, then decide [who should bear the loss](../superintelligence-and-money/how-can-people-protect-payments-from-fraud.md#who-should-bear-the-loss).
+Studies the first year of UK rules that make payment providers refund many victims of deception. Compare the fall in losses with the authors' cautions about delayed claims and fraud moving elsewhere, then decide [who should bear the loss](../superintelligence-and-money/how-can-people-protect-payments-from-fraud.md#responsibility-for-losses).
 
 [**Generative AI at Work**](https://academic.oup.com/qje/article/140/2/889/7990658) **(2025), Erik Brynjolfsson, Danielle Li and Lindsey R. Raymond**
 

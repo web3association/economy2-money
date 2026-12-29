@@ -2,7 +2,7 @@
 description: "How the rights and risks of holding money depend on its form and who issued it."
 ---
 
-# What forms can money take?
+# Forms of money
 
 A sack of wheat is a good. A warehouse receipt is a claim to that good. Either can circulate as money. A digital record might transfer the claim or simply identify the owner. To tell forms of money apart, ask what holders can do with them and who owes them what.
 
@@ -48,4 +48,4 @@ A **token** is a digital unit transferable under a system's rules. It can repres
 
 A [tokenised deposit](https://www.bis.org/publ/bisbull73.htm) can still rely on banks settling in central bank money. A **stablecoin** aims to track a reference value. Holders unable to redeem directly may need to find a buyer. Dealers who can redeem at face value have an incentive to buy at a discount, supporting the price. Fees, delays and restrictions on who can redeem and how much can weaken that incentive.
 
-In March 2023 [the stablecoin USDC traded below a dollar](https://www.federalreserve.gov/econres/notes/feds-notes/primary-and-secondary-markets-for-stablecoins-20240223.html) when its issuer lost access to $3.3 billion held at Silicon Valley Bank. [Access was restored](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md#what-happened-when-a-reserve-bank-failed), but anyone who had already sold at a discount to face value missed the recovery. A [completed transfer](how-does-a-payment-work.md) guarantees neither redemption nor a buyer at face value.
+In March 2023 [the stablecoin USDC traded below a dollar](https://www.federalreserve.gov/econres/notes/feds-notes/primary-and-secondary-markets-for-stablecoins-20240223.html) when its issuer lost access to $3.3 billion held at Silicon Valley Bank. [Access was restored](../monetary-systems-and-monetary-policy/stablecoins-backing-and-redemption.md#dependence-on-other-assets), but anyone who had already sold at a discount to face value missed the recovery. A [completed transfer](how-does-a-payment-work.md) guarantees neither redemption nor a buyer at face value.

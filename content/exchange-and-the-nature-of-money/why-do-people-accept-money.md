@@ -2,7 +2,7 @@
 description: "What gives money value to the first person who accepts it and to those who follow."
 ---
 
-# Why do people accept money?
+# Acceptance and confidence in money
 
 People accept money because they expect to use it again to buy goods, repay a loan or pay a tax. A seller who doubts what it will buy may ask for more or refuse it altogether.
 
@@ -19,19 +19,19 @@ A **currency** is a system of money with a particular unit. The more sellers acc
 
 These uses can reinforce each other. People may start quoting prices and agreeing wages in the unit they need for taxes. Widespread acceptance can persist [after redemption ends](https://www.bankofengland.co.uk/explainers/why-does-money-depend-on-trust).
 
-## Acceptance at what price?
+## Acceptance at a discount
 
 A seller may accept a currency at a discount. Suppose a farmer offers 100 local credits for a £100 tractor part. The supplier can clear a £30 council bill with 30 credits and sell the rest for 80p each. With no fees or cheaper way to pay the bill, the offer is worth £30 + 70 × £0.80 = £86.
 
-If the supplier could [buy credits for less than £1](../monetary-systems-and-monetary-policy/what-gives-a-currency-its-value.md#what-gives-someone-a-reason-to-hold-the-next-credit), the first 30 would save less than £30. Changing the [unit on the price tag](what-functions-does-money-perform.md) leaves those options unchanged.
+If the supplier could [buy credits for less than £1](../monetary-systems-and-monetary-policy/what-gives-a-currency-its-value.md#demand-for-another-unit), the first 30 would save less than £30. Changing the [unit on the price tag](what-functions-does-money-perform.md) leaves those options unchanged.
 
-## What does the seller have to trust?
+## Trust in the issuer and the payment system
 
 With cash, the seller checks that the note is genuine. With a personal promise, the seller has to judge whether the buyer will pay. A token network can [confirm a transfer](how-does-a-payment-work.md) even if the issuer cannot redeem the token.
 
-A bank transfer gives the seller a claim on a bank. Has the payment arrived? Can the seller spend it now and [transfer the full amount to another bank](../money-creation-banking-and-credit/cash-reserves-and-central-bank-money.md#why-do-deposits-usually-exchange-at-face-value)? Who [keeps payments working if the bank fails](../money-creation-banking-and-credit/why-banks-fail-and-who-bears-the-losses.md#keeping-accounts-working)?
+A bank transfer gives the seller a claim on a bank. Has the payment arrived? Can the seller spend it now and [transfer the full amount to another bank](../money-creation-banking-and-credit/cash-reserves-and-central-bank-money.md#exchange-at-face-value)? Who [keeps payments working if the bank fails](../money-creation-banking-and-credit/why-banks-fail-and-who-bears-the-losses.md#keeping-accounts-working)?
 
-## Can a shop refuse legal tender?
+## The limits of legal tender
 
 A UK shop can refuse cash for a new sale. It might decline cash for security reasons or cards during an outage. Neither decision tells us much about the shop's confidence in sterling.
 

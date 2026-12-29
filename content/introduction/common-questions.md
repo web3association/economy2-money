@@ -26,7 +26,11 @@ No. People may hold the extra money. If they spend it, producers may be able to 
 
 ## Why charge people for holding money?
 
-**Demurrage** is a charge based on how much money people hold and for how long. It can curb the gains from reinvesting low-risk returns or waiting out sellers. Remove protected returns first. If neither advantage persists, [charge nothing](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md).
+**Demurrage** makes waiting more expensive and reduces what a holder can reinvest. Use it where holding money confers lasting power or a growing share of wealth and [a simpler remedy falls short](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md).
+
+## Would a charge stop people earning low-risk returns?
+
+Only on claims it reaches. A lender can earn interest on [a loan secured against a home](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md#a-small-loan-against-an-insured-home) after the borrower spends the money. The new holder pays the charge.
 
 ## Isn't demurrage just inflation?
 
@@ -50,4 +54,4 @@ Yes, in [local currencies](../evidence-and-open-questions/what-have-experiments-
 
 ## Could a dividend replace a guaranteed income?
 
-Only if it reliably covers the minimum people need. [Receipts from a holding charge or new money](../choosing-a-monetary-system/should-everyone-receive-a-dividend.md) can fall to zero while people still need an income.
+Only if it reliably covers the minimum people need. [Receipts from a holding charge or new money](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#dividends-and-a-reliable-minimum) can fall to zero while people still need an income.

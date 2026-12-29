@@ -4,21 +4,15 @@ description: "Why a limit on interest can make loans cheaper for some people and
 
 # Bargaining power, interest limits and access to credit
 
-Bob needs to borrow £1,000 to buy an oven for his bakery. His bank offers him a one-year loan at 12% interest. He would repay £1,120.
+An **interest cap** limits what a lender can charge. Borrowers save money when the cap removes a margin the lender could afford to give up. Where the cap takes income below the cost of lending, some borrowers may lose access or pay other fees.
 
-An 8% cap on the interest rate would bring the repayment down to £1,080, saving Bob £40. But what if the bank adds a fee or refuses to lend at that rate?
+On a one-year £1,000 loan to Bob's bakery, reducing the rate from 12% to 8% saves £40 if all other terms stay the same.
 
-## What gives borrowers bargaining power?
+## Alternatives available to borrowers
 
-Bob has more [bargaining power](can-money-sustain-a-minimum-rate-of-interest.md#how-money-gives-its-holder-the-power-to-wait) when he can turn down the bank's offer and still get the oven in time.
+A competing loan, customer advance or instalment plan strengthens Bob's position only if it arrives in time and the total terms are affordable. A charge on idle money also leaves the bank free to choose another borrower offering a higher return.
 
-If another bank offers 8%, Bob can ask his bank to match it. A cheaper loan next month is little help if he needs to order today.
-
-Customers might pay for bread in advance. The oven supplier might accept instalments, although it could insist on an expensive maintenance contract.
-
-Lenders have choices too. A [5% annual charge on holding money](can-money-sustain-a-minimum-rate-of-interest.md#evidence-and-implications-for-demurrage) may encourage lending. But why accept 8% from Bob if an equally reliable borrower offers 10%?
-
-## Would the bank still lend at 8%?
+## When a cap prevents a loan
 
 Suppose the bank could earn £30 on a safe loan. It costs £20 to manage Bob's loan. The bank wants another £10 in case losses exceed its estimates.
 
@@ -35,7 +29,7 @@ In the second case, the bank is £20 short. It might ask Bob to [pledge the oven
 
 Lower rates can make repayment easier. High rates can drive cautious borrowers away and encourage others to take bigger risks. Banks may therefore limit lending even without a cap.
 
-## What does interest-free finance cost?
+## Costs of interest-free finance
 
 If Bob borrows £1,000 and repays exactly £1,000 a year later with no fees, borrowing costs him nothing. A friend might lend him the money as a favour, or a subsidy could cover the interest.
 
@@ -48,7 +42,7 @@ Bob can also finance the oven in other ways, each with its own costs.
 
 Bob and the investor must also agree who bears losses, whether the investor gets the £1,000 back and when profit sharing ends.
 
-## Do limits on borrowing costs work?
+## Evidence on interest limits
 
 A limit on interest can still leave borrowers paying high fees. A [US study of payday loans](https://www.consumerfinance.gov/about-us/newsroom/cfpb-finds-four-out-of-five-payday-loans-are-rolled-over-or-renewed/) found that borrowers renewed or replaced over 80% of loans within two weeks. At 15% per loan, the first fee plus six renewal fees comes to 105% of the amount borrowed.
 
@@ -56,7 +50,7 @@ The UK [Financial Conduct Authority](https://www.fca.org.uk/firms/high-cost-cred
 
 [Carlos Madeira](https://www.bcentral.cl/en/content/-/details/documento-de-trabajo-n-840) studied what happened when Chile lowered its interest rate caps. For every 100 households that received a new consumer loan from a bank, [he estimated that the cap excluded about 13 others](https://www.bcentral.cl/documents/33528/3660586/The_impact_of_interest_rate_ceilings_on_households.pdf/44336130-3ed5-3b43-a7a8-439644a470f7?t=1660650945113&version=1.0#page=12) in the third quarter of 2013. By the end of 2015, that estimate had risen to 22 per 100.
 
-## What would help borrowers most?
+## Improving access
 
 A cap can make loans cheaper for some people while others lose access to credit. The best response depends on the problem.
 

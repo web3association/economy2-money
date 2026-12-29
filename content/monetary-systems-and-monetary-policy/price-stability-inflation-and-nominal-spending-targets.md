@@ -4,15 +4,15 @@ description: "What policy should try to stabilise, which past misses it should c
 
 # Price stability, inflation and nominal spending targets
 
-A £100 basket rises to £106 when a household expected £102. Does meeting a 2% objective next year mean £108.12 or £104.04? The difference is whether the authority promises to correct the earlier miss.
+A target specifies what the monetary authority aims to stabilise. The important distinction is whether a past rise in prices changes the starting point for every future decision.
 
-## Which price matters?
+## Prices covered by the target
 
 **Headline inflation** covers the full consumer basket. Measures of **core inflation** often exclude volatile food and energy prices to help identify persistent movements. Neither matches every household. An index of domestic output includes exports and excludes imports directly.
 
 **Price stability** can mean a constant level or a low, predictable increase. A positive rate lets real wages fall without nominal cuts and may leave room to lower interest rates. At 2% annually the basket reaches £121.90 in ten years. An unchanged £100 buys about 82% of it.
 
-## What happens after a miss?
+## Correction after a missed target
 
 Start the index at 100. It reaches 106 in year one. Compare what meeting each promise in year two would require.
 
@@ -29,7 +29,7 @@ An **inflation target** governs the rate of change. A **price-level target** spe
 
 Restoration can protect existing lenders but hurt people who borrowed after wages rose. After an undershoot with rates near zero, a credible promise to catch up can lower expected real rates and encourage spending. If people doubt it, a forced correction may bring little benefit.
 
-## What if the objective is total spending?
+## Nominal spending
 
 **Nominal gross domestic product (GDP)** measures the money value of final domestic output. Bread counts when produced. Reselling an existing house adds only any new services involved.
 
@@ -46,13 +46,13 @@ With 96 loaves, £104 allows prices to rise 8.33%. With 110, it lets them fall. 
 
 A miss matters here too. After £100 of nominal GDP against a planned £104, a 4% growth target calls for £104 next year. The original level path calls for £108.16.
 
-## Whose burden is being stabilised?
+## The distribution of risk
 
 Suppose annual debt payments are fixed at £20 in the bread economy. When income from production is £104, they take 19.23% of the total. At £97.92 they take 20.42%. Keeping nominal income predictable can help borrowers with fixed obligations. A particular bakery could still lose its entire market while the national figure comes in exactly on target.
 
 [Garín, Lester and Sims](https://www.nber.org/papers/w21420) find in a model that nominal GDP targeting compares especially well with inflation targeting under supply shocks when wages adjust less readily than prices. The same study gives an important advantage to targeting the gap between output and its flexible-price benchmark when that gap is known. In practice the output the economy could sustain has to be estimated. GDP also arrives with a delay and can be revised. A policy aimed at correcting an apparent shortfall may act after the shortfall has been revised away.
 
-## Which target deserves priority?
+## Choosing a target
 
 A flexible inflation target can allow a temporary price shock to pass while protecting employment. A dual mandate makes employment an explicit objective alongside prices. Either requires an explanation of the trade-off when a loss of supply raises prices and reduces work. [The Bank of Canada's framework review](https://www.bankofcanada.ca/wp-content/uploads/2021/12/Monetary-Policy-Framework-Renewal-December-2021.pdf#page=36) compares alternative targets under different assumptions about expectations and the limits on cutting rates.
 
@@ -62,4 +62,4 @@ Favour an explicit level path where cumulative misses damage contracts. Give nom
 
 Compare targets using data available at the time. Report prices, income, employment and debt service together. Say which past misses count before people sign contracts.
 
-[Compare a shortage and a productivity gain](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) under inflation and nominal spending targets. Stabilising total receipts gives households very different prices under the two shocks.
+[Choose a response](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#price-stability-and-flexibility) according to the cause of the change. Stabilising total receipts can leave households facing very different prices in a shortage and after a productivity gain.

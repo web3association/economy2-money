@@ -6,13 +6,13 @@ description: "What a household can afford depends on which resources it can use,
 
 A household needs £60 of food before the market closes on Saturday. It earns £500 a week after tax and has £100 in the bank. A lender collects £70 on Friday. Payday is Monday. The household can spend only £30 unless it can move a payment, borrow or get help.
 
-## Which figure tells us what people can buy?
+## Income over time and wealth on a date
 
 - **Income** measures earnings, income from assets and transfers over a period. State whether tax has been deducted. Borrowing increases cash and debt together.
 - **Net wealth** is assets less debts on a particular date. A £200,000 home with a £150,000 mortgage contributes £50,000, little of which may be available by Saturday.
 - **Purchasing power** can mean [what one unit of money buys](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) or what someone can afford. For a particular bill, add receipts available by the deadline to spendable balances, then subtract commitments due first.
 
-## What can the same £200 buy?
+## Spendable balances
 
 Two households each want £60 of food. They have £200 between them, owe £80 before the market opens and cannot borrow.
 
@@ -26,7 +26,7 @@ In the middle row one family goes short while the other has £30 unspent. Unequa
 
 The creditor may spend the £80 later. Total spending could look healthy despite a missed meal.
 
-## How much does the payment date matter?
+## The timing of income
 
 Moving £30 of the first household's Friday payment to Monday without a fee closes the gap. Check Monday's other bills too. The debt remains.
 
@@ -34,7 +34,7 @@ Moving £30 of the first household's Friday payment to Monday without a fee clos
 
 [Kaplan, Violante and Weidner](https://www.brookings.edu/articles/the-wealthy-hand-to-mouth/) identify households with substantial wealth in housing or retirement accounts but little immediately available money. A test based only on total wealth can miss them. A test based only on account balances can miss how much better placed an owner might be to weather a longer interruption.
 
-## What would show that access had improved?
+## Measures of access
 
 Whoever runs the support should record who obtained the food on time, who had to go without something else and who borrowed against next week. Include provision outside shops. A school meal can improve access without increasing a family's balance or its spending on food.
 

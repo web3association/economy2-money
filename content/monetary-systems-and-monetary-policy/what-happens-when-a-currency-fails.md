@@ -2,11 +2,11 @@
 description: "How to distinguish a failed provider from a failing unit of account and keep payments working while losses are recognised and disputed."
 ---
 
-# What happens when a currency fails?
+# Currency failure and recovery
 
-When a grocer refuses 100 local units, find out which promise has failed. Can others make a payment, redeem a balance and agree a price for delivery next month? A new currency could leave a broken terminal or a reserve shortfall unresolved.
+Payment, redemption and pricing can fail separately. Identify which promise broke before considering a replacement currency. A change of unit leaves a broken terminal or a reserve shortfall unresolved.
 
-## What still works?
+## Diagnosing the failure
 
 Try another provider and compare sellers' cash prices, future quotes and firm conversion offers for the whole balance.
 
@@ -28,7 +28,7 @@ Give both a receipt and a way to check settlement. A fallback provider could adv
 
 On 20 October 2014 the Bank of England's real-time gross settlement service suffered a nine-hour disruption. [The independent review announcement](https://www.bankofengland.co.uk/news/2015/march/boe-publishes-independent-review-of-rtgs-outage) records that all submitted payments, worth £289.3 billion, settled that day after operating hours were extended. Same-day completion leaves open the effect of missed earlier deadlines. Track time to usable funds for a house completion, a payroll and a medical supplier alongside the total settled.
 
-## Separate a delay from a permanent loss
+## Illiquidity and insolvency
 
 An issuer owes holders 1,000 units and has only 200 immediately available. If another 800 is due tomorrow from a dependable payer, an advance or a brief, clearly communicated delay may preserve value. If only 600 will arrive, [financing the delay](stablecoins-backing-and-redemption.md) cannot remove the loss of 200.
 
@@ -54,7 +54,7 @@ Dividing prices and wages by 100 turns a 200-unit loaf into two and a 10,000 wag
 
 Germany [ended its 1923 hyperinflation](https://www.nber.org/books-and-chapters/inflation-causes-and-effects/ends-four-big-inflations) by halting central bank finance for government and introducing the limited Rentenmark. Brazil introduced [a stable unit of account, the URV](https://www.bcra.gob.ar/archivos/Pdfs/Institucional/presentacion-Franco-14-10-2024.pdf) before the real in 1994. Zimbabwe adopted several currencies in 2009. [The IMF's 2010 mission statement](https://www.imf.org/en/news/articles/2015/09/14/01/49/pr10107) credited both the currency change and fiscal reforms. Their separate effects are harder to establish.
 
-## What does a fair conversion require?
+## Fair conversion
 
 Converting a deposit and loan of 1,000 each at ten to one leaves 100 against 100. Converting the deposit alone at twenty to one leaves 50 against 100. The deposit bank gains 50, but a separate lender may lose if the customer defaults.
 

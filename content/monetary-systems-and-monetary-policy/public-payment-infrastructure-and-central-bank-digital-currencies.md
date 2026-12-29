@@ -6,7 +6,7 @@ description: "What a public payment service can deliver through existing account
 
 A public payment service can move £20 that Bob's bank owes him. A privately operated app can transfer £20 that the central bank owes him. One choice concerns who runs the service. The other concerns who owes the money.
 
-## Which part needs to be public?
+## The public role
 
 Different organisations can supply the wallet, route instructions, record claims and help banks [settle what they owe one another](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md).
 
@@ -19,13 +19,13 @@ Different organisations can supply the wallet, route instructions, record claims
 
 Banks already hold electronic central bank balances. Giving more financial institutions access to wholesale settlement can improve competition between providers while leaving the public's claim unchanged. A retail CBDC extends the ability to hold central bank money digitally to households and businesses.
 
-## What can shared infrastructure achieve?
+## Shared infrastructure
 
 Six providers need 6 × 5 ÷ 2 = 15 direct connections or six connections to a shared service. A seventh adds one instead of six. Common standards can ease entry. Compare costs per connection and the risk that one failure stops everyone.
 
 Brazil's Pix illustrates what can be achieved without giving every user a central bank account. [A BIS study of its launch](https://www.bis.org/publications/bulletin-52-central-banks-monetary-system-and-public-payment-infrastructures-lessons-brazils-pix) reported that 67% of adults had signed up a little over a year after November 2020. The authors identify participation by large banks and the central bank's role as operator and rule setter. Enrolment measures reach. It leaves frequency of use, displaced methods of payment and the contribution of each design feature to be investigated separately.
 
-## What would a direct claim add?
+## A direct claim on the central bank
 
 Customers could keep a CBDC balance when a wallet provider fails, provided they can reach it elsewhere. The conversion promise matters to their old bank too.
 
@@ -42,19 +42,19 @@ If customers spend the £100 with a retailer banking elsewhere, each can convert
 
 Why would people switch in normal times? [An IMF study of the first year of Nigeria's eNaira](https://www.elibrary.imf.org/view/journals/001/2023/104/article-A001-en.xml) reported limited activity despite wallet downloads. People need other people willing to receive the money and a reason to change an established habit. Comparing Nigerian wallet activity with Brazilian sign-ups cannot identify the effect of a CBDC. The settings, starting systems and measures differ.
 
-## What works when a connection fails?
+## Offline payments
 
 A shop loses internet access for an afternoon. A deferred payment system records an instruction for later submission. The shop may discover at reconnection that the same balance has already been spent. A device storing value locally could instead transfer it at the counter. The system then has to limit losses from duplicated value, damaged devices and unreliable records. The [Bank of England's work on offline payments](https://www.bankofengland.co.uk/report/2025/offline-payments-design-note) examines both approaches.
 
 Two failed £10 purchases leave a grocer or guarantor £20 short. Per-purchase limits allow repeated purchases elsewhere. Tight total limits can exclude families in a long outage. Cash works without power but needs local stocks and willing recipients.
 
-## Who can see or stop a payment?
+## Privacy and powers to block payments
 
 A common record can help recover misdirected money and reveal private purchases. Consider smaller offline balances alongside verified accounts for large transfers. Specify what information providers need, retention periods, disclosure powers, limits on freezes and independent review.
 
-Distinguish [programmable payments from programmable money](network-coins-tokens-and-programmable-money.md#what-should-a-payment-be-allowed-to-do). A customer scheduling rent and an issuer restricting purchases exercise different powers. Check what future operators could change. Provide emergency access and a route independent of the usual identity service.
+Distinguish [programmable payments from programmable money](network-coins-tokens-and-programmable-money.md#programmable-payments-and-programmable-money). A customer scheduling rent and an issuer restricting purchases exercise different powers. Check what future operators could change. Provide emergency access and a route independent of the usual identity service.
 
-## When is the additional system worth building?
+## The case for an additional service
 
 If the problem is slow transfers, expensive merchant access or incompatible apps, try shared settlement and fair provider access first. If people cannot safely hold public money digitally and existing protections repeatedly fail, test a direct claim alongside cash and protected deposits. Measure successful payments among those currently excluded, recovery from provider failure, operating costs, privacy breaches and the funding needed in a run.
 

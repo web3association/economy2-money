@@ -2,7 +2,7 @@
 description: "When a payment settles, what the seller can spend and who bears the risk if it goes wrong."
 ---
 
-# How does a payment work?
+# Payments and settlement
 
 A **payment** is a transfer that settles all or part of an obligation. A card payment can be approved before the seller can spend the money. Even after the banks settle, a dispute can lead to a separate debit from the seller's account.
 
@@ -16,7 +16,7 @@ A **payment** is a transfer that settles all or part of an obligation. A card pa
 
 These events can coincide or come in a different order. The buyer's debt to the seller, the provider's obligation to the seller and the debts between banks have separate terms. A provider can advance the seller money before [the banks settle](../money-creation-banking-and-credit/how-payments-between-banks-are-settled.md).
 
-## Three ways to pay for a £2 loaf
+## Cash, transfers and card payments
 
 Suppose Alice buys bread from Bob. He needs £2 for flour this afternoon.
 
@@ -34,11 +34,11 @@ If Bob accepts **tokens** redeemable for £1 each, Alice can send two and pay th
 
 Suppose redemption costs 10p per request and a dealer offers 96p per token. If both routes are equally quick and accessible, selling two brings £1.92 against £1.90 from redemption. With three, redemption pays £2.90 and the dealer pays £2.88. Waiting spreads the fixed fee but leaves Bob exposed to [the issuer](what-forms-can-money-take.md), who may be able to freeze tokens or restrict redemption even after a final transfer.
 
-## Who can challenge a payment?
+## Disputed payments
 
 A card purchase is a **pull payment**. The seller requests payment with the buyer's consent. Under [chargeback rules](https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/credit-borrowing-money/goods-services-bought-credit), buyers can challenge a debit or credit card payment through their bank. The seller's provider can [deduct the disputed amount](https://docs.stripe.com/disputes/how-disputes-work) when the dispute opens. This separate debit leaves the original settlement between banks intact. The seller can contest the claim, for example by providing proof of delivery. The rules determine who bears any unrecovered loss.
 
-When Alice instructs her bank to send Bob £2 through [Faster Payments](https://www.wearepay.uk/what-we-do/payment-systems/faster-payment-system/types-of-faster-payment-transactions/), she initiates a **push payment**. Card chargebacks do not apply. Providers may still [charge fees](https://stripe.com/gb/pricing/local-payment-methods). If someone is tricked into paying, [separate reimbursement rules](../superintelligence-and-money/how-can-people-protect-payments-from-fraud.md#who-should-bear-the-loss) may apply.
+When Alice instructs her bank to send Bob £2 through [Faster Payments](https://www.wearepay.uk/what-we-do/payment-systems/faster-payment-system/types-of-faster-payment-transactions/), she initiates a **push payment**. Card chargebacks do not apply. Providers may still [charge fees](https://stripe.com/gb/pricing/local-payment-methods). If someone is tricked into paying, [separate reimbursement rules](../superintelligence-and-money/how-can-people-protect-payments-from-fraud.md#responsibility-for-losses) may apply.
 
 ## Privacy and access
 

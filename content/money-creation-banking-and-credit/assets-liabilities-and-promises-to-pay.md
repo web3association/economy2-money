@@ -8,7 +8,7 @@ A promise to pay is an **asset** for the person entitled to receive payment and 
 
 A **balance sheet** records assets and liabilities at a particular moment. The value left for the owners after deducting liabilities is their **equity**. For a household the corresponding figure is its **net worth**.
 
-## What does the business own and owe?
+## A balance sheet
 
 Suppose Bob's bakery has just delivered bread to a school. Its entire balance sheet looks like this.
 
