@@ -82,7 +82,7 @@
     },
     {
       "source": "/money/money/demurrage",
-      "destination": "/demurrage/gesells-diagnosis-of-the-monetary-system"
+      "destination": "/choosing-a-monetary-system/should-holding-money-carry-a-charge"
     },
     {
       "source": "/money/web3-tokens/role-of-tokens-within-web3-networks",
@@ -186,7 +186,7 @@
     },
     {
       "source": "/money/web3-network-coins/network-development-phases",
-      "destination": "/implementation-and-transition/how-can-new-payment-systems-be-introduced"
+      "destination": "/demurrage/what-should-happen-to-the-proceeds"
     },
     {
       "source": "/money/web3-network-coins/who-pays-under-holding-charges-and-transaction-fees",
@@ -198,7 +198,7 @@
     },
     {
       "source": "/money/web3-network-coins/recommended-demurrage-implementation",
-      "destination": "/demurrage/exemptions-thresholds-and-reduced-rates"
+      "destination": "/demurrage/how-should-the-rate-be-set"
     },
     {
       "source": "/money/web3-network-coins/the-case-for-demurrage",
@@ -207,6 +207,126 @@
     {
       "source": "/money/web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge",
       "destination": "/implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested"
+    },
+    {
+      "source": "/money/demurrage",
+      "destination": "/choosing-a-monetary-system/should-holding-money-carry-a-charge"
+    },
+    {
+      "source": "/money/who-creates-money",
+      "destination": "/demurrage/which-balances-are-charged-and-who-pays"
+    },
+    {
+      "source": "/web3-networks/introduction-to-web3",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/web3-networks/from-physical-exchange-to-web3-exchange",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/web3-networks/how-web3-networks-operate",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/web3-networks/network-coins-and-tokens",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/web3-networks/division-of-responsibilities",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/web3-network-coins/role-and-necessity-of-the-network-coin",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/web3-network-coins/responsibilities-goals-and-constraints",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/web3-network-coins/why-apply-demurrage-to-the-network-coin",
+      "destination": "/choosing-a-monetary-system/should-holding-money-carry-a-charge"
+    },
+    {
+      "source": "/web3-network-coins/demurrage-implementation-approaches",
+      "destination": "/demurrage/stamped-money-holding-charges-and-transaction-fees"
+    },
+    {
+      "source": "/web3-network-coins/stable-demand-incentives-and-network-effects",
+      "destination": "/demurrage/monetary-demand-velocity-and-avoidance"
+    },
+    {
+      "source": "/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options",
+      "destination": "/demurrage/exemptions-thresholds-and-reduced-rates"
+    },
+    {
+      "source": "/web3-network-coins/supply-and-price-stability",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/web3-network-coins/network-development-phases",
+      "destination": "/demurrage/what-should-happen-to-the-proceeds"
+    },
+    {
+      "source": "/web3-network-coins/who-pays-under-holding-charges-and-transaction-fees",
+      "destination": "/demurrage/stamped-money-holding-charges-and-transaction-fees"
+    },
+    {
+      "source": "/web3-network-coins/risks-and-challenges",
+      "destination": "/choosing-a-monetary-system/should-holding-money-carry-a-charge"
+    },
+    {
+      "source": "/web3-network-coins/recommended-demurrage-implementation",
+      "destination": "/demurrage/how-should-the-rate-be-set"
+    },
+    {
+      "source": "/web3-network-coins/the-case-for-demurrage",
+      "destination": "/choosing-a-monetary-system/should-holding-money-carry-a-charge"
+    },
+    {
+      "source": "/web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge",
+      "destination": "/implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested"
+    },
+    {
+      "source": "/web3-tokens/role-of-tokens-within-web3-networks",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/web3-tokens/token-money-design-and-governance",
+      "destination": "/choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely"
+    },
+    {
+      "source": "/web3-tokens/token-money-adoption-contexts",
+      "destination": "/monetary-systems-and-monetary-policy/currencies-for-countries-local-communities-online-communities-and-games"
+    },
+    {
+      "source": "/web3-tokens/token-money-adoption-possibilities",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/web3-tokens/implementation-and-usage-possibilities",
+      "destination": "/monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money"
+    },
+    {
+      "source": "/web3-tokens/collateral-liquidity-and-public-services-deposits",
+      "destination": "/choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely"
+    },
+    {
+      "source": "/superintelligence-and-money/functions-of-money",
+      "destination": "/superintelligence-and-money/will-superintelligence-make-money-unnecessary"
+    },
+    {
+      "source": "/superintelligence-and-money/direct-exchange",
+      "destination": "/superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money"
+    },
+    {
+      "source": "/superintelligence-and-money/automated-asset-switching",
+      "destination": "/superintelligence-and-money/will-people-still-want-to-hold-money"
+    },
+    {
+      "source": "/superintelligence-and-money/adjusting-holding-charges",
+      "destination": "/superintelligence-and-money/how-should-superintelligence-help-manage-monetary-systems"
     }
   ],
   "navigation": {}

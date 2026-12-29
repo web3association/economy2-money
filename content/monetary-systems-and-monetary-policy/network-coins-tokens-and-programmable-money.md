@@ -12,7 +12,7 @@ A customer can pay in a token worth £1 while the network charges fees in its ow
 
 For bills in pounds, a [redeemable claim](stablecoins-backing-and-redemption.md) may work better than a volatile coin. A group that prices, earns and spends in its own unit may prefer direct payment. A basket spreads some price risk but can still move against the currency of a bill.
 
-Account for the network fee separately from a charge on the underlying money. The network pays for validation. The issuer of the money decides what happens to [receipts from demurrage](../demurrage/what-should-happen-to-the-proceeds.md). Charging again at every transfer of a receipt can collect the same holding cost twice.
+The network can charge for processing a transfer while the token issuer separately charges for holding the token. The two [treasuries](../demurrage/what-should-happen-to-the-proceeds.md#network-priorities) have different responsibilities. Wallets and contracts must allow for a holding charge to reduce a balance between transfers. If a token represents money already charged, [count that holding cost only once](stablecoins-backing-and-redemption.md#charges-on-the-backing-and-terms-for-users).
 
 ## Staking, appreciation and demurrage
 
@@ -20,7 +20,7 @@ A network can offer a substantial return to owners who delegate validation. Dedu
 
 If 100 coins become 98 after a charge while the supply falls from 1,000 to 980, the owner still holds 10%. Reissuing all 20 coins to other people with the total restored to 1,000 reduces that owner's share to 9.8%, provided the owner receives none of the reissue. Appreciation can still increase the value of those 98 coins in other currencies.
 
-For a coin used only as security, reconsider how rewards and votes are assigned. Where people need the coin for payment and passive rewards remain, test [the smallest effective holding charge](../demurrage/how-should-the-rate-be-set.md) after allowing for substitutions and rebates.
+Even if transaction fees cover every bill, owners who reinvest staking rewards can gain a growing share of the coins and votes. This can happen when the coin is needed only as security and customers pay in tokens. First reconsider rewards, access to staking and voting rules. If the advantage persists, test [the smallest effective holding charge](../demurrage/how-should-the-rate-be-set.md#network-coins) after allowing for switching and rebates.
 
 ## Interchangeable claims
 
@@ -40,7 +40,9 @@ Check eligibility for a discount at purchase. Restrictions inside the unit incre
 
 ## Failures across services
 
-A service promising instant access may depend on another service that can suspend withdrawals. A bridge moving claims between networks must prevent two claims on the same reserve. If a network splits, the custodian needs a rule determining which history it recognises and a way for holders to dispute errors.
+One token issuer can fail while the network continues to process payments in other currencies. A shared ledger outage can interrupt them all. Even with the ledger running, [shared reserves or redemption promises](stablecoins-backing-and-redemption.md#dependence-on-other-assets) can spread losses between issuers.
+
+A bridge moving claims between networks must prevent two claims on the same reserve. If a network splits, the custodian needs a rule determining which history it recognises and a way for holders to dispute errors.
 
 Keep transaction details private where possible. Check whether a person can switch providers, withdraw and appeal a freeze. Two wallets subject to the same block offer little independence.
 

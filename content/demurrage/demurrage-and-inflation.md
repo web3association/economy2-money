@@ -32,4 +32,8 @@ In the [UK comparison](where-can-people-earn-a-low-risk-return-today.md#uk-rates
 
 ## Spending and expectations
 
-An unexpected price rise changes the value of existing money. Once it has happened, it gives people little reason to spend sooner unless they expect further rises. An announced recurring charge affects each additional day of holding. The holder may invest or switch currencies. [What the next holder does](monetary-demand-velocity-and-avoidance.md) determines whether more orders reach producers.
+People are more willing to accept money today if they can rely on what it will buy when their bills fall due. If they expect prices to fall, they have an extra reason to wait. A holding charge can offset that incentive. When prices rise, inflation and the charge both erode the purchasing power of a balance.
+
+An unexpected price rise gives people little reason to spend sooner unless they expect further rises. An issuer can announce a holding charge in advance and apply it whether the money supply grows, shrinks or stays constant. The deduction is predictable even when future prices are uncertain.
+
+If households build up smaller idle balances in a downturn, producers may lose fewer orders and face less of a surge when confidence returns. The aim is [steadier spending](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md#reliability-of-spending). Switching assets can move money just as quickly without bringing producers [any more orders](monetary-demand-velocity-and-avoidance.md#the-next-holder).

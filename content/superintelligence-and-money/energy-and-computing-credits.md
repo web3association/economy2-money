@@ -8,15 +8,15 @@ A service credit is a claim on future delivery. Transferability lets someone pas
 
 ## Electricity
 
-[Shann Turnbull proposed a currency redeemable in renewable electricity](https://hetecon.net/wp-content/uploads/2019/11/Turmbull1.pdf), including a charge for holding it. The idea is strongest where many people share a grid, expect to use the power and trust a redemption arrangement more than the local currency. A group of researchers could have similar reasons to exchange claims on a computing facility.
+[Shann Turnbull proposed a currency redeemable in renewable electricity](https://hetecon.net/wp-content/uploads/2019/11/Turmbull1.pdf), including a charge for holding it. The idea is strongest where many people share a grid, expect to use the power and trust a redemption arrangement more than the local currency. Electricity already used to produce a digital coin offers no right to future delivery.
 
 A kilowatt-hour delivered locally at peak demand can be worth much more than one available elsewhere overnight. Specify time, location, network charges, priority during a shortage and compensation for missed delivery. [Electricity prices vary by place and time](https://www.eia.gov/energyexplained/electricity/prices-and-factors-affecting-prices.php). Storage costs and losses limit arbitrage.
 
-Electricity already used to produce a digital coin offers no right to future delivery.
+If the price of electricity in pounds halves, a wage fixed in kilowatt-hours buys the same amount of electricity but is worth half as much in pounds. A wage fixed in pounds buys twice as much electricity. The choice of unit changes how much workers gain from cheaper power.
 
 ## Computing capacity
 
-Specify the task, data access, accuracy, response time, memory, availability and treatment of failed work. The [MLPerf inference benchmarks](https://docs.mlcommons.org/inference/benchmarks/) illustrate how a comparison can specify a workload, accuracy targets and time constraints. A successful benchmark run gives no guarantee of available capacity for an individual customer's workload tomorrow.
+Researchers who regularly use the same computing facility might trade claims on its capacity. Specify the task, data access, accuracy, response time, memory, availability and treatment of failed work. The [MLPerf inference benchmarks](https://docs.mlcommons.org/inference/benchmarks/) illustrate how to specify a workload, accuracy targets and time constraints. A successful benchmark run gives no guarantee of available capacity for an individual customer's workload tomorrow.
 
 The price of a given level of performance can fall very quickly. [Epoch AI found](https://epoch.ai/data-insights/llm-inference-price-trends) that the price of reaching a fixed score on AI tests had fallen by between 9 and 900 times a year, depending on the test, and cautioned that the fastest falls might not last. A credit for a fixed computing task, or for an hour on a named chip, could steadily buy less housing, food and human care. That makes it a poor long-term store of value or general unit of account.
 

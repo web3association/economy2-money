@@ -20,9 +20,11 @@ An allowance for each organisation rewards dividing one business into several. S
 
 ## Paying for a service
 
-Keeping funds available to borrowers, securing a network or guaranteeing performance can have value. A reduced rate is justified only to the extent that it buys a service that would otherwise be missing or dearer. Compare direct payment for verified availability or delivery.
+Reduce the rate for a service only if it would otherwise be missing or dearer. Compare paying directly for the same loan facility, network security or guarantee.
 
-A reduction from 5% to 3% on 10,000 units costs 200 units of revenue if the same balance would have remained. The provider may already have been willing to supply the service for less. Check how much new capacity appeared, whether it was usable at the promised time and what customers actually paid.
+A loan between accounts controlled by one owner can earn a discount without making funds available to anyone else. An unused emergency credit line can still be valuable if customers can draw on it during a shortage. Check how much extra funding independent customers could obtain, when and at what cost.
+
+Reducing the rate from 5% to 3% on 10,000 units costs 200 units of revenue if the same balance would have remained. The provider might have supplied the service for less.
 
 A discount can attract balances. At 3% the issuer needs five thirds of the original chargeable amount to collect as much as at 5%, before extra costs. On a fixed ledger, moving existing coins from an ordinary account to a discounted one lowers receipts even if the provider's own balances rise.
 

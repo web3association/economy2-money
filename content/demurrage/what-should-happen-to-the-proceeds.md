@@ -31,7 +31,7 @@ If operating costs fall, reconsider the work and the reserve needed to sustain i
 
 ## Changes in ownership
 
-In the [comparison of 100 holders](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#ownership-and-bargaining-power), the largest holder pays 40% of the charge. If they receive 40% of the spending their share returns to its starting point. If they earn more, it rises. Trace the owners of contractors and the wages and purchases that pass receipts on to others.
+At a uniform rate, someone holding 40% of the money pays 40% of the total charge. Suppose the treasury spends all the proceeds. If that holder receives the same amount back, their share stays unchanged. If they receive more, it rises. Trace who owns the contractors and where the money goes as they pay wages and suppliers.
 
 For repeated rounds, assume the total stock stays fixed and all the receipts circulate again. Let *x* be the owner's starting share, *r* the rate charged, *s* the fraction of proceeds they receive and *f* their other net receipts as a fraction of all the money.
 

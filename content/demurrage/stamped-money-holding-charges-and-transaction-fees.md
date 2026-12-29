@@ -6,6 +6,12 @@ description: "How the timing and basis of collection determine who pays."
 
 A **holding charge** depends on the balance and how long someone holds it. A **transaction fee** depends on a transfer. A **stamp** can collect either kind of charge, depending on when a new stamp is required.
 
+## Costs to users and holders
+
+Suppose a network replaces a flat fee per transfer with a holding charge that raises the same amount. Someone who pays often but keeps little money on hand may pay less. A bakery that keeps a week's wages ready for payday may pay more. If a dealer holds money for customers, it can pass the charge on through its exchange rates.
+
+Fewer transfers mean less fee income. With a fixed supply and the same rate on every coin, the network collects as many coins in a quiet week as in a busy one. [What the network can buy](what-should-happen-to-the-proceeds.md#network-priorities) still depends on their price.
+
 ## The collection date
 
 In [Gesell's proposal for Free Money](https://www.community-exchange.org/docs/Gesell/en/neo/part4/1.htm), the holder bought stamps worth a thousandth of a note's face value each week. Keeping a £100 note fully stamped for 52 weeks would cost £5.20, paid separately. The note would still be worth £100.
@@ -18,7 +24,7 @@ A weekly deadline can encourage last-minute spending and refusal of notes near e
 
 ## Measuring time
 
-A provider could add up each day's closing balances and divide by the number of days. That works for the table if Alice holds the first six closing balances. It can miss someone who receives £1,000 each morning and transfers it to an exempt account before every close. Charging on elapsed time removes that particular deadline. A ledger can add the previous balance multiplied by the elapsed time whenever the balance changes, then add the final interval at settlement.
+A provider could use the average of each day's closing balance. That gives the same split if Alice holds the money at the end of the first six days. It misses anyone who receives £1,000 each morning and moves it to an exempt account before every close. A ledger can instead multiply each balance by the time it lasted and add up the results when the charge falls due.
 
 The collector needs a rule for money in transit. Suppose Alice loses access at noon and the baker receives funds at 4 pm. Assign the four hours to the provider that controls settlement, or specify when the obligation passes. Counting the time against both customers would collect twice. Leaving it uncovered could reward a provider for delaying settlement.
 

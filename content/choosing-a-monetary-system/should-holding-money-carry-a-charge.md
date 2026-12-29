@@ -8,15 +8,17 @@ description: "When a holding charge is justified, how the proceeds affect owners
 
 ## Ownership and bargaining power
 
-An owner who reinvests a low-risk return gains a [larger share of wealth](../saving-liquidity-and-interest/compound-interest-and-the-accumulation-of-wealth.md#a-growing-claim-and-a-growing-share) if their wealth grows faster than everyone's combined net wealth. A charge borne by the owner reduces how much they can reinvest. Compare the return after tax and costs with the growth rate of total net wealth. For a balance fully covered by the rule, the [smallest effective charge](../demurrage/how-should-the-rate-be-set.md) closes the gap.
+Opportunities to earn [low-risk returns](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md) are highly likely to recur. Collateral, insurance and delegation can work together. When one opportunity ends, another may take its place.
+
+An owner can earn a positive return while their share of wealth falls. What matters is how much they can reinvest each year after costs, losses, tax and spending. They gain a [larger share of wealth](../saving-liquidity-and-interest/compound-interest-and-the-accumulation-of-wealth.md#a-growing-claim-and-a-growing-share) if that reinvestment makes their net wealth grow faster than the total.
 
 Even with a constant share, a large buyer may be able to wait until a supplier accepts a poor offer. A charge makes waiting more expensive. If a day's delay saves more than the day's charge, the buyer still gains by waiting. A [higher rate](../demurrage/how-should-the-rate-be-set.md#reducing-existing-power) needs evidence that the power persists, harms others and would weaken as a result.
 
 ## The reach of a charge
 
-[Opportunities for low-risk returns](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md) are highly likely to recur. Security, insurance and delegation can work together. Losing one source of income may still leave an owner several others.
+Suppose a payment balance earns enough for its owner to keep gaining share. To stop that gain, the owner must keep less or others must gain enough to catch up. Cutting the reward can close the gap. If the reward must stay, a charge on the balance can reduce what the owner reinvests.
 
-Consider a payment balance that keeps earning more after costs than total wealth grows. If the owner can reinvest at that rate, their share rises every year. As long as that gap persists, preventing the gain requires a reduction in what the owner keeps or a corresponding gain for others. Where the reward cannot be cut, equivalent balances are covered and no cheaper remedy closes the gap, **a positive holding charge is necessary to stop that gain under those rules**.
+Where the owner bears the charge, equivalent balances are covered and no other feasible remedy closes the gap, **a positive charge is necessary to stop that gain**. Set it at the [lowest effective rate](../demurrage/how-should-the-rate-be-set.md).
 
 A mortgage illustrates the limit. Once the borrower pays a supplier, the supplier holds the money. The lender still owns the loan and can receive the agreed interest. For new loans, the charge may reduce rates if lenders compete and keeping money idle was their best alternative. Check actual offers and [who pays](../demurrage/which-balances-are-charged-and-who-pays.md).
 
@@ -24,7 +26,9 @@ A mortgage illustrates the limit. Once the borrower pays a supplier, the supplie
 
 Deducting the same fraction from every balance and cancelling it leaves each holder's share unchanged. Returning the proceeds through services or a dividend reduces a dominant holder's share only if they receive less than they paid. A smaller share of money can coexist with [greater control of land or businesses](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md).
 
-Use [national receipts](../demurrage/what-should-happen-to-the-proceeds.md#national-priorities) for essential public services first. A network charging its own coin should first fund [secure operation, maintenance and improvements](../demurrage/what-should-happen-to-the-proceeds.md#network-priorities). A budget shortfall gives no reason to raise the rate.
+Use [national receipts](../demurrage/what-should-happen-to-the-proceeds.md#national-priorities) for essential public services first. A network charging its own coin should first fund [secure operation, maintenance and improvements](../demurrage/what-should-happen-to-the-proceeds.md#network-priorities).
+
+[Transaction fees](../demurrage/stamped-money-holding-charges-and-transaction-fees.md#costs-to-users-and-holders) can fund the whole network while [staking rewards concentrate ownership](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#staking-appreciation-and-demurrage). A network can also run short of funds when owners have no lasting advantage. Set the rate by the advantage it can remove. A budget shortfall alone cannot justify raising it.
 
 ## Alternatives to a charge
 

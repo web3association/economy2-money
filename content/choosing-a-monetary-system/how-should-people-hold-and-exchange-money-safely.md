@@ -32,9 +32,13 @@ Keep [emergency cash](../demurrage/which-balances-are-charged-and-who-pays.md#ca
 
 ## Compulsory deposits
 
-Require security only for a defined risk. Compare a guarantee, an insurance premium and accepting occasional losses. Keep essential services accessible to people unable to tie up savings. An issuer's wish to create demand for its money is a poor reason to make access conditional on a deposit.
+Require security only for a defined risk. Compare a guarantee, insurance and accepting occasional losses. Keep essential services accessible to people unable to tie up savings. [Creating demand for a currency](../superintelligence-and-money/will-people-still-want-to-hold-money.md#committed-balances) is a poor reason to make access conditional on a deposit.
 
-If a claimant is awarded 100 against a deposit and only 80 is available, the agreement must say who advances the remaining 20 or bears the loss. An earlier claim of 50 leaves only 30 immediately available. State who can invest the security, what they may keep, who replenishes a charged balance and when it is released. [The same security cannot cover competing promises twice](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md#multiple-claims-on-one-asset).
+Proof that someone holds a deposit gives the service provider no claim on it. Pledging it as security requires an agreement on who can claim, on what grounds, who decides disputes and when the owner gets the balance back.
+
+Pledging an existing investment can save the owner setting aside a second sum. The funds can continue to finance a borrower and earn interest. Agree who keeps the income and who tops up the deposit if a charge or a loss reduces its value.
+
+Count only what can be withdrawn by the deadline after [earlier claims](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md#multiple-claims-on-one-asset). If an award is 100 and only 80 is available today, someone must wait or advance 20. If the investment fails, the agreement must say who bears the loss. A prior claim of 50 against the same 80 leaves just 30 available today.
 
 ## Responsibility and limits on power
 

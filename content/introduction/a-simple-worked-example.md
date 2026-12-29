@@ -18,9 +18,11 @@ Assume the oven lasts ten years with no resale value at the end. Sales and costs
 
 ## Repayment in one year
 
-Alice lends £1,000. Bob pays the maker immediately. The maker now has the money, Bob has the oven and Alice has Bob's promise. Alice has given up access to her savings. She cannot spend the same £1,000 on an emergency repair.
+Alice lends £1,000. Bob pays the maker immediately. The maker now has the money, Bob has the oven and Alice has Bob's promise. She can no longer use that £1,000 for an emergency repair.
 
 Suppose Alice asks for 5% interest for the year, or £50. The original £1,000, called the **principal**, is also due at the end of the year. Bob needs £1,050 and has £180. He is £870 short. Even if Alice waives the interest, he is £820 short.
+
+If Alice faced a 5% annual holding charge (demurrage), keeping the £1,000 for a year would cost her £50. She might accept less interest. Once Bob pays the oven maker, [the maker pays the charge](../demurrage/which-balances-are-charged-and-who-pays.md#a-loan-and-its-collateral) for as long as it holds the money. Bob still owes what he agreed.
 
 ## Repayment over ten years
 

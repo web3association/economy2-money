@@ -8,9 +8,11 @@ The **marginal cost** of a copy is the extra cost of making one more. Even if it
 
 ## What the buyer receives
 
-An unrestricted copy can circulate freely while someone still pays for a live performance, a personal response or the right to vote on future work. A supporter can also pay simply to keep a creator working. An official badge has value only while others recognise it.
+An unrestricted copy can circulate freely while someone still pays for a live performance, a personal response or the right to vote on future work. An official badge has value only while others recognise it.
 
 The organisation controlling recognition can create scarcity by limiting membership or excluding rivals. Separate the cost of providing a service from the price of an exclusive position. Open standards, competing providers or member control can reduce dependence on a single gatekeeper.
+
+People may also pay to thank a creator for work already done. Even when every cost is covered and the supporter gets nothing extra, the gift gives the creator more choice over scarce goods and services.
 
 ## Funding future work
 
