@@ -4,9 +4,9 @@ description: "How security, insurance and delegation can protect an investor, wh
 
 # Sources of low-risk investment returns
 
-A **low-risk investment** offers a return with little chance of a material loss over a stated period, measured in a specified unit. The capital can be well protected even when the activity it finances is risky. A borrower can put their own wealth at risk first, an insurer can cover part of the loss and a specialist can do the work for a fee. The owner can keep the difference between the income and the cost of those protections.
+A **low-risk investment** offers a return with little chance of a material loss over a stated period, measured in a specified unit. A borrower can absorb the first loss, an insurer can cover part of the remainder and a specialist can do the work. An investor who pays for all three can still earn a return.
 
-Three things have to coincide for this to give ownership a lasting advantage.
+For the gain to last, three conditions have to hold.
 
 * **Someone keeps paying.** Borrowers value early access to funds, users pay for a service or an issuer rewards particular holdings.
 * **Little loss or work falls on the owner.** Trace which losses others cover, what that protection costs and what happens when many claims fall due together.
@@ -22,7 +22,7 @@ Three things have to coincide for this to give ownership a lasting advantage.
 | Senior claim on a pool of loans | Borrowers' payments after servicing costs | Many unrelated borrowers spread individual losses. Junior investors absorb the first losses | A common shock can exhaust the junior investors' capital |
 | Delegated stake | Network fees or new coins reward validation | A specialist performs the work. A pool can spread failures confined to individual operators | Common failures, penalties, withdrawal delays, dilution and the price of the coin |
 
-A borrower may pay even a very well protected lender. Obtaining equipment now can generate income before the borrower could have saved enough to buy it. The lender's bargaining position depends on [who else can supply the funds](bargaining-power-interest-limits-and-access-to-credit.md). Competition can reduce the return left after costs. A scarce licence, limited access to funding or a public guarantee can preserve it.
+Collateral explains why the lender can accept little risk. The value of getting funds early explains why the borrower will still pay. Equipment bought now can generate income before the borrower could have saved enough to buy it. [Competition among lenders](bargaining-power-interest-limits-and-access-to-credit.md) determines how much of that benefit the borrower keeps.
 
 ## A small loan against an insured home
 
@@ -33,19 +33,19 @@ Suppose a home worth £300,000 secures a first loan of £90,000. The loan-to-val
 * At a sale price of £150,000 the lender recovers £90,000. The owner keeps £45,000 after costs.
 * The lender first loses principal below **£105,000**, a 65% fall. At £100,000 the shortfall is £5,000 before any other recovery.
 
-The owner's circumstances can deteriorate well before the lender incurs a loss. Checking repayment capacity reduces the likelihood of default. A small loan relative to the security reduces the likely loss *if* default occurs. Regular principal repayments widen the margin if the value of the home holds up. A second lender must allow for the £90,000 already owed and for sale costs. At the £150,000 sale price, just £45,000 is available to that lender, even though the original equity was £210,000.
+A second lender could recover at most £45,000 from that £150,000 sale despite the original £210,000 of equity. Repayment checks limit the likelihood of default. A small senior loan limits the likely loss *if* default occurs.
 
 [Buildings insurance](https://www.consumerfinance.gov/ask-cfpb/what-is-homeowners-insurance-why-is-homeowners-insurance-required-en-162/) can pay for covered physical damage. A general fall in house prices is outside that protection. [Mortgage insurance](https://www.consumerfinance.gov/ask-cfpb/what-is-mortgage-insurance-and-how-does-it-work-en-1953/) can separately cover lender losses after default. Count only the shortfall the policy covers, after exclusions, excesses and limits. If many properties suffer together, the insurer's ability to pay matters too.
 
 For a loan of a given size, [expected credit loss](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2010/understanding-the-price-of-new-lending-to-households.pdf#page=5) is the probability of default multiplied by the average unrecovered amount if default occurs. Deduct it once, after recoveries and insurance. Also deduct fees, premiums paid by the lender and the cost of financing the loan. Test whether a rare loss could still exhaust the lender's capital.
 
-Reliable income, a small senior loan, enforceable security, independent cover and funding that lasts through recovery protect different parts of the same investment. The cost to the borrower can still include the loss of their home. A system relying entirely on this protection would favour people who already own property.
+The lender also needs funds to wait through recovery. The borrower can still lose their home. Relying on these protections favours borrowers who already own property.
 
 ## Fully collateralised lending
 
-A loan is **fully collateralised** when the value pledged covers the debt. The useful comparison is between what will be due and what the lender can actually recover at that date.
+A loan is **fully collateralised** when the value pledged covers the debt. A margin above the debt is **overcollateralisation**. Compare the amount due with the proceeds available after a forced sale.
 
-**Same currency.** Locked money can remove most price risk if the lender has priority, can collect promptly and the balance covers interest as well as principal. A holding charge can erode that protection. Borrowing against an equal amount of accessible cash rarely makes sense if spending it directly is cheaper. A restricted balance or a third party's pledge can make the loan useful. Check what the pledger receives and what they risk.
+**Same currency.** Locked money can remove most price risk if the lender has priority, can collect promptly and the balance covers interest as well as principal. A holding charge can erode that protection. Borrowing against an equal amount of accessible cash rarely makes sense if spending it directly is cheaper. A restricted balance or a third party's pledge can make the loan useful. The pledger gives up access and risks losing the money.
 
 **Different asset.** In a repurchase agreement, or **repo**, one party sells securities and agrees to buy them back. The difference in prices can pay the cash provider. The [New York Fed's overnight rate](https://www.newyorkfed.org/markets/reference-rates/sofr/) measures the cost of borrowing against US Treasury securities. A **haircut** means advancing less than the security is worth. Revaluation and demands for extra security can restore the margin. [Enforceability and the time needed to sell](https://www.bis.org/committees/bcbs/basel-framework/standard/cre/22/inforce/2019-12-15/published/2019-12-15) determine how much protection it gives.
 
@@ -59,12 +59,12 @@ A [pooled staking receipt](https://ethereum.org/staking/pools/) can be transfera
 
 Suppose 100 coins earn four after operator fees. The owner borrows 40 against the receipt at 3% and lends those 40 at 5% in the same unit for the same year. Before losses, tax and further costs, the owner earns **4 + 2 − 1.2 = 4.8 coins** on 100 of their own. The receipt and the stake represent one holding. The loan principal must be repaid.
 
-A 10% loss on the onward loan costs four coins, five times the additional income. A fall in the receipt's price can force a sale before the loan comes back. Insurance financed by the same pool can fail at the same time. A large quoted reward can therefore accompany considerable risk. Conversely, delegated work, independent protection and ready access can leave a genuinely passive return even after all three have been paid for.
+A 10% loss on the onward loan costs four coins, five times the additional income. A fall in the receipt's price can force a sale before the loan comes back. Insurance financed by the same pool can fail at the same time. An owner can keep the staking income without taking on the extra debt. Assess each added source of income against the losses it introduces.
 
 ## From a return to a growing share
 
 Measure the change in the owner's net wealth after costs, tax, losses and spending. Remove new contributions from earnings. Compare it with [the change in total net wealth](compound-interest-and-the-accumulation-of-wealth.md#a-growing-claim-and-a-growing-share) over the same period in the same units. For control of a network, also compare the owner's coins with the total supply and check how votes are assigned.
 
-Test the whole portfolio. Diversification reduces exposure to individual failures. Several contracts can still depend on the same guarantor, asset or operator. Check a bad year, the ability to wait for recovery and whether the owner can repeat the investment at the same scale. As more owners compete to lend, borrowers may pay less. As more coins are staked, the reward per coin may fall.
+The combination matters. Long-term funding lets a lender wait for recovery. A separate liquid reserve reduces the chance of selling early. Spreading loans across unrelated borrowers limits individual losses, but a common guarantor, operator or property market can fail them all. At larger scale, competition can drive down both lending rates and rewards per coin.
 
-The [evidence on low-risk returns](../demurrage/where-can-people-earn-a-low-risk-return-today.md) gives good reason to expect these opportunities to recur. The [case for demurrage](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) depends on which advantage the charge can remove. A charge can reduce the reward on a payment balance directly. Its effect on a mortgage depends on the lender's alternatives and the price borrowers can negotiate.
+The [evidence on returns](../demurrage/where-can-people-earn-a-low-risk-return-today.md) helps establish how often an owner could repeat the gain. The [case for demurrage](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) depends on whether the owner still needs to hold the money to earn it.

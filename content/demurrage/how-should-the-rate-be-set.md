@@ -6,7 +6,7 @@ description: "How to measure an advantage from holding money and choose the smal
 
 Set the rate at zero when holding money gives no lasting advantage. Where a low-risk return lets a passive owner gain a growing share of wealth, first remove avoidable subsidies. A charge can curb the remaining gain only to the extent that the owner bears it.
 
-## Growth in the owner's share
+## Growth in a share of wealth
 
 Take an owner who contributes no new labour or savings, takes little risk and reinvests everything. Deduct debts from assets. Measure the return after fees, losses and tax, before the proposed charge. Compare it with the growth of total net wealth over the same years in the same currency. The ratio of the two growth factors gives the [change in the owner's share](../saving-liquidity-and-interest/compound-interest-and-the-accumulation-of-wealth.md#a-growing-claim-and-a-growing-share).
 

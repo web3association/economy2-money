@@ -1,5 +1,5 @@
 ---
-description: "What deposit rates, secured loans and government borrowing tell us about the returns an owner can retain."
+description: "What owners kept from deposits, secured lending, public debt and delegated staking, and what the figures leave open."
 ---
 
 # Evidence on low-risk returns
@@ -41,7 +41,7 @@ These are modelled losses across portfolios. They help explain why [a small loan
 
 The [US secured overnight financing rate](https://fred.stlouisfed.org/data/SOFR) was 4.12% on 1 December 2025 and 3.66% on 24 December. These are annualised rates on [overnight borrowing secured by Treasury securities](https://www.newyorkfed.org/markets/reference-rates/sofr/). Short maturities and saleable collateral can protect the lender. The rate on the next loan can change tomorrow.
 
-[Grayscale Ethereum Staking Mini ETF's accounts](https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm) show what happens when the unit of measurement changes. In the first six months of 2026 staking generated net investment income of $0.17 per share after expenses. It also recorded net realised and unrealised losses of $13.21 per share. Its total return measured in dollars was **−46.47%**. The operator did the work and the investor earned income, yet the investment was far from safe in dollars.
+[Grayscale Ethereum Staking Mini ETF's accounts](https://www.sec.gov/Archives/edgar/data/2020455/000202045526000016/eth-20260630.htm) show what happens when the unit of measurement changes. In the first six months of 2026 staking generated net investment income of $0.17 per share after expenses. The fund also recorded net realised and unrealised losses of $13.21 per share. Its total return measured in dollars was **−46.47%**. Delegating the work left investors exposed to the price of ether.
 
 For an owner already committed to holding the coin, compare staking with leaving the same coins idle. That isolates the additional rewards and risks of staking. For someone saving to pay rent, also include the cost of protecting the exchange value or the loss if it falls.
 

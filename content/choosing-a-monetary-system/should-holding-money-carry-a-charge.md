@@ -4,7 +4,7 @@ description: "When a holding charge is justified, how the proceeds affect owners
 
 # The case for a holding charge
 
-**Provide for demurrage** where a currency is meant to retain or gain purchasing power. A positive charge is most likely to be needed where money itself earns a lasting low-risk return, or holders can dictate terms by waiting. If a charge is the most effective affordable remedy, apply the lowest rate that removes the advantage. Otherwise set it at zero.
+**Provide for demurrage** where a currency is meant to retain or gain purchasing power. A positive charge is most likely to be needed where holding money itself lets an owner steadily gain a larger share of wealth or dictate terms by waiting. If a charge is the most effective affordable remedy, apply the lowest rate that removes the advantage. Otherwise set it at zero.
 
 ## Ownership and bargaining power
 
@@ -18,7 +18,7 @@ Even with a constant share, a large buyer may be able to wait until a supplier a
 
 Consider a payment balance that keeps earning more after costs than total wealth grows. If the owner can reinvest at that rate, their share rises every year. As long as that gap persists, preventing the gain requires a reduction in what the owner keeps or a corresponding gain for others. Where the reward cannot be cut, equivalent balances are covered and no cheaper remedy closes the gap, **a positive holding charge is necessary to stop that gain under those rules**.
 
-A mortgage illustrates the limit. Once the borrower pays a supplier, the supplier holds the money. The lender still owns the loan and receives the agreed interest. For new loans, the charge may reduce rates if lenders compete and keeping money idle was their best alternative. Check actual offers and [who pays](../demurrage/which-balances-are-charged-and-who-pays.md).
+A mortgage illustrates the limit. Once the borrower pays a supplier, the supplier holds the money. The lender still owns the loan and can receive the agreed interest. For new loans, the charge may reduce rates if lenders compete and keeping money idle was their best alternative. Check actual offers and [who pays](../demurrage/which-balances-are-charged-and-who-pays.md).
 
 ## Use of the proceeds
 

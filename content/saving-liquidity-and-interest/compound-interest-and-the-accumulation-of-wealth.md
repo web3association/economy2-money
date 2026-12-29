@@ -39,7 +39,7 @@ Now suppose Alice owns £1,000 of net wealth and everyone else together owns £9
 
 With everyone else growing at 2%, their wealth reaches about £19,872. Alice's share becomes £7,040 ÷ (£7,040 + £19,872), about 26.2%. If everyone earns and retains the same proportion, the initial shares persist even as the absolute gap grows. If everyone else's wealth grows at 6%, it reaches about £92,571. Alice still has £7,040 but her share falls to about 7.1%. These rates describe changes in net wealth. A rise in annual output of 6% would tell us too little about debts, spending and asset prices to make the same calculation. For someone starting with no wealth, the ability to save out of wages or receive a share of new assets matters especially.
 
-Living costs widen the gap even when everyone earns the same return. Someone with £10,000 earning a safe 3% receives £300, which everyday bills can absorb entirely. Someone with £10 million receives £300,000, can spend £60,000 and still reinvest £240,000, or 2.4% of their wealth. Spending takes so little of the largest fortunes that [the test for setting a charge](../demurrage/how-should-the-rate-be-set.md#growth-in-the-owners-share) assumes the owner reinvests everything.
+Living costs widen the gap even when everyone earns the same return. Someone with £10,000 earning a safe 3% receives £300, which everyday bills can absorb entirely. Someone with £10 million receives £300,000, can spend £60,000 and still reinvest £240,000, or 2.4% of their wealth. To test what is possible for owners who can live on a small fraction of their income, [the calculation for setting a charge](../demurrage/how-should-the-rate-be-set.md#growth-in-a-share-of-wealth) assumes the owner reinvests everything.
 
 ## Interest on ready money
 
@@ -55,4 +55,4 @@ An oven may generate enough output to pay interest and raise wages. Other borrow
 
 A holding charge can affect the first decision to lend or spend. If Alice can move straight into an uncharged income-bearing asset while someone on a low income must hold cash for rent, the charge may leave the source of concentration intact. Compare who can acquire productive assets and [on what terms](bargaining-power-interest-limits-and-access-to-credit.md), as well as who pays the charge.
 
-The next step is to distinguish [what the owner earns from what others do and risk](sources-of-low-risk-investment-returns.md).
+An owner can [pay others to do the work and bear some risk](sources-of-low-risk-investment-returns.md) while keeping a return on the money invested.
