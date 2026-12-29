@@ -15,7 +15,7 @@
 * [From self-sufficiency to specialisation](content/exchange-and-the-nature-of-money/from-self-sufficiency-to-specialisation.md)
 * [What makes exchange possible?](content/exchange-and-the-nature-of-money/what-makes-exchange-possible.md)
 * [Why do people accept money?](content/exchange-and-the-nature-of-money/why-do-people-accept-money.md)
-* [What functions does money perform?](content/exchange-and-the-nature-of-money/what-functions-does-money-perform.md)
+* [Functions of money](content/exchange-and-the-nature-of-money/what-functions-does-money-perform.md)
 * [What forms can money take?](content/exchange-and-the-nature-of-money/what-forms-can-money-take.md)
 * [How does a payment work?](content/exchange-and-the-nature-of-money/how-does-a-payment-work.md)
 

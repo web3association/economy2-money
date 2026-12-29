@@ -47,7 +47,7 @@ Give both bank systems the same payment safeguards and the same holding charge. 
 
 ## Is the charge doing useful work?
 
-Start with a holder who has no reason to spend today. The [rules for retaining a balance](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#is-a-charge-necessary) determine what happens if that person does nothing. Three further questions call for different information.
+Start with a holder who has no reason to spend today. The [rules for retaining a balance](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#alternatives-to-a-charge) determine what happens if that person does nothing. Three further questions call for different information.
 
 * **Would another design work better?** Follow large holdings through deposits, cash and claims redeemable on demand. Compare the costs of keeping today's rules with the cost of applying a charge, including access, privacy and the risk that a protected substitute restores the same advantage.
 * **What rate should apply?** Compare several [rates and reductions](../demurrage/how-should-the-rate-be-set.md#when-should-the-rate-change), including zero. Measure returns after costs and losses, the time money stays in each account, the cost of keeping an emergency reserve relative to disposable income and the reliability of payments through a bad year.

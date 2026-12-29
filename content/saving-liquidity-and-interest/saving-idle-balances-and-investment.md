@@ -42,7 +42,7 @@ With [fully backed payment accounts](../choosing-a-monetary-system/who-should-cr
 
 An idle balance could protect a worker refusing unsafe work or let a buyer wait for fruit to spoil. **Hoarding** implies deliberate withholding. Account records alone cannot establish that motive.
 
-Even when every sale succeeds, a protected return may increase one household's share of wealth. [Compare the effect of different holding rules](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-every-payment-is-on-time) separately from the benefits of [faster payments](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md).
+Even when every sale succeeds, a protected return may increase one household's share of wealth. [Compare the effect of different holding rules](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#ownership-and-bargaining-power) separately from the benefits of [faster payments](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md).
 
 ## How much does it cost to save in money?
 

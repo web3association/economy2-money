@@ -60,7 +60,7 @@ A single lender who knows how much Bob will pay could keep most of the benefit. 
 
 In [Gesell's theory of capital](https://www.community-exchange.org/docs/Gesell/en/neo/part5/4.htm), the return available through money keeps some additions to productive capacity from being built. That protects the income of existing owners. A lower threshold could allow competitors to build more ovens and homes. Customers could benefit from cheaper bread, tenants from more homes and workers from more employers competing for their time. Someone able to finance a bakery of their own may be in a better position to refuse low pay.
 
-Watch what happens to the [**next** oven](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#why-capital-accumulation-should-reduce-returns). As new bakeries open, the surplus from another oven may fall from £40 to £15. At 2% that oven no longer pays for itself. Falling returns alongside expanding capacity could indicate success. Falling returns because nobody can afford bread point to a different problem.
+Watch what happens to the [**next** oven](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#the-return-on-additional-investment). As new bakeries open, the surplus from another oven may fall from £40 to £15. At 2% that oven no longer pays for itself. Falling returns alongside expanding capacity could indicate success. Falling returns because nobody can afford bread point to a different problem.
 
 ## When could an interruption become a crisis?
 
@@ -76,7 +76,7 @@ The effect on workers can run both ways. A more efficient oven may let a bakery 
 
 Here the [preferred price path](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) also allows gradual gains in purchasing power when production improves. Inflation adds to the cost of holding a reserve. Moderate deflation can offset part of that cost and leave the currency attractive to accept. A 5% deduction with a 5% fall in prices leaves £95 buying what £100 bought before. A 10% price fall gives a real gain despite the charge.
 
-A persistent protected gain deserves attention even when [no order is delayed](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-every-payment-is-on-time). Check the cause of falling prices, the [terms on competing claims](how-should-the-rate-be-set.md#what-if-prices-change) and the cost to ordinary reserves before raising the general rate. Where earnings fall while debts stay fixed, [supporting demand or changing repayment terms](../monetary-systems-and-monetary-policy/responding-to-changes-in-supply-and-demand.md) may matter more.
+A persistent protected gain deserves attention even when [no order is delayed](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#ownership-and-bargaining-power). Check the cause of falling prices, the [terms on competing claims](how-should-the-rate-be-set.md#what-if-prices-change) and the cost to ordinary reserves before raising the general rate. Where earnings fall while debts stay fixed, [supporting demand or changing repayment terms](../monetary-systems-and-monetary-policy/responding-to-changes-in-supply-and-demand.md) may matter more.
 
 ## Where the argument is strongest
 

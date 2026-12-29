@@ -1,52 +1,26 @@
 ---
-description: "How money measures prices, enables trade, stores value and sets future payments."
+description: "The four functions of money and how they can be separated."
 ---
 
-# What functions does money perform?
+# Functions of money
 
-People can use one currency for all four functions of money or choose a different measure or asset for each.
+One currency can perform all four functions of money, but each can also be provided separately.
 
-| Function | What it does | At a bakery |
-| --- | --- | --- |
-| Unit of account | Expresses prices, balances and debts in a common unit | The baker prices a loaf at £2. |
-| Medium of exchange | Gives the seller something to spend again | A customer pays €2.40. |
-| Store of value | Carries purchasing power into the future | The baker buys a receipt entitling them to collect flour later. |
-| Standard of deferred payment | Determines how much will fall due later | The baker agrees to pay the miller the future price of ten sacks of flour. |
+| Function | Meaning |
+| --- | --- |
+| **Medium of exchange** | Something people can accept in payment from one person and spend with another. |
+| **Unit of account** | A common unit for quoting prices and recording debts. |
+| **Store of value** | A way to carry purchasing power into the future. |
+| **Standard of deferred payment** | The basis for working out how much is due at a later date. |
 
-## Quoting prices and making payments
+## Pricing and payment
 
-A common unit makes prices easy to compare. Divide the price of a sack of flour by the price of a loaf to see how many loaves would pay for it.
+Quoting prices in one unit lets people compare any two goods without agreeing a separate exchange rate for each pair.
 
-With 100 goods, each pairs with 99 others. Counting each pair once gives 100 × 99 ÷ 2 = 4,950 possible swaps. Traders need update only 100 prices to compare them all, or 99 if one good serves as the unit.
+A baker can price a loaf in pounds and accept euros. The pound is the unit of account and the euro is the medium of exchange. If the baker needs pounds, the value of the sale depends on the [exchange rate](../monetary-systems-and-monetary-policy/exchange-rates-and-the-movement-of-capital.md) available when the euros are converted.
 
-The baker agrees to take €2.40 for a £2 loaf at €1.20 to the pound. If the baker can only convert the euros at €1.25 to the pound, the sale brings in €2.40 ÷ 1.25 = £1.92 before fees. Taking pounds avoids this conversion risk.
+## Saving and future payments
 
-A unit of account need never change hands. In Chile, [rent can be set in the *Unidad de Fomento*](https://www.imf.org/external/pubs/ft/wp/2016/wp16129.pdf#page=11), a unit of account adjusted for consumer prices. The tenant pays in pesos using the [value published for the payment date](https://si3.bcentral.cl/siete/ES/Siete/Cuadro/CAP_PRECIOS/MN_CAP_PRECIOS/UF_IVP_DIARIO?idSerie=F073.UFF.PRE.Z.D).
+Money serves as a store of value even between payday and the next bill. How well it does this depends on [what it will buy](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md) when it is spent. The ability to store value lets sellers [postpone spending the proceeds](../the-distribution-of-purchasing-power/can-production-outgrow-purchasing-power.md) of a sale.
 
-A creditor can also accept an asset to settle a particular debt even if [few others would accept it](why-do-people-accept-money.md) in trade.
-
-## Storing value
-
-A balance can be [cheap to keep](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md) and still lose purchasing power. At £20 a sack, £100 buys five sacks of flour. At £25 it buys four. Storing five sacks would preserve more flour if fees and spoilage cost less than one sack.
-
-The choice depends on what the saver needs and when. A [warehouse receipt](what-forms-can-money-take.md) may be hard to sell quickly to pay for an urgent repair. The warehouse could fail. If flour gets cheaper, the money buys more.
-
-## Who bears the risk of a price change?
-
-Suppose the miller supplies ten sacks worth £200 on credit for a year, without interest. By the time payment falls due, flour costs £25 a sack and the price of a broad basket of goods has risen by 10%. The agreed standard of deferred payment determines the bill.
-
-| What the agreement fixes | Payment due | Flour it buys |
-| --- | ---: | ---: |
-| A sum of money | £200 | 8 sacks |
-| The cost of the basket | £200 × 1.10 = £220 | 8.8 sacks |
-| The cost of ten sacks | 10 × £25 = £250 | 10 sacks |
-
-Linking the debt to flour lets the miller replace all ten sacks. The baker bears the £50 rise, which may be hard to cover if bread prices are fixed. Linking it to the basket preserves purchasing power over the basket, yet leaves the miller short of flour.
-
-## Why the functions can conflict
-
-A sale gives the seller the means to buy. [Jean-Baptiste Say](https://www.econlib.org/library/Say/sayT.html?chapter_num=17) expected sellers to spend promptly because money can also lose value. Yet the baker may need to keep the proceeds for rent. Unless [someone else buys the flour](../the-distribution-of-purchasing-power/can-production-outgrow-purchasing-power.md), the miller loses today's sale.
-
-Lending the proceeds lets someone else spend them. A [bank creating a deposit](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) for a borrower can finance the order while the baker keeps the original balance.
-
-If money is cheap to hold and gains purchasing power, people have a reason to delay spending or lending. Fixed debts also cost more in real terms. Inflation weakens the incentive to wait but erodes savings. Unpredictable inflation makes long contracts harder to price.
+The standard for a future payment determines who bears the risk of price changes. If a miller sells flour to the baker on credit for a fixed sum, the miller bears the risk of flour becoming dearer. If the debt tracks the price of flour, the baker owes more when that price rises. Linking the debt to a [general price index](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md) ties it to the cost of a basket of goods, which can move differently from the price of flour.

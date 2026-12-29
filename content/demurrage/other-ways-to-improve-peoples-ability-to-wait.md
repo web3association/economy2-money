@@ -95,4 +95,4 @@ That distinction matters before a contract exists. Across many markets, firms mi
 
 To learn whether a charge also helps growers, give comparable groups the same access to better invoice settlement. Compare their terms, completed sales, new investment, conversion costs and losses to people outside the scheme. [Separate the distribution of the receipts from the incentive to pay sooner](what-should-happen-to-the-proceeds.md). If earlier settlement supplies the whole gain, credit it for that result.
 
-To learn who can keep or enlarge a dominant balance, [compare holding rules over repeated periods](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-every-payment-is-on-time). A study of one harvest cannot settle the second question.
+To learn who can keep or enlarge a dominant balance, [compare holding rules over repeated periods](what-should-happen-to-the-proceeds.md#does-the-largest-balance-keep-falling). A study of one harvest cannot settle the second question.

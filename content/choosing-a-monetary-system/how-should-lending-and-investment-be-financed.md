@@ -34,7 +34,7 @@ Suppose Alice can spare £1,000 for a year. Keeping the money idle costs 5% over
 | Lends at zero interest | £1,000 | £1,030.93 |
 | Lends at 2% | £1,020 | £1,051.55 |
 
-Repayment of £970 preserves Alice's purchasing power and beats holding by £20. [Allow £30 instead](should-holding-money-carry-a-charge.md#when-could-a-charge-lower-the-cost-of-finance) for waiting, costs and expected losses, and she needs £980 to match holding. Other investments may offer more.
+Repayment of £970 preserves Alice's purchasing power and beats holding by £20. [Allow £30 instead](../demurrage/gesells-diagnosis-of-the-monetary-system.md#what-would-a-saver-accept) for waiting, costs and expected losses, and she needs £980 to match holding. Other investments may offer more.
 
 A dependable zero-interest loan gains about 3.09% in purchasing power. Check [who stands behind the promise](../demurrage/how-should-the-rate-be-set.md#what-if-prices-change). Any reduction in Bob's repayment needs agreement. The £30 he saves at −3% produces no treasury receipt. The oven maker pays the holding charge while keeping the money.
 

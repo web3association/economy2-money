@@ -52,7 +52,7 @@ Examines why a local currency fully backed by sterling and accepted for council 
 
 ## Theories of interest
 
-Start with [the loan of seed](../saving-liquidity-and-interest/theories-of-interest.md) to see why interest can arise without money. For the question of [what keeps a fourth oven from being built](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#why-capital-accumulation-should-reduce-returns), read Anwar's comparison alongside Gesell and Keynes.
+Start with [the loan of seed](../saving-liquidity-and-interest/theories-of-interest.md) to see why interest can arise without money. For the question of [what keeps a fourth oven from being built](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#the-return-on-additional-investment), read Anwar's comparison alongside Gesell and Keynes.
 
 [**The Theory of Interest**](https://www.econlib.org/library/YPDBooks/Fisher/fshToI.html?chapter_num=25) **(1930), Irving Fisher**
 
@@ -88,7 +88,7 @@ Compares the role each economist gave to money and the scarcity of productive ca
 
 [**What to learn from the spirit of Gesell today? Keynes, Marx and the fundamentals of money**](https://doi.org/10.1590/3086-44612026-3784) **(2026), Tiago Camarinha Lopes and Everton Sotto Tibiriçá Rosa**
 
-Reconsiders how much Gesell understood about the demand for money. Compare the evidence for a shared insight with [the separate question of what fixes the rate](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#was-keynes-right-to-criticise-gesell).
+Reconsiders how much Gesell understood about the demand for money. Compare the evidence for a shared insight with [the separate question of what fixes the rate](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#gesell-and-keynes-on-liquidity).
 
 [**Gesell's half a theory of the rate of interest**](https://www.tandfonline.com/doi/abs/10.1080/09672567.2023.2208870) **(2023), Aldo Barba**
 

@@ -16,7 +16,7 @@ If another bank offers 8%, Bob can ask his bank to match it. A cheaper loan next
 
 Customers might pay for bread in advance. The oven supplier might accept instalments, although it could insist on an expensive maintenance contract.
 
-Lenders have choices too. A [5% annual charge on holding money](can-money-sustain-a-minimum-rate-of-interest.md#could-demurrage-lower-interest-rates) may encourage lending. But why accept 8% from Bob if an equally reliable borrower offers 10%?
+Lenders have choices too. A [5% annual charge on holding money](can-money-sustain-a-minimum-rate-of-interest.md#evidence-and-implications-for-demurrage) may encourage lending. But why accept 8% from Bob if an equally reliable borrower offers 10%?
 
 ## Would the bank still lend at 8%?
 

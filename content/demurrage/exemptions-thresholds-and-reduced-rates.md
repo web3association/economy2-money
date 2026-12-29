@@ -48,7 +48,7 @@ Usually not, because an allowance for each organisation is easy to multiply. Sup
 
 Charging the whole balance has a cost too. Suppose a charity sets aside £20,000 for wages a week before each monthly payday. At 5% a year that costs about £19 a month, or £230 a year. A large firm that can move money automatically or borrow for a few days may avoid most of the charge.
 
-Start with the reason for holding the money. [Prompt payment](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#could-prompt-payment-do-the-same-job) and [short-term working capital](../money-creation-banking-and-credit/financing-working-capital-and-investment.md) can shorten the time an employer needs to keep it. If the remaining cost threatens useful work, a rebate based on wages actually paid follows the number of workers, however many companies employ them. Someone still has to check the payroll records.
+Start with the reason for holding the money. [Prompt payment](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#alternatives-to-a-charge) and [short-term working capital](../money-creation-banking-and-credit/financing-working-capital-and-investment.md) can shorten the time an employer needs to keep it. If the remaining cost threatens useful work, a rebate based on wages actually paid follows the number of workers, however many companies employ them. Someone still has to check the payroll records.
 
 An allowance could be the better choice where companies can be traced reliably to their owners, so that a whole group shares one, and where checking wages would cost more than the help is worth.
 

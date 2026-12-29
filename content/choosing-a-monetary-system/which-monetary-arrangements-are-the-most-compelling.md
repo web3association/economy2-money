@@ -48,7 +48,7 @@ A commodity or fixed-quantity rule can discipline several of these designs. It s
 
 Suppose two communities provide equally reliable payments, credit and flood protection. One uses fixed bills to fund the service. The other charges on balances over time. Only the second lets someone reduce the next bill by committing funds to a business that could lose them. The recipient then pays for holding the money.
 
-In the [example with 100 people](should-holding-money-carry-a-charge.md#what-if-every-payment-is-on-time), a 40% holder finishes with 38.5% after earning a tenth of the contracts. A fixed assessment on opening balances could reproduce that division once. Reassessing current holdings every year would itself be demurrage.
+In the [example with 100 people](should-holding-money-carry-a-charge.md#ownership-and-bargaining-power), a 40% holder finishes with 38.5% after earning a tenth of the contracts. A fixed assessment on opening balances could reproduce that division once. Reassessing current holdings every year would itself be demurrage.
 
 Even with the budget fully covered, ask two questions.
 
@@ -120,7 +120,7 @@ If a crisis costs £2 billion, the last row leaves £1.5 billion of disruption f
 | [Competing sources of finance](how-should-lending-and-investment-be-financed.md) | Can viable entrants find other terms and obtain outside currency? |
 | [Anchor for purchasing power](how-should-the-supply-and-purchasing-power-of-money-be-managed.md) | Can people price long contracts without forcing a damaging response to shortages? |
 | [Dependable minimum](should-everyone-receive-a-dividend.md) | Who covers essentials when a variable dividend falls to zero? |
-| [Cost for retaining money](should-holding-money-carry-a-charge.md#is-a-charge-necessary) | Can holders gain from falling prices or keep a dominant share indefinitely? |
+| [Cost for retaining money](should-holding-money-carry-a-charge.md#alternatives-to-a-charge) | Can holders gain from falling prices or keep a dominant share indefinitely? |
 | [Appeal and exit](who-should-govern-monetary-systems.md) | Can an excluded customer challenge a block or actually switch? |
 
 Keep the protections. An additional institution needs a case of its own where an existing one can do the job.

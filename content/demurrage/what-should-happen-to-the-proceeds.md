@@ -63,7 +63,7 @@ With £9,500 of commitments, no other receipts and a million coins covered all y
 
 ## Who receives the money for the work?
 
-Paying for a useful service can still leave more money in the hands of the largest holder. Take the flood warning and rescue service. Suppose the [100 people who hold 100,000 units](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#what-if-every-payment-is-on-time) fund the full cost of 5,000 units with a 5% charge. Alice, the largest holder, pays 2,000. Ignore collection costs and assume suppliers retain all receipts until the next day.
+Paying for a useful service can still leave more money in the hands of the largest holder. Take the flood warning and rescue service. Suppose the [100 people who hold 100,000 units](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#ownership-and-bargaining-power) fund the full cost of 5,000 units with a 5% charge. Alice, the largest holder, pays 2,000. Ignore collection costs and assume suppliers retain all receipts until the next day.
 
 | Share of contracts paid to Alice | Alice receives | Her balance after payment | Her share of all money |
 | --- | ---: | ---: | ---: |
