@@ -1,45 +1,59 @@
 ---
-description: "How waiting can affect bargaining, lending and investment, and what a charge would change."
+description: "How the cost of waiting affects bargaining power, investment, jobs, spending and the ownership of wealth."
 ---
 
-# Gesell's diagnosis of the monetary system
+# Consequences of low-cost storable money
 
-Silvio Gesell argued that producers must sell to earn money, while buyers can often wait at little cost. His proposal was to make holding money costly too. The strength of the argument depends on how long a person can wait and what they can do instead.
+Money gives its holder the option to wait. When money is [cheap to store](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md#storage-costs) and keeps its purchasing power, a buyer can postpone a purchase with little loss. The main remaining cost is the income the buyer could have earned by investing the money in the meantime.
 
-## Bargaining over the price
+A reserve helps a household meet an unexpected bill or a worker refuse unsafe work. In a negotiation, the same freedom can give one side a lasting advantage if the other cannot afford to wait.
 
-In the [fruit sale](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#how-money-gives-its-holder-the-power-to-wait), the merchant can make £40 even without borrowing. Rivals can bid up the price. If all can wait until the fruit is about to spoil, a grower with only hours to sell may still face poor terms.
+## Unequal bargaining power
 
-At a simple annual charge of 5%, waiting one more day with £960 costs about 13p. A £10 fall in the price of the fruit more than repays the delay. [Storage or another buyer](other-ways-to-improve-peoples-ability-to-wait.md) could give the grower more leverage.
+A buyer can keep the money and make the same offer tomorrow. A seller may have to pay for storage, lose goods to spoilage or miss a payment. As the cost of refusing rises, the seller may accept less even if the goods are still worth as much to the buyer.
 
-## The return needed to lend
+[Silvio Gesell](https://www.community-exchange.org/docs/Gesell/en/neo/part5/2.htm) argued that a merchant could repeatedly profit from this difference. The advantage weakens when buyers risk losing the goods to a rival. [Affordable credit or storage](other-ways-to-improve-peoples-ability-to-wait.md#a-credible-alternative-to-selling) can also give the seller time to find a better offer.
 
-Alice can keep £1,000 available for a year or lend it to Bob for a bakery oven. Assume stable prices. Allow £30 for expected losses, administration and the value Alice puts on being unable to use the money. Treat that allowance as a cost when comparing options. For now Alice can neither buy a comparable safe asset nor earn interest on her balance.
+## Interest and investment
 
-| Alice's choice | No charge | 5% on money | 5% on money and a 5% cut in loan principal |
-| --- | ---: | ---: | ---: |
-| Keep £1,000 | £1,000 | £950 | £950 |
-| Lend at zero interest after allowing for costs | £970 | £970 | £920 |
-| Advantage of lending | −£30 | +£20 | −£30 |
+Lending for a fixed term can mean giving up immediate access to money. A lender may want compensation for that loss of access even when repayment is certain. The cheaper it is to keep money available, the easier it is to decline a low offer.
 
-In the middle case Alice avoids the £50 by lending. If her best alternative is to keep the £950, she could even agree to receive £980 back and still break even after the £30 allowance. In the last case the agreement itself cuts the repayment to £950 before costs. [Whoever holds the money after Bob spends it](which-balances-are-charged-and-who-pays.md) faces the charge on that money separately.
+If too few lenders will accept a lower rate and borrowers have no cheaper source of finance, that preference can [limit investment](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#how-money-could-restrict-capital-accumulation). A project can then cover labour, materials and wear on equipment yet earn too little to pay the interest. A business investing its own money also compares the expected gain with the [low-risk return available elsewhere](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md).
 
-If Alice can obtain £1,000 with immediate access through a different account, £970 after costs still falls short. [Keynes's assessment of Gesell](https://www.hetwebsite.net/het/texts/keynes/gt/chap23.htm) drew attention to substitutes for money. An asset that takes weeks to sell is a weaker substitute than an account that pays bills automatically.
+As more firms supply the same market, the return on adding capacity can fall. If investment stops when that return falls below the cost of finance, existing owners face less competition. Their assets can remain scarce enough to earn them an income while workers and materials stand idle.
 
-## Investment and employment
+Cheaper finance can help a business fill orders it would otherwise turn away. It does little for one that lacks customers.
 
-Suppose the oven costs £1,000, brings in £40 a year after operating costs and wear, and retains its value after maintenance. At 5% the annual interest is £50. At 2% it is £20. If those are the terms available to Bob and other costs are covered, the oven goes from losing £10 to earning £20.
+## Employment, production and competition
 
-![From a charge on money to a new oven. At each step the outcome depends on the alternatives, the offers made and the capacity to produce.](../../assets/images/charge-and-oven.svg)
+When a new business cannot raise finance, suppliers lose potential orders. If it would have hired locally, workers have one fewer employer to choose from. A worker cannot save today's unused hours to sell next week. With rent due and [few employers competing for their labour](https://www.oecd.org/en/publications/2022/09/oecd-employment-outlook-2022_7a5a73b3/full-report/component-7.html), they may have to accept lower pay or worse conditions.
 
-A single lender who knows how much Bob will pay could keep most of the benefit. Competing lenders could pass it on. A [bank creating a deposit](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) faces different funding and risk constraints from Alice. An oven maker facing a queue of buyers could raise the price. A bakery short of customers may decline even an interest-free loan.
+Customers may face higher prices or fewer choices. A new competitor could have introduced a cheaper way to produce the same goods or forced existing firms to pass on savings.
 
-When investment falls, suppliers can lose income and cut their own orders. Existing owners then face less competition. Conversely, a new bakery can reduce the return on the [next oven](../saving-liquidity-and-interest/can-money-sustain-a-minimum-rate-of-interest.md#the-return-on-additional-investment). Lower profits can accompany more abundant goods. Check sales, employment and spare capacity before diagnosing a shortage of finance.
+Other investments can have the opposite effect. New equipment can [replace some jobs while creating others](../evidence-and-open-questions/dividends-income-support-and-automation.md#effects-on-competitors). Financing a takeover can leave customers with fewer suppliers.
 
-## The scope of the remedy
+## Spending and economic instability
 
-[Gesell's Free Money proposal](https://www.community-exchange.org/docs/Gesell/en/neo/part4/1.htm) paired a charge on holding notes with a currency office that would issue money when prices were tending to fall and withdraw it when they were tending to rise. The charge was meant to make spending dependable enough for adjustments in supply to work reliably.
+When income is uncertain, keeping a larger reserve can protect a household. The less it costs to hold money, the longer people can keep those reserves intact. If many households cut spending together, businesses lose sales unless someone else places orders. The same stock of money can support less spending as its [velocity](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md) falls.
 
-The strongest case arises where the option of waiting keeps borrowing costs above the return on useful work. An effective charge has to alter the lender's best alternative and reach the borrower through better terms. It cannot create skills, orders or physical capacity. Evidence that people [switch assets](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) leaves those further steps open.
+Saving through a bank need not fill the gap. The bank may find no suitable borrower. Even if it lends, the borrower may [buy an existing asset](../saving-liquidity-and-interest/saving-idle-balances-and-investment.md#uses-of-saving) and the seller may keep the proceeds.
 
-There is a [separate reason for charging](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) if a protected return or an existing balance confers lasting power, even when all payments are prompt.
+Businesses facing lower sales may cut shifts and orders from suppliers. The resulting loss of income gives more people reason to build reserves. A fall in sales can therefore lead to further cuts in spending.
+
+[Expected price falls](../prices-debt-and-monetary-stability/what-causes-deflation.md#the-value-of-delaying-a-purchase) can reinforce the decline by giving buyers a reason to wait until their money buys more. If incomes also fall, fixed debt payments take a larger share of them. [Defaults can restrict credit](../prices-debt-and-monetary-stability/debt-defaults-and-financial-crises.md#the-spread-of-losses) just as firms need it most.
+
+Prices can also fall because production has become cheaper. If incomes hold up, households can buy more and sales can grow.
+
+## Wealth and economic power
+
+Cheap storage alone earns no interest. A borrower may pay for early access to money even when [collateral and insurance](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md) leave the lender little risk. The interest the borrower pays becomes income for the lender. After allowing for work, losses, tax and living costs, the lender may have enough left to reinvest.
+
+If the lender's net wealth then grows faster than total net wealth, [their share rises](../saving-liquidity-and-interest/compound-interest-and-the-accumulation-of-wealth.md#a-growing-claim-and-a-growing-share). More assets can secure cheaper credit and make further acquisitions easier. Owners can also use their income to [influence the rules](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md#political-influence) that protect their advantage. All this can happen even when every payment arrives on time.
+
+## Limits of interest caps and new money
+
+An [interest cap](../saving-liquidity-and-interest/bargaining-power-interest-limits-and-access-to-credit.md) can curb excessive charges, but a lender can still refuse to lend. [Issuing more money](../monetary-systems-and-monetary-policy/responding-to-changes-in-supply-and-demand.md#falling-orders) can restore spending, but recipients may use it to build reserves or repay debts. Neither measure directly changes what holders pay to keep a balance.
+
+[Gesell proposed](https://www.community-exchange.org/docs/Gesell/en/neo/part4/1.htm) adjusting the supply of money to stabilise prices and charging people for holding it over time. This holding charge, **demurrage**, makes waiting more expensive. A buyer may pay sooner. A saver may accept less interest if lending avoids the charge. A charge on an interest-bearing balance reduces what its owner can reinvest.
+
+Judge the [case for demurrage](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) by whether it improves bargaining terms, steadies spending or reduces a lasting advantage in accumulating wealth more effectively than the alternatives. If large holders can [switch to uncharged assets](monetary-demand-velocity-and-avoidance.md#the-incentive-to-switch) while households must keep money available for rent, those least able to wait may bear the cost while the advantage persists.

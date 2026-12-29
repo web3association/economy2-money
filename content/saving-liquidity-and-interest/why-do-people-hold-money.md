@@ -38,7 +38,7 @@ Banks can support withdrawals with reserves and emergency funding. If many peopl
 
 ## Bargaining power
 
-A reserve lets Alice refuse a costly loan or wait for a better price. A buyer able to wait for fruit to spoil can press a grower for a discount. The advantage weakens if the grower has other buyers, storage or affordable credit. Scarce goods can give sellers the stronger hand.
+A reserve lets Alice refuse a costly loan or wait for a better price. A buyer who can [wait at little cost](../demurrage/gesells-diagnosis-of-the-monetary-system.md) while fruit spoils can press a grower for a discount. The advantage weakens if the grower has other buyers, storage or affordable credit. Scarce goods can give sellers the stronger hand.
 
 ## Necessary and excess balances
 

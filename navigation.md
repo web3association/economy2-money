@@ -99,7 +99,7 @@
 
 ## Demurrage
 
-* [Gesell's diagnosis of the monetary system](content/demurrage/gesells-diagnosis-of-the-monetary-system.md)
+* [Consequences of low-cost storable money](content/demurrage/gesells-diagnosis-of-the-monetary-system.md)
 * [Money as a shared resource](content/demurrage/money-as-a-shared-resource.md)
 * [Stamped money, holding charges and transaction fees](content/demurrage/stamped-money-holding-charges-and-transaction-fees.md)
 * [Balances covered by demurrage](content/demurrage/which-balances-are-charged-and-who-pays.md)
