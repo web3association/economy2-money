@@ -65,7 +65,7 @@ Publish what each budget displaces and where any surplus goes. A charge returned
 
 Calculate bills first using unchanged balances. Differences at that stage reflect the rules alone. Compare actual balances, prices, delays and costs afterwards. Include administrative costs and the effects on neighbouring markets.
 
-Test the use of new money separately. With the [same expansion of 3,000](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together), compare 30 each for 100 residents with 20 each and 1,000 for flood defences. Track prices, who benefits and what work is displaced. Model no expansion and a withdrawal before authorising the payment. Suspend new dividends if the need for extra balances disappears. Keep the minimum funded independently.
+Test the use of new money separately. With the [same expansion of 3,000](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together), compare 30 each for 100 residents with 20 each and 1,000 for flood defences. Track prices, who benefits and what work is displaced. Repeat the comparison with a constant money supply and with a smaller one. To keep the money supply unchanged, each new unit issued for a dividend would require a unit to leave circulation elsewhere. To shrink the supply, more would have to leave. Compare the cost of those withdrawals with paying a dividend from surplus tax revenue. Keep the minimum income funded independently.
 
 ## Voluntary demand
 

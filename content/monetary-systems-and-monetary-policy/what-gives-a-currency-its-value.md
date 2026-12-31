@@ -4,7 +4,7 @@ description: "Why people will take a currency, how much they will give for it an
 
 # Currency value and monetary anchors
 
-A currency keeps its value when people have lasting reasons to want it and its issuer keeps the supply in line with that demand. Scarcity alone is not enough.
+People need a reason to accept a currency and keep it between payments. What it buys depends on how much is in circulation, how readily people spend it and what sellers can supply.
 
 [Finding someone willing to accept money](../exchange-and-the-nature-of-money/why-do-people-accept-money.md) leaves the price open. A credit can settle £1 of council debt, exchange for 80p and buy half a loaf. A bread shortage could change only the last of those values.
 
@@ -40,7 +40,7 @@ A store selling and redeeming credits at £1 gives traders a reason to buy at 95
 
 ## Confidence in a public currency
 
-The [Bank of England's history of its promise to pay](https://www.bankofengland.co.uk/explainers/why-does-money-depend-on-trust) describes the move from notes exchangeable for gold to money whose usefulness relies on confidence in what it will buy. A public authority can accept its unit for obligations, settle payments for banks and adjust policy to support purchasing power. A bank can create a new deposit to finance a useful order while prices remain stable if production and people's willingness to hold balances grow sufficiently.
+The [Bank of England's history of its promise to pay](https://www.bankofengland.co.uk/explainers/why-does-money-depend-on-trust) describes the move from notes exchangeable for gold to money whose usefulness relies on confidence in what it will buy. A public authority can accept its unit for obligations, settle payments for banks and adjust policy to support purchasing power. A bank loan can create a deposit and finance an extra order without pushing prices up. For example, a bakery could fill the order using an idle oven and put the proceeds aside for next month's wages.
 
 These arrangements can fail together. People expecting the authority to spend far beyond what producers can supply may try to exchange money for goods sooner. A shop may begin quoting in an outside currency before it stops accepting local payments. Contracts reveal which unit people trust for commitments that last.
 

@@ -8,10 +8,10 @@ The purchasing power of money is what it buys. Prices move differently, so the m
 
 ## Prices, income and supply
 
-Over time, what a unit of money buys reflects how much spending chases the available output of goods and services. The balance changes with spending, demand for money, expectations and the rules of issue.
+What a pound buys depends in part on how much people spend compared with the goods and services available.
 
 * **Money and spending relative to production.** When total spending grows faster than real output, [prices tend to rise](what-causes-inflation.md). When output expands or spending stalls, [prices can fall](what-causes-deflation.md).
-* **Willingness to hold balances.** People can hold more or less money relative to their income, changing [how quickly money circulates](money-balances-payment-flows-and-velocity.md) even when the total stock of money is unchanged.
+* **Demand for money.** If families postpone purchases to build up emergency reserves, shops may sell less. If families draw on those reserves, sales may pick up. The same money can [change hands more or less often](money-balances-payment-flows-and-velocity.md#changes-in-velocity).
 * **Expectations and trust.** If buyers and sellers expect prices to keep rising, or doubt that an issuer will restrain supply, they may spend balances sooner and raise prices faster.
 * **Institutional anchors.** Taxes payable in the currency, backing rules or reliable acceptance across a large economy help anchor [what gives a currency its value](../monetary-systems-and-monetary-policy/what-gives-a-currency-its-value.md).
 

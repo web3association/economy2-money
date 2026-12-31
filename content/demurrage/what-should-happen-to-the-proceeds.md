@@ -37,9 +37,9 @@ Suppose 100 people hold 100,000 units. The treasury collects 1,000 in holding ch
 
 A public-service deposit can sustain demand for the currency between payments. The treasury receives the charge on those balances. The [purchasing power of the receipts](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md#the-purchasing-power-of-the-money-tax) determines how much work they can fund.
 
-Suppose the monetary authority separately judges that people will want to hold another 3,000 units at the intended purchasing power. The elected budget authority could use 1,000 of that new money for a lasting improvement to flood defences and pay the remaining 2,000 as a [dividend of 20 each](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together). Compare the improvement with giving everyone another ten. Can the work go ahead without drawing scarce labour away from more valuable repairs?
+Suppose the monetary authority estimates that [keeping prices stable](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply) this year requires a further 3,000 units in circulation. Elected representatives could use 1,000 of the new units to improve flood defences and pay the remaining 2,000 as a [dividend of 20 each](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together). Compare the improvement with giving everyone another ten. Can the work go ahead without drawing scarce labour away from more valuable repairs?
 
-Without expansion the same services continue and neither extra payment goes ahead from this budget. If balances must fall by 600, the treasury can retire 600 of its receipts and replace the missing service funding with 600 of ordinary taxes. If collections fall short, use the agreed alternative funding for services and the income minimum. Publish the decisions on the rate, the supply and spending separately.
+If the money supply stays at 100,000, the holding charge still funds emergency services and road repairs. The flood defences and the dividend would need separate funding. If the money supply needs to shrink by 600, the treasury can retire 600 of its receipts and replace the missing service funding with 600 of ordinary taxes. If collections fall short, use the agreed alternative funding for services and the income minimum. Publish the decisions on the rate, the supply and spending separately.
 
 ## Network priorities
 
@@ -74,7 +74,7 @@ The share falls when **r × (x − s) > f**. A holder with 40% who pays 1% on th
 | Pay everyone equally | Raises the share of smaller holders if other flows balance | Eligibility, administrative cost and whether the money arrives before bills fall due |
 | Buy a service | Suppliers receive income and the public gains the service | Who benefits, who controls the contracts and what they cost compared with other funding |
 | Lend the receipts | Borrowers can spend them and the treasury acquires a claim | Who selects borrowers and bears defaults and what happens on repayment |
-| Retire the money | Every balance and the total fall in proportion under a uniform charge | Whether [less money is wanted](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) and how prices respond |
+| Retire the money | Every balance and the total fall in proportion under a uniform charge | Whether [withdrawing money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md#withdrawing-money) would help keep prices stable and how services would be funded |
 
 If the treasury holds the proceeds temporarily, the money still exists but may be unavailable for private payments. Keep collection, spending and any permanent withdrawal separate in the accounts.
 

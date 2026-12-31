@@ -57,7 +57,7 @@ An issuer buying goods directly obtains resources now. Counting both those goods
 - When the central bank sells a bond to a household paying from a deposit, both deposits and reserves fall. A bank buying the bond with its own reserves leaves customer deposits unchanged.
 - Redemption can replace a token with a deposit of equal value. Transferring units to the treasury changes who holds them. Retirement reduces the stock.
 
-Grants have no repayment date. Withdrawing money later requires an asset sale, a payment due or an explicit rule. Recipients may already have [used the grant to repay a deposit-creating bank](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply).
+Grants have no repayment date. Withdrawing money later requires an asset sale, a payment due or an explicit rule. The money may already have [reached a shopkeeper who used it to repay a bank loan](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#loans-purchases-and-grants).
 
 ## Fully backed currencies
 
@@ -67,7 +67,7 @@ Count each unit once. A customer moves £100 of currency to a wallet provider an
 * **Public advance.** The issuer creates £100 and lends it to a lender, which pays a borrower. Repaying the lender moves the money. Repaying the issuer and cancelling the units withdraws it.
 * **Demurrage.** Transferring £5 from holders to the treasury leaves the number of units unchanged. Until the treasury spends, the public has £5 less available. Spending on essential services restores the £5 to other accounts. A decision to contract the stock needs its own justification.
 
-Record money in the hands of households, firms, lenders and the treasury separately. A temporary shortage at the bank can call for a transfer or short advance. A sustained increase in desired balances across the economy can warrant [additional issue](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md) even when borrowers want no new loans.
+Record money in the hands of households, firms, lenders and the treasury separately. A temporary shortage at one bank can call for a transfer or short advance. If households across the economy [cut spending to build emergency reserves](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#why-the-demand-for-money-matters), firms may lose orders they could still fill at current prices. Issuing money could help restore those orders even when nobody wants a new loan.
 
 ## Direct payments and lending
 

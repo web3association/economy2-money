@@ -26,4 +26,4 @@ Residence can make sense for a local service. A fund built from past contributio
 
 ## Funding each commitment
 
-Budget for essentials across a downturn. Let a fund dividend vary with sustainable proceeds. Only [issue new money](dividends-from-monetary-issuance-and-demurrage.md) where the public can hold or spend it without undermining the monetary objective. A payment that serves all three purposes today may need three different sources of funding tomorrow.
+Budget for essentials across a downturn. Let a fund dividend vary with sustainable proceeds. Before [issuing new money for a dividend](dividends-from-monetary-issuance-and-demurrage.md#could-the-same-dividend-be-paid-every-year), consider how much recipients are likely to spend and whether suppliers can meet the extra orders at stable prices. A payment that serves all three purposes today may need three different sources of funding tomorrow.

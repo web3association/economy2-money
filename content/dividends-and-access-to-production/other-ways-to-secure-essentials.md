@@ -50,7 +50,7 @@ Shorter hours and shared equipment are alternatives. Splitting the remaining wor
 
 A **social wealth fund** holds assets for a community. To preserve its purchasing power, deduct management costs, losses and the amount needed to keep pace with prices before setting a dividend.
 
-A reserve can cover one bad year but not a long run of them. Someone also has to build the fund, by giving up current spending, setting aside income from a natural resource, borrowing or taking a share of existing owners' claims. Issuing money to buy the assets leaves the public holding extra money and the issuer exposed to the investments. Check first [whether people want to hold more money](dividends-from-monetary-issuance-and-demurrage.md).
+A reserve can cover one bad year but not a long run of them. Someone also has to build the fund, by giving up current spending, setting aside income from a natural resource, borrowing or taking a share of existing owners' claims. If the fund buys assets with newly issued money, the sellers get extra money to spend and the public bears the investment risk. First check [whether increasing the money supply would help keep prices stable](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply).
 
 A fund that pays everyone equally can still concentrate power in the managers who vote its shares. It can also turn a private owner's permanent claim on future workers into a public one. Publish its purpose, disclose votes, give members a way to remove managers and compare shares that expire or can be bought out. [Contributionism](https://docs.contributionism.io/the-contributionist-framework/issuance-duration-expiry-and-transfer) asks how long any such claim should last.
 
@@ -58,7 +58,7 @@ A fund that pays everyone equally can still concentrate power in the managers wh
 
 * **Payment on the day it is needed.** Support that arrives after the rent is due can leave a family borrowing at a high rate. Protect the balances and the payment route used to deliver it.
 * **Funding that does not depend on monetary conditions.** Suppose 100 people are promised £10 a month, or £12,000 a year. Receipts of £16,000 one year and £8,000 the next cover it only if the good year comes first or someone lends £4,000.
-* **A separate decision about new money.** Issue more only if people want to hold more. A family's need for food does not show that they do.
+* **A separate decision about new money.** A family may struggle to afford food even when shops are selling everything they can supply. A payment from existing tax revenue can help the family buy food without expanding the money supply. If supplies are fixed, someone else will have to buy less.
 * **An account anyone can use.** Someone without documents, a bank account or a phone still needs to receive and spend the payment.
 
 The [evidence on dividends, income support and automation](../evidence-and-open-questions/dividends-income-support-and-automation.md) compares studies of these approaches. Research on short trials says little about funding a payment permanently across a country.

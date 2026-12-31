@@ -48,6 +48,6 @@ Does a [reference from someone both people know](../alternative-systems-of-excha
 
 As automation advances, follow the people who lose earnings, those who never get a first job and those receiving lower prices or dividends. If essentials remain affordable and gains spread, a large new transfer is less urgent. If output rises while access deteriorates, compare services, shared ownership and [a guaranteed income](../dividends-and-access-to-production/other-ways-to-secure-essentials.md).
 
-When demand for money rises durably, do people benefit more from [a dividend or a shared improvement](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together)? Compare the same amount of new money, include the cost of withdrawing it later and repeat the budget with no expansion.
+If keeping prices stable calls for a lasting increase in the money supply, do people benefit more from [a dividend or a shared improvement](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together)? Compare the same amount of new money, include the cost of withdrawing it later and repeat the budget with no expansion.
 
 Publish who would gain and lose under each choice, who can contest the decision and the next point for review. Protect essential access while collecting the missing evidence.

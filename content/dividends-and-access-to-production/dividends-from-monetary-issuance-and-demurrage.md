@@ -1,18 +1,20 @@
 ---
-description: "How much can be paid out after allowing for changes in the demand for money and the cost of public services."
+description: "How to pay a dividend when the money supply grows, stays the same or shrinks."
 ---
 
 # Dividends from money creation and demurrage
 
-A **monetary dividend** pays money directly to members of a community. A country can share newly created money when people want to hold more at broadly stable prices. It can also share existing tax revenue left over after funding essential services and meeting its other commitments. Either source can fall to zero while people still need an income.
+A **monetary dividend** pays money directly to members of a community. If [keeping prices broadly stable](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply) calls for more money in circulation, a country can share the new money. It can also share tax revenue left over after funding essential services and meeting its other commitments. Either source can fall to zero while people still need an income.
 
 ## The amount available
 
-Start with the intended change in public balances. Add holding charges collected. Subtract other payments from the same budget and allow for any other changes in money outstanding. A negative result means more money must be withdrawn.
+First decide how much money should be in circulation at the end of the year. Allow for changes such as banks making new loans and borrowers repaying them.
 
-First set aside service costs by assuming they are fully funded elsewhere. Suppose 100 people hold 100,000 units and the issuer collects 1,000. With no other changes, distributing all 1,000 restores the opening supply. Each person receives ten. If the target is 99,400, distribute 400, or four each. If collections were only 400, the issuer would still need to withdraw 200.
+Start with the revenue from holding charges. Add any new money needed to reach the target or subtract any money that needs to leave circulation. The treasury can share what remains after meeting its other commitments.
 
-![Collect 1,000 units. With steady demand all 1,000 can return to households. Withdrawing 600 leaves 400. If only 400 is collected the same withdrawal needs another 200.](../../assets/images/dividend-budget.svg)
+Suppose 100 residents have 100,000 units between them. Other taxes already cover public services. The treasury collects 1,000 in demurrage. Returning ten to each resident puts all 1,000 back into circulation. If the aim is to reduce the supply to 99,400, the treasury must withdraw 600. That leaves 400 to share, or four each. If the treasury had collected only 400, it would need to withdraw another 200.
+
+![Collecting 1,000 units and returning all 1,000 to households leaves the money supply unchanged. Withdrawing 600 leaves 400 to share. If only 400 is collected, another 200 must be withdrawn.](../../assets/images/dividend-budget.svg)
 
 An increase in the target to 103,000 would allow a distribution of 4,000 after collecting 1,000. Only 3,000 is new money. Counting the entire payment as new issue would overstate the expansion.
 
@@ -22,7 +24,7 @@ Suppose the treasury collects [1,000 in demurrage](../demurrage/what-should-happ
 
 Each row starts with 100,000 units. All 100 residents qualify for any dividend. Ordinary taxes collected and spent within the period leave the total unchanged.
 
-| Desired closing balances | Use of the 1,000 collected | Use of new money | Dividend each |
+| Money supply at year end | Use of the 1,000 collected | Use of new money | Dividend each |
 | --- | --- | --- | ---: |
 | 103,000 | 1,000 for services | 1,000 for flood defences and 2,000 to residents | 20 |
 | 103,000 | 1,000 for services | 3,000 to residents | 30 |
@@ -34,7 +36,7 @@ In the first row, 100,000 − 1,000 + 1,000 + 1,000 + 2,000 = 103,000. In the la
 
 With 3,000 new units, the community could pay everyone 30. Spending the first 1,000 on flood defences reduces the dividend by ten each. Would further protection be worth giving up the remaining 20 each?
 
-Choose a dividend from new money where demand for balances has risen durably, producers can respond to spending and broad access is the priority. If the shortage is temporary, prefer a loan that reverses on repayment. Where only some households lack essentials, compare targeted help and direct provision.
+Consider an equal dividend if the economy needs a lasting increase in the money supply, producers can meet the extra orders and the aim is to reach everyone. If the need is temporary, the issuer can lend the money and withdraw it when the borrower repays. Where only some households lack essentials, compare targeted help and direct provision.
 
 The treasury could also pay a [dividend from surplus tax revenue](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md#a-dividend-from-surplus-tax-revenue) without expanding the money supply. If automation lowers the cost of public services, first cover those services and other commitments from demurrage and other taxes. Only the revenue left over is available to share.
 
@@ -55,9 +57,11 @@ What happens to the larger holder's share of the money? It starts at 3%. After n
 
 ## Could the same dividend be paid every year?
 
-Suppose residents want to keep 101,000 units between them at current prices. Issuing 1,000 meets that demand. If they still want 101,000 next year, paying ten each again from new money takes the total to 102,000 unless someone withdraws 1,000 elsewhere. A permanent increase in the amount people want to hold can justify a **one-off payment**.
+Suppose the community needs to increase the money supply from 100,000 to 101,000 this year to keep prices stable. Paying ten new units to each of the 100 residents achieves that increase. When a resident spends those ten units at a shop, the shopkeeper can spend them again.
 
-Once families rely on the dividend, the pressure to keep issuing money can outlast the need for it. [Repayments of bank loans](douglas-national-dividend-and-compensated-prices.md#would-spending-the-dividend-take-money-out-of-circulation) might remove some deposits, but fresh lending can replace them. If spending keeps growing faster than production, [prices rise](../prices-debt-and-monetary-stability/what-causes-inflation.md#increases-in-spending). Even redistributing existing money can increase spending if recipients spend more readily than those paying the charge.
+What if [prices would stay stable](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#why-the-demand-for-money-matters) next year with the same 101,000 units? Creating another ten per resident takes the total to 102,000 unless 1,000 units leave circulation elsewhere. The first year's increase can fund a **one-off dividend**. It gives no reason to create another 1,000 every year.
+
+Once families rely on the dividend, the pressure to keep issuing money can outlast the need for it. [Repayments of bank loans](douglas-national-dividend-and-compensated-prices.md#would-spending-the-dividend-take-money-out-of-circulation) might remove some deposits, but fresh lending can replace them. If producers have spare capacity, extra spending can bring more goods to market. If spending keeps growing faster than production, [prices rise](../prices-debt-and-monetary-stability/what-causes-inflation.md#increases-in-spending). Even redistributing existing money can increase spending if recipients spend more readily than those paying the charge.
 
 To keep the supply at 101,000, the issuer could [sell an asset and retire the money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md#withdrawing-money) each time it pays a dividend. How long could it keep selling assets? A recurring tax on land values or money holdings can finance the payment without those sales. What would favour demurrage?
 

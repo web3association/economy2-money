@@ -22,7 +22,7 @@ No. The [same money can circulate repeatedly](../prices-debt-and-monetary-stabil
 
 ## Would creating more money always raise prices?
 
-No. People may hold the extra money. If they spend it, producers may be able to supply more. [Prices are more likely to rise](../prices-debt-and-monetary-stability/what-causes-inflation.md) when spending grows faster than production.
+No. People may set the extra money aside for emergencies. If they spend it, producers may be able to supply more. [Prices are more likely to rise](../prices-debt-and-monetary-stability/what-causes-inflation.md) when spending grows faster than production.
 
 ## Why charge people for holding money?
 
@@ -82,7 +82,7 @@ Yes, in [local currencies](../evidence-and-open-questions/what-have-experiments-
 
 ## Who would receive a dividend?
 
-The community decides who qualifies. A [residence rule](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together) can include someone without savings. Publish how children and newcomers qualify and how to claim without a bank account. The decision to issue more money depends on demand and production.
+The community decides who qualifies. A [residence rule](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together) can include someone without savings. Publish how children and newcomers qualify and how to claim without a bank account. Decide separately [whether to issue new money](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply). Surplus tax revenue can fund a dividend even when the money supply needs to stay the same.
 
 ## Could a dividend replace a guaranteed income?
 

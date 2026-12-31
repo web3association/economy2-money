@@ -4,6 +4,8 @@ description: "The same unspent balance can secure a payment, protect a household
 
 # The demand for money
 
+The **demand for money** is the amount people and businesses would choose to keep in cash and deposits at current prices and interest rates. A family saving for an emergency might keep £1,000 in a bank account. If it uses the money to buy shares, it still has savings, but the seller now has the £1,000.
+
 **Liquidity** is the ability to pay promptly or turn an asset into spendable money with little loss. People hold money to meet known bills, guard against surprises and wait for better terms. The same £1,000 can serve all three purposes. How long it sits untouched tells us little about how long its owner could safely lend it.
 
 ## Payments and reserves
@@ -42,7 +44,7 @@ A reserve lets Alice refuse a costly loan or wait for a better price. A buyer wh
 
 ## Necessary and excess balances
 
-The [Bank of England's study of cash during the pandemic](https://www.bankofengland.co.uk/quarterly-bulletin/2022/2022-q3/knocked-down-during-lockdown-the-return-of-cash) describes how the value of notes in circulation rose even as people used cash less for purchases. The gap is consistent with holding notes in reserve. Some notes were held abroad or outside ordinary household use. The total gives little guidance on which holders could safely give up access.
+The [Bank of England's study of cash during the pandemic](https://www.bankofengland.co.uk/quarterly-bulletin/2022/2022-q3/knocked-down-during-lockdown-the-return-of-cash) describes how the value of notes in circulation rose even as people used cash less for purchases. The gap is consistent with holding notes in reserve. Some notes were held abroad or outside ordinary household use. The total gives little guidance on which holders could safely give up access or [how much extra spending to expect](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#why-the-demand-for-money-matters).
 
 Watch what changes when balances fall. Faster settlement with few missed bills suggests a smaller buffer suffices. More overdrafts, late wages or forced sales suggest lost protection. Better offers to suppliers suggest stronger competition among buyers. These have [different implications for a policy on holding money](saving-idle-balances-and-investment.md).
 
