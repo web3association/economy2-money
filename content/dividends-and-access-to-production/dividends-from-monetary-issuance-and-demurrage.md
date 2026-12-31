@@ -4,7 +4,7 @@ description: "How much can be paid out after allowing for changes in the demand 
 
 # Dividends from money creation and demurrage
 
-A **monetary dividend** distributes money directly to members of a community. Its size depends on how much money should remain in circulation after other payments. An issuer can collect a large holding charge and still have nothing to distribute.
+A **monetary dividend** pays money directly to members of a community. A country can share newly created money when people want to hold more at broadly stable prices. It can also share existing tax revenue left over after funding essential services and meeting its other commitments. Either source can fall to zero while people still need an income.
 
 ## The amount available
 
@@ -40,11 +40,34 @@ The treasury could also pay a [dividend from surplus tax revenue](../superintell
 
 Publish the eligibility date, how children and recent arrivals are treated and how people without an account can collect or appeal. An entitlement based on residence can include people who own no money at all. Fund a reliable minimum from ordinary revenue even when the dividend is zero.
 
-## The gain to each household
+## The same dividend with and without new money
 
-Suppose the treasury distributes all the receipts equally. At a 1% charge on average balances, each person receives ten. Someone averaging 200 pays two and gains eight. Someone averaging 3,000 pays 30 and loses 20. A landlord or bank may pass part of the charge on. Compare [net costs and changes in prices](../demurrage/what-should-happen-to-the-proceeds.md), including fees for moving into other assets.
+Return to the 100 residents holding 100,000 units. Suppose other taxes already cover essential services and all other commitments. Everyone receives ten units. Compare the balances immediately after payment, before anyone spends the dividend. Assume no other transactions or collection costs.
 
-Collections can fall when holders switch assets. The monetary authority may also need to reduce the supply in a downturn in demand for the currency. A promised payment of ten then needs ordinary revenue, borrowing within the public budget or a cut elsewhere. Raising the charge to keep the promise could accelerate withdrawals.
+| How the treasury pays ten each | Total money | Resident starting with 200 | Resident starting with 3,000 |
+| --- | ---: | ---: | ---: |
+| Issue 1,000 new units | 101,000 | 210 | 3,010 |
+| Collect 1% of each opening balance and share the 1,000 equally | 100,000 | 208 | 2,980 |
+
+With demurrage, the first resident pays two and gains eight overall. The second pays 30 and loses 20. With new money both gain ten units.
+
+What happens to the larger holder's share of the money? It starts at 3%. After new issue it falls to 3,010 ÷ 101,000, about **2.98%**. After demurrage it falls to 2,980 ÷ 100,000, exactly **2.98%**. Both payments reduce that share by almost the same amount. Neither calculation tells us how much each person can buy or [what share of all wealth they own](../saving-liquidity-and-interest/compound-interest-and-the-accumulation-of-wealth.md#a-growing-claim-and-a-growing-share).
+
+## Could the same dividend be paid every year?
+
+Suppose residents want to keep 101,000 units between them at current prices. Issuing 1,000 meets that demand. If they still want 101,000 next year, paying ten each again from new money takes the total to 102,000 unless someone withdraws 1,000 elsewhere. A permanent increase in the amount people want to hold can justify a **one-off payment**.
+
+Once families rely on the dividend, the pressure to keep issuing money can outlast the need for it. [Repayments of bank loans](douglas-national-dividend-and-compensated-prices.md#would-spending-the-dividend-take-money-out-of-circulation) might remove some deposits, but fresh lending can replace them. If spending keeps growing faster than production, [prices rise](../prices-debt-and-monetary-stability/what-causes-inflation.md#increases-in-spending). Even redistributing existing money can increase spending if recipients spend more readily than those paying the charge.
+
+To keep the supply at 101,000, the issuer could [sell an asset and retire the money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md#withdrawing-money) each time it pays a dividend. How long could it keep selling assets? A recurring tax on land values or money holdings can finance the payment without those sales. What would favour demurrage?
+
+## What a holding charge adds
+
+Suppose the balance of 3,000 earns 1% a year after costs with little risk. Without a charge, the owner can reinvest all 30 units of interest each year and earn interest on those gains. A 1% charge on the same opening balance absorbs those 30. The owner still receives the same ten as everyone else. Keeping an extra 100 now earns one unit of interest and costs one in demurrage.
+
+Prefer a holding charge where reducing that advantage justifies the cost to people who need ready money. If large holders can [earn the return elsewhere](../demurrage/how-should-the-rate-be-set.md#limits-of-the-charge), the advantage may survive and receipts may fall. A landlord or bank may pass part of the charge on. Compare [who ultimately pays](../demurrage/what-should-happen-to-the-proceeds.md#changes-in-ownership) and what it would cost to change the reward or guarantee directly.
+
+The [money supply can grow, shrink or stay the same](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply) at the same demurrage rate. If receipts fall or some must be withdrawn, a promised payment of ten needs other revenue, borrowing or a cut elsewhere. Raising the charge to keep the promise could drive more people out of the currency.
 
 ## Choosing the route for new money
 

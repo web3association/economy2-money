@@ -30,11 +30,15 @@ The [demurrage rate can be reduced](collateral-and-liquidity/reduced-demurrage-f
 
 The aim is to keep the [rate after all reductions](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#low-risk-returns) above the highest low-risk return available on that balance after costs. This prevents people from increasing their balances indefinitely by compounding those returns year after year.
 
-## Share the benefits of newly issued money
+## When to pay a citizens' dividend
 
 ![A community of 100 could spend all £3,000 of newly issued money on flood defences, pay everyone £30 or spend £1,000 on defences and pay everyone £20.](../assets/images/new-money-and-dividends.svg)
 
-When the [money supply needs to increase](choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply), the community could [use the newly issued money](dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together) to fund public services and public goods, pay a dividend to individuals or do both.
+Suppose a community of 100 needs another £3,000 in circulation this year to keep prices broadly stable. It could pay everyone £30 or [spend £1,000 on flood defences and pay everyone £20](dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together). If people still want to hold the same total next year, [repeating the £30 dividend](dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#could-the-same-dividend-be-paid-every-year) would require another source of funding or a way to take £3,000 back out of circulation.
+
+Fund essential services and [a reliable minimum income](choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#dividends-and-a-reliable-minimum) even in years when the money supply needs to shrink. [Taxes](https://tax.economy2.org) on land values, money holdings and natural resources, along with corrective taxes on harms such as pollution, can help. Once those commitments are secure, share a surplus as a citizens' dividend where people would benefit more from choosing how to spend it than from another public service.
+
+The [demurrage rate can stay the same](choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply) as the money supply grows or shrinks. That lets a community [limit the gains from holding money](dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#what-a-holding-charge-adds) even when there's no reason to issue more.
 
 ## Help people share their time and build stronger communities
 

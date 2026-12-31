@@ -22,7 +22,7 @@ If qualifying sales at the original price total £80, compensation is £20. If s
 
 In the appendix to [Social Credit, clauses 1 to 7](https://www.socred.org/images/douglas-archives/Social-Credit-by-Major-Clifford-Hugh-Douglas.pdf#page=86) (published in the 1933 revised edition), Douglas set out one possible starting arrangement. Its details matter when comparing it with a modern basic income or a shop discount.
 
-* **Dividend.** Estimate the country's capital value, including private assets and a valuation of the population. Start with an illustrative 1% of the total. Pay equal individual shares monthly, including to children. Eligibility depended on Scottish birth and a residence requirement. The draft excluded people whose other net income for personal use exceeded four times the dividend.
+* **Dividend.** Estimate the country's capital value, including private assets and a valuation of the population. Start with an illustrative 1% of the total. Each eligible person, including each child, would receive an equal share in monthly payments through the Post Office, [drawn on Scottish government credit](https://www.socred.org/images/douglas-archives/Social-Credit-by-Major-Clifford-Hugh-Douglas.pdf#page=87). Eligibility depended on Scottish birth and a residence requirement. The draft excluded people whose other net income for personal use exceeded four times the dividend.
 * **Assisted price.** Start with a discount of at least 25%. Participating firms would disclose profit relative to turnover and agree margins. Customers would pay the seller, lodge the receipt with their bank and obtain a credit. The Scottish Treasury would reimburse banks. The scheme would record discounts against its capital account and add capital development to it.
 
 The income limit also creates a sharp incentive. For an illustrative £100 dividend, a person with £400 of other qualifying income could receive £500 in total. With £401 they would receive only £401. A [gradual withdrawal](other-ways-to-secure-essentials.md#basic-income-and-a-guaranteed-minimum) avoids that cliff at the cost of extending payments or starting the withdrawal sooner.
@@ -34,6 +34,24 @@ A rebate paid later requires the buyer to find the whole price today. An immedia
 ## Prices and productive capacity
 
 The buyer sees a lower price, but the supplier still receives the full amount. If supply can expand, extra sales may spread fixed costs. If output is fixed, the subsidy can raise the original price or create a queue. Agreed margins limit one response while requiring someone to check costs and quality. A rise in the value of land can also increase a dividend tied to capital values without adding any goods.
+
+## Would spending the dividend take money out of circulation?
+
+Douglas proposed [creating new money for the dividend](https://alor.org/Storage/Library/PDF/Douglas%20CH%20-%20Money%20and%20the%20Price%20System.pdf#page=15). Recipients would owe nothing back. If you spent yours at a bakery, the baker could use the money to pay the mill.
+
+[Asked in Alberta in 1934 how the money would return](https://www.socred.org/images/douglas-archives/Douglas-System-Alberta-Agric-Comm-1934.pdf#page=60), Douglas traced sales receipts back to producers repaying bank loans. He also discussed a possible withdrawal linked to the depreciation of equipment. He expected a country growing wealthier to withdraw less money than it issued.
+
+Suppose a dividend adds £100 to household bank deposits. Households spend £100 on bread. The bakery pays £60 in wages and £40 to the mill. Each payment moves money between accounts. What happens to the £40 next? Assume nothing else changes.
+
+| What the mill does | Change in total customer deposits since before the dividend |
+| --- | ---: |
+| Keeps the £40 or pays its workers | +£100 |
+| Repays £40 of principal on a loan its bank still owns | +£60 |
+| Repays the bank and borrows £40 again for the next batch | +£100 |
+
+The bank [cancels deposits when the mill repays principal](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf#page=7). If the mill borrowed existing money from a saver, [repayment transfers it to the saver](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md). The saver can spend it again.
+
+Would the mill have repaid the bank anyway? In the second row, suppose it could have used its savings to make the same repayment. Without the dividend, deposits would have fallen by £40. With it, they rose by £60. **The dividend still made a £100 difference.** Repayments alone cannot tell us [how much new money to issue](dividends-from-monetary-issuance-and-demurrage.md#could-the-same-dividend-be-paid-every-year).
 
 ## The case independent of A+B
 
