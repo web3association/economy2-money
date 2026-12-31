@@ -44,6 +44,8 @@ The deposit exposure was real. Treating the whole $3.3 billion as a realised los
 
 Dai offered facilities that exchanged it at a fixed rate against USDC and other stablecoins. [Du, Sonawane and Watsky reconstruct the weekend of the bank failure](https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html). As holders sought a way out of USDC, those facilities ran short of alternatives and Dai also traded below a dollar. The link ran through the terms of exchange, even though the second currency had no direct deposit at the failed bank.
 
+A trader may [pledge a share of a pool](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#security-from-a-pool) that holds redeemable tokens. That share gives the trader rights over the assets left in the pool. It gives no additional right to the issuer's reserves. If the issuer has already promised those reserves to a lender, check who can draw first and what remains for redemption.
+
 ## Charges on the backing and terms for users
 
 A 5% charge on £1,000 of backing leaves £950. Cancelling 50 of 1,000 tokens proportionately preserves £1 backing per remaining token. Transferring 50 to the treasury instead leaves 1,000 claims against £950.

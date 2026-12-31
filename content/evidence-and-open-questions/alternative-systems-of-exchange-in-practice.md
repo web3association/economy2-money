@@ -1,5 +1,5 @@
 ---
-description: "Evidence on debts cleared, purchasing power added and the limits of reported trade."
+description: "What records of debts, trades and offers of help can tell us about the benefits people received."
 ---
 
 # Alternative systems of exchange in practice
@@ -31,3 +31,11 @@ A purchase in Sarafu could replace a purchase in shillings. To attribute an incr
 In the [operator's 2025 Kenyan survey](https://grassecon.substack.com/p/2025-sarafu-network-study-results), 78% of 855 active users interviewed by telephone in April–June said Sarafu enabled purchases they otherwise could not have made. That is useful testimony from people using the system. Someone who tried to join, found nothing to buy and stopped using it is much less likely to appear. A donated voucher, a new introduction and a better exchange route can all contribute to the same answer.
 
 Compare [pools, direct trades and ordinary payments](../alternative-systems-of-exchange/commitment-pooling.md) with the same training, contacts, transport budget and donated stock. Include people who decline, leave or lose access. Follow vouchers until delivery, refund, expiry or final loss. Reconcile every pool's opening inventory, contributions, swaps and withdrawals by issuer. Compare that record with [all deliveries still due](../alternative-systems-of-exchange/commitment-pooling.md#limits-on-outstanding-promises) by date, including promises now in customers' hands. Record how many outside purchases of fuel, ingredients or labour the organisers financed and what services that support could have bought directly.
+
+## Help arranged between neighbours
+
+On [Streetbank](https://eprints.staffs.ac.uk/6158/7/1-s2.0-S0747563220300248-main.pdf), people could give away an item, lend it or share a skill. Researchers found 929 pairs of members where one agreed to share a skill with the other. They found no record of anyone in those pairs agreeing to share a skill in return.
+
+That gives organisers a reason to let people accept help without promising a favour. The records show which requests people accepted, but they cannot tell us whether the meetings went ahead or what help neighbours later arranged privately.
+
+To find out what a [time pool](../alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md) adds, compare it with [the same introductions and ordinary messages](../implementation-and-transition/how-should-alternative-exchange-systems-be-introduced.md#neighbourhood-support). Ask who received help they would otherwise have missed and whom they would feel comfortable approaching now. Fewer requests through the tool could mean neighbours have come to know one another well enough to ask directly.

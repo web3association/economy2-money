@@ -16,6 +16,12 @@ Prefer separation where funding is dependable. It protects transaction balances 
 
 ## Matching finance to the work
 
+[Demurrage](should-holding-money-carry-a-charge.md) can encourage someone with spare money to lend it. Banks and lending services could make it easier to find borrowers by showing when the money is due back, what secures each loan and how much the lender could lose.
+
+For example, a borrower could [pledge £550 in locked savings](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing) against a £500 loan. The lender faces little risk of loss if the provider can use the savings to cover missed repayments and the extra £50 covers costs. An unsecured loan could help a new business with firm orders but nothing to pledge. The lender then depends more heavily on the business earning enough to repay.
+
+The proposed [lending discount](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#eligibility-for-a-lending-discount) applies only to loans fully secured in the same asset. Savers may prefer those loans or buy existing assets. Before ending banks' ability to create deposits when they lend, check [which borrowers can still get funds](../implementation-and-transition/how-can-access-to-credit-be-maintained.md#funding-sources), on what terms and how quickly.
+
 | Need | First option | Who takes the risk |
 | --- | --- | --- |
 | Cash before a confirmed invoice is paid | Short credit or an advance against the invoice | The financier or supplier, according to who must cover a disputed or unpaid bill |

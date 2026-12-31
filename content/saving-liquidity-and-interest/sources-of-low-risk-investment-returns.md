@@ -67,4 +67,4 @@ Measure the change in the owner's net wealth after costs, tax, losses and spendi
 
 The combination matters. Long-term funding lets a lender wait for recovery. A separate liquid reserve reduces the chance of selling early. Spreading loans across unrelated borrowers limits individual losses, but a common guarantor, operator or property market can fail them all. At larger scale, competition can drive down both lending rates and rewards per coin.
 
-The [evidence on returns](../demurrage/where-can-people-earn-a-low-risk-return-today.md) helps establish how often an owner could repeat the gain. The [case for demurrage](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) depends on whether the owner still needs to hold the money to earn it.
+The [evidence on returns](../demurrage/where-can-people-earn-a-low-risk-return-today.md) helps establish how often an owner could repeat the gain. Whether [demurrage can reduce this gain](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#the-reach-of-a-charge) depends on whether the owner still needs to hold the money to earn it.

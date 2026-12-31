@@ -29,4 +29,6 @@ An occupied plot of land prevents someone else using that same site. Someone ret
 
 The economic argument for the [Friedman rule](https://www.columbia.edu/~mu2166/Handbook/paper.pdf#page=8) starts from an extra unit of money that costs very little to supply. If keeping it saves people repeated trips to a bank, costly transfers or lost purchases, making them economise on it can waste real work. In the simplest version, the return forgone by holding money instead of a safe investment should be zero. A zero account fee could still leave a large return forgone.
 
-That objection matters most for reserves people need to pay bills and withstand emergencies. The case for a charge has to identify a cost to others, assess [cheaper ways to remove it](other-ways-to-improve-peoples-ability-to-wait.md) and show that the benefit survives after protecting reserves. Common participation in a currency alone cannot decide it.
+That objection matters most for reserves people need to pay bills and withstand emergencies. Where a buyer can make suppliers wait, compare [cheaper ways to improve their position](other-ways-to-improve-peoples-ability-to-wait.md).
+
+Even where holding a balance costs others little, the community still has to fund its services. Would [replacing part of a tax on earnings with demurrage](what-should-happen-to-the-proceeds.md#replacing-a-tax-on-work) encourage enough useful work and investment to justify the costs of keeping less money available? Compare both arrangements after protecting reserves.

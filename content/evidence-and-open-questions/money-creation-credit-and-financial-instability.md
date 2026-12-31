@@ -14,6 +14,8 @@ To separate tighter terms from a decline in demand, compare applications, refusa
 
 In the [UK Credit Conditions Survey for the fourth quarter of 2025](https://www.bankofengland.co.uk/credit-conditions-survey/2025/2025-q4), lenders reported increased availability of secured household credit over the three months to the end of November and reduced demand for loans for house purchase. The measures differ in coverage and reflect lenders' assessments. They demonstrate why it is useful to ask both questions. They cannot identify what any one household would have borrowed on the old terms.
 
+In the first round of a [randomised trial of water tank loans in Kenya](https://www.isid.ac.in/~tridip/Teaching/DevelopmentMicroeconomics/Readings/Jack%26Kremer%26deLaat%26Suri_NBER2019.pdf), 2.4% of farmers borrowed under the lender's usual savings and guarantee requirements. When farmers could put down 4% and pledge the tank itself for the rest, 44.3% borrowed.
+
 ## Housing and collateral
 
 Land in a particular location cannot be reproduced. New homes can take years to deliver. When several buyers can suddenly borrow more, sellers may take much of the increase in the price. A higher sale price then supports a higher valuation of similar collateral. A lender may judge its existing loans safer just as new borrowers become more dependent on prices staying high. Where more homes can be built promptly the same borrowing power can induce more production. Follow [the feedback between lending and collateral](../prices-debt-and-monetary-stability/credit-creation-asset-prices-and-speculation.md).

@@ -34,9 +34,21 @@ Uses Sardex records to estimate what could have been cleared. A simulated reduct
 
 A description of a design being piloted by Grassroots Economics. It explains how a pool can admit different vouchers, value them and limit exposure. The design specifies what members promise. Whether they deliver is an empirical question. Read alongside the [Grassroots Economics FAQ](https://docs.grassecon.org/edu/faq/), the [SPROUT swap loan terms](https://docs.grassecon.org/commons/sprout/) and the [2025 survey of active Sarafu users](https://grassecon.substack.com/p/2025-sarafu-network-study-results). The [three-voucher example](../alternative-systems-of-exchange/commitment-pooling.md) separates a promise to deliver from obligations incurred by taking an advance.
 
+[**Economic Incentives and Social Preferences: Substitutes or Complements?**](https://sites.santafe.edu/~bowles/EconomicIncentives-final.pdf) **(2012), Samuel Bowles and Sandra Polanía-Reyes**
+
+Reviews experiments in which incentives weakened or strengthened people's willingness to help. Consider [how offering payment might change a neighbour's expectations](../alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md#what-changes-when-money-is-involved).
+
+[**Prosocial exchange systems: Nonreciprocal giving, lending, and skill-sharing**](https://eprints.staffs.ac.uk/6158/7/1-s2.0-S0747563220300248-main.pdf) **(2020), John Harvey and colleagues**
+
+Examines whether [Streetbank members who accepted help](../evidence-and-open-questions/alternative-systems-of-exchange-in-practice.md#help-arranged-between-neighbours) later helped the same person in return. The records cover agreements made through the platform.
+
 [**Community exchange and time currencies**](https://pubmed.ncbi.nlm.nih.gov/31887608/) **(2020), C. Lee and colleagues**
 
 A systematic review of public health outcomes. The reported social benefits and limits of the evidence help explain [what to measure in a time bank](../alternative-systems-of-exchange/time-banks-and-labour-credits.md).
+
+[**Timebanking promotes equitable volunteering in older adults without crowding-out effects**](https://pubmed.ncbi.nlm.nih.gov/40971631/) **(2025), Shiyu Lu, Cheryl Chui and Terry Lum**
+
+Compares [volunteering with and without time credits](../alternative-systems-of-exchange/time-banks-and-labour-credits.md#measuring-the-benefit) in Hong Kong. Participants offered credits volunteered more hours within the programme. The groups may have differed in ways the researchers could not measure.
 
 [**Residual Barter Networks and Macro-Economic Stability: Switzerland's Wirtschaftsring**](https://base.socioeco.org/docs/stodder_wir_paper2009.pdf) **(2007), James Stodder**
 
@@ -239,9 +251,13 @@ A modern return to the idea of a charge on currency, as one of three ways to let
 
 Examines how far banks passed negative policy rates on to borrowers and depositors in the euro area. Household deposits were largely spared. Observed demand for cash under that policy gives limited guidance on [what households do when their own balances are charged](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md).
 
+[**Is there a zero lower bound? The effects of negative policy rates on banks and firms**](https://www.sciencedirect.com/science/article/pii/S0304405X21003020) **(2022), Carlo Altavilla, Lorenzo Burlon, Mariassunta Giannetti and Sarah Holton**
+
+Compares [investment by euro area firms](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md#business-investment) with different exposure to negative rates on deposits. A firm can change how it uses savings even if its bank offers no extra credit.
+
 [**Household Behavior Below the Zero Lower Bound**](https://nielsjohannesen.net/wp-content/uploads/AJPSW2026-NegativeRates.pdf#page=1) **(2026), Asger Lau Andersen, Niels Johannesen, Jens Brøndum Petersen, Sonja Settele and Johannes Wohlfart**
 
-Working paper comparing Danish depositors facing negative rates at different times. [Asset switching and estimated spending](../demurrage/monetary-demand-velocity-and-avoidance.md) help distinguish changes in bank balances from new orders. The [comparison of Danish and Dutch savers](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) follows deposits across banks and examines how consumption was estimated. Compare [German evidence on fees and corporate deposits](https://www.bundesbank.de/en/publications/research/research-brief/2023-56-negative-interest-rate-policy-665708).
+Working paper comparing Danish depositors facing negative rates at different times. [Asset switching and estimated spending](../demurrage/monetary-demand-velocity-and-avoidance.md) help distinguish changes in bank balances from new orders. The [comparison of customers at two Danish banks](../evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md) follows deposits across banks and examines how consumption was estimated. Compare [German evidence on fees and corporate deposits](https://www.bundesbank.de/en/publications/research/research-brief/2023-56-negative-interest-rate-policy-665708).
 
 [**Negative Nominal Interest Rates and the Bank Lending Channel**](https://restud.com/negative-nominal-interest-rates-and-the-bank-lending-channel) **(2024), Gauti Eggertsson, Ragnar Juelsrud, Lawrence Summers and Ella Getz Wold**
 
@@ -280,6 +296,24 @@ Reviews [Circles](https://docs.aboutcircles.com/), a live blockchain currency wh
 [**Freicoin**](https://en.bitcoin.it/wiki/Freicoin) **(2012 launch), Bitcoin Wiki**
 
 A community-maintained account of a currency based on Bitcoin that directs a holding charge to miners. It illustrates how a network can collect the charge. It leaves open how far holders will accept it. The [project's site](https://freico.in/) sets out its Gesellian reasoning.
+
+## Collateral and liquidity
+
+[**Borrowing Requirements, Credit Access, and Adverse Selection: Evidence from Kenya**](https://www.isid.ac.in/~tridip/Teaching/DevelopmentMicroeconomics/Readings/Jack%26Kremer%26deLaat%26Suri_NBER2019.pdf) **(2016, revised 2019), William Jack, Michael Kremer, Joost de Laat and Tavneet Suri**
+
+Table 4 compares [how many farmers borrowed](../evidence-and-open-questions/money-creation-credit-and-financial-instability.md#bank-lending-and-borrower-demand) under different deposit and guarantee requirements. Only the first round included a group offered the lender's usual terms.
+
+[**Phantom Liquidity in Decentralized Lending**](https://www.snb.ch/dam/jcr:c571c746-d519-46b9-b4d9-0c778a49db22/sem_2024_05_24_stinner.n.pdf) **(2024), Andreas Park and Jona Stinner**
+
+The authors identify accounts earning rewards for depositing and borrowing the same asset on Aave and Compound. This motivates the [test for lending to oneself](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#the-extra-service-from-a-discount). The study examines token rewards and finds wider benefits in its model. It does not test demurrage discounts.
+
+[**Uniswap Liquidity Mining Analysis**](https://gov.uniswap.org/t/uniswap-liquidity-mining-analysis/21416) **(2023), Gauntlet**
+
+Tracks trading volume and the value deposited in five pools after temporary rewards ended. The choice of comparison pools and the short follow-up limit what we can infer about [the lasting benefits of a discount](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#the-value-of-a-discount).
+
+[**Decentralised dealers? Examining liquidity provision in decentralised exchanges**](https://www.bis.org/publ/work1227.htm) **(2024), Matteo Aquilina and colleagues**
+
+Examines who provides liquidity on Uniswap v3. The findings help identify [who might gain most from a discount](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#the-value-of-a-discount). The study did not test demurrage.
 
 ## Dividends and access to production
 

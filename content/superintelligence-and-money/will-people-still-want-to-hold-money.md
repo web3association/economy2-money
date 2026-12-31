@@ -14,14 +14,16 @@ A dealer may hold the balance overnight, sell it to another customer or ask the 
 
 ## Committed balances
 
+Suppose a household keeps £200 ready for purchases and a separate £50 as [collateral for borrowed equipment](../collateral-and-liquidity/money-as-collateral-for-contracts.md#borrowing-abroad). If more services become free and the household now keeps just £50 for purchases, collateral rises from a fifth of its money to half. The household holds less money overall and the same £50 still secures the agreement.
+
 People may choose to keep a reserve for unexpected bills. A deposit pledged against a loan can stay in place for years because the lender has a claim on it. A freely transferable receipt for that deposit can change hands many times while the same funds remain committed. [Count the security once](../choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md#compulsory-deposits).
 
-[One proposal](https://tax.economy2.org/non-distortionary-taxes/public-services-and-collateral-in-the-currency) ties access to public services to keeping a minimum balance. It could require part in national money, allow a network coin for the rest and let people rebuild a shortfall after hardship. If both assets qualify without a minimum currency share, an agent can meet the requirement while holding none of the national money.
+An automated payment service could hold whichever asset meets a deposit requirement most cheaply. Keep any [network coin deposit](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md#national-money-and-the-network-coin) separate so the household still holds the required national currency. If a loan claim qualifies, follow the money to the borrower and on to the next holder.
 
-A one-day loan can meet a requirement checked once a year. Continuous checks can expose private finances. Locking the balance instead can leave a household short in an emergency. A compulsory minimum can sustain demand for a currency but tells us little about how much people would choose to keep or what each unit will buy.
+A one-day loan can meet a requirement checked once a year. Continuous checks can expose private finances. Locking the balance instead can leave a household short in an emergency. A compulsory minimum can sustain demand for a currency but tells us little about how much people would choose to keep or what each unit will buy. Prefer voluntary reserves and reliable exchange, and keep essential services open to people without savings.
 
 ## Consequences for demurrage
 
 The effective cost depends on time held. A dealer providing useful liquidity can pass part of a charge to customers through conversion prices. An exemption can lower that cost, but an unrestricted dealer account can also shelter wealthy clients.
 
-If owners can [earn low-risk income elsewhere](../demurrage/monetary-demand-velocity-and-avoidance.md) and switch only at settlement, a higher charge may fall mainly on people without that option. [Test what people keep voluntarily](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#voluntary-demand) and who pays for conversion.
+If owners can [earn low-risk income elsewhere](../demurrage/monetary-demand-velocity-and-avoidance.md) and switch only at settlement, a higher charge may fall mainly on people without that option. [Test what people keep voluntarily](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#voluntary-demand) and who pays for conversion. Compare a lower rate with [discounts for verifiable commitments](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#qualifying-commitments). Check which sustains demand and funds more public services after costs.

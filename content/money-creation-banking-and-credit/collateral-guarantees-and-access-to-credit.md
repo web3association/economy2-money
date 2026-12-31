@@ -18,6 +18,8 @@ Consider three ways to borrow £1,000 for an oven, ignoring fees and interest.
 
 Pledging a workshop lets the baker use its value without selling it. Pledging the full purchase price in the same currency may make the loan safe for the lender but adds no spending power. A separate benefit, such as retaining a membership right attached to the balance, could still justify the cost.
 
+A baker without a workshop to pledge might still be able to [borrow against the oven itself](../evidence-and-open-questions/money-creation-credit-and-financial-instability.md#bank-lending-and-borrower-demand) if the lender could resell it after a default.
+
 ## Recovering a debt
 
 A workshop valued at £1,500 might fetch only £900 in a hurry. After £100 of sale costs, a lender owed £1,000 recovers £800 if it ranks first. If another creditor takes £300 first, the lender recovers £500. Any surplus after settling claims belongs to the owner.
@@ -49,3 +51,5 @@ Securing a loan protects the lender. [Backing payment accounts](../choosing-a-mo
 **Rehypothecation** occurs when an intermediary pledges a client's collateral for its own borrowing. If another creditor can take 20 of the 100 units promised on Friday, only 80 are secure for Friday. Protecting the [full balance](../exchange-and-the-nature-of-money/what-forms-can-money-take.md) requires separate assets, priority over the other creditor or a reliable top-up by the deadline.
 
 [A low loan-to-value ratio, insurance and priority over other creditors](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md#a-small-loan-against-an-insured-home) can work together to protect the lender. Each covers a different source of loss.
+
+A lender can pledge the right to repayments under a separate contract. [Alice's pledge for rent](../introduction/a-simple-worked-example.md#rent-before-the-next-repayment) needs a buyer because Bob has spent the money. [Maya's loan](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing) has cash set aside for repayment.

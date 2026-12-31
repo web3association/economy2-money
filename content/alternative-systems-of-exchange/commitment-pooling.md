@@ -8,6 +8,8 @@ description: "How people can exchange promises of future goods and services, who
 
 A credit balance can buy from any willing seller. A **voucher** entitles its holder to a particular delivery from a named supplier. In the [Grassroots Economics account of commitment pooling](https://docs.grassecon.org/edu/faq/), contributing the first vouchers is called *seeding* the pool.
 
+A village driver can [offer a lift to market](sharing-time-and-building-local-relationships.md#different-ways-to-share-time) on Tuesday and reserve a seat for a neighbour. They need a time and a place to meet. If the driver wants to exchange the lift for a meal from another member, a pool of vouchers could help. In either case, check who will drive the passenger home. Keep some seats available to people who have nothing to offer in return.
+
 ## Exchanging vouchers
 
 Take the same three people as in [mutual credit](mutual-credit.md). Maya can repair Bob's oven now. She wants flour, but Asha, the miller, may arrive only after Maya has gone. Each voucher specifies the work or goods, the date and what the supplier will cover.

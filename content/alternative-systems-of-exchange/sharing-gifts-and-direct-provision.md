@@ -12,6 +12,8 @@ Access to a good can be separated from ownership and from payment. The key decis
 - **Sharing** gives several people access to an asset. Who owns it matters when users disagree over admission, maintenance or sale.
 - **Direct provision** supplies the service itself. An entitlement to emergency help can protect someone unable to return the favour, even if the authority pays a private contractor.
 
+A resident who carries shopping upstairs for a neighbour may hope someone will do the same for them after an operation. The person they help owes them nothing. [Sharing time](sharing-time-and-building-local-relationships.md) can help people meet neighbours they would otherwise pass on the stairs. Knowing whom to ask next time can matter even if they never become close friends.
+
 ## The saving from sharing
 
 Sharing saves the cost of keeping several assets idle. A club that can cover ten farms with one spare tractor costing £3,000 a year saves the fixed costs of nine. Deduct administration, transport and the cost of any delays. Guaranteed hire could still be cheaper.

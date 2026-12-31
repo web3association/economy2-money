@@ -1,5 +1,5 @@
 ---
-description: "How to distinguish earlier payment from a move into another asset and trace who bears the charge."
+description: "Why people might switch to an uncharged asset and what could persuade them to keep a balance between payments."
 ---
 
 # Demand for money and avoidance of demurrage
@@ -22,6 +22,12 @@ Buying a share passes the money to the seller. Paying a supplier early gives the
 
 If everyone wants to hold less of a fixed supply, exchange alone cannot achieve it. Prices, the exchange rate or the terms offered to holders must adjust. An issuer able to withdraw units can instead reduce the supply. A rush to redeem can exceed its liquid reserves.
 
+## A reason to keep money between payments
+
+Suppose Maya receives her wages on the first of each month and pays a tax bill on the last day. An automatic payment service could hold her savings in another asset and buy the national currency a minute before paying the bill. The tax keeps the currency in use for payments, even if she holds very little overnight.
+
+A [public-service deposit](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md) would give Maya a reason to hold £500 throughout the month. If she [pledges it for rent](../collateral-and-liquidity/money-as-collateral-for-contracts.md#locking-the-deposit), she cannot sell those pounds at short notice. Contracts ending at different times make the amount committed to the currency more predictable.
+
 ## Evidence on spending and substitution
 
 [Income velocity](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md) rises if people buy the same output with fewer measured balances. Clearing can reduce the number of transfers without reducing trade. Track purchases, missed payments, delivery dates and net holdings across providers.
@@ -34,4 +40,8 @@ In [the Berlin Circles study](https://www.frontiersin.org/journals/blockchain/ar
 
 ## Implications for the rate
 
-A higher rate helps only while the behaviour it changes is valuable. Compare shorter delays and extra production with conversion costs, lost reserves and exclusion. Follow [automated transfers](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md) through a busy period. If large holders can leave and traders must stay, address the substitute or [reduce the rate](how-should-the-rate-be-set.md).
+A higher rate can encourage earlier payment yet weaken demand for the currency. Check whether the treasury can [buy more services](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md#the-purchasing-power-of-the-money-tax) after the change. Weigh shorter delays, extra production and any saving on other taxes against conversion costs, lost reserves and exclusion.
+
+Follow [automated transfers](../superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md) through a busy period. If large holders can leave and traders must stay, address the substitute or [reduce the rate](how-should-the-rate-be-set.md).
+
+Where payment demand alone is too brief to sustain the currency, compare a [public-service deposit](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md) with a lower charge and better payment services. The test is whether people keep enough purchasing power in the currency to support useful trade and reliable public funding at a cost they can afford.

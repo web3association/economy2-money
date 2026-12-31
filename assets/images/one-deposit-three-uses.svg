@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="186" viewBox="0 0 640 186" role="img" aria-labelledby="title description">
+  <title id="title">Three uses for one £500 deposit</title>
+  <desc id="description">Demurrage on a £500 deposit helps fund public services. The deposit finances a fully secured loan for a van repair. The right to repayment provides collateral for a tenancy.</desc>
+  <rect width="640" height="186" rx="16" fill="#eaf5f0"/>
+  <g stroke="#163e39" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(48 21) scale(1.25)">
+      <path fill="#fff" d="M11 28h62v29H11Z"/>
+      <path fill="#aadfca" d="M15 33h54v24H15Z"/>
+      <path fill="#fff" d="M14 32h6v26h-6Zm17 0h6v26h-6Zm16 0h6v26h-6Zm17 0h6v26h-6Z"/>
+      <path fill="#fff" d="M8 58h68v4H8ZM4 62h76v4H4ZM7 26h70v6H7Z"/>
+      <path fill="#4ba492" d="M3 26 42 6l39 20Z"/>
+      <circle fill="#ffce69" cx="42" cy="18.5" r="4"/>
+      <path d="M42 6v-9"/>
+      <path fill="#f49971" d="M42-4h14l-4 4 4 3H42Z"/>
+    </g>
+    <g transform="translate(122 69) scale(1.15)">
+      <path fill="#ffce69" d="M1 21v10a14 4 0 0 0 28 0V21Z"/>
+      <path d="M1 26a14 4 0 0 0 28 0"/>
+      <ellipse fill="#ffce69" cx="15" cy="21" rx="14" ry="4"/>
+      <circle fill="#ffce69" cx="22" cy="12" r="11.5"/>
+      <path d="M24 7c-5-3-7 1-5 6l-1 3h8m-9-4h6"/>
+    </g>
+    <path d="M205 68h18m-9-9v18" stroke="#096d60" stroke-width="3.5"/>
+    <g transform="translate(264 18) scale(1.32)">
+      <path fill="#fff" d="M12 65V30L41 7l29 23v35Z"/>
+      <path fill="#ffce69" d="M52 20V9h9v17Z"/>
+      <path fill="#f49971" d="M4 30 41 2l37 28-4 5L41 10 8 35Z"/>
+      <path fill="#4ba492" d="M39 65V42a8 8 0 0 1 16 0v23Z"/>
+      <path fill="#aadfca" d="M20 36h12v17H20Z"/>
+      <path d="M26 36v17m-6-9h12M18 54h16M9 65h68"/>
+      <circle fill="#ffce69" cx="41" cy="23" r="4.6"/>
+      <path d="M51 50v2" stroke="#fff" stroke-width="2"/>
+      <g transform="translate(71 65) scale(.86)">
+        <path d="M0 0v-26" stroke-width="2.3"/>
+        <path fill="#aadfca" d="M0-9C-19-8-11-38 0-43C13-38 18-9 0-9Z"/>
+        <path d="M0-2v-30m-6 9 6 6 6-7"/>
+      </g>
+    </g>
+    <path d="M417 68h18m-9-9v18" stroke="#096d60" stroke-width="3.5"/>
+    <g transform="translate(473 18) scale(1.32)">
+      <path fill="#ffce69" d="M4 55V25q0-6 6-6h42q5 0 8 4l12 16 9 4q4 2 4 6v9H4Z"/>
+      <path fill="#fff" d="M54 25h4l11 15H54Z"/>
+      <path d="M47 20v37m7-12h5M7 49h35"/>
+      <path fill="#aadfca" d="M3 54h84v6H3Z"/>
+      <path fill="#fff" d="M21 39v-4l-4-3a7 7 0 0 1 9-5l-4 4 3 3 4-4a6.6 6.6 0 0 1-3 8l-5 5q-4 3-5-1Z" transform="translate(4 0)"/>
+      <path fill="#fff" d="M79 47h6v4h-6Z"/>
+      <g transform="translate(20 58)">
+        <circle fill="#16453e" r="8.3"/>
+        <circle fill="#fff" r="3.6"/>
+      </g>
+      <g transform="translate(68 58)">
+        <circle fill="#16453e" r="8.3"/>
+        <circle fill="#fff" r="3.6"/>
+      </g>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="107" y="134" font-size="24" font-weight="bold" fill="#163e39">£500 deposit</text>
+    <text x="107" y="163" font-size="21" font-weight="normal" fill="#163e39">Fund public services</text>
+    <text x="320" y="134" font-size="24" font-weight="bold" fill="#163e39">Rental deposit</text>
+    <text x="320" y="163" font-size="21" font-weight="normal" fill="#163e39">Collateral</text>
+    <text x="533" y="134" font-size="24" font-weight="bold" fill="#163e39">Van repair</text>
+    <text x="533" y="163" font-size="21" font-weight="normal" fill="#163e39">Lending</text>
+  </g>
+</svg>

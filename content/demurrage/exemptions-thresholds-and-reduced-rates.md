@@ -20,22 +20,18 @@ An allowance for each organisation rewards dividing one business into several. S
 
 ## Paying for a service
 
-Reduce the rate for a service only if it would otherwise be missing or dearer. Compare paying directly for the same loan facility, network security or guarantee.
+A reserve helps a family meet emergencies. A [discount for a commitment](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#qualifying-commitments) has a different purpose. A contract lock can make holdings more predictable. A fully secured loan can help a borrower pay a bill. Compare each benefit with what a direct payment could buy.
 
-A loan between accounts controlled by one owner can earn a discount without making funds available to anyone else. An unused emergency credit line can still be valuable if customers can draw on it during a shortage. Check how much extra funding independent customers could obtain, when and at what cost.
-
-Reducing the rate from 5% to 3% on 10,000 units costs 200 units of revenue if the same balance would have remained. The provider might have supplied the service for less.
-
-A discount can attract balances. At 3% the issuer needs five thirds of the original chargeable amount to collect as much as at 5%, before extra costs. On a fixed ledger, moving existing coins from an ordinary account to a discounted one lowers receipts even if the provider's own balances rise.
+At 3% the issuer needs five thirds of the original chargeable amount to collect as much as at 5%, before extra costs. On a fixed ledger, moving existing coins from an ordinary account to a discounted one lowers receipts even if the provider's own balances rise.
 
 ## Combined rewards and discounts
 
 A passive investor can hire an operator and receive the remaining income. [Delegated staking and collateralised lending](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md#staking-and-lending-together) can combine income, fees and exposure to related losses. Trace the owner's whole position. A stake and a claim on the same stake cannot independently guarantee two full repayments.
 
-Suppose an owner earns 4% after costs with little risk, total wealth is steady and the standard charge is 5%. Two one-point reductions leave a charge of 3% and a net gain of 1%. Raising the standard rate to 6% would eliminate that gain, but would also raise the cost to everyone who cannot offer the service. First try capping the combined discount, removing a subsidy or paying for work directly.
+A [discount for exchange](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#low-risk-returns) that lets an owner earn 4% with little risk and pay only 3% leaves 1% to reinvest each year. Reduce the discount until the charge exceeds the return after costs. If the standard rate is already too low, reconsider the reward itself.
 
-Apply the [rate calculation](how-should-the-rate-be-set.md#the-lowest-rate-an-owner-can-obtain) to the lowest effective rate achievable. Record who covers a shortfall when the same collateral is called on twice. A loss allocated to an insurer or the public still needs funding.
+Apply the [minimum rate](how-should-the-rate-be-set.md#the-lowest-rate-an-owner-can-obtain) after combining all reductions. Check who covers any loss when two people claim the same collateral.
 
 ## Required balances
 
-A deposit can protect someone against damage or non-performance. Compare a guarantee, an insurance premium or accepting occasional losses. Requiring people to borrow just to maintain a balance can exclude the people who need the service most. [Keep essential services accessible](../choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md#compulsory-deposits) and specify who may claim against security, how much remains available and when it is released.
+Someone required to keep a [public-service deposit](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md) already contributes through the charge on it. Letting the same balance [secure rent](../collateral-and-liquidity/money-as-collateral-for-contracts.md) can spare a household a second deposit. A lower rate helps only those who can qualify. Keep essential services open to people who have no savings.
