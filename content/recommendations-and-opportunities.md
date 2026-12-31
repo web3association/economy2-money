@@ -1,0 +1,74 @@
+---
+description: "Six ways to fund public goods, put savings to use, strengthen communities and prepare for superintelligence."
+---
+
+# Recommendations and opportunities
+
+## Fund public services and public goods through demurrage
+
+![Of £1,000 collected in demurrage, £700 pays for emergency services and £300 for road repairs.](../assets/images/demurrage-and-public-services.svg)
+
+Adopt [demurrage](choosing-a-monetary-system/should-holding-money-carry-a-charge.md), a regular tax on money held over time. The [proceeds](demurrage/what-should-happen-to-the-proceeds.md#a-national-budget-with-and-without-new-money) could fund public services like emergency services or road repairs. Paying workers and suppliers returns the money to circulation without increasing the money supply. Using this revenue to cover existing costs could reduce other forms of taxation, such as income tax or capital gains tax.
+
+The holding charge is proportional to the balance, so it costs more to leave larger sums of cash idle. At 5% a year, holding £500 costs £25 and holding £50,000 costs £2,500.
+
+If the holding charge matches or exceeds the best low-risk return on that balance, there's no gain left to compound. This can help [prevent wealth becoming more concentrated](choosing-a-monetary-system/should-holding-money-carry-a-charge.md#the-reach-of-a-charge). The [rate can be lowered](demurrage/how-should-the-rate-be-set.md) if it weakens demand for the currency too far.
+
+## Put the same money to multiple uses
+
+![Demurrage on a £500 deposit helps fund public services. The same deposit provides collateral for a tenancy and finances a loan for a van repair.](../assets/images/one-deposit-three-uses.svg)
+
+A country could require residents to keep a [minimum amount of its currency](collateral-and-liquidity/public-service-deposits-and-currency-demand.md) in their wallets to qualify for certain public services. This would sustain demand for the currency year-round. Demurrage on these deposits would provide recurring tax revenue for those services.
+
+The deposit needn't sit idle. Its owner could lend it, use it to [provide liquidity for token swaps](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#token-exchange-liquidity) or pledge it as collateral. For example, it could serve as a [rental deposit](collateral-and-liquidity/money-as-collateral-for-contracts.md) and finance a loan at the same time. The loan must be [fully collateralised with the same asset the borrower receives](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing).
+
+## Reward people for putting their money to productive use
+
+![In this example, the annual charge on £500 is £25 at 5%, £20 at 4% for either rent security or lending, and £15 at 3% for both.](../assets/images/rewards-for-productive-use.svg)
+
+The [demurrage rate can be reduced](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#combining-demurrage-reductions) when people use their money as a rental deposit or make a fully secured loan in the same currency. Both reductions could apply to the same balance. [Committing funds](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#six-month-commitments) to a [trading pool](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#security-from-a-pool) could qualify in place of lending.
+
+The aim is to keep the [rate after all reductions](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#low-risk-returns) above the highest low-risk return available on that balance after costs. This prevents people from increasing their balances indefinitely by compounding those returns year after year.
+
+## Share the benefits of newly issued money
+
+![A community of 100 could spend all £3,000 of newly issued money on flood defences, pay everyone £30 or spend £1,000 on defences and pay everyone £20.](../assets/images/new-money-and-dividends.svg)
+
+When the [money supply needs to increase](choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply), the community could [use the newly issued money](dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together) to fund public services and public goods, pay a dividend to individuals or do both.
+
+## Help people share their time and build stronger communities
+
+![Two neighbours agree when to mend a bike together for free. In a commitment pool, three neighbours exchange promises of a bike repair, a shopping trip and a French lesson.](../assets/images/sharing-time-with-neighbours.svg)
+
+**Improving our monetary system also means recognising when to leave money out.** Paying a mechanic makes sense if you need your bike fixed by morning. A neighbour might offer to help you mend a puncture just to get to know you. If [every favour has a price](alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md#what-changes-when-money-is-involved), you might hesitate to ask. You both miss a chance to build trust.
+
+Build [community availability and scheduling tools](alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md#why-use-a-tool-when-people-can-already-offer-help) so neighbours can offer help, find one another and agree when to meet. Let people say whether they want company, a chance to share a skill or help in return.
+
+With [time pooling](alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md), a neighbour can leave an open offer to help with bike repairs and agree a time when someone gets in touch. Others might prefer to offer specific times in advance. Anyone in the group can ask without owing a favour in return.
+
+With [commitment pooling](alternative-systems-of-exchange/commitment-pooling.md), people can promise help to one neighbour and receive it from another. A bike repair, a shopping trip and a French lesson could form a three-way exchange.
+
+## Rethink the role of money as superintelligence advances
+
+![Automation lowers the cost of public services. Once services are funded, surplus tax revenue pays each citizen £50. A traveller uses the £50 as a deposit and pays nothing for the bike ride.](../assets/images/shared-ownership-and-collateral.svg)
+
+Superintelligence could help us produce more with less human labour. If communities can provide more goods and services free of charge, money could [play a smaller role in everyday exchange](superintelligence-and-money/will-superintelligence-make-money-unnecessary.md). We'd still use it to buy scarce goods and trade abroad.
+
+Citizens could [collectively own their nation's productive capital](superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md#a-share-in-automated-production), including automated factories and power plants. As automation makes public services cheaper to provide, revenue from demurrage and other taxes may exceed their cost. Once those services and other commitments are fully funded, the nation could [share the surplus tax revenue equally among citizens](superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md#a-dividend-from-surplus-tax-revenue). This dividend could reduce people's reliance on wages.
+
+A larger share of the money we hold could serve as [collateral](superintelligence-and-money/will-people-still-want-to-hold-money.md#committed-balances). With a deposit, you could [borrow a bike abroad](collateral-and-liquidity/money-as-collateral-for-contracts.md#borrowing-abroad) for free from someone you've never met. If you disagree over damage, an independent reviewer can hear both sides. Paying a valid claim from the deposit saves the owner the cost of chasing payment across borders.
+
+## Opportunities and desired outcomes
+
+* **Price stability** – The [money supply can expand or contract](choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply) to keep prices broadly stable. If superintelligence lowers production costs, allow [prices to fall gradually](superintelligence-and-money/what-happens-when-prices-continually-fall.md) provided borrowers can still afford fixed repayments. As each pound buys more, the demurrage rate can be set separately to [offset the gain on idle balances](demurrage/demurrage-and-inflation.md#comparing-purchasing-power).
+* **Reliable payments** – [Fully backed accounts, cash and independent ways to pay](choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md) can keep money accessible if a bank fails. [Protect savings and honour contracts](implementation-and-transition/a-practical-sequence-for-monetary-reform.md) as the system changes.
+* **Public control of money creation** – Banks can [create money when they lend](money-creation-banking-and-credit/how-commercial-banks-create-money.md). A public issuer could take over money creation while banks [lend existing funds from savers and investors](choosing-a-monetary-system/who-should-create-money.md). Make that change only when borrowers can [reliably get credit](implementation-and-transition/how-can-access-to-credit-be-maintained.md), even in a downturn.
+* **Access to credit** – Demurrage can encourage lending. Make it easy for savers to [find borrowers and compare risks](choosing-a-monetary-system/who-should-create-money.md#matching-finance-to-the-work). [Loans fully secured in the same currency](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing) limit potential losses. Unsecured loans carry more risk but can reach borrowers with little to pledge.
+* **Fair bargaining power** – Workers and suppliers should be able to turn down unfair offers. [Prompt payment and short-term credit](demurrage/other-ways-to-improve-peoples-ability-to-wait.md#payment-dates-and-finance) can help them cover bills while they wait for a better offer.
+* **Less concentrated ownership** – A holding charge can [limit the advantage](choosing-a-monetary-system/should-holding-money-carry-a-charge.md#the-reach-of-a-charge) wealthy owners gain from reinvesting low-risk returns year after year.
+* **Access to essentials** – People should be able to meet their needs even if paid work becomes scarce. [Tax revenue from demurrage](demurrage/what-should-happen-to-the-proceeds.md#national-priorities) could help pay for food and [basic services](dividends-and-access-to-production/other-ways-to-secure-essentials.md#direct-provision) such as healthcare and public transport.
+* **Secure agreements** – [Deposits and independent reviews](collateral-and-liquidity/money-as-collateral-for-contracts.md#borrowing-abroad) can help strangers trade confidently, settle disputes fairly and collect what they're owed.
+* **Lower trading costs** – Businesses can agree to [offset matching debts](alternative-systems-of-exchange/clearing-obligations-between-participants.md) when the savings justify sharing details. [Trading pools](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#token-swaps-on-national-and-web3-systems) can reduce exchange costs where they offer better terms than dealers.
+* **Freedom to choose a currency** – Communities can keep their own currencies or [share one](choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md#currency-and-scale) to avoid conversion costs. Those sharing monetary policy should agree how to help a region in a downturn.
+* **Stronger communities** – Tools for [sharing time](alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md#why-use-a-tool-when-people-can-already-offer-help) and [pooling commitments](alternative-systems-of-exchange/commitment-pooling.md) can connect neighbours who might otherwise never meet. Someone can give one neighbour a lift and get help in the garden from another. Each encounter is a chance to build trust without money changing hands.
+* **Privacy and control** – People should be able to keep payments private, [challenge decisions by financial institutions](choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md#responsibility-and-limits-on-power), set limits on [automated payments](superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md) and withdraw permission.

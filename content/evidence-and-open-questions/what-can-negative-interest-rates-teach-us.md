@@ -1,5 +1,5 @@
 ---
-description: "How depositors responded to charges above a threshold and what changes when everyone pays."
+description: "How households and firms responded when banks charged them to keep money on deposit."
 ---
 
 # Evidence from negative interest rates
@@ -38,6 +38,14 @@ The change in share holdings is less certain without the starting controls. A di
 The researchers inferred spending from income and changes in wealth. Unrecorded cash saving would raise the estimate.
 
 The [authors examine withdrawals and adjustments for asset transactions](https://www.ifo.de/DocDL/cesifo1_wp12732.pdf#page=18). The cash data weaken the suggestion that large cash withdrawals explain the whole result. They cannot identify everything an individual bought. An earlier car purchase could raise measured spending for two years while reducing it in the third. A sustained increase in consumption needs a longer comparison.
+
+## Business investment
+
+A firm with enough cash to buy a machine can still put off the purchase. A charge for keeping the cash changes the cost of waiting even if the firm never asks a bank for a loan.
+
+[Altavilla and colleagues](https://www.sciencedirect.com/science/article/pii/S0304405X21003020) compared firms across the euro area. Among firms that began with large liquid holdings, those exposed to negative deposit rates invested more and added less to those holdings than comparable firms whose banks did not charge them. The researchers compared firms in similar industries and locations and checked for earlier differences in behaviour.
+
+That finding supports one reason to expect a response to demurrage. It leaves open how much investment came forward from later years, whether the equipment proved useful and how firms would respond to a permanent national charge. A [discount for financing a loan](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md) would change the choice again.
 
 ## Bank lending and wider coverage
 

@@ -4,9 +4,9 @@ description: "What owners kept from deposits, secured lending, public debt and d
 
 # Evidence on low-risk returns
 
-It is highly likely that some owners will repeatedly find ways to earn a positive return with little work or risk to their principal. Borrowers pay for early access to funds. Collateral, insurance and delegation can operate together, and different borrowers and issuers can take one another's place.
+Low-risk returns recur because borrowers pay for earlier access and [security, insurance and delegation](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md) can limit what owners risk or have to do themselves. A lasting increase in an owner's share requires the amount they retain and reinvest to make their net wealth grow faster than the total. A single high quoted rate settles neither the size nor the persistence of that advantage.
 
-The harder claim is that the same owners can keep increasing their share of wealth this way. That depends on the [terms they can obtain](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md), the amount they can invest, their costs and how fast wealth grows.
+Test the [power to wait](gesells-diagnosis-of-the-monetary-system.md#unequal-bargaining-power) separately. Even if a large buyer earns nothing and its share stays constant, a supplier facing payroll tomorrow might still accept a lower price. Compare the terms that supplier obtains with an earlier payment date or a second buyer.
 
 ## Protected savings and wealth growth
 
@@ -45,6 +45,8 @@ The [US secured overnight financing rate](https://fred.stlouisfed.org/data/SOFR)
 
 For an owner already committed to holding the coin, compare staking with leaving the same coins idle. That isolates the additional rewards and risks of staking. For someone saving to pay rent, also include the cost of protecting the exchange value or the loss if it falls.
 
+Even a modest return can compound if the owner qualifies for several discounts. The [twenty-year example](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#low-risk-returns) shows what follows if the return persists. The evidence above gives no assurance that it will.
+
 ## Returns supported by public policy
 
 The [September 2026 sale of an index-linked gilt due in 2049](https://www.dmo.gov.uk/media/gevj2rat/030926index.pdf) gave buyers a yield of 2.496% above the Retail Prices Index before tax. A holder matching a future obligation to that index can bear the long commitment more easily than someone who might need to sell tomorrow. The market price can fall sharply. The index can diverge from the holder's costs. Reinvesting the coupons on the same terms is uncertain.
@@ -57,6 +59,6 @@ The [Bank of England](https://www.bankofengland.co.uk/sterling-monetary-framewor
 
 [Norwegian tax records over twenty years](https://www.nber.org/papers/w22822) show persistent differences in returns even within asset classes. The data include differences in skill and risk. [Historical comparisons across 16 economies](https://fraser.stlouisfed.org/files/docs/historical/frbsf/workingpapers/frbsf_wp2017-25.pdf) find long periods when safe returns exceeded output growth and others when they fell short. Output growth and wealth growth are different measures.
 
-The evidence supports building [a rule for a holding charge](how-should-the-rate-be-set.md) into the design. The rate on ordinary sterling could still be zero. The figures above give little reason to charge idle notes to offset a yield on mortgages or gilts. With stable or falling prices, or a network that rewards passive balances, the result can change.
+These figures give little reason to charge idle sterling to offset a yield on mortgages or gilts. With stable or falling prices, or a network that rewards passive balances, the result can change. The comparison tells us how far a charge could reach those gains. [Setting the rate](how-should-the-rate-be-set.md) also requires evidence about the use of spare balances, public funding and demand for the currency.
 
 The decisive evidence would follow the same owners through renewals and downturns. Measure the amount they can place, net returns, actual losses, changes in ownership and what happens to those returns when a charge applies. Compare a change to guarantees or rewards alone. If the owners can move into an exempt claim at little cost, charging everyone else's reserves more would deepen the disadvantage.

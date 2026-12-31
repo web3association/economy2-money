@@ -14,9 +14,36 @@ Use national receipts first for essential public services. Once those commitment
 
 Set service budgets by the value and cost of providing them. A fall in chargeable balances can reduce receipts precisely when support is needed. Specify which other revenue will cover a shortfall. If receipts displace an existing tax, include the benefit to those who previously paid it.
 
+## Replacing a tax on work
+
+A community needs £20,000 a year for a care service. It could tax earnings or collect demurrage. Suppose each owner's share of wealth is stable. Would a charge on money still be worthwhile?
+
+Suppose residents hold £1 million on average. Allow £8,000 to collect the charge and protect essential reserves under either rule. Assume the low-risk return after costs stays below 2% and prices stay the same. The figures are illustrative.
+
+| Annual charge | Gross receipts | Available for care |
+| --- | ---: | ---: |
+| 3% on £1 million | £30,000 | £22,000 |
+| 3% on £800,000 and 2% on £200,000 of qualifying commitments | £28,000 | £20,000 |
+
+With the discount the treasury collects £24,000 plus £4,000. It could remove a tax on work that raised £20,000 after costs. Someone taking an extra shift would pay less tax on the extra earnings. Someone living on savings could pay more overall. Compare the change in each household's income after both taxes and any relief.
+
+The discount costs £2,000 at these balances. Would it help more people get a home or a loan than [spending £2,000 directly](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#the-extra-service-from-a-discount)? If people would make the same commitments anyway, the uniform rate could be lower and still pay for care. At 2.8% it would raise £28,000 before costs.
+
+The care is the same in every case. The £20,000 of net receipts makes the £20,000 tax cut possible. Counting both as gains would count the same money twice. The gain depends on the extra work and useful commitments each arrangement encourages, the costs people incur and how the burden shifts. Repeat the calculation after people [change what they hold](monetary-demand-velocity-and-avoidance.md). If a lower rate sustains stronger demand, fewer units might buy more care.
+
+## A national budget with and without new money
+
+Suppose 100 people hold 100,000 units. The treasury collects 1,000 in holding charges and spends 700 on emergency services and 300 on road repairs. Suppliers and workers now hold the money. The public still holds 100,000 in total.
+
+A public-service deposit can sustain demand for the currency between payments. The treasury receives the charge on those balances. The [purchasing power of the receipts](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md#the-purchasing-power-of-the-money-tax) determines how much work they can fund.
+
+Suppose the monetary authority separately judges that people will want to hold another 3,000 units at the intended purchasing power. The elected budget authority could use 1,000 of that new money for a lasting improvement to flood defences and pay the remaining 2,000 as a [dividend of 20 each](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together). Compare the improvement with giving everyone another ten. Can the work go ahead without drawing scarce labour away from more valuable repairs?
+
+Without expansion the same services continue and neither extra payment goes ahead from this budget. If balances must fall by 600, the treasury can retire 600 of its receipts and replace the missing service funding with 600 of ordinary taxes. If collections fall short, use the agreed alternative funding for services and the income minimum. Publish the decisions on the rate, the supply and spending separately.
+
 ## Network priorities
 
-A nation can issue [its currency as a token on a Web3 network](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#the-payment-currency-and-the-fee). The charge on that currency goes to the national budget. A separate charge on the network's own coin goes to the network treasury. Recording both balances on the same ledger gives neither treasury a claim on the other's receipts.
+A nation could issue [its currency on a Web3 network](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#the-payment-currency-and-the-fee). If residents keep [both national money and network coins](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md#national-money-and-the-network-coin), the charge on national money goes to the national budget. The network treasury receives the charge on its coin.
 
 People can rely on the coin only while the network can process and secure their payments. The treasury should spend the coins back into circulation in the following [order of priority](https://docs.web3treasuries.org/web3-treasuries/funding-responsibilities).
 

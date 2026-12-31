@@ -106,7 +106,7 @@
     },
     {
       "source": "/money/web3-tokens/collateral-liquidity-and-public-services-deposits",
-      "destination": "/choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely"
+      "destination": "/collateral-and-liquidity/money-as-collateral-for-contracts"
     },
     {
       "source": "/money/background/a-short-history-of-demurrage",
@@ -178,7 +178,7 @@
     },
     {
       "source": "/money/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options",
-      "destination": "/demurrage/exemptions-thresholds-and-reduced-rates"
+      "destination": "/collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity"
     },
     {
       "source": "/money/web3-network-coins/supply-and-price-stability",
@@ -258,7 +258,7 @@
     },
     {
       "source": "/web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options",
-      "destination": "/demurrage/exemptions-thresholds-and-reduced-rates"
+      "destination": "/collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity"
     },
     {
       "source": "/web3-network-coins/supply-and-price-stability",
@@ -310,7 +310,7 @@
     },
     {
       "source": "/web3-tokens/collateral-liquidity-and-public-services-deposits",
-      "destination": "/choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely"
+      "destination": "/collateral-and-liquidity/money-as-collateral-for-contracts"
     },
     {
       "source": "/superintelligence-and-money/functions-of-money",

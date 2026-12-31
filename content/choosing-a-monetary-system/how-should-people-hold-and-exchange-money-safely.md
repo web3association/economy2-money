@@ -32,13 +32,9 @@ Keep [emergency cash](../demurrage/which-balances-are-charged-and-who-pays.md#ca
 
 ## Compulsory deposits
 
-Require security only for a defined risk. Compare a guarantee, insurance and accepting occasional losses. Keep essential services accessible to people unable to tie up savings. [Creating demand for a currency](../superintelligence-and-money/will-people-still-want-to-hold-money.md#committed-balances) is a poor reason to make access conditional on a deposit.
+A [public-service deposit](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md) keeps some demand for national money between payments. The treasury can use the holding charge. A public authority that only checks the balance has no right to spend it. Keep essential services open without savings and allow time to restore the balance after a claim.
 
-Proof that someone holds a deposit gives the service provider no claim on it. Pledging it as security requires an agreement on who can claim, on what grounds, who decides disputes and when the owner gets the balance back.
-
-Pledging an existing investment can save the owner setting aside a second sum. The funds can continue to finance a borrower and earn interest. Agree who keeps the income and who tops up the deposit if a charge or a loss reduces its value.
-
-Count only what can be withdrawn by the deadline after [earlier claims](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md#multiple-claims-on-one-asset). If an award is 100 and only 80 is available today, someone must wait or advance 20. If the investment fails, the agreement must say who bears the loss. A prior claim of 50 against the same 80 leaves just 30 available today.
+Where damage or non-payment presents a defined risk, compare a deposit with insurance, a guarantee and accepting occasional losses. A [loan claim or trading position](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md) can save a second deposit if it provides enough by the deadline. If only 80 of 100 can be withdrawn and another creditor takes 50 first, just 30 is available. Agree who covers a loss, who decides a dispute and when to release the rest.
 
 ## Responsibility and limits on power
 

@@ -45,6 +45,8 @@ Bob could have spent his own 1,000 on the oven and ended with the same number of
 
 The creditor's return depends on the loan contract and [what protects repayment](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md). A charge on a supplier's balance cannot directly reduce that return. New loans may be cheaper if lenders would otherwise have kept the money idle.
 
+A lower charge on Bob's pledge helps Bob first unless the agreement passes the saving to the lender. In [Maya's loan to Dan](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#the-charge-during-a-loan), the lender pays the charge and receives the reduction. Both can qualify for public services through the loan. Dan pays no second charge on the £500 backing it. Each pays on any [separate top-up](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#a-rent-claim-during-the-loan) they make.
+
 ## Cash and other ways to switch
 
 Physical cash can stay outside an account charge. Requiring stamps has access and enforcement costs. Leaving small notes uncharged preserves a practical reserve during outages, though users with secure storage may accumulate larger amounts. A [changing conversion rate between cash and deposits](https://www.imf.org/en/blogs/articles/2019/02/05/blog-cashing-in-how-to-make-negative-interest-rates-work) could extend a negative rate to notes, at the cost of different prices in cash and electronic units.

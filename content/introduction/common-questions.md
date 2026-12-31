@@ -1,5 +1,5 @@
 ---
-description: "Short answers about payments, credit, saving, prices and the proposed charge for holding money."
+description: "Short answers about payments, credit, saving, prices, holding charges and helping one another without money."
 ---
 
 # Common questions
@@ -26,11 +26,39 @@ No. People may hold the extra money. If they spend it, producers may be able to 
 
 ## Why charge people for holding money?
 
-**Demurrage** makes waiting more expensive and reduces what a holder can reinvest. Use it where holding money confers lasting power or a growing share of wealth and [a simpler remedy falls short](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md).
+[Demurrage](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md) gives people a reason to use money they can spare. Those who keep a balance help fund public services and public goods. The charge can also make it costlier for a powerful buyer to keep a supplier waiting and reduce what owners can reinvest from low-risk returns.
+
+## Would the charge end if wealth stopped becoming more concentrated?
+
+The charge itself might be preventing further concentration. Even if another policy did that job, a charge could still encourage useful investment and [replace some tax on earnings](../demurrage/what-should-happen-to-the-proceeds.md#replacing-a-tax-on-work). [Lower the rate](../demurrage/how-should-the-rate-be-set.md) if it makes the currency too costly to keep. Suspend collection if essential savings or privacy cannot be protected.
 
 ## Would a charge stop people earning low-risk returns?
 
 Only on claims it reaches. A lender can earn interest on [a loan secured against a home](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md#a-small-loan-against-an-insured-home) after the borrower spends the money. The new holder pays the charge.
+
+## Why keep money that carries a charge?
+
+People need money they can spend reliably. If they can switch to an uncharged asset and buy the currency only when bills fall due, a [public-service deposit](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md) could give them a reason to keep it in between. It can support demand without guaranteeing what the currency will buy.
+
+## Does spending money faster make it more productive?
+
+Paying a supplier sooner could let them buy parts in time to finish a job. Buying an existing share may simply pass the balance to another saver. Look for [what people can now do](../demurrage/monetary-demand-velocity-and-avoidance.md#the-next-holder) that they could not do before.
+
+## Would a deposit pay for public services?
+
+At 5% a year on £500, the treasury receives £25. The £500 still belongs to the household. The [purchasing power of the tax](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md#the-purchasing-power-of-the-money-tax) determines how much care, equipment or other provision the treasury can fund.
+
+## Can the same money secure a contract and finance a loan?
+
+Yes. Maya can [secure her rent](../collateral-and-liquidity/money-as-collateral-for-contracts.md) and lend to Dan if his pledged savings cover the loan and the landlord can still collect on time. After a [£120 rent claim](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#a-rent-claim-during-the-loan), Dan owes £380. Each can restore their own £500 minimum independently.
+
+## Why borrow money you already have?
+
+Dan's savings are tied up until next year. His van needs repairing today. A loan helps if the provider can accept the savings as security and Dan cannot withdraw them on comparable terms. Locking up £500 of freely spendable cash to borrow £500 gives him no extra spending power.
+
+## Who pays a reduced charge for lending or exchange?
+
+Maya pays [£15 a year on £500](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#the-charge-during-a-loan) at 3% because her fully secured loan also secures rent. Dan's pledge counts towards his eligibility. The provider charges those pounds once. Supplying [locked swap liquidity](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#six-month-commitments) could earn Maya the same reduction as lending.
 
 ## Isn't demurrage just inflation?
 
@@ -46,12 +74,28 @@ No. A charge can make lenders willing to accept less if they would otherwise kee
 
 ## Would a charge make wealth less concentrated?
 
-It depends on who pays, [who receives the proceeds](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#ownership-and-bargaining-power) and what else people own. Cancelling the same percentage of every balance leaves everyone's share of the money unchanged.
+It depends on who pays, [who receives the proceeds](../demurrage/what-should-happen-to-the-proceeds.md#changes-in-ownership) and what else people own. Cancelling the same percentage of every balance leaves everyone's share of the money unchanged.
 
 ## Has demurrage been tried?
 
 Yes, in [local currencies](../evidence-and-open-questions/what-have-experiments-with-demurrage-achieved.md). Other changes, including new spending and subsidies, make it hard to tell how much the charge achieved on its own.
 
+## Who would receive a dividend?
+
+The community decides who qualifies. A [residence rule](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together) can include someone without savings. Publish how children and newcomers qualify and how to claim without a bank account. The decision to issue more money depends on demand and production.
+
 ## Could a dividend replace a guaranteed income?
 
 Only if it reliably covers the minimum people need. [Receipts from a holding charge or new money](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#dividends-and-a-reliable-minimum) can fall to zero while people still need an income.
+
+## Can I help a neighbour without earning a credit?
+
+Yes. In a [time pool](../alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md), half an hour can simply mean how long you are free to help. You may hope a neighbour will help you one day. Nobody owes you that time. A [time bank](../alternative-systems-of-exchange/time-banks-and-labour-credits.md) adds the option to earn and spend credits.
+
+## Why use a tool when neighbours can just ask?
+
+Ask directly when you know whom to ask. A newcomer may have missed an offer in a group chat or feel uncomfortable asking everyone. [Community availability and scheduling tools](../alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md#why-use-a-tool-when-people-can-already-offer-help) can keep offers easy to find. Someone who's usually free can invite requests and agree a time privately. Others can list specific times if that suits them better.
+
+## Could helping someone build my reputation?
+
+Yes, if you both want to share [a reference about what happened](../alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md#what-could-someone-vouch-for). Someone who knows the person vouching for you may find that useful. Keep help available without a public profile or a promise to leave a review.

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="211" viewBox="0 0 640 211" role="img" aria-labelledby="title description">
+  <title id="title">Three ways to use £3,000 of newly issued money</title>
+  <desc id="description">A community of 100 can spend all £3,000 on flood defences, pay £30 to each resident or spend £1,000 on flood defences and pay £20 to each resident.</desc>
+  <rect width="640" height="211" rx="16" fill="#fff5de"/>
+  <g stroke="#163e39" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(54 50) scale(1.16)">
+      <g transform="translate(13 2) scale(.7)">
+        <path fill="#fff" d="M12 65V30L41 7l29 23v35Z"/>
+        <path fill="#ffce69" d="M52 20V9h9v17Z"/>
+        <path fill="#f49971" d="M4 30 41 2l37 28-4 5L41 10 8 35Z"/>
+        <path fill="#4ba492" d="M39 65V42a8 8 0 0 1 16 0v23Z"/>
+        <path fill="#aadfca" d="M20 36h12v17H20Z"/>
+        <path d="M26 36v17m-6-9h12M18 54h16M9 65h68"/>
+        <circle fill="#ffce69" cx="41" cy="23" r="4.6"/>
+        <path d="M51 50v2" stroke="#fff" stroke-width="2"/>
+        <g transform="translate(71 65) scale(.86)">
+          <path d="M0 0v-26" stroke-width="2.3"/>
+          <path fill="#aadfca" d="M0-9C-19-8-11-38 0-43C13-38 18-9 0-9Z"/>
+          <path d="M0-2v-30m-6 9 6 6 6-7"/>
+        </g>
+      </g>
+      <path fill="#aadfca" d="M1 41h81v12H1Z"/>
+      <path fill="#fff" d="M8 37h6v16H8ZM38 37h6v16h-6ZM68 37h6v16h-6Z"/>
+      <path d="M2 54q5 5 10 0t10 0 10 0 10 0 10 0 10 0 10 0 10 0M2 62q5 5 10 0t10 0 10 0 10 0 10 0 10 0 10 0 10 0" stroke="#2a867e" stroke-width="2.6"/>
+    </g>
+    <g transform="translate(269 52) scale(1.18)">
+      <path fill="#aadfca" d="M4 54V41a15 15 0 0 1 30 0v13Zm46 0V41a15 15 0 0 1 30 0v13Z"/>
+      <circle fill="#fff" cx="19" cy="17" r="9"/>
+      <circle fill="#fff" cx="65" cy="17" r="9"/>
+      <path fill="#ffce69" d="M22 62V48a20 18 0 0 1 40 0v14Z"/>
+      <circle fill="#fff" cx="42" cy="17" r="12"/>
+      <path d="M13 43v10m57-10v10m-38-5v14m20-14v14"/>
+    </g>
+    <g transform="translate(435 60) scale(0.91)">
+      <g transform="translate(13 2) scale(.7)">
+        <path fill="#fff" d="M12 65V30L41 7l29 23v35Z"/>
+        <path fill="#ffce69" d="M52 20V9h9v17Z"/>
+        <path fill="#f49971" d="M4 30 41 2l37 28-4 5L41 10 8 35Z"/>
+        <path fill="#4ba492" d="M39 65V42a8 8 0 0 1 16 0v23Z"/>
+        <path fill="#aadfca" d="M20 36h12v17H20Z"/>
+        <path d="M26 36v17m-6-9h12M18 54h16M9 65h68"/>
+        <circle fill="#ffce69" cx="41" cy="23" r="4.6"/>
+        <path d="M51 50v2" stroke="#fff" stroke-width="2"/>
+        <g transform="translate(71 65) scale(.86)">
+          <path d="M0 0v-26" stroke-width="2.3"/>
+          <path fill="#aadfca" d="M0-9C-19-8-11-38 0-43C13-38 18-9 0-9Z"/>
+          <path d="M0-2v-30m-6 9 6 6 6-7"/>
+        </g>
+      </g>
+      <path fill="#aadfca" d="M1 41h81v12H1Z"/>
+      <path fill="#fff" d="M8 37h6v16H8ZM38 37h6v16h-6ZM68 37h6v16h-6Z"/>
+      <path d="M2 54q5 5 10 0t10 0 10 0 10 0 10 0 10 0 10 0 10 0M2 62q5 5 10 0t10 0 10 0 10 0 10 0 10 0 10 0 10 0" stroke="#2a867e" stroke-width="2.6"/>
+    </g>
+    <path d="M519 92h18m-9-9v18" stroke="#096d60" stroke-width="3.5"/>
+    <g transform="translate(544 60) scale(0.91)">
+      <path fill="#aadfca" d="M4 54V41a15 15 0 0 1 30 0v13Zm46 0V41a15 15 0 0 1 30 0v13Z"/>
+      <circle fill="#fff" cx="19" cy="17" r="9"/>
+      <circle fill="#fff" cx="65" cy="17" r="9"/>
+      <path fill="#ffce69" d="M22 62V48a20 18 0 0 1 40 0v14Z"/>
+      <circle fill="#fff" cx="42" cy="17" r="12"/>
+      <path d="M13 43v10m57-10v10m-38-5v14m20-14v14"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="320" y="33" font-size="26" font-weight="bold" fill="#163e39">£3,000 of newly issued money for 100 residents</text>
+    <text x="211" y="97" font-size="23" font-weight="bold" fill="#096d60">or</text>
+    <text x="417" y="97" font-size="23" font-weight="bold" fill="#096d60">or</text>
+    <text x="103" y="158" font-size="23" font-weight="bold" fill="#163e39">Flood defences</text>
+    <text x="103" y="189" font-size="23" font-weight="normal" fill="#163e39">£3,000</text>
+    <text x="319" y="158" font-size="23" font-weight="bold" fill="#163e39">Dividends</text>
+    <text x="319" y="189" font-size="23" font-weight="normal" fill="#163e39">£30 each</text>
+    <text x="528" y="158" font-size="23" font-weight="bold" fill="#163e39">Both</text>
+    <text x="528" y="189" font-size="23" font-weight="normal" fill="#163e39">£1,000 + £20 each</text>
+  </g>
+</svg>

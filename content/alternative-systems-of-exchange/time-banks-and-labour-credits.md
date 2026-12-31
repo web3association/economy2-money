@@ -6,6 +6,8 @@ description: "What an hour of work can buy, why equal hours appeal to communitie
 
 A **time bank** records an hour's credit for an hour of work. Jo can earn a credit by reading with Mary and spend it on an hour of Sam's bicycle repairs. Nobody has to agree on a wage for either task. Jo still needs someone willing and able to do the repair.
 
+In a [time pool](sharing-time-and-building-local-relationships.md), half an hour might simply be how long a neighbour expects a repair to take. In a time bank, helping for half an hour can also earn a credit to spend later. Someone who hesitates to ask for a second favour might welcome that option. Someone caring for a relative may have little time to earn credits just when they need help most.
+
 ## Equal time and different skills
 
 [Timebanking UK](https://timebanking.org/howitworks/) describes one credit per hour, with expenses agreed separately. Here the group uses [mutual credit](mutual-credit.md) and lets each member owe an hour.
@@ -42,6 +44,8 @@ People needing daily assistance may have little time to earn credits. Where a mi
 
 ## Measuring the benefit
 
+In a [Hong Kong study](https://pubmed.ncbi.nlm.nih.gov/40971631/), older volunteers offered time credits gave more hours to the programme than those offered none. The researchers allowed for measured differences between the groups, but participants were not assigned at random.
+
 A [systematic review by Lee and colleagues](https://pubmed.ncbi.nlm.nih.gov/31887608/) found encouraging reports on health and social connections across community exchange schemes. Overall study quality was low, objective health measures were uncommon and the studies reported no costs. Someone making friends through a time bank may value it highly even if an ordinary volunteer scheme could have achieved the same result.
 
-Compare groups receiving the same introductions and support with and without credits. Track waiting times, unfilled requests, repeat participation, reliability, costs and who stops taking part.
+Compare groups receiving the same introductions and support with and without credits. Who finds it easier to ask? Who gets help sooner? Ask about [new friendships](sharing-time-and-building-local-relationships.md#strengthening-communities) and whether people now know someone they can call. Include those who leave and count the time people spend keeping records.

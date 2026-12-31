@@ -21,7 +21,7 @@ redirects:
   web3-network-coins/why-apply-demurrage-to-the-network-coin: choosing-a-monetary-system/should-holding-money-carry-a-charge.md
   web3-network-coins/demurrage-implementation-approaches: demurrage/stamped-money-holding-charges-and-transaction-fees.md
   web3-network-coins/stable-demand-incentives-and-network-effects: demurrage/monetary-demand-velocity-and-avoidance.md
-  web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options: demurrage/exemptions-thresholds-and-reduced-rates.md
+  web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options: collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md
   web3-network-coins/supply-and-price-stability: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
   web3-network-coins/network-development-phases: demurrage/what-should-happen-to-the-proceeds.md
   web3-network-coins/who-pays-under-holding-charges-and-transaction-fees: demurrage/stamped-money-holding-charges-and-transaction-fees.md
@@ -34,7 +34,7 @@ redirects:
   web3-tokens/token-money-adoption-contexts: monetary-systems-and-monetary-policy/currencies-for-countries-local-communities-online-communities-and-games.md
   web3-tokens/token-money-adoption-possibilities: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
   web3-tokens/implementation-and-usage-possibilities: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
-  web3-tokens/collateral-liquidity-and-public-services-deposits: choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md
+  web3-tokens/collateral-liquidity-and-public-services-deposits: collateral-and-liquidity/money-as-collateral-for-contracts.md
   superintelligence-and-money/functions-of-money: superintelligence-and-money/will-superintelligence-make-money-unnecessary.md
   superintelligence-and-money/direct-exchange: superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md
   superintelligence-and-money/automated-asset-switching: superintelligence-and-money/will-people-still-want-to-hold-money.md

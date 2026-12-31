@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="386" viewBox="0 0 640 386" role="img" aria-labelledby="title description">
+  <title id="title">The oven payment and two agreements</title>
+  <desc id="description">Alice lends £1,000 to Bob, who pays the maker. Five years later, Bob still owes £500 of principal. Alice offers the right to repayments as security for rent. The landlord needs £300 before Bob's next payment of £125.</desc>
+  <rect width="640" height="386" rx="16" fill="#f3f6f3"/>
+  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#163e39">
+    <g font-size="21" font-weight="bold">
+      <text x="320" y="36">Who gets the £1,000?</text>
+      <text x="320" y="188">Who has a claim five years later?</text>
+    </g>
+    <path d="M20 149H620" stroke="#bdd1c9"/>
+    <g stroke="#c8dad3" stroke-width="1.4" fill="#fff">
+      <rect x="15" y="59" width="125" height="66" rx="10"/>
+      <rect x="258" y="59" width="124" height="66" rx="10"/>
+      <rect x="500" y="59" width="125" height="66" rx="10"/>
+      <rect x="15" y="225" width="125" height="66" rx="10"/>
+      <rect x="258" y="225" width="124" height="66" rx="10"/>
+      <rect x="500" y="225" width="125" height="66" rx="10"/>
+    </g>
+    <g font-size="20" font-weight="bold">
+      <text x="77" y="99">Alice</text>
+      <text x="320" y="99">Bob</text>
+      <text x="562" y="87">Oven</text>
+      <text x="562" y="110">maker</text>
+      <text x="77" y="265">Bob</text>
+      <text x="320" y="265">Alice</text>
+      <text x="562" y="265">Landlord</text>
+    </g>
+    <g font-size="18" fill="#106e65" font-weight="bold">
+      <text x="199" y="85">Lends</text>
+      <text x="441" y="85">Pays</text>
+      <path d="M150 98h84v-6l13 8-13 8v-6h-84zM392 98h84v-6l13 8-13 8v-6h-84z"/>
+      <text x="199" y="246">Loan</text>
+      <text x="441" y="246">Pledge</text>
+      <path d="M150 258h84v-6l13 8-13 8v-6h-84zM392 258h84v-6l13 8-13 8v-6h-84z"/>
+      <text x="199" y="288">£500 left</text>
+      <text x="441" y="288">Up to £300</text>
+    </g>
+    <rect x="15" y="313" width="610" height="56" rx="10" fill="#163e39"/>
+    <text x="320" y="348" font-size="19" fill="#fff">The rent falls due before Bob's next £125 payment.</text>
+  </g>
+</svg>

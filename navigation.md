@@ -1,6 +1,7 @@
 # Table of contents
 
 * [Overview](content/overview.md)
+* [Recommendations and opportunities](content/recommendations-and-opportunities.md)
 * [Scope](content/scope.md)
 * [Foreword and disclaimers](content/foreword-and-disclaimers.md)
 
@@ -40,6 +41,7 @@
 * [Commitment pooling](content/alternative-systems-of-exchange/commitment-pooling.md)
 * [Time banks and labour credits](content/alternative-systems-of-exchange/time-banks-and-labour-credits.md)
 * [Sharing, gifts and direct provision](content/alternative-systems-of-exchange/sharing-gifts-and-direct-provision.md)
+* [Sharing time and building community](content/alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md)
 * [Planning and allocating resources without money](content/alternative-systems-of-exchange/planning-and-allocating-resources-without-money.md)
 * [Combining different systems of exchange](content/alternative-systems-of-exchange/combining-different-systems-of-exchange.md)
 
@@ -108,8 +110,15 @@
 * [Demurrage and inflation](content/demurrage/demurrage-and-inflation.md)
 * [Use of demurrage proceeds](content/demurrage/what-should-happen-to-the-proceeds.md)
 * [Reserves, allowances and reduced rates](content/demurrage/exemptions-thresholds-and-reduced-rates.md)
-* [Demand for money and avoidance of demurrage](content/demurrage/monetary-demand-velocity-and-avoidance.md)
 * [Alternatives to charging money for delay](content/demurrage/other-ways-to-improve-peoples-ability-to-wait.md)
+* [Demand for money and avoidance of demurrage](content/demurrage/monetary-demand-velocity-and-avoidance.md)
+
+## Collateral and liquidity
+
+* [Public-service deposits and currency demand](content/collateral-and-liquidity/public-service-deposits-and-currency-demand.md)
+* [Money as collateral for contracts](content/collateral-and-liquidity/money-as-collateral-for-contracts.md)
+* [Liquidity for lending and exchange](content/collateral-and-liquidity/liquidity-for-lending-and-exchange.md)
+* [Reduced demurrage for collateral and liquidity](content/collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md)
 
 ## Dividends and access to production
 

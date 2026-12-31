@@ -14,9 +14,17 @@ A supplier willing to wait can offer [trade credit](trade-credit-and-transferabl
 
 ## The cost of arranging exchange
 
-A [pool of commitments](commitment-pooling.md) lets suppliers take claims on particular goods. That can help when a buyer has customers but lacks credit. The pool is worth running only when extra trades or savings on finance justify the work of matching offers, checking capacity and enforcing delivery.
+A [pool of commitments](commitment-pooling.md) lets suppliers take claims on particular goods. That can help when a buyer has customers but lacks credit. For firms concerned with financing costs, compare the value of extra trades and savings on finance with the work of matching offers, checking capacity and enforcing delivery.
 
 If matching costs £24 and avoids borrowing £320 for a month, the finance charge would have to exceed 7.5% for that month to justify matching on cost alone. But where nobody will lend, compare the £24 with the benefit of completing a trade that would otherwise fail.
+
+## Help without a price
+
+A village driver has two spare seats on the way to market. If the passengers already know the driver, a phone call may be enough. If newcomers keep missing out, a [time pool](sharing-time-and-building-local-relationships.md) can show who is driving, when they leave and how to ask for a seat. The journey gives people a chance to meet. Next week they may arrange a lift directly.
+
+If people hesitate to ask for another lift, try letting them earn [time credits](time-banks-and-labour-credits.md) by helping someone else. If drivers want to exchange lifts for particular services, try [pooling those promises](commitment-pooling.md). Keep the option to travel without earning a credit or promising a task. Where passengers depend on a daily service, pay drivers and arrange cover.
+
+Ask who got to market, who now knows someone they could call and who still struggles to find a lift. Keep the simplest arrangement that works for them.
 
 ## Limits and closure
 
