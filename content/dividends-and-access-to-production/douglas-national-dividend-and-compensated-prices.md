@@ -41,17 +41,29 @@ Douglas proposed [creating new money for the dividend](https://alor.org/Storage/
 
 [Asked in Alberta in 1934 how the money would return](https://www.socred.org/images/douglas-archives/Douglas-System-Alberta-Agric-Comm-1934.pdf#page=60), Douglas traced sales receipts back to producers repaying bank loans. He also discussed a possible withdrawal linked to the depreciation of equipment. He expected a country growing wealthier to withdraw less money than it issued.
 
-Suppose a dividend adds £100 to household bank deposits. Households spend £100 on bread. The bakery pays £60 in wages and £40 to the mill. Each payment moves money between accounts. What happens to the £40 next? Assume nothing else changes.
+Suppose households spend a £100 dividend on bread. The bakery pays £60 in wages and £40 to the mill. The workers and mill now have the £100 between them. What happens if the mill uses its £40 to repay a loan?
 
-| What the mill does | Change in total customer deposits since before the dividend |
-| --- | ---: |
-| Keeps the £40 or pays its workers | +£100 |
-| Repays £40 of principal on a loan its bank still owns | +£60 |
-| Repays the bank and borrows £40 again for the next batch | +£100 |
+If a saver lent the mill £40, [the saver gets £40 back](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md). If the mill owes its own bank £40, the bank also owes the mill the £40 in its account. [The bank cancels both obligations](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf#page=7). The workers keep their £60.
 
-The bank [cancels deposits when the mill repays principal](https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2014/money-creation-in-the-modern-economy.pdf#page=7). If the mill borrowed existing money from a saver, [repayment transfers it to the saver](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md). The saver can spend it again.
+## Can a dividend help people pay down bank debt?
 
-Would the mill have repaid the bank anyway? In the second row, suppose it could have used its savings to make the same repayment. Without the dividend, deposits would have fallen by £40. With it, they rose by £60. **The dividend still made a £100 difference.** Repayments alone cannot tell us [how much new money to issue](dividends-from-monetary-issuance-and-demurrage.md#could-the-same-dividend-be-paid-every-year).
+One possible use of Douglas's idea is to **replace deposits that disappear as borrowers repay their banks**. Households and firms could then have as much money available for payments as before, while owing less.
+
+Suppose they start with £1,000 in their accounts and owe the bank £1,000. Compare five outcomes from that same starting point. Each dividend adds £100 in total. The bank still owns the loans, all repayments reduce principal and nothing else changes.
+
+| What happens | Money in customer accounts | Debt owed to the bank |
+| --- | ---: | ---: |
+| No payment or borrowing | £1,000 | £1,000 |
+| Borrowers repay £100 without a dividend | £900 | £900 |
+| A £100 dividend reaches the bakery and only the mill repays £40 | £1,060 | £960 |
+| The mill repays £40 and the workers repay £60 after the dividend | £1,000 | £900 |
+| After the dividend and £100 repayment, the bank lends £100 by creating a deposit | £1,100 | £1,000 |
+
+The dividend takes deposits to £1,100. When the mill and workers repay the full £100, deposits return to £1,000 and debt falls to £900.
+
+Would they have repaid anyway? If so, the dividend keeps spending balances from falling to £900. If they would have borrowed another £100 to cover their bills, the dividend can also help them avoid that new debt.
+
+This could help a country [move towards fully backed accounts](../implementation-and-transition/how-could-a-transition-to-sovereign-money-work.md#how-could-a-dividend-help-before-conversion). The last row shows why [paying the same dividend every year](dividends-from-monetary-issuance-and-demurrage.md#could-the-same-dividend-be-paid-every-year) needs a fresh decision. New lending has already replaced all the deposits that repayments removed.
 
 ## The case independent of A+B
 

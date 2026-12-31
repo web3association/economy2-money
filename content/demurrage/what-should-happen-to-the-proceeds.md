@@ -39,7 +39,15 @@ A public-service deposit can sustain demand for the currency between payments. T
 
 Suppose the monetary authority estimates that [keeping prices stable](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply) this year requires a further 3,000 units in circulation. Elected representatives could use 1,000 of the new units to improve flood defences and pay the remaining 2,000 as a [dividend of 20 each](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together). Compare the improvement with giving everyone another ten. Can the work go ahead without drawing scarce labour away from more valuable repairs?
 
-If the money supply stays at 100,000, the holding charge still funds emergency services and road repairs. The flood defences and the dividend would need separate funding. If the money supply needs to shrink by 600, the treasury can retire 600 of its receipts and replace the missing service funding with 600 of ordinary taxes. If collections fall short, use the agreed alternative funding for services and the income minimum. Publish the decisions on the rate, the supply and spending separately.
+If the money supply stays at 100,000 and the services still cost 1,000, the holding charge covers those services in full. The flood defences and the dividend would need separate funding.
+
+## Could demurrage take over from new money?
+
+A dividend may initially [replace deposits lost as people repay bank loans](../dividends-and-access-to-production/douglas-national-dividend-and-compensated-prices.md#can-a-dividend-help-people-pay-down-bank-debt). Once repayments stop reducing the money supply, a surplus from the holding charge could [keep the dividend going](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#could-the-same-dividend-be-paid-every-year).
+
+Suppose other taxes now cover all services and commitments. At the same 1% rate, the treasury collects 1,000 and could pay ten to each of the 100 residents. If the monetary authority needs to reduce the supply by 600, the treasury could retire 600 and distribute 400, or four each. This works even if nobody owes a bank anything.
+
+If services still depend on the full 1,000, retiring 600 leaves a shortfall of 600 to meet from other taxes and nothing for a dividend. Publish how much the charge raised, how much the issuer retired and what the treasury spent.
 
 ## Network priorities
 

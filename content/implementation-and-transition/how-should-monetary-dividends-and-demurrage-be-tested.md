@@ -67,6 +67,14 @@ Calculate bills first using unchanged balances. Differences at that stage reflec
 
 Test the use of new money separately. With the [same expansion of 3,000](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together), compare 30 each for 100 residents with 20 each and 1,000 for flood defences. Track prices, who benefits and what work is displaced. Repeat the comparison with a constant money supply and with a smaller one. To keep the money supply unchanged, each new unit issued for a dividend would require a unit to leave circulation elsewhere. To shrink the supply, more would have to leave. Compare the cost of those withdrawals with paying a dividend from surplus tax revenue. Keep the minimum income funded independently.
 
+## Does the dividend reduce bank debt?
+
+A household might repay a loan early, use the dividend for an instalment it would have paid anyway or avoid taking out another loan. A [New York Fed survey in June 2020](https://libertystreeteconomics.newyorkfed.org/2020/10/how-have-households-used-their-stimulus-payments-and-how-would-they-spend-the-next/) found that US households reported using an average of 35% of their first stimulus payment to pay down debt. That tells us little about how much extra principal they repaid on loans still held by banks.
+
+Compare similar households and firms with and without the payment. Follow the businesses where recipients spend it. Track principal repaid, new borrowing, outstanding debt and deposits over several payment cycles. Separate loans that [create deposits](../money-creation-banking-and-credit/how-commercial-banks-create-money.md) from loans of existing money. Check whether a fall in bank debt reflects borrowers switching lenders.
+
+If borrowers would have made the same repayments anyway, a [newly issued dividend could preserve deposits](../dividends-and-access-to-production/douglas-national-dividend-and-compensated-prices.md#can-a-dividend-help-people-pay-down-bank-debt) while leaving debts on the same path. Check prices, orders firms missed and the terms offered to viable borrowers. Reducing debt by denying a baker the funds to fill orders can leave customers worse off.
+
 ## Voluntary demand
 
 Offer [automatic conversion](../superintelligence-and-money/will-people-still-want-to-hold-money.md) to similar groups at different dates. Compare the groups over the same weeks. Record voluntary balances, compulsory deposits, pledged funds and dealers' own holdings separately. Mark any overlap and count each unit once. Check what people keep when a commitment ends.

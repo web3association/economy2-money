@@ -4,11 +4,17 @@ description: "Temporary support for spending, a secure minimum and a share of co
 
 # Reasons to distribute purchasing power
 
-A payment can restore demand, secure essentials or distribute a common return. The purpose determines who receives it, how much they receive and when it should stop.
+A payment can restore demand, secure essentials or distribute a common return. Each purpose calls for a different comparison.
+
+| Question | What to compare |
+| --- | --- |
+| Can each household afford a decent life? | [The bills left after public services](other-ways-to-secure-essentials.md#what-should-the-minimum-cover) and the household's reliable income |
+| Is too little spending holding back production? | [What people want but have to go without](../the-distribution-of-purchasing-power/can-production-outgrow-purchasing-power.md#which-goods-and-services-count) and what producers could supply at broadly stable prices |
+| Who shares in higher productivity? | [Changes in prices, income, ownership and time off](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md#prices-and-dividends) across households |
 
 ## A shortfall in spending
 
-When firms have spare capacity and households postpone purchases, a temporary payment may sustain orders and jobs. Withdraw it as demand recovers. If a few households cannot buy essentials while others can afford everything they want, [redistribution](../the-distribution-of-purchasing-power/who-can-afford-the-available-bread.md) can improve access even with no increase in total spending power.
+When a loss of income forces many households to postpone purchases, a temporary payment may sustain orders and jobs if suppliers have spare capacity. Withdraw the support as demand recovers. If people already have enough and choose to buy less, there may be no reason to restore sales. Where only some households lack essentials, [redistribution](../the-distribution-of-purchasing-power/who-can-afford-the-available-bread.md) can improve access even with no increase in total spending power.
 
 The [timing of wages and supplier payments](../the-distribution-of-purchasing-power/a-mill-a-bakery-and-the-timing-of-payments.md) can leave a gap. The value of bills between firms gives no automatic measure of its size.
 

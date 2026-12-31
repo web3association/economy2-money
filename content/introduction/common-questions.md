@@ -84,9 +84,17 @@ Yes, in [local currencies](../evidence-and-open-questions/what-have-experiments-
 
 The community decides who qualifies. A [residence rule](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#services-and-a-dividend-together) can include someone without savings. Publish how children and newcomers qualify and how to claim without a bank account. Decide separately [whether to issue new money](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply). Surplus tax revenue can fund a dividend even when the money supply needs to stay the same.
 
+## How could a dividend help people pay off bank loans?
+
+If borrowers repay £100 from their accounts, the bank reduces their deposits and their debt by £100. A [£100 dividend paid with new money](../dividends-and-access-to-production/douglas-national-dividend-and-compensated-prices.md#can-a-dividend-help-people-pay-down-bank-debt) restores total deposits without anyone taking out another loan. If new lending already replaces those deposits, the same dividend adds £100 to the total. A [surplus from demurrage](../demurrage/what-should-happen-to-the-proceeds.md#could-demurrage-take-over-from-new-money) could keep the payments going without that increase.
+
+## Would we need enough money to buy everything we could produce?
+
+No. Having a choice of ten films for tonight doesn't mean you need ten tickets. Ask first whether everyone can [afford a decent life](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-should-the-minimum-cover). Then check whether people across the economy are [cutting back for lack of money](../the-distribution-of-purchasing-power/can-production-outgrow-purchasing-power.md#which-goods-and-services-count) or simply prefer to spend less.
+
 ## Could a dividend replace a guaranteed income?
 
-Only if it reliably covers the minimum people need. [Receipts from a holding charge or new money](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#dividends-and-a-reliable-minimum) can fall to zero while people still need an income.
+Only if it reliably covers the minimum people need. As living costs fall, [an unchanged dividend could cover more](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md#how-much-income-would-people-still-need). A surplus from taxes or new money can still fall to zero. Fund the minimum through those years too.
 
 ## Can I help a neighbour without earning a credit?
 

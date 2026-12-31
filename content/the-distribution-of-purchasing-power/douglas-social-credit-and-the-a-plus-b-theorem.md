@@ -12,6 +12,10 @@ His proposals, known as **Social Credit**, address a genuine possibility. People
 
 [Douglas used real credit](https://www.socred.org/images/douglas-archives/MonopolyOfCredit.pdf#page=51) for the capacity to deliver what people need at the right time and place. **Financial credit** concerns the claims people can exercise over production. A loan can unlock an idle mill but cannot supply missing grain.
 
+Douglas wanted consumers collectively to have the means to buy existing output and [call on unused labour, equipment and materials](https://www.socred.org/images/douglas-archives/MonopolyOfCredit.pdf#page=56) if they chose. He argued that, over the same period, industry generates prices that exceed the income it distributes to consumers. This **price-income gap** would extend to [discretionary goods and services](can-production-outgrow-purchasing-power.md#which-goods-and-services-count) as well as essentials.
+
+The choice to use capacity matters. An oven could bake bread or cakes in the same hour. Adding the prices of both possible batches would count that hour twice. Consumers may also prefer to leave the oven idle.
+
 Douglas distinguished a community's claim on its productive capacity from the administration of credit. Private organisations could still assess particular borrowers.
 
 ## The A+B argument in Douglas's terms

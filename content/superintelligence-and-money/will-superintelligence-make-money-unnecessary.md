@@ -14,7 +14,9 @@ If customers have nowhere else to go, the bakery could keep prices unchanged and
 
 The reverse is possible too. A family that gets free textbooks spends less money, but may still depend entirely on wages for food and rent.
 
-Citizens could [own productive capital together](who-benefits-from-increasingly-abundant-production.md#a-share-in-automated-production). If automation lowers the cost of public services, the nation could pay each citizen a [dividend from any tax revenue left over](who-benefits-from-increasingly-abundant-production.md#a-dividend-from-surplus-tax-revenue) once all commitments are covered. Spending the dividend would leave the family entitled to the same share of any future surplus.
+Citizens could [own productive capital together](who-benefits-from-increasingly-abundant-production.md#a-share-in-automated-production). If automation lowers the cost of public services, the nation could pay each citizen a [dividend from surplus tax revenue](who-benefits-from-increasingly-abundant-production.md#a-dividend-from-surplus-tax-revenue). Spending the dividend would leave the family entitled to the same share of any future surplus.
+
+If services and a regular dividend [covered the cost of a decent life](who-benefits-from-increasingly-abundant-production.md#how-much-income-would-people-still-need), the baker might still take orders for wedding cakes to pay for a holiday. Another baker might choose more time with friends. Both could rely much less on wages while continuing to use money.
 
 ## When a free service still needs money
 

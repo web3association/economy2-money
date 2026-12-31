@@ -4,7 +4,7 @@ description: "How to pay a dividend when the money supply grows, stays the same 
 
 # Dividends from money creation and demurrage
 
-A **monetary dividend** pays money directly to members of a community. If [keeping prices broadly stable](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply) calls for more money in circulation, a country can share the new money. It can also share tax revenue left over after funding essential services and meeting its other commitments. Either source can fall to zero while people still need an income.
+A **monetary dividend** pays money directly to members of a community. A country can share newly issued money when [keeping prices broadly stable](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply) calls for it. This can include replacing deposits lost as people repay bank loans. A dividend can also come from surplus tax revenue. Either source can fall to zero while people still need an income.
 
 ## The amount available
 
@@ -36,7 +36,7 @@ In the first row, 100,000 − 1,000 + 1,000 + 1,000 + 2,000 = 103,000. In the la
 
 With 3,000 new units, the community could pay everyone 30. Spending the first 1,000 on flood defences reduces the dividend by ten each. Would further protection be worth giving up the remaining 20 each?
 
-Consider an equal dividend if the economy needs a lasting increase in the money supply, producers can meet the extra orders and the aim is to reach everyone. If the need is temporary, the issuer can lend the money and withdraw it when the borrower repays. Where only some households lack essentials, compare targeted help and direct provision.
+Consider an equal dividend if the new money can stay in circulation, producers can meet the extra orders and the aim is to reach everyone. If the need is temporary, the issuer can lend the money and withdraw it when the borrower repays. Where only some households lack essentials, compare targeted help and direct provision.
 
 The treasury could also pay a [dividend from surplus tax revenue](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md#a-dividend-from-surplus-tax-revenue) without expanding the money supply. If automation lowers the cost of public services, first cover those services and other commitments from demurrage and other taxes. Only the revenue left over is available to share.
 
@@ -57,13 +57,33 @@ What happens to the larger holder's share of the money? It starts at 3%. After n
 
 ## Could the same dividend be paid every year?
 
-Suppose the community needs to increase the money supply from 100,000 to 101,000 this year to keep prices stable. Paying ten new units to each of the 100 residents achieves that increase. When a resident spends those ten units at a shop, the shopkeeper can spend them again.
+**The payment could stay the same even as its funding changes.** Suppose the same 100 residents start with 100,000 units. The monetary authority expects that total to keep prices broadly stable each year. At first, [borrowers repay more than banks lend](douglas-national-dividend-and-compensated-prices.md#can-a-dividend-help-people-pay-down-bank-debt). Issuing new money can replace the deposits that disappear.
 
-What if [prices would stay stable](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#why-the-demand-for-money-matters) next year with the same 101,000 units? Creating another ten per resident takes the total to 102,000 unless 1,000 units leave circulation elsewhere. The first year's increase can fund a **one-off dividend**. It gives no reason to create another 1,000 every year.
+The treasury also collects 1,000 units a year in demurrage. Suppose [automation makes public services cheaper](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md#a-dividend-from-surplus-tax-revenue) while other tax receipts hold up. Less of the charge goes towards services each year. Assume all other commitments are covered and no other changes affect the money supply.
 
-Once families rely on the dividend, the pressure to keep issuing money can outlast the need for it. [Repayments of bank loans](douglas-national-dividend-and-compensated-prices.md#would-spending-the-dividend-take-money-out-of-circulation) might remove some deposits, but fresh lending can replace them. If producers have spare capacity, extra spending can bring more goods to market. If spending keeps growing faster than production, [prices rise](../prices-debt-and-monetary-stability/what-causes-inflation.md#increases-in-spending). Even redistributing existing money can increase spending if recipients spend more readily than those paying the charge.
+| Year | Fall in deposits from net repayments | New money issued | Demurrage left to share | Dividend each |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 1,000 | 1,000 | 0 | 10 |
+| 2 | 400 | 400 | 600 | 10 |
+| 3 | 0 | 0 | 1,000 | 10 |
 
-To keep the supply at 101,000, the issuer could [sell an asset and retire the money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md#withdrawing-money) each time it pays a dividend. How long could it keep selling assets? A recurring tax on land values or money holdings can finance the payment without those sales. What would favour demurrage?
+In year two, 400 units of new money replace the lost deposits. Of the 1,000 collected, 400 pay for services and 600 go towards the dividend. The 100 residents share 400 + 600 = 1,000. Each gets ten and the year ends with 100,000 units in circulation.
+
+By year three, demurrage funds the whole dividend. It could keep doing so for as long as the surplus lasts. If services still need 400 in year three, the same charge can fund only six per person. If the issuer also needs to [withdraw money to stabilise prices](../demurrage/what-should-happen-to-the-proceeds.md#could-demurrage-take-over-from-new-money), there may be less to share.
+
+## When might the need for new money end?
+
+The need to replace deposits may end while people still owe their banks money. New bank lending can replace all the deposits that repayments remove. Once the old loans are paid off and lenders [lend only existing money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md#fully-backed-currencies), repayment simply returns it to them. A bank repaying a separate advance to the public issuer can still take money out of circulation.
+
+Suppose the issuer keeps creating 1,000 units each year after deposits stop shrinking. Without another withdrawal, the total rises from 100,000 to 101,000 and then 102,000. Would the community need the extra money?
+
+If prices would otherwise fall, each unit would buy more. Where falling incomes make debts harder to pay, new money could help [stabilise prices and spending](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply).
+
+If superintelligence makes essentials cheaper, the [same dividend could cover more of a household's bills](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md#how-much-income-would-people-still-need). People might then choose to work and spend less. Before creating money to support demand, look for a [persistent shortage of spending across the economy](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md#would-a-price-income-gap-justify-creating-money) that extra money could relieve at broadly stable prices.
+
+Once families rely on a payment, pressure to keep issuing money can outlast the need for it. If spending keeps growing faster than production, [prices rise](../prices-debt-and-monetary-stability/what-causes-inflation.md#increases-in-spending). Even redistributing existing money can increase spending if recipients spend more readily than those paying the charge.
+
+The issuer could [sell assets and retire the proceeds](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md#withdrawing-money) to offset each new issue. How long could it keep selling assets? A recurring tax on land values or money holdings can finance the payment without those sales. What would favour demurrage?
 
 ## What a holding charge adds
 

@@ -317,6 +317,10 @@ Examines who provides liquidity on Uniswap v3. The findings help identify [who m
 
 ## Dividends and access to production
 
+[**Minimum Income Standard**](https://www.lboro.ac.uk/research/spotlights/mis/) **Loughborough University**
+
+Explains how discussions with the public inform budgets for households of different sizes and circumstances. Use this approach to ask [what a minimum should cover](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-should-the-minimum-cover). A household budget cannot establish whether the whole economy needs more money.
+
 [**The Labor Market Impacts of Universal and Permanent Cash Transfers**](https://pubs.aeaweb.org/doi/abs/10.1257/pol.20190299) **(2022), Damon Jones and Ioana Marinescu**
 
 Compares Alaska's employment with other US states after the introduction of its annual dividend. Read [how the fund is financed](https://apfc.org/the-fund/fund-structure/) before applying the result to [a newly established fund](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#a-social-wealth-fund).

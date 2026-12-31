@@ -6,6 +6,18 @@ description: "How income guarantees, targeted payments, direct provision, job gu
 
 Choose the form of support by what is missing. Cash gives choice where goods are available. Direct provision can secure access where supply is scarce. A job offer creates income and useful work for those able to take it. None removes the need for continuing funding.
 
+## What should the minimum cover?
+
+Agree what people should be able to do, then work out what it costs where they live. A decent life calls for food, suitable housing, heat, clothing, healthcare, education, transport and a way to stay in touch. It also includes some choice over how to enjoy free time and take part in society.
+
+The UK's [Minimum Income Standard](https://www.lboro.ac.uk/research/spotlights/mis/) uses public discussion to establish budgets for different kinds of household. Review what each budget includes as well as the prices. Someone who needs a wheelchair-accessible home may face costs that an average rent misses.
+
+1. Price a realistic way for the household to reach the agreed standard. For a renter, count the rent due over the period. The [purchase price of the property](../prices-debt-and-monetary-stability/what-determines-the-purchasing-power-of-money.md#relative-prices-and-household-spending) measures something different.
+2. Count only costs the household must meet itself. If a free bus service covers the journeys people need, leave out those fares. If it stops before the last shift ends, include the cost of getting home.
+3. Compare the remaining bills with reliable income after tax, including any regular support. The amount still missing tells us how much help that household needs. Repeat the calculation without wages to see [whether paid work is still necessary](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md#how-much-income-would-people-still-need).
+
+A household can be £50 short while shops sell everything they have. Adding up those shortfalls can help budget for support. It cannot tell the monetary authority [how much money to issue](../choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply).
+
 ## Basic income and a guaranteed minimum
 
 A **basic income** is a regular payment to everyone in a defined group, whatever they earn. A **guaranteed minimum income** promises resources up to a set level. The two can produce the same result.

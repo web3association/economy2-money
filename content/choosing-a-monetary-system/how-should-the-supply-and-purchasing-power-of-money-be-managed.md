@@ -13,7 +13,8 @@ A productivity gain lets more people buy a good for the same outlay. A shortage 
 | Change | Response | Check |
 | --- | --- | --- |
 | Capacity expands | Allow prices to fall where incomes and contracts can adjust | Debt service and lost orders |
-| Wanted goods remain unsold | Restore spending or relieve the interruption to payments | Idle capacity, employment and access to credit |
+| Some households lack essentials while suppliers sell out | Direct support to those households and address supply limits | The local cost of a decent life and access to services |
+| Orders fall widely because customers lack spending power | Restore spending where producers can meet extra orders | Prices, lost sales and the reasons people cut back |
 | A necessary input becomes scarce | Protect essential access and expand supply where possible | Availability and queues as well as prices |
 | Spending outruns capacity persistently | Withdraw excess support or tighten financing conditions | Existing commitments and the delay before earlier measures take effect |
 
@@ -27,6 +28,10 @@ Suppose superintelligence makes a £100 basket of goods cost £98 a year later. 
 
 The money supply can expand or contract while the demurrage rate stays the same. Collecting the charge and [spending the proceeds](../demurrage/what-should-happen-to-the-proceeds.md#a-national-budget-with-and-without-new-money) returns that money to circulation. Decide separately whether to issue or withdraw money by comparing likely spending with what producers can supply at the intended prices.
 
+If the price of a basket falls from £100 to £95, each pound buys more. When production gets cheaper and families have what they need, they may welcome the saving. They might even choose to work less. Issuing enough money to keep every factory busy could push up the prices of the few goods still in short supply.
+
+If orders fall across many industries while households keep going without goods they want, check what has changed. A delay in wages calls for prompt payment. Where the gains go to a few owners, compare redistribution. If [weak spending persists](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md#would-a-price-income-gap-justify-creating-money) and producers could fill extra orders at broadly stable prices, consider issuing money. Reassess as orders and prices respond.
+
 Suppose a bakery sells 100 loaves at £1 each. If it sells 105 loaves at the same price, customers spend £105 in total. They could spend the extra £5 without any new money if the same pounds [change hands more often](../prices-debt-and-monetary-stability/money-balances-payment-flows-and-velocity.md#changes-in-velocity). If the price falls to 97p, selling all 105 loaves takes £101.85 of spending.
 
 ## Why the demand for money matters
@@ -39,17 +44,19 @@ Bank statements show how much money people have. They cannot tell us how much pe
 
 ## Loans, purchases and grants
 
-If a shortage of money is temporary, the issuer can lend money and withdraw it on repayment. It can also buy an asset and sell it later. If keeping prices stable calls for a lasting increase in the money supply, compare these [ways to issue money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) with an equal dividend. Recipients owe nothing back, so the issuer needs a separate way to withdraw money later.
+If a shortage of money is temporary, the issuer can lend money and withdraw it on repayment. It can also buy an asset and sell it later. Where new money can stay in circulation, compare these [ways to issue money](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md) with an equal dividend. Recipients owe nothing back, so the issuer needs a separate way to withdraw money later.
 
 Suppose a grant adds £1,000 to household deposits and £1,000 to banks' reserves. The recipients set aside £400 for emergencies and spend £600 at local shops. The shops now have the £600. Total customer deposits are still up £1,000.
 
-If the shopkeepers use the £600 to [repay principal on loans their banks still own](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md), the increase in deposits falls to £400. Banks' total reserves are still up £1,000. Fresh bank lending can recreate the deposits. Under full backing, repaying an ordinary lender moves money between accounts. Check what has already left circulation before withdrawing more.
+If the shopkeepers use the £600 to [repay principal on loans their banks still own](../money-creation-banking-and-credit/what-happens-when-a-loan-is-repaid.md), the increase in deposits falls to £400. Banks' total reserves are still up £1,000. If other borrowers also repay £400 and banks make no new loans, [deposits return to their starting level while borrowers owe £1,000 less](../dividends-and-access-to-production/douglas-national-dividend-and-compensated-prices.md#can-a-dividend-help-people-pay-down-bank-debt).
+
+Fresh bank lending can recreate the deposits. Under full backing, repaying an ordinary lender moves money between accounts. Check what has already left circulation before withdrawing more.
 
 ## Dividends and a reliable minimum
 
-Distribute a surplus to those entitled to it after maintenance, replacement and commitments to future users. A membership claim, a share of common property and a need for help have different grounds. State how children, newcomers and people without accounts qualify.
+Set a reliable minimum by [what different households need to live decently](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-should-the-minimum-cover). Set a dividend from common property by what remains after maintenance, replacement and commitments to future users. State how children, newcomers and people without accounts qualify.
 
-An equal dividend spreads the benefit of new money without requiring anyone to prove need. Choose it when a lasting increase in the money supply is justified, producers can meet the extra orders and the public has authorised the distribution. A [targeted payment or direct provision](../the-distribution-of-purchasing-power/who-can-afford-the-available-bread.md) can do more for people short of essentials, provided it reaches them.
+An equal dividend spreads the benefit of new money without requiring anyone to prove need. Consider it when maintaining purchasing power calls for a lasting increase in the money supply or for replacing deposits lost to loan repayments. Check that producers can meet the extra orders and the public has authorised the distribution. A [targeted payment or direct provision](../the-distribution-of-purchasing-power/who-can-afford-the-available-bread.md) can do more for people short of essentials, provided it reaches them.
 
 Suppose 100,000 units are in circulation. The treasury collects 1,000 in demurrage and budgets the full amount for services. The monetary authority separately assesses how much money should be in circulation to keep prices stable.
 
@@ -57,4 +64,4 @@ Suppose 100,000 units are in circulation. The treasury collects 1,000 in demurra
 * **Stay at 100,000.** The treasury can still fund the same services. It would need another source of revenue to pay a dividend as well.
 * **Reduce to 99,400.** The treasury could withdraw 600 of the 1,000 it collected and replace the missing service funding with 600 from other taxes.
 
-A shortfall in the public budget gives no reason to revise the monetary target. Fund a reliable minimum income even in years when the money supply needs to shrink and there is no surplus to share. Use national [demurrage proceeds](../demurrage/what-should-happen-to-the-proceeds.md) first for essential public services. Where superintelligence reduces paid work, compare broader ownership and access to production with transfers alone.
+A shortfall in the public budget gives no reason to revise the monetary target. Use national [demurrage proceeds](../demurrage/what-should-happen-to-the-proceeds.md#national-priorities) first for essential public services. A [recurring surplus could maintain the dividend](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#could-the-same-dividend-be-paid-every-year) once new issues stop. Fund a reliable minimum income even in years when the money supply needs to shrink and there is no surplus to share.

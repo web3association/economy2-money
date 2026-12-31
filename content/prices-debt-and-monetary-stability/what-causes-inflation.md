@@ -12,7 +12,11 @@ If bread makes up a tenth of a fixed basket, a 20% rise in its price adds 2% to 
 
 ## Increases in spending
 
-A bank may finance new purchases, a government may spend more than it takes back in taxes or families may draw down reserves together. The effect depends on who receives the money and what they try to buy. Using a newly issued grant to repay a bank loan leaves aggregate deposits unchanged once the repayment extinguishes the loan deposit. Using a tax-funded grant to repay a bank loan reduces aggregate deposits overall. Under [fully backed payments](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md#fully-backed-currencies), the lender receiving existing currency can spend or lend it again. The same grant spent on a scarce building material can raise its price.
+A bank may finance new purchases, a government may spend more than it takes back in taxes or families may draw down reserves together. The effect depends on who receives the money and what they try to buy.
+
+Suppose a £100 grant creates a new deposit. The recipient uses all £100 to repay principal on a loan their bank still owns. The bank reduces the borrower's balance and outstanding principal by £100 each. [Total deposits return to their starting level](../dividends-and-access-to-production/douglas-national-dividend-and-compensated-prices.md#can-a-dividend-help-people-pay-down-bank-debt). With a tax-funded grant, the same repayment leaves deposits £100 lower.
+
+Under [fully backed payments](../monetary-systems-and-monetary-policy/issuing-money-and-withdrawing-it-from-circulation.md#fully-backed-currencies), a lender receiving existing currency can spend or lend it again. The same grant spent on a scarce building material can raise its price.
 
 Where bakeries have spare shifts, an extra £240 could pay for 120 extra loaves at £2. At full capacity, extra orders might instead lengthen queues, increase imports or bid up wages and prices. New credit for equipment adds demand while the equipment is being made and can expand supply later. [Money growth and changes in spending](money-balances-payment-flows-and-velocity.md) can therefore precede or follow each other.
 

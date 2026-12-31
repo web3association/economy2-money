@@ -8,6 +8,8 @@ Producers can make more than people will buy at prices that cover costs, while h
 
 A bakery can make 1,200 loaves. It plans to sell 1,000 at £1, bakes 900 and sells 800. That leaves 100 unsold, sales £200 below plan and 300 loaves of unused capacity. None of those figures measures unmet need.
 
+Suppose 800 loaves are enough for everyone. The bakery could bake fewer tomorrow, use less grain and give staff more time off. If families wanted the other 100 loaves but couldn't afford them, the same sales figures would point to a different problem.
+
 ## Capacity, sales and unmet need
 
 Some households may be waiting for payday. Others want different bread or cannot reach the shop. Suppose customers could use 250 more loaves at £1 but lack the money. The first 100 are ready. If staff can bake only 50 more before closing, £250 of extra spending power cannot secure all 250.
@@ -47,11 +49,19 @@ Suppose the mill supplies flour at cost and all costs ultimately pay the mill an
 | 2,000 loaves at 50p | Customers get twice the bread. Receipts and the wage bill stay at £1,000. |
 | 1,000 loaves at £1 | Fewer shifts cut wages to £500. If all the bread sells, the owner keeps £500 before other uses. |
 
-Even at 50p, customers might still want only 1,000 loaves. Then workers need another source of income to replace £500 in lost wages.
+Even at 50p, customers might still want only 1,000 loaves. Workers would earn £500 less and customers would save £500 on bread. If each worker saved as much as they lost in wages, they could afford the same purchases and have more time off. If the savings went to other households, some workers might struggle to pay rent.
 
 In the second case, if the owner buys land and the seller saves the proceeds, former workers may struggle to buy even the original output. This can recur when [ownership and access to credit](the-concentration-of-wealth-and-economic-power.md) direct gains to people whose needs are met. New work, lower prices or spending by owners can reverse it.
 
 A [payment to a supplier in Douglas's group B](douglas-social-credit-and-the-a-plus-b-theorem.md) occurs in both cases. Wider automation makes it especially important to ask [who benefits from increasingly abundant production](../superintelligence-and-money/who-benefits-from-increasingly-abundant-production.md).
+
+## Which goods and services count?
+
+To check whether everyone can afford a [decent standard of living](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-should-the-minimum-cover), price what different households need. To investigate weak spending across the economy, include discretionary purchases too. Families who can still afford food may have cancelled holidays because their incomes fell.
+
+To examine [Douglas's claim](douglas-social-credit-and-the-a-plus-b-theorem.md#productive-capacity), compare the income reaching consumers over a period with the total price of the final goods and services offered to them over that period. Count each loaf once, with the cost of the flour already included. Count a night's accommodation, leaving the value of the hotel itself out of the calculation. Keep new borrowing and withdrawals from savings separate from current income.
+
+The difference alone cannot tell us what people would buy. If a hotel has 20 empty rooms at £100 a night, has a shortage of income cost it £2,000 in bookings? Find out how many guests would have booked at that price if their incomes had held up. Some might have chosen a different hotel or preferred to stay at home.
 
 ## Evidence that distinguishes the causes
 

@@ -28,6 +28,41 @@ Competition can force the saving into lower prices. An owner with exclusive acce
 
 A household that loses £500 in wages and saves £150 on purchases has £350 less for other bills. Time released is valuable, but a lender still expects the agreed payment. Check whether new earnings, a share of profits or access to services arrives before the next instalment.
 
+## How much income would people still need?
+
+Suppose superintelligence makes food, energy, transport and other essentials much cheaper. How much would someone still have to earn to live well?
+
+Start with the [cost of a decent standard of living](../dividends-and-access-to-production/other-ways-to-secure-essentials.md#what-should-the-minimum-cover). Include suitable housing and enough to take part in community life. Allow for services the person can already use free of charge. Compare the bills that remain with the income they can count on without paid work.
+
+Suppose a country funds its public services and has enough left from land value taxes, demurrage and other revenue to pay each adult £300 a month. Here's how one person's budget could change if the cost of the same standard of living fell sharply.
+
+| Monthly budget | Before costs fall | After costs fall |
+| --- | ---: | ---: |
+| Bills left after public services | £1,500 | £200 |
+| Dividend available to spend | £300 | £300 |
+| Still needed from earnings or other support | £1,200 | £0 |
+| Left over for other choices | £0 | £100 |
+
+**The same dividend could make paid work optional.** The person who needed another £1,200 a month now has £100 to spare. They might spend more time caring for family, studying or making music. They could earn extra money by playing at events if people wanted to hire them.
+
+The dividend still counts as income. What changes is how much the person needs to earn. If scarce housing keeps the monthly cost at £350, they still need £50. If tax receipts fall, the country needs a way to [fund the minimum](../dividends-and-access-to-production/funding-timing-and-limits-on-production.md#sources-of-funds) even in years without a surplus.
+
+## Would a price-income gap justify creating money?
+
+[Douglas argued](../the-distribution-of-purchasing-power/douglas-social-credit-and-the-a-plus-b-theorem.md#productive-capacity) that the income reaching consumers would persistently fall short of the total price of the goods and services offered to them over the same period. **Once public services and a regular dividend reliably cover a decent life, that gap matters much less for deciding whether to issue money.**
+
+Superintelligence could bring that point closer by making everyday purchases cheaper and [reducing the cost of public services](#a-dividend-from-surplus-tax-revenue). If tax receipts hold up, a country could afford a larger dividend just as households need less money to live on.
+
+Consider two ways to be £50 short. When your monthly bills come to £350, a £300 dividend leaves you £50 short of a decent standard of living. When those bills fall to £200, you have £100 to spare. You can afford a £20 concert ticket. The venue also offers dinner and a private performance for £150. You'd love to go, but you're £50 short again.
+
+Suppose 100,000 people are in the same position and venues could accommodate them all. At £50 each, it would cost £5 million to put the experience within everyone's reach. That's the cost of a subsidy. It gives us no reason on its own to create £5 million.
+
+Businesses could keep offering new luxury goods and experiences. The gap between total prices and incomes could widen even as living standards rise. Trying to make every new offer affordable would give us no clear point at which to stop issuing money.
+
+Falling ticket sales can still warn of a wider problem. If incomes fall and [spending weakens across the economy](../the-distribution-of-purchasing-power/can-production-outgrow-purchasing-power.md#evidence-that-distinguishes-the-causes), check whether lower prices, dividends or redistribution restore purchasing power. If the shortfall persists and suppliers could fill extra orders at broadly stable prices, consider [issuing money through a dividend](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#when-might-the-need-for-new-money-end). Stop issuing money for this purpose once the shortfall closes or spending begins to outrun supply.
+
+With a decent living secure, some people might earn extra money for those experiences. Others might prefer more free time. [Who owns the machines](#a-share-in-automated-production) still matters because it determines who controls production and shares in the profits.
+
 ## A share in automated production
 
 A nation's citizens could collectively own productive capital such as factories, power plants and computing equipment. For example, a publicly owned fleet of machines could repair roads at a lower cost. Citizens could benefit from cheaper repairs even if the fleet never earns a profit.
@@ -40,7 +75,7 @@ Suppose a nation of one million citizens collects £1 billion in demurrage and �
 
 If revenue and other commitments stay the same, [funding public services first](../demurrage/what-should-happen-to-the-proceeds.md#national-priorities) leaves £50 million. Divided equally, that gives each citizen **£50**. The dividend comes from taxes already collected, so the country can pay it even when there is [no need to issue new money](../dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md).
 
-If lower earnings also cut tax receipts by £50 million, there is no surplus. Where a surplus remains, compare an equal dividend with lower taxes or further public investment. A dividend reaches citizens who earn too little to gain from an income tax cut. The same saving can only be used once.
+If the £50 million surplus recurs, it could sustain the £50 dividend each year after [new money is no longer needed to replace bank deposits](../demurrage/what-should-happen-to-the-proceeds.md#could-demurrage-take-over-from-new-money). If lower earnings also cut tax receipts by £50 million, there is no surplus. Where a surplus remains, compare an equal dividend with lower taxes or further public investment. A dividend reaches citizens who earn too little to gain from an income tax cut. The same saving can only be used once.
 
 ## Could money itself represent ownership?
 
@@ -56,4 +91,4 @@ With an equal dividend from surplus taxes, eligibility follows citizenship. Some
 
 Open access to production where a bottleneck keeps prices high. Compare [sharing ownership](../the-distribution-of-purchasing-power/who-should-benefit-from-inherited-knowledge-and-productive-capacity.md) with taxes and public services where gains accrue to a few owners. Secure [a minimum](../dividends-and-access-to-production/other-ways-to-secure-essentials.md) independently of the number of hours employers need.
 
-If orders fall despite available workers and equipment, the monetary authority can support [overall demand](../monetary-systems-and-monetary-policy/responding-to-changes-in-supply-and-demand.md). Creating more spending power for everyone cannot by itself give excluded households ownership or remove a monopoly.
+If a widespread loss of income holds back orders that producers could fill, the monetary authority can support [overall demand](../monetary-systems-and-monetary-policy/responding-to-changes-in-supply-and-demand.md). Creating more spending power for everyone cannot by itself give excluded households ownership or remove a monopoly.
