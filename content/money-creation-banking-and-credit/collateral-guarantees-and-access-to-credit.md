@@ -52,4 +52,4 @@ Securing a loan protects the lender. [Backing payment accounts](../choosing-a-mo
 
 [A low loan-to-value ratio, insurance and priority over other creditors](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md#a-small-loan-against-an-insured-home) can work together to protect the lender. Each covers a different source of loss.
 
-A lender can pledge the right to repayments under a separate contract. [Alice's pledge for rent](../introduction/a-simple-worked-example.md#rent-before-the-next-repayment) needs a buyer because Bob has spent the money. [Maya's loan](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing) has cash set aside for repayment.
+A lender can pledge the right to repayments under a separate contract. [Alice's pledge for rent](../a-simple-worked-example.md#rent-before-the-next-repayment) needs a buyer because Bob has spent the money. [Maya's loan](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing) has cash set aside for repayment.

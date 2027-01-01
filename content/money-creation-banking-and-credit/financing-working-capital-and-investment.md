@@ -29,7 +29,7 @@ An overdraft or revolving credit line lets the bakery draw and repay as needed, 
 
 ## The return on investment
 
-The [bakery's £1,000 oven](../introduction/a-simple-worked-example.md) lasts ten years with no resale value. Suppose it generates £180 a year after operating costs, just before each repayment. Ignore tax and inflation.
+The [bakery's £1,000 oven](../a-simple-worked-example.md) lasts ten years with no resale value. Suppose it generates £180 a year after operating costs, just before each repayment. Ignore tax and inflation.
 
 Repaying £100 of principal annually at 5% interest on the opening debt costs £150 in year one and £105 in year ten. The opening debts sum to £5,500, so interest totals £275. Cash left over ten years is £1,800 − £1,000 − £275 = £525.
 

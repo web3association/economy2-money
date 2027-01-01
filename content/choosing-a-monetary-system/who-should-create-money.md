@@ -37,7 +37,7 @@ A loan to buy an existing site can raise bids without adding productive capacity
 
 A lender with £1,000 can keep £950 after a 5% charge. With prices down 3%, receiving £970 on a loan after one year preserves the original purchasing power. That is a contractual interest rate of −3%. The loan beats holding money by £20 before costs. If the lender values risk, administration and lost access at £30, the minimum repayment to match holding money is £950 + £30 = £980. A better investment could raise it further.
 
-A lower repayment follows from agreement. The issuer receives no part of the £30 reduction in principal. The person holding the money after the borrower spends it may owe a charge. Even an interest-free loan can fail if [the first payment is due too soon](../introduction/a-simple-worked-example.md).
+A lower repayment follows from agreement. The issuer receives no part of the £30 reduction in principal. The person holding the money after the borrower spends it may owe a charge. Even an interest-free loan can fail if [the first payment is due too soon](../a-simple-worked-example.md).
 
 ## Conditions for changing the banking system
 

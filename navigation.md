@@ -1,15 +1,11 @@
 # Table of contents
 
 * [Overview](content/overview.md)
+* [The argument in brief](content/the-argument-in-brief.md)
 * [Recommendations and opportunities](content/recommendations-and-opportunities.md)
+* [A simple worked example](content/a-simple-worked-example.md)
+* [Common questions](content/common-questions.md)
 * [Scope](content/scope.md)
-* [Foreword and disclaimers](content/foreword-and-disclaimers.md)
-
-## Introduction
-
-* [The argument in brief](content/introduction/the-argument-in-brief.md)
-* [A simple worked example](content/introduction/a-simple-worked-example.md)
-* [Common questions](content/introduction/common-questions.md)
 
 ## Exchange and the nature of money
 

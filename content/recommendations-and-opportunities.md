@@ -1,5 +1,5 @@
 ---
-description: "Six ways to fund public goods, put savings to use, strengthen communities and prepare for superintelligence."
+description: "Which changes to make, what they could make possible and what a better monetary system should achieve."
 ---
 
 # Recommendations and opportunities
@@ -8,19 +8,23 @@ description: "Six ways to fund public goods, put savings to use, strengthen comm
 
 ![Of £1,000 collected in demurrage, £700 pays for emergency services and £300 for road repairs.](../assets/images/demurrage-and-public-services.svg)
 
-Adopt [demurrage](choosing-a-monetary-system/should-holding-money-carry-a-charge.md), a regular tax on money held over time. The [proceeds](demurrage/what-should-happen-to-the-proceeds.md#a-national-budget-with-and-without-new-money) could fund public services like emergency services or road repairs. Paying workers and suppliers returns the money to circulation without increasing the money supply. Using this revenue to cover existing costs could reduce other forms of taxation, such as income tax or capital gains tax.
+Adopt [demurrage](choosing-a-monetary-system/should-holding-money-carry-a-charge.md), a regular tax on money held over time. The [proceeds](demurrage/what-should-happen-to-the-proceeds.md#a-national-budget-with-and-without-new-money) could fund public services like emergency services or road repairs. Paying workers and suppliers returns the money to circulation without increasing the money supply. The proceeds could also [help pay for food](demurrage/what-should-happen-to-the-proceeds.md#national-priorities) and [basic services](dividends-and-access-to-production/other-ways-to-secure-essentials.md#direct-provision) such as healthcare and public transport. Using this revenue to cover existing costs could reduce other forms of taxation, such as income tax or capital gains tax.
 
 The holding charge is proportional to the balance, so it costs more to leave larger sums of cash idle. At 5% a year, holding £500 costs £25 and holding £50,000 costs £2,500.
 
-If the holding charge matches or exceeds the best low-risk return on that balance, there's no gain left to compound. This can help [prevent wealth becoming more concentrated](choosing-a-monetary-system/should-holding-money-carry-a-charge.md#the-reach-of-a-charge). The [rate can be lowered](demurrage/how-should-the-rate-be-set.md) if it weakens demand for the currency too far.
+To help [prevent wealth becoming more concentrated](choosing-a-monetary-system/should-holding-money-carry-a-charge.md#the-reach-of-a-charge), the charge should match or exceed the best low-risk return on that balance. The [rate can be lowered](demurrage/how-should-the-rate-be-set.md) if it weakens demand for the currency too far.
+
+Protect emergency savings from the charge. [Suspend it](choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-reduce-or-stop-the-charge) if the cost falls mainly on people who can't avoid it or if collecting it would mean tracking what they buy.
 
 ## Put the same money to multiple uses
 
 ![Demurrage on a £500 deposit helps fund public services. The same deposit provides collateral for a tenancy and finances a loan for a van repair.](../assets/images/one-deposit-three-uses.svg)
 
-A country could require residents to keep a [minimum amount of its currency](collateral-and-liquidity/public-service-deposits-and-currency-demand.md) in their wallets to qualify for certain public services. This would sustain demand for the currency year-round. Demurrage on these deposits would provide recurring tax revenue for those services.
+A country could require residents who can afford it to keep a [minimum amount of its currency](collateral-and-liquidity/public-service-deposits-and-currency-demand.md) in their wallets to qualify for certain public services. This would sustain demand for the currency year-round. Demurrage on these deposits would provide recurring tax revenue for those services. Essential services would stay open to everyone.
 
 The deposit needn't sit idle. Its owner could lend it, use it to [provide liquidity for token swaps](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#token-exchange-liquidity) or pledge it as collateral. For example, it could serve as a [rental deposit](collateral-and-liquidity/money-as-collateral-for-contracts.md) and finance a loan at the same time. The loan must be [fully collateralised with the same asset the borrower receives](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing).
+
+Leave out the deposit if people would [hold enough of the currency anyway](choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md#choosing-the-combination) or it would shut some of them out.
 
 ## Reward people for putting their money to productive use
 
@@ -45,6 +49,17 @@ This use of new money may reach its limit while loans are still outstanding. If 
 Fund essential services and [a reliable minimum income](choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#dividends-and-a-reliable-minimum) even in years when the money supply needs to shrink. [Taxes](https://tax.economy2.org) on land values, money holdings and natural resources, along with corrective taxes on harms such as pollution, can help. Once those commitments are secure, share a surplus as a citizens' dividend where people would benefit more from choosing how to spend it than from another public service.
 
 The [demurrage rate can stay the same](choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply) as the money supply grows or shrinks. That lets a community [limit the gains from holding money](dividends-and-access-to-production/dividends-from-monetary-issuance-and-demurrage.md#what-a-holding-charge-adds) even when there's no reason to issue more.
+
+## Make payments, prices and credit more dependable
+
+These changes and demurrage can be [adopted separately](choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md#choosing-the-combination). For example, a country could collect the charge with or without changing how banks lend.
+
+* **Safer payments:** [Back everyday accounts in full with public money](choosing-a-monetary-system/who-should-create-money.md#full-backing-and-its-strongest-alternative), and keep cash and [independent ways to pay](choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md) in case a bank or provider fails. [Protect savings and honour contracts](implementation-and-transition/a-practical-sequence-for-monetary-reform.md) as the system changes.
+* **Public control of money creation:** Banks can [create money when they lend](money-creation-banking-and-credit/how-commercial-banks-create-money.md). A public issuer could take over money creation while banks [lend existing funds from savers and investors](choosing-a-monetary-system/who-should-create-money.md). Make that change only when borrowers can [reliably get credit](implementation-and-transition/how-can-access-to-credit-be-maintained.md), even in a downturn. Until then, keep a well-supervised version of today's banking system.
+* **Stable prices:** The [money supply can expand or contract](choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply) to keep prices broadly stable. If superintelligence lowers production costs, allow [prices to fall gradually](superintelligence-and-money/what-happens-when-prices-continually-fall.md) provided borrowers can still afford fixed repayments. As each pound buys more, the demurrage rate can be set separately to [offset the gain on idle balances](demurrage/demurrage-and-inflation.md#comparing-purchasing-power).
+* **Prompt payment:** Make sure bills are [paid when they're due](demurrage/other-ways-to-improve-peoples-ability-to-wait.md#payment-dates-and-finance) and offer short-term loans to businesses waiting for a customer to pay. Both can help workers and suppliers cover their bills while they wait for a better offer.
+* **Access to credit:** Demurrage can encourage lending. Make it easy for savers to [find borrowers and compare risks](choosing-a-monetary-system/who-should-create-money.md#matching-finance-to-the-work). [Loans fully secured in the same currency](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing) limit potential losses. Unsecured loans carry more risk but can reach borrowers with little to pledge, including new businesses.
+* **Limits on payment providers:** Anyone who blocks a payment should have to give a reason, and [an independent reviewer](choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md#responsibility-and-limits-on-power) should be able to overturn the decision. Collect only the information needed. Let people set limits on [automated payments](superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md#limits-and-intervention) and withdraw permission at any time.
 
 ## Help people share their time and build stronger communities
 
@@ -72,17 +87,25 @@ People may prefer more free time to more goods. Leaving machines idle can then s
 
 A larger share of the money we hold could serve as [collateral](superintelligence-and-money/will-people-still-want-to-hold-money.md#committed-balances). With a deposit, you could [borrow a bike abroad](collateral-and-liquidity/money-as-collateral-for-contracts.md#borrowing-abroad) for free from someone you've never met. If you disagree over damage, an independent reviewer can hear both sides. Paying a valid claim from the deposit saves the owner the cost of chasing payment across borders.
 
-## Opportunities and desired outcomes
+## Further opportunities
 
-* **Price stability** – The [money supply can expand or contract](choosing-a-monetary-system/how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply) to keep prices broadly stable. If superintelligence lowers production costs, allow [prices to fall gradually](superintelligence-and-money/what-happens-when-prices-continually-fall.md) provided borrowers can still afford fixed repayments. As each pound buys more, the demurrage rate can be set separately to [offset the gain on idle balances](demurrage/demurrage-and-inflation.md#comparing-purchasing-power).
-* **Reliable payments** – [Fully backed accounts, cash and independent ways to pay](choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md) can keep money accessible if a bank fails. [Protect savings and honour contracts](implementation-and-transition/a-practical-sequence-for-monetary-reform.md) as the system changes.
-* **Public control of money creation** – Banks can [create money when they lend](money-creation-banking-and-credit/how-commercial-banks-create-money.md). A public issuer could take over money creation while banks [lend existing funds from savers and investors](choosing-a-monetary-system/who-should-create-money.md). Make that change only when borrowers can [reliably get credit](implementation-and-transition/how-can-access-to-credit-be-maintained.md), even in a downturn.
-* **Access to credit** – Demurrage can encourage lending. Make it easy for savers to [find borrowers and compare risks](choosing-a-monetary-system/who-should-create-money.md#matching-finance-to-the-work). [Loans fully secured in the same currency](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing) limit potential losses. Unsecured loans carry more risk but can reach borrowers with little to pledge.
-* **Fair bargaining power** – Workers and suppliers should be able to turn down unfair offers. [Prompt payment and short-term credit](demurrage/other-ways-to-improve-peoples-ability-to-wait.md#payment-dates-and-finance) can help them cover bills while they wait for a better offer.
-* **Less concentrated ownership** – A holding charge can [limit the advantage](choosing-a-monetary-system/should-holding-money-carry-a-charge.md#the-reach-of-a-charge) wealthy owners gain from reinvesting low-risk returns year after year.
-* **Access to essentials** – People should be able to meet their needs even if paid work becomes scarce. [Tax revenue from demurrage](demurrage/what-should-happen-to-the-proceeds.md#national-priorities) could help pay for food and [basic services](dividends-and-access-to-production/other-ways-to-secure-essentials.md#direct-provision) such as healthcare and public transport.
-* **Secure agreements** – [Deposits and independent reviews](collateral-and-liquidity/money-as-collateral-for-contracts.md#borrowing-abroad) can help strangers trade confidently, settle disputes fairly and collect what they're owed.
-* **Lower trading costs** – Businesses can agree to [offset matching debts](alternative-systems-of-exchange/clearing-obligations-between-participants.md) when the savings justify sharing details. [Trading pools](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#token-swaps-on-national-and-web3-systems) can reduce exchange costs where they offer better terms than dealers.
-* **Freedom to choose a currency** – Communities can keep their own currencies or [share one](choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md#currency-and-scale) to avoid conversion costs. Those sharing monetary policy should agree how to help a region in a downturn.
-* **Stronger communities** – Tools for [sharing time](alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md#why-use-a-tool-when-people-can-already-offer-help) and [pooling commitments](alternative-systems-of-exchange/commitment-pooling.md) can connect neighbours who might otherwise never meet. Someone can give one neighbour a lift and get help in the garden from another. Each encounter is a chance to build trust without money changing hands.
-* **Privacy and control** – People should be able to keep payments private, [challenge decisions by financial institutions](choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md#responsibility-and-limits-on-power), set limits on [automated payments](superintelligence-and-money/what-happens-when-financial-agents-manage-our-money.md) and withdraw permission.
+* **Secure agreements:** [Deposits and independent reviews](collateral-and-liquidity/money-as-collateral-for-contracts.md#borrowing-abroad) can help strangers trade confidently, settle disputes fairly and collect what they're owed.
+* **Lower trading costs:** Businesses that owe one another money can agree to [offset matching debts](alternative-systems-of-exchange/clearing-obligations-between-participants.md) and pay only the difference when the savings justify sharing details. [Trading pools](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#token-swaps-on-national-and-web3-systems) can reduce exchange costs where they offer better terms than dealers.
+* **Freedom to choose a currency:** Communities can keep their own currencies or [share one](choosing-a-monetary-system/which-monetary-arrangements-are-the-most-compelling.md#currency-and-scale) to avoid conversion costs. Those sharing monetary policy should agree how to help a region in a downturn.
+
+## Desired outcomes
+
+Judge these recommendations, and any alternative, by how well they achieve these outcomes.
+
+* Money keeps broadly stable purchasing power.
+* People can use the money in their accounts at any time, even if a bank fails.
+* Whoever decides how much money to create answers to the people who use it.
+* Households and businesses can borrow for worthwhile plans, including those with little to pledge.
+* Workers and suppliers can turn down unfair offers.
+* Ownership alone gives nobody an ever larger share of wealth.
+* People can meet their needs even if paid work becomes scarce.
+* Strangers can trade confidently, settle disputes fairly and collect what they're owed.
+* Businesses can trade and exchange currencies at low cost.
+* Communities can keep their own currencies or share one.
+* Neighbours can help one another and build trust without money changing hands.
+* People can keep payments private, challenge decisions and control what others can do with their money.

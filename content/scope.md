@@ -2,7 +2,7 @@
 
 ## What is covered
 
-* **Introduction** begins with [the argument in brief](introduction/the-argument-in-brief.md), [one worked example](introduction/a-simple-worked-example.md) and [short answers to common questions](introduction/common-questions.md).
+* **Opening pages** set out [the argument in brief](the-argument-in-brief.md), the [recommendations and opportunities](recommendations-and-opportunities.md), [one worked example](a-simple-worked-example.md) and [short answers to common questions](common-questions.md).
 * [**Exchange and the nature of money**](exchange-and-the-nature-of-money/from-self-sufficiency-to-specialisation.md) explains specialisation, acceptance and settlement.
 * [**Banking and credit**](money-creation-banking-and-credit/how-commercial-banks-create-money.md) follows money through lending, payment, repayment and default.
 * [**Alternative systems of exchange**](alternative-systems-of-exchange/combining-different-systems-of-exchange.md) compares trade, gifts and shared provision, including how neighbours can [pool time and build trust](alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md) without agreeing a price or owing a favour.

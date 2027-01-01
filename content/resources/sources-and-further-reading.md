@@ -225,7 +225,7 @@ A critical account of full-reserve proposals, covering shadow banking, near-mone
 
 [**Video course on Silvio Gesell**](https://www.youtube.com/watch?v=-tD_qkVrb7k\&list=PLOJIrice_aQHAbgeyEmK-LnQZrVv0nH_m) **(undated playlist), Josh Sidman**
 
-The [foreword](../foreword-and-disclaimers.md) identifies this series as the starting point for the original analysis of network coins. The [Silvio Gesell Foundation](https://silviogesell.com/) also introduces Gesell's ideas. Compare the course with [the case for a charge and the alternatives a grower has](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md).
+The [foreword](../overview.md#foreword) identifies this series as the starting point for the original analysis of network coins. The [Silvio Gesell Foundation](https://silviogesell.com/) also introduces Gesell's ideas. Compare the course with [the case for a charge and the alternatives a grower has](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md).
 
 [**Sell Low and Buy High**](https://emiguel.econ.berkeley.edu/wordpress/wp-content/uploads/2021/03/Burke-Bergquist-Miguel_QJE_2018-11-19.pdf#page=1) **(2019), Marshall Burke, Lauren Falcao Bergquist and Edward Miguel**
 

@@ -22,11 +22,11 @@
     },
     {
       "source": "/money/foreword-and-disclaimers",
-      "destination": "/foreword-and-disclaimers"
+      "destination": "/overview"
     },
     {
       "source": "/money/introduction/demurrage-money-at-a-glance",
-      "destination": "/introduction/the-argument-in-brief"
+      "destination": "/the-argument-in-brief"
     },
     {
       "source": "/money/introduction/the-holding-charge-and-the-choices-that-follow",
@@ -34,11 +34,11 @@
     },
     {
       "source": "/money/introduction/a-simple-worked-example",
-      "destination": "/introduction/a-simple-worked-example"
+      "destination": "/a-simple-worked-example"
     },
     {
       "source": "/money/introduction/common-questions",
-      "destination": "/introduction/common-questions"
+      "destination": "/common-questions"
     },
     {
       "source": "/money/money/nature-of-exchange",
