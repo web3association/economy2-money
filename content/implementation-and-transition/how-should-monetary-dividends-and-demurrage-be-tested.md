@@ -91,8 +91,8 @@ Orders from the same community often succeed or fail together. A thousand orders
 
 ## The decision after a trial
 
-A stable ownership share could reflect the effect of the charge. Check whether the gain returns at a lower rate. If a separate change removes it, assess the remaining effects on bargaining, investment and the cost of funding services. Keep a positive rate where those benefits justify it.
+A stable ownership share could reflect the effect of the charge. Check whether the gain returns at a lower rate. If a separate change removes it, use the remaining effects on bargaining, investment and the cost of funding services to decide how far the rate can fall. Keep it above zero, because the charge still serves those purposes and other low-risk returns can appear.
 
-Reduce the rate if switching undermines demand. [Suspend collection](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-reduce-or-stop-the-charge) if households lose essential reserves or the burden falls unfairly on people unable to switch. Where the dividend helps independently, fund it by the least costly sustainable route. Expand only after the benefit survives adverse conditions and comparison with alternatives.
+Reduce the rate if switching undermines demand. [Suspend collection](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-reduce-or-suspend-the-charge) if households lose essential reserves or the burden falls unfairly on people unable to switch. Where the dividend helps independently, fund it by the least costly sustainable route. Expand only after the benefit survives adverse conditions and comparison with alternatives.
 
 A voluntary trial cannot establish how a national currency behaves when taxes, mortgages, wages and public guarantees all depend on it. Publish the missing evidence and review dates before any wider commitment.

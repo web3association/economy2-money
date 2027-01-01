@@ -32,7 +32,7 @@ A mortgage illustrates the limit. Once the borrower pays a supplier, the supplie
 
 ## Use of the proceeds
 
-Suppose prompt payment rules have removed the builder's power to delay and nobody earns a growing share of wealth from holding money. A charge could still [replace part of a tax on earnings](../demurrage/what-should-happen-to-the-proceeds.md#replacing-a-tax-on-work). If people keep more of the benefit of extra work and firms finance useful orders sooner, those gains can justify keeping the charge. Compare them with the costs of protecting savings, collecting the tax and switching currencies.
+Suppose prompt payment rules have removed the builder's power to delay and nobody earns a growing share of wealth from holding money. A charge could still [replace part of a tax on earnings](../demurrage/what-should-happen-to-the-proceeds.md#replacing-a-tax-on-work). If people keep more of the benefit of extra work and firms finance useful orders sooner, those gains are reasons to keep the charge. When setting the rate, compare them with the costs of protecting savings, collecting the tax and switching currencies.
 
 Deducting the same fraction from every balance and cancelling it leaves each holder's share unchanged. Returning the proceeds through services or a dividend reduces a dominant holder's share only if they receive less than they paid. A smaller share of money can coexist with [greater control of land or businesses](../the-distribution-of-purchasing-power/the-concentration-of-wealth-and-economic-power.md).
 
@@ -70,12 +70,12 @@ Offer [lower rates](../collateral-and-liquidity/reduced-demurrage-for-collateral
 
 Keep the [rate after discounts](../demurrage/how-should-the-rate-be-set.md#the-lowest-rate-an-owner-can-obtain) above the low-risk return owners can keep earning on that balance. That prevents the discount from letting them accumulate money indefinitely even if the supply stops growing. Let the [price objective](how-should-the-supply-and-purchasing-power-of-money-be-managed.md#changing-the-supply) guide changes to the money supply.
 
-## When to reduce or stop the charge
+## When to reduce or suspend the charge
 
-If ownership shares have stabilised, ask what would happen at a lower rate. The charge itself may be keeping them stable. If a change in lending terms removes the advantage permanently, reassess what the charge still achieves for investment, bargaining power and public funding. Address any power that has moved to another scarce asset directly.
+Treat the charge as a permanent part of the currency and adjust the rate as conditions change. If ownership shares have stabilised, ask what would happen at a lower rate. The charge itself may be keeping them stable. If a change in lending terms removes one low-risk return, a lower rate may be enough. Keep the charge in place, because [another return can take its place](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md). It can also continue to encourage investment, weaken the power to wait and fund public services. Address any power that has moved to another scarce asset directly.
 
 **Lower the rate** if it drives people away from the currency or the next reduction would save more in costs than it loses in benefits. A lower rate could sustain demand and let the treasury [buy more with fewer units](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md#the-purchasing-power-of-the-money-tax).
 
-**Suspend collection** if people cannot afford essential reserves, fair enforcement requires tracking private purchases or powerful holders can escape while the burden falls on those unable to switch. Protect urgent payments and replace missing service funding. End the charge if those problems persist even at lower rates or other arrangements serve the combined aims better.
+**Suspend collection** if people cannot afford essential reserves, fair enforcement requires tracking private purchases or powerful holders can escape while the burden falls on those unable to switch. Protect urgent payments and replace missing service funding. Then redesign the charge with a lower rate, stronger protection for reserves or a fairer way to collect it. Resume once it meets these conditions. Until a design does, keep collection suspended and fund the services from other taxes.
 
 Publish these conditions before introducing the charge and honour existing contracts. A [voluntary trial](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md) can reveal switching, collection costs and missed bills. It cannot establish how a national rule would affect ownership over decades.

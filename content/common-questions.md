@@ -30,7 +30,7 @@ No. People may set the extra money aside for emergencies. If they spend it, prod
 
 ## Would the charge end if wealth stopped becoming more concentrated?
 
-The charge itself might be preventing further concentration. Even if another policy did that job, a charge could still encourage useful investment and [replace some tax on earnings](demurrage/what-should-happen-to-the-proceeds.md#replacing-a-tax-on-work). [Lower the rate](demurrage/how-should-the-rate-be-set.md) if it makes the currency too costly to keep. Suspend collection if essential savings or privacy cannot be protected.
+No. The charge itself might be preventing further concentration. Even if another policy did that job, new low-risk returns could appear. A charge could also still encourage useful investment and [replace some tax on earnings](demurrage/what-should-happen-to-the-proceeds.md#replacing-a-tax-on-work). [Lower the rate](demurrage/how-should-the-rate-be-set.md) if it makes the currency too costly to keep. Suspend collection if essential savings or privacy cannot be protected.
 
 ## Would a charge stop people earning low-risk returns?
 

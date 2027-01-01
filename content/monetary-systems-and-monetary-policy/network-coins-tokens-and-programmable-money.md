@@ -32,9 +32,9 @@ A network can offer a substantial return to owners who delegate validation. Dedu
 
 If 100 coins become 98 after a charge while the supply falls from 1,000 to 980, the owner still holds 10%. Reissuing all 20 coins to other people with the total restored to 1,000 reduces that owner's share to 9.8%, provided the owner receives none of the reissue. Appreciation can still increase the value of those 98 coins in other currencies.
 
-Even if transaction fees cover every bill, owners who reinvest staking rewards can gain a growing share of the coins and votes. This can happen when the coin is needed only as security and customers pay in tokens. First reconsider rewards, access to staking and voting rules. If the advantage persists, calculate [the charge that would prevent a rising share](../demurrage/how-should-the-rate-be-set.md#network-coins) after allowing for switching and rebates.
+Even if transaction fees cover every bill, owners who reinvest staking rewards can gain a growing share of the coins and votes. This can happen when the coin is needed only as security and customers pay in tokens. First reconsider rewards, access to staking and voting rules. Then calculate [the charge that would prevent a rising share](../demurrage/how-should-the-rate-be-set.md#network-coins) from the low-risk returns that remain, after allowing for switching and rebates.
 
-Even with stable ownership, a holding charge could [fund maintenance](../demurrage/what-should-happen-to-the-proceeds.md#network-priorities) and allow lower fees per transfer. A discount could reward operators who lock coins to secure their work. Check whether users can make more useful payments, what operators receive and how much demand for the coin remains.
+Keep the charge in place even when ownership is stable, because new low-risk returns can appear. It can [pay operators, fund maintenance](../demurrage/what-should-happen-to-the-proceeds.md#network-priorities) and allow lower fees per transfer. A discount could reward operators who lock coins to secure their work. Check whether users can make more useful payments, what operators receive and how much demand for the coin remains.
 
 ## Interchangeable claims
 

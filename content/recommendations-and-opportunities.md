@@ -14,7 +14,7 @@ The holding charge is proportional to the balance, so it costs more to leave lar
 
 To help [prevent wealth becoming more concentrated](choosing-a-monetary-system/should-holding-money-carry-a-charge.md#the-reach-of-a-charge), the charge should match or exceed the best low-risk return on that balance. The [rate can be lowered](demurrage/how-should-the-rate-be-set.md) if it weakens demand for the currency too far.
 
-Protect emergency savings from the charge. [Suspend it](choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-reduce-or-stop-the-charge) if the cost falls mainly on people who can't avoid it or if collecting it would mean tracking what they buy.
+Protect emergency savings from the charge. [Suspend it](choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-reduce-or-suspend-the-charge) if the cost falls mainly on people who can't avoid it or if collecting it would mean tracking what they buy.
 
 ## Put the same money to multiple uses
 

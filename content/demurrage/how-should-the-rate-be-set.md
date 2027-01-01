@@ -59,7 +59,7 @@ For control of coin supply compare a holder's net return in coins with growth in
 
 At a net staking return of 4% and supply growth of 3%, a holder's share grows by 1.04 ÷ 1.03 − 1, about 0.97%. A one percentage point deduction closes the gap if the proceeds circulate to others and supply growth stays at 3%. If the issuer burns the coins, supply growth changes too. Removing the same fraction of every final balance leaves all relative holdings unchanged.
 
-Compare changes to issuance, operator rewards, access to delegation and voting rights before charging all holders. A reward for [network security](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) can be necessary even where the owner needs no extra subsidy.
+Changes to issuance, operator rewards, access to delegation and voting rights can reduce the rate a network needs. It should still [keep a charge in place](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#staking-appreciation-and-demurrage) for the low-risk returns that remain. A reward for [network security](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) can be necessary even where the owner needs no extra subsidy.
 
 ## Reducing existing power
 
@@ -73,4 +73,4 @@ An automatic rule could adjust the minimum rate on discounted balances as the lo
 
 Before cutting the rate, estimate which advantages would return if the charge fell. An owner's share may be steady because of the charge itself. If the rate is weakening [demand for the currency](monetary-demand-velocity-and-avoidance.md#implications-for-the-rate), try a reduction and check the purchasing power of the receipts. Narrow discounts if necessary to keep the reduced rate above the return.
 
-[Suspend collection](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-reduce-or-stop-the-charge) if essential payments, privacy or fair treatment cannot be protected. Keep services funded from other revenue. The rates in these examples are illustrative.
+[Suspend collection](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-reduce-or-suspend-the-charge) if essential payments, privacy or fair treatment cannot be protected. Keep services funded from other revenue. The rates in these examples are illustrative.

@@ -20,7 +20,7 @@ Consider [one-for-one backing](how-could-a-transition-to-sovereign-money-work.md
 
 Test a modest, predictable [demurrage rate](../demurrage/how-should-the-rate-be-set.md). Compare the same public services funded through existing taxes. Track additional work financed, payment dates, bargaining terms and owners' shares of wealth. If people switch currencies, check whether a lower rate preserves more purchasing power for public services.
 
-Before collection, count each claim once, protect essential reserves, provide for appeals and specify how public services will be funded if collections fall. Publish [when to reduce or suspend the charge](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-reduce-or-stop-the-charge).
+Before collection, count each claim once, protect essential reserves, provide for appeals and specify how public services will be funded if collections fall. Publish [when to reduce or suspend the charge](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-reduce-or-suspend-the-charge).
 
 ## Security and exchange
 
