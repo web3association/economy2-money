@@ -52,4 +52,16 @@ Securing a loan protects the lender. [Backing payment accounts](../choosing-a-mo
 
 [A low loan-to-value ratio, insurance and priority over other creditors](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md#a-small-loan-against-an-insured-home) can work together to protect the lender. Each covers a different source of loss.
 
-A lender can pledge the right to repayments under a separate contract. [Alice's pledge for rent](../a-simple-worked-example.md#rent-before-the-next-repayment) needs a buyer because Bob has spent the money. [Maya's loan](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing) has cash set aside for repayment.
+## Rent before the next repayment
+
+A lender can pledge the right to future repayments as security for a separate contract. How much rent could Alice secure with [Bob's loan for the oven](../a-simple-worked-example.md#when-would-the-outcome-change)?
+
+Take the case where Bob sells 60 extra loaves a week and can afford 5% interest. He repays £100 of the £1,000 principal each year. After five payments he owes £500. His next payment is £100 plus £25 of interest.
+
+Alice needs £300 of security for rent before that payment arrives. Her landlord agrees to accept a claim on Bob's repayments if a buyer will pay enough in time to cover any unpaid rent.
+
+![Alice lends £1,000 to Bob, who pays the oven maker. Bob owes repayments to Alice. Under a separate tenancy Alice pledges her claim against up to £300 of unpaid rent.](../../assets/images/oven-loan-and-rent.svg)
+
+Suppose another lender already has first claim to £150 of the sale proceeds. A buyer offering £480 for the remaining payments leaves £330 to cover the rent. An offer of £400 leaves only £250. Alice would need £50 of additional cover. If the claim is sold, Bob keeps the oven and pays the buyer on the original dates.
+
+Alice needs a buyer because Bob has spent the money. A landlord accepting [a share of a token swap pool](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#security-from-a-pool) faces a similar risk. With [a loan fully secured in the same currency](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing), the provider can draw on money already set aside for repayment.

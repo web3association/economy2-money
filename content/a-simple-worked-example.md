@@ -1,55 +1,67 @@
 ---
-description: "A bakery can afford an oven over its working life and still miss its first repayment."
+description: "How demurrage could persuade Alice to lend at a rate Bob's bakery can afford."
 ---
 
 # A simple worked example
 
-A bakery has customers for more bread. Bob needs £1,000 for an oven. Alice has £1,000 to lend. The terms depend on when Bob can repay and how long Alice can wait.
+Bob's bakery turns away orders for 42 loaves a week. A second oven would let him fill them, but it costs £1,000.
 
-## Earnings from the oven
+Alice has £1,000 to spare after setting aside money for emergencies. Bob offers to pay her 2% interest a year. She'd rather keep the money available. Would she accept the same offer if keeping it cost her £50 a year?
 
-Suppose Bob can sell 60 extra loaves a week for 50 weeks each year. Each sells for £1. Allow 94p per loaf for all extra costs of production, including ingredients, energy, maintenance and Bob's time. That leaves 6p a loaf.
+## What Bob can afford
 
-* Bob sells 60 × 50 = 3,000 extra loaves a year.
-* Customers pay £3,000. Production costs £2,820.
-* Bob has £180 a year left to pay for the oven and its financing.
+Bob sells each loaf for £1. Ingredients, energy, maintenance and his time cost 94p a loaf. Over 50 weeks he could sell 42 × 50 = 2,100 extra loaves. At 6p a loaf, that leaves him **£126 a year** to pay for the oven.
 
-Assume the oven lasts ten years with no resale value at the end. Sales and costs stay the same, the cash arrives before each annual payment and Bob has no other money to put towards the loan. Ignore taxes, fees and changes in prices. All figures are illustrative.
+The oven lasts ten years and has no resale value. Bob proposes to repay the £1,000 he borrows (the **principal**) in ten annual instalments of £100, plus interest on what he owes at the start of each year.
 
-## Repayment in one year
+Bob has no other money to put towards the loan. After repaying £100 of principal, he can afford at most £26 in interest in year one. That's **2.6% of £1,000**. At 2%, he'd pay £20 and have £6 to spare.
 
-Alice lends £1,000. Bob pays the maker immediately. The maker now has the money, Bob has the oven and Alice has Bob's promise. She can no longer use that £1,000 for an emergency repair.
+## What demurrage changes for Alice
 
-Suppose Alice asks for 5% interest for the year, or £50. The original £1,000, called the **principal**, is also due at the end of the year. Bob needs £1,050 and has £180. He is £870 short. Even if Alice waives the interest, he is £820 short.
+Alice has to wait for her money and risks losing it if the bakery fails. Suppose she puts the cost of waiting and taking that risk at £5 a year for every £100 still on loan. In year one, lending has to leave her at least £50 better off than keeping the £1,000 available.
 
-If Alice faced a 5% annual holding charge (demurrage), keeping the £1,000 for a year would cost her £50. She might accept less interest. Once Bob pays the oven maker, [the maker pays the charge](demurrage/which-balances-are-charged-and-who-pays.md#a-loan-and-its-collateral) for as long as it holds the money. Bob still owes what he agreed.
+[Demurrage](choosing-a-monetary-system/should-holding-money-carry-a-charge.md) is a regular charge on the money people hold. If Alice lends her £1,000, she gets [Bob's promise to repay](money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md#rent-before-the-next-repayment). She can't spend that promise like cash, so it carries no charge under this rule.
 
-If the charge persuades Alice to lend on terms Bob can meet, the bakery can put the oven to work. If she buys an existing share instead, she also passes on the charge, but Bob still needs a lender. Either way, the [treasury can use the receipts](demurrage/what-should-happen-to-the-proceeds.md) for public services.
+Suppose Alice's account earns no interest and Bob pays on time. All figures are illustrative.
 
-## Repayment over ten years
+| Alice's gain or loss in year one | No demurrage | 5% annual demurrage |
+| --- | ---: | ---: |
+| Keep £1,000 available | £0 | −£50 |
+| Lend £1,000 at 2% | +£20 | +£20 |
+| Advantage of lending | £20 | £70 |
 
-Suppose Alice can wait ten years. Bob returns £100 of principal each year. The interest rate stays at 5% of the amount he owes at the start of each year.
+**Without demurrage**, Alice turns down Bob's offer and asks for 5% interest. Bob would have to pay £100 + £50 = £150 in the first year. He's £24 short, so he puts off buying the oven.
 
-| When | Principal at start | Interest | Principal repaid | Cash left from £180 |
-| --- | ---: | ---: | ---: | ---: |
-| First year | £1,000 | £50 | £100 | £30 |
-| Second year | £900 | £45 | £100 | £35 |
-| Last year | £100 | £5 | £100 | £75 |
+**With demurrage**, lending at 2% would earn Alice £20 in interest and save her £50 in charges. That £70 advantage exceeds the £50 she requires. Even an interest-free loan would just meet her minimum.
 
-The interest falls by £5 a year. The ten payments of interest add up to £275. Over ten years the oven brings in £1,800 after running costs. Bob returns £1,000 to Alice, pays £275 of interest and keeps £525. That is the cash left over ten years, before allowing for risk and [what a future payment is worth today](money-creation-banking-and-credit/financing-working-capital-and-investment.md#the-return-on-investment).
+They can now negotiate a rate between 0% and 2.6%. If [savers can easily find borrowers and compare risks](choosing-a-monetary-system/who-should-create-money.md#matching-finance-to-the-work), Alice may face competition from other lenders. Suppose she accepts Bob's offer of 2%. **Bob orders the oven.**
 
-## Sales needed to break even
+## Who pays the charge?
 
-At 6p a loaf Bob needs 2,500 extra sales to cover the first £150 payment, or 50 a week. If demand falls permanently to 30 a week, the extra sales bring in just £900 over ten years. Even a loan at zero interest would leave £100 of principal unpaid.
+Bob pays the oven maker straight away. The maker now holds the £1,000 and [pays demurrage](demurrage/which-balances-are-charged-and-who-pays.md#a-loan-and-its-collateral) for as long as it keeps the money. If it holds the full amount for a year, the treasury collects £50 to [help fund public services](demurrage/what-should-happen-to-the-proceeds.md#national-priorities).
 
-Longer terms can solve a timing problem. A project whose lifetime earnings fall short needs a lower cost, another source of income or a different plan. [The choice of finance](choosing-a-monetary-system/who-should-create-money.md#matching-finance-to-the-work) also depends on who can bear the loss if the project fails.
+When Bob pays Alice £120 at the end of the first year, £100 is her own money coming back and £20 is interest. She owes demurrage on any of that money she keeps.
 
-## Rent before the next repayment
+## Can the bakery keep up the payments?
 
-After five payments Bob owes £500 of principal. His next payment is £100 plus £25 of interest. Alice needs £300 of security for rent before it arrives. If the landlord agrees, she can pledge her right to Bob's repayments.
+Bob now owes £900. At 2%, his next interest payment is £18. It falls by £2 a year to £2 in year ten. To find the total interest, multiply the rate by the sum of the opening balances, £1,000 + £900 + … + £100 = £5,500.
 
-![Alice lends £1,000 to Bob, who pays the oven maker. Bob owes repayments to Alice. Under a separate tenancy Alice pledges her claim against up to £300 of unpaid rent.](../assets/images/oven-loan-and-rent.svg)
+Suppose Bob receives £126 after costs just before each annual repayment. Count what he has left on each payment date, before any charge on keeping it. Ignore fees, other taxes and price changes.
 
-Another lender has first claim to £150. A buyer offering £480 for the remaining payments leaves £330 for Alice, enough to cover the £300. An offer of £400 leaves only £250. Alice would need £50 of additional cover. Bob keeps the oven and pays the buyer on the original dates if the claim is sold.
+| Over ten years | At 5% interest | At 2% interest |
+| --- | ---: | ---: |
+| Earnings after running costs | £1,260 | £1,260 |
+| Principal due | £1,000 | £1,000 |
+| Total interest due | £275 | £110 |
+| Surplus or shortfall | −£15 | £150 |
 
-The landlord needs a buyer willing to pay in time. The same limit applies to [a share of a token swap pool](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#security-from-a-pool).
+At 5%, even ten years of sales fall short. At 2%, Bob can cover every payment and supply **2,100 more loaves a year**. Selling just two fewer loaves a week would use up his first year's £6 margin.
+
+## When would the outcome change?
+
+* **Alice has a better alternative.** Suppose she can [switch currencies](demurrage/monetary-demand-velocity-and-avoidance.md#the-incentive-to-switch) for £5 a year with the same access and no exchange rate risk. Lending at 2% gives her an advantage of just £20 + £5 = £25 in year one. She declines.
+* **Bob has to repay too soon.** If Alice needs the whole £1,000 back in a year, even an interest-free loan leaves Bob £874 short.
+* **There are too few orders.** At 30 extra loaves a week, the oven earns just £900 over ten years. Even at zero interest, Bob would be £100 short.
+* **There are more orders.** At 60 extra loaves a week, Bob earns £180 a year. He can [afford the loan at 5%](money-creation-banking-and-credit/financing-working-capital-and-investment.md#the-return-on-investment) even without demurrage.
+
+Alice could also avoid the charge by [buying an existing share](demurrage/monetary-demand-velocity-and-avoidance.md#the-next-holder). Bob would still need a lender. The test for [productive investment](choosing-a-monetary-system/should-holding-money-carry-a-charge.md#borrowing-investment-jobs-and-spending) is whether the charge helped Bob fill orders he would otherwise have turned away.

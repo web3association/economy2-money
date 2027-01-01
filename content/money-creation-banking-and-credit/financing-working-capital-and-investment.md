@@ -29,7 +29,9 @@ An overdraft or revolving credit line lets the bakery draw and repay as needed, 
 
 ## The return on investment
 
-The [bakery's £1,000 oven](../a-simple-worked-example.md) lasts ten years with no resale value. Suppose it generates £180 a year after operating costs, just before each repayment. Ignore tax and inflation.
+Take the case where [Bob sells 60 extra loaves a week](../a-simple-worked-example.md#when-would-the-outcome-change). At 6p a loaf over 50 weeks, the bakery's £1,000 oven generates £180 a year after operating costs. It lasts ten years with no resale value. Assume the money arrives just before each repayment. Ignore tax and inflation.
+
+If the full loan falls due after one year, Bob is £820 short even at zero interest. What if the lender can wait ten years?
 
 Repaying £100 of principal annually at 5% interest on the opening debt costs £150 in year one and £105 in year ten. The opening debts sum to £5,500, so interest totals £275. Cash left over ten years is £1,800 − £1,000 − £275 = £525.
 
