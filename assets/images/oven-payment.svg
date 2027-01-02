@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="332" viewBox="0 0 660 332" role="img" aria-labelledby="title desc">
+  <title id="title">One oven payment, two sets of accounts</title>
+  <desc id="desc">Bob pays the oven maker £1,000. His deposit at Bank A falls and the oven maker's deposit at Bank B rises by £1,000. The central bank transfers the same amount in reserves from Bank A to Bank B to settle the payment.</desc>
+  <rect width="660" height="332" rx="16" fill="#f3f6f3"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#163e39" text-anchor="middle">
+    <text x="330" y="36" font-size="20" font-weight="bold">Customer deposits at the two banks</text>
+    <g fill="#ffffff" stroke="#c8dad3" stroke-width="1.3">
+      <rect x="16" y="52" width="246" height="82" rx="10"/>
+      <rect x="398" y="52" width="246" height="82" rx="10"/>
+      <rect x="16" y="220" width="246" height="82" rx="10"/>
+      <rect x="398" y="220" width="246" height="82" rx="10"/>
+    </g>
+    <g font-size="18">
+      <text x="139" y="81">Bob at Bank A</text>
+      <text x="521" y="81">Oven maker at Bank B</text>
+      <text x="139" y="249">Bank A</text>
+      <text x="521" y="249">Bank B</text>
+    </g>
+    <g font-weight="bold" font-size="24">
+      <text x="139" y="115">−£1,000</text>
+      <text x="521" y="115">+£1,000</text>
+      <text x="139" y="283">£1,200 → £200</text>
+      <text x="521" y="283">£800 → £1,800</text>
+    </g>
+    <path d="M32 158H628" stroke="#c8dad3"/>
+    <text x="330" y="198" font-size="20" font-weight="bold">Reserves at the central bank</text>
+    <g fill="#106e65" font-size="17" font-weight="bold">
+      <text x="330" y="88">Payment</text>
+      <text x="330" y="256">Settlement</text>
+      <path d="M278 102h90v-7l14 9-14 9v-7h-90zM278 270h90v-7l14 9-14 9v-7h-90z"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="186" viewBox="0 0 640 186" role="img" aria-labelledby="title description">
+  <title id="title">What could £1,000 in demurrage pay for?</title>
+  <desc id="description">The treasury spends £700 on emergency services and £300 on road repairs. The money returns to circulation.</desc>
+  <rect width="640" height="186" rx="16" fill="#eaf5f0"/>
+  <g stroke="#163e39" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M201 92h49m-9-9 9 9-9 9" stroke="#096d60" stroke-width="3"/>
+    <g transform="translate(285 17) scale(1.32)">
+      <path fill="#fff" d="M3 56V16h49v40Zm49-31h14l10 15 7 3v13H52Z"/>
+      <path fill="#f49971" d="M2 44h50v6H2Zm50-30h-8v-4a4 4 0 0 1 8 0ZM24 22h7v6h6v7h-6v6h-7v-6h-6v-7h6Z"/>
+      <path fill="#aadfca" d="M57 29h7l7 11H57Z"/>
+      <path d="M38 5l3 2m7-6v2m10 2-3 2M57 45h4"/>
+      <g transform="translate(18 57)">
+        <circle fill="#16453e" r="8.3"/>
+        <circle fill="#fff" r="3.6"/>
+      </g>
+      <g transform="translate(68 57)">
+        <circle fill="#16453e" r="8.3"/>
+        <circle fill="#fff" r="3.6"/>
+      </g>
+    </g>
+    <path d="M430 73h18m-9-9v18" stroke="#096d60" stroke-width="3.5"/>
+    <g transform="translate(482 16) scale(1.35)">
+      <path fill="#fff" d="M10 11h7v48h-7Zm42 0h7v48h-7Z"/>
+      <path fill="#ffce69" d="M8 15V9a5.5 5.5 0 0 1 11 0v6Zm42 0V9a5.5 5.5 0 0 1 11 0v6Z"/>
+      <rect x="3" y="15" width="63" height="21" rx="2" fill="#fff"/>
+      <path fill="#f49971" d="M5 36l11-21h11L16 36Zm20 0 11-21h11L36 36Zm20 0 11-21h9L54 36Z"/>
+      <path fill="#4ba492" d="M4 56h19v5H4Zm42 0h19v5H46Z"/>
+      <path d="M7 46h48" stroke-width="3"/>
+      <path fill="#f49971" d="M52 58l10-29q1-3 4-3t4 3l10 29Z"/>
+      <path fill="#fff" d="M56 47l3-9h14l3 9Z"/>
+      <rect x="48" y="57" width="36" height="6" rx="2" fill="#f49971"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="105" y="91" font-size="54" font-weight="bold" fill="#096d60">£1,000</text>
+    <text x="105" y="125" font-size="23" font-weight="normal" fill="#163e39">in demurrage</text>
+    <text x="340" y="132" font-size="30" font-weight="bold" fill="#163e39">£700</text>
+    <text x="340" y="163" font-size="22" font-weight="normal" fill="#163e39">Emergencies</text>
+    <text x="540" y="132" font-size="30" font-weight="bold" fill="#163e39">£300</text>
+    <text x="540" y="163" font-size="22" font-weight="normal" fill="#163e39">Road repairs</text>
+  </g>
+</svg>

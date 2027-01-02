@@ -3,3 +3,8 @@
 #content.mdx-content > * + :is(h1, h2, h3, h4, h5, h6, .standalone-bold-heading) {
   padding-block-start: 1.75rem;
 }
+
+/* Keep the description for search and open the recommendations with the first proposal. */
+#content-area:has(#fund-public-services-and-public-goods-through-demurrage) #header > .prose {
+  display: none;
+}

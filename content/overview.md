@@ -2,29 +2,22 @@
 
 ![](../assets/images/money-header.png)
 
-People have long used money to exchange goods and services, compare prices and save for later. Its form has varied from commodities such as grain and silver to coins, banknotes and bank deposits. What makes any of them useful as money is the confidence that others will accept them in payment.
+Money is anything people widely accept as payment. We use it to trade, compare prices and save. For centuries, people have paid with [gold coins, silver coins and paper notes](exchange-and-the-nature-of-money/what-forms-can-money-take.md). Today, people around the world hold money as [bank deposits](exchange-and-the-nature-of-money/what-forms-can-money-take.md#cash-deposits-and-electronic-money).
 
-Money can usually be kept for longer and at less cost than many of the things it buys. A grower with ripe fruit may have only days to sell it. A worker cannot sell yesterday's labour. A buyer with money to spare can wait for better terms.
+Suppose a baker needs £1,000 for [an oven](a-simple-worked-example.md). A saver will only lend if it leaves them at least £50 a year better off than keeping the money. The baker can afford at most £26 in interest in the first year, so the oven is never bought. If holding money cost 5% a year, for example, keeping the £1,000 would cost the saver £50. Lending at 2% would then leave them £70 better off, and the baker could buy the oven.
 
-Silvio Gesell proposed demurrage, a small, regular charge on holding money, to reduce that bargaining advantage. Web3 networks can apply the charge directly to balances on a shared ledger and use the proceeds to pay for running the network.
+The rules behind money affect who can get a loan, what happens to prices and who ends up owning more. Who should [create money](choosing-a-monetary-system/who-should-create-money.md)? Should people earn a [low-risk return](saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md) simply by owning it? When can neighbours [help one another without it](alternative-systems-of-exchange/sharing-time-and-building-local-relationships.md)? What happens to it as [superintelligence](superintelligence-and-money/will-superintelligence-make-money-unnecessary.md) lets us produce more with less work?
 
-## Desired outcomes
+The central proposal is [demurrage](choosing-a-monetary-system/should-holding-money-carry-a-charge.md), a regular charge on the money people hold. Over time, it could encourage lending, limit the gains from reinvesting low-risk returns and help fund public services.
 
-* Money circulates and does its job of helping people exchange, rather than being held back from those who need it.
-* People who hold money have no built-in advantage over people who sell goods and their own labour.
-* Money, network coins and the influence that comes with them are widely spread rather than building up in a few hands.
-* Networks have a lasting income to pay for their operation, maintenance and improvement and, in time, wider public goods.
-* Using a network stays affordable for everyone.
-* Communities and nations can have money that suits their own needs, without one failed experiment putting a shared network at risk.
+Start with [the argument in brief](the-argument-in-brief.md) or go straight to the [recommendations and opportunities](recommendations-and-opportunities.md). The [scope](scope.md) lists what each section covers and what is left out, including personal financial advice.
 
-## Recommendations
+## Foreword
 
-* **Charge for holding money:** Apply [demurrage](money/demurrage.md), a small, regular and predictable charge on balances, so that keeping money idle has a cost.
-* **Charge for holding the network coin:** Apply the same principle to [each Web3 network's own coin](web3-network-coins/why-apply-demurrage-to-the-network-coin.md), which every user, node operator and application depends on being able to obtain.
-* **Fund the network from the charge:** Send collected coins to [a treasury](web3-network-coins/recommended-demurrage-implementation.md) that spends them on node operation, maintenance and development, rather than burning them or returning them to holders.
-* **Keep transaction fees minimal:** Set [fees](web3-network-coins/who-pays-under-holding-charges-and-transaction-fees.md) only high enough to allocate resources and prevent spam.
-* **Reduce the rate for productive uses:** Give staking, exchange liquidity, lending and contract collateral [a lower rate](web3-network-coins/stable-demand-incentives-and-network-effects/README.md)—never zero once the charge is running, even when qualifying uses stack—and adjust reductions if low-risk positions keep a zero or positive net return over prolonged periods without real risk of loss.
-* **Require one-for-one backing for deposits:** Stop banks, exchanges and apps from running fractional reserves in a charged currency, so [every balance they promise is held in full on the ledger](money/who-creates-money.md) and pays the holding charge—or charge fractional-reserve deposits directly during a transition where full backing is not yet in place.
-* **Separate the network coin from tokens:** Keep the coin's policy simple and predictable, and let communities issue [token money](web3-tokens/token-money-design-and-governance.md) with their own supply and demurrage rules.
-* **Put national money to work:** Where a nation issues token money, let it serve as [contract collateral, liquidity and a deposit for public services](web3-tokens/collateral-liquidity-and-public-services-deposits.md) at a reduced charge. The [Tax documentation](https://tax.economy2.org/non-distortionary-taxes/public-services-and-collateral-in-the-currency) covers who would hold a deposit.
-* **Pilot before relying on it:** Introduce the charge through [a time-limited trial](web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge.md) with a published budget, a fixed review date and a way to stop, measuring voluntary balances, asset switching and network funding before expanding it.
+I first learnt about demurrage money, the idea that holding money should carry an ongoing charge, thanks to Josh Sidman and his [video course](https://www.youtube.com/watch?v=-tD_qkVrb7k\&list=PLOJIrice_aQHAbgeyEmK-LnQZrVv0nH_m) on Silvio Gesell's ideas. That course led me to explore how these ideas could apply to Web3 networks, and the work brought me to a number of realisations about how these networks should function economically. It became clear that demurrage would be a necessary part of the solution for fixing our systems of money. The content covering Web3 networks has now been moved to the Networks documentation.
+
+_George Lovegrove_
+
+## Disclaimers
+
+The original version of this documentation was based on the material in Josh Sidman's [video course](https://www.youtube.com/watch?v=-tD_qkVrb7k\&list=PLOJIrice_aQHAbgeyEmK-LnQZrVv0nH_m). It then evolved as I applied those ideas to Web3 networks and considered how they would impact the economics of generating income for their treasuries. After finishing my own work on Web3 and demurrage money, I used a number of language models to refine the writing and to bring in other related information.

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="408" viewBox="0 0 640 408" role="img" aria-labelledby="title description">
+  <title id="title">A £500 loan backed by Dan's savings</title>
+  <desc id="description">Maya lends £500 of spare savings to Dan, who pays the garage. Dan pledges £500 for repayment and sets aside £50 for costs. His pledge counts towards his own public-service deposit. Maya keeps hers separately.</desc>
+  <rect width="640" height="408" rx="16" fill="#f3f6f3"/>
+  <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle" fill="#163e39">
+    <g font-size="22" font-weight="bold">
+      <text x="320" y="37">Maya's spare £500 pays for the repair</text>
+      <text x="320" y="197">Dan's pledged savings cover his debt</text>
+    </g>
+    <g stroke="#c8dad3" stroke-width="1.4" fill="#fff">
+      <rect x="20" y="62" width="130" height="68" rx="10"/>
+      <rect x="255" y="62" width="130" height="68" rx="10"/>
+      <rect x="490" y="62" width="130" height="68" rx="10"/>
+      <rect x="20" y="224" width="172" height="140" rx="10"/>
+    </g>
+    <g font-weight="bold" font-size="21">
+      <text x="85" y="103">Maya</text>
+      <text x="320" y="103">Dan</text>
+      <text x="555" y="103">Garage</text>
+    </g>
+    <g fill="#106e65" font-size="18" font-weight="bold">
+      <text x="202" y="84">Lends</text>
+      <text x="202" y="126">£500</text>
+      <text x="437" y="84">Pays</text>
+      <text x="437" y="126">£500</text>
+    </g>
+    <path d="M162 96H241 M397 96H476" fill="none" stroke="#106e65" stroke-width="2.6"/>
+    <path d="M233 90L244 96L233 102Z M468 90L479 96L468 102Z" fill="#106e65"/>
+    <path d="M20 155H620" stroke="#bdd1c9"/>
+    <text x="106" y="272" font-size="19" font-weight="bold">Dan's savings</text>
+    <text x="106" y="315" font-weight="bold" font-size="30">£550</text>
+    <path d="M192 294H219V261H245 M219 294V349H245" fill="none" stroke="#106e65" stroke-width="2.6"/>
+    <path d="M238 255L249 261L238 267Z M238 343L249 349L238 355Z" fill="#106e65"/>
+    <rect x="257" y="214" width="363" height="94" rx="10" fill="#105d52"/>
+    <g fill="#fff">
+      <text x="438" y="243" font-weight="bold" font-size="21">£500 backs the loan</text>
+      <text x="438" y="269" font-size="18">It also counts as Dan's deposit.</text>
+      <text x="438" y="292" font-size="18">Maya keeps hers separately.</text>
+    </g>
+    <rect x="257" y="319" width="363" height="60" rx="10" fill="#e2ede7" stroke="#c8dad3" stroke-width="1.4"/>
+    <text x="438" y="356" font-size="19" font-weight="bold">£50 set aside for costs</text>
+  </g>
+</svg>

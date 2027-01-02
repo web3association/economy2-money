@@ -1,4 +1,41 @@
 root: ./gitbook/
 
 redirects:
+  money/nature-of-exchange: exchange-and-the-nature-of-money/from-self-sufficiency-to-specialisation.md
+  money/money-definition-functions-and-forms: exchange-and-the-nature-of-money/what-functions-does-money-perform.md
+  money/store-of-value-storability-saving-and-hoarding: saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md
+  money/interest: saving-liquidity-and-interest/what-makes-up-an-interest-rate.md
+  money/consequences-of-low-cost-storable-money: demurrage/gesells-diagnosis-of-the-monetary-system.md
   resources/connections-to-related-resources: resources/connections-to-related-topics.md
+  background/a-short-history-of-demurrage: evidence-and-open-questions/the-history-of-demurrage.md
+  introduction/the-holding-charge-and-the-choices-that-follow: choosing-a-monetary-system/should-holding-money-carry-a-charge.md
+  money/demurrage: choosing-a-monetary-system/should-holding-money-carry-a-charge.md
+  money/who-creates-money: demurrage/which-balances-are-charged-and-who-pays.md
+  web3-networks/introduction-to-web3: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
+  web3-networks/from-physical-exchange-to-web3-exchange: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
+  web3-networks/how-web3-networks-operate: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
+  web3-networks/network-coins-and-tokens: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
+  web3-networks/division-of-responsibilities: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
+  web3-network-coins/role-and-necessity-of-the-network-coin: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
+  web3-network-coins/responsibilities-goals-and-constraints: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
+  web3-network-coins/why-apply-demurrage-to-the-network-coin: choosing-a-monetary-system/should-holding-money-carry-a-charge.md
+  web3-network-coins/demurrage-implementation-approaches: demurrage/stamped-money-holding-charges-and-transaction-fees.md
+  web3-network-coins/stable-demand-incentives-and-network-effects: demurrage/monetary-demand-velocity-and-avoidance.md
+  web3-network-coins/stable-demand-incentives-and-network-effects/financial-liquidity-incentive-options: collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md
+  web3-network-coins/supply-and-price-stability: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
+  web3-network-coins/network-development-phases: demurrage/what-should-happen-to-the-proceeds.md
+  web3-network-coins/who-pays-under-holding-charges-and-transaction-fees: demurrage/stamped-money-holding-charges-and-transaction-fees.md
+  web3-network-coins/risks-and-challenges: choosing-a-monetary-system/should-holding-money-carry-a-charge.md
+  web3-network-coins/recommended-demurrage-implementation: demurrage/how-should-the-rate-be-set.md
+  web3-network-coins/the-case-for-demurrage: choosing-a-monetary-system/should-holding-money-carry-a-charge.md
+  web3-network-coins/how-to-pilot-review-and-stop-a-holding-charge: implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md
+  web3-tokens/role-of-tokens-within-web3-networks: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
+  web3-tokens/token-money-design-and-governance: choosing-a-monetary-system/how-should-people-hold-and-exchange-money-safely.md
+  web3-tokens/token-money-adoption-contexts: monetary-systems-and-monetary-policy/currencies-for-countries-local-communities-online-communities-and-games.md
+  web3-tokens/token-money-adoption-possibilities: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
+  web3-tokens/implementation-and-usage-possibilities: monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md
+  web3-tokens/collateral-liquidity-and-public-services-deposits: collateral-and-liquidity/money-as-collateral-for-contracts.md
+  superintelligence-and-money/functions-of-money: superintelligence-and-money/will-superintelligence-make-money-unnecessary.md
+  superintelligence-and-money/direct-exchange: superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md
+  superintelligence-and-money/automated-asset-switching: superintelligence-and-money/will-people-still-want-to-hold-money.md
+  superintelligence-and-money/adjusting-holding-charges: superintelligence-and-money/how-should-superintelligence-help-manage-monetary-systems.md

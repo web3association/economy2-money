@@ -1,0 +1,53 @@
+---
+description: "Money buys different amounts as prices change. Which prices matter depends on what the holder needs to buy."
+---
+
+# Purchasing power and price indices
+
+The purchasing power of money is what it buys. Prices move differently, so the measure depends on whose purchases are counted. A national average can be stable while some households fall behind.
+
+## Prices, income and supply
+
+What a pound buys depends in part on how much people spend compared with the goods and services available.
+
+* **Money and spending relative to production.** When total spending grows faster than real output, [prices tend to rise](what-causes-inflation.md). When output expands or spending stalls, [prices can fall](what-causes-deflation.md).
+* **Demand for money.** If families postpone purchases to build up emergency reserves, shops may sell less. If families draw on those reserves, sales may pick up. The same money can [change hands more or less often](money-balances-payment-flows-and-velocity.md#changes-in-velocity).
+* **Expectations and trust.** If buyers and sellers expect prices to keep rising, or doubt that an issuer will restrain supply, they may spend balances sooner and raise prices faster.
+* **Institutional anchors.** Taxes payable in the currency, backing rules or reliable acceptance across a large economy help anchor [what gives a currency its value](../monetary-systems-and-monetary-policy/what-gives-a-currency-its-value.md).
+
+Measuring those changes accurately is the first step before asking which force caused them.
+
+## The cost of a fixed basket
+
+Suppose two households buy the same amount of food but use different amounts of heat. Hold quantities fixed for one comparison. Food prices fall 10%, heating prices rise 25% and all other prices are unchanged.
+
+| Weekly purchases | A before → after | B before → after |
+| --- | ---: | ---: |
+| Food | £50 → £45 | £50 → £45 |
+| Heating | £40 → £50 | £10 → £12.50 |
+| Other purchases | £110 → £110 | £140 → £140 |
+| Total | £200 → £205 | £200 → £197.50 |
+
+A needs 2.5% more money to buy the same quantities. B needs 1.25% less. A price index covering both households together would rise from 100 to 100.625 because the combined cost rose from £400 to £402.50.
+
+At that new price, £400 buys about 99.38% of the old combined basket. Purchasing power moves inversely with the price level. If the cost doubles, the same sum buys half as much. If it halves, the sum buys twice as much.
+
+## Relative prices and household spending
+
+A **relative price** is the amount of one good given up for another. If heating becomes dearer relative to food, insulation becomes more attractive even to a household whose total bill stays the same.
+
+A fixed basket makes the price comparison clear. It can miss the value of a new substitute or a better product. If people switch to cheaper food because the old diet is out of reach, recording only the lower bill can also hide a loss. Compare the cost of maintaining a standard of living as well as what was actually spent.
+
+Weighting purchases by total spending gives more influence to households that spend more. Giving every household the same weight answers a different question. Neither measure tells a renter how far away a first home has become. Buying the land under a home acquires an asset. The cost of living in the home is a flow of housing services. [Asset prices](credit-creation-asset-prices-and-speculation.md) and consumer prices can move apart.
+
+## The exchange rate
+
+An importer pays €120 for a part. At €1.20 to the pound the part costs £100. At €1.00 it costs £120. The pound has lost one sixth of its euro value and the sterling cost has risen one fifth. A repairer who bought supplies earlier or agreed an exchange rate in advance may keep prices unchanged for a while.
+
+Domestic purchasing power depends on how much of the basket is affected, whether alternatives exist and how much of the cost sellers pass on. A currency can hold a fixed exchange rate against another while both lose purchasing power over food. It can also appreciate abroad while a local housing shortage drives up rent.
+
+## Stability for different users
+
+For a baker promising wages over the coming year, predictability over that year matters. For a household saving for retirement, a modest annual increase in prices compounds across decades. At 2% a year, unchanged money buys about 55% of the same basket after 30 years. Rising wages or interest income could offset that loss for some holders. [The price of the particular thing they need](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md#matching-an-asset-to-a-future-bill) can move quite differently from the basket.
+
+Any promise of stability should identify the basket, population and time horizon. The statistics agency should track large departures for necessities and for groups particularly exposed to them. A stable average can coexist with hardship. A [holding charge](../saving-liquidity-and-interest/storing-value-and-the-cost-of-storage.md) introduces a further question even if the basket price is perfectly stable. How much of the original balance remains available to spend?
