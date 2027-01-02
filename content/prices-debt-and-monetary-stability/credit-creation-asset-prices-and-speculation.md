@@ -30,7 +30,7 @@ An owner still owing £160,000 could borrow up to £40,000 more if income and lo
 
 Speculation means buying in anticipation of a gain from changing prices. It can finance construction ahead of demand or reward holding a scarce site unused. The risk to lenders depends on the source of repayment.
 
-The danger grows when lenders and buyers both rely on resale. Hyman Minsky's Financial Instability Hypothesis](https://www.levyinstitute.org/publications/the-financial-instability-hypothesis) distinguishes three positions.
+The danger grows when lenders and buyers both rely on resale. [Hyman Minsky's Financial Instability Hypothesis](https://www.levyinstitute.org/publications/the-financial-instability-hypothesis) distinguishes three positions.
 
 * **Hedge finance.** Cash flows cover both interest and principal.
 * **Speculative finance.** Cash flows cover interest, but the principal must be refinanced.

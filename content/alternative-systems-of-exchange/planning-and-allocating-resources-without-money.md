@@ -54,7 +54,7 @@ The extra output possible with a little more workshop time gives a **shadow pric
 2. **Comparing the cost of capital goods.** Without market prices for inputs that depend on one another, it is hard to tell what using steel, workshops or long-lived equipment in one place costs elsewhere. Firms inside a market economy can still rely on external prices for those inputs.
 3. **Incentives to misreport.** Units judged against plan targets have reasons to pad their requests and hide spare capacity.
 
-[Could superintelligence coordinate an economy without money?](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md) tests which of these obstacles advanced computation reduces and which remain intact.
+[Planning and exchange with superintelligence](../superintelligence-and-money/could-superintelligence-coordinate-an-economy-without-money.md) tests which of these obstacles advanced computation reduces and which remain intact.
 
 ## Correction and appeal
 

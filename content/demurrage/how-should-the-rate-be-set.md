@@ -4,7 +4,7 @@ description: "How to balance the incentives to use money, public funding, owners
 
 # Setting the demurrage rate
 
-Start with a modest, predictable annual charge. It should give holders a reason to use money they can spare and help fund [services and public goods](what-should-happen-to-the-proceeds.md). People must still be able to keep enough money for bills and emergencies. Keep the rate low enough to sustain demand for the currency between payments.
+Start with a modest, predictable annual charge. It should give holders a reason to use money they can spare and help fund [services and public goods](what-should-happen-to-the-proceeds.md). People must still be able to keep enough money for bills and emergencies. Keep the rate low enough to sustain demand for the currency between payments. The rates on this page are examples. [Trials](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md) would be needed to find the ones that work best.
 
 ## Choosing a standard rate
 
@@ -43,7 +43,9 @@ Add income from [staking, lending and other services](../saving-liquidity-and-in
 
 For a [discounted balance](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#low-risk-returns), use a stricter safeguard. Keep the rate after all reductions above the low-risk yield available on that balance after costs. Matching the yield stops the balance growing through reinvestment alone. A small margin covers uncertainty about the yield. This protects against accumulation even if growth in the money supply stops. Check the owner's share of total wealth separately.
 
-Suppose the low-risk yield is 2.5% and the issuer allows half a percentage point for uncertainty. A 5% standard charge can fall to 3%. That leaves room for [two reductions of one percentage point each](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#combining-demurrage-reductions). If the yield rises to 4%, the same margin leaves room for just half a point in total. Narrow the discounts or change the reward before raising the cost of [essential reserves](exemptions-thresholds-and-reduced-rates.md).
+Suppose the low-risk yield is 2.5% and the issuer allows half a percentage point for uncertainty. A 5% standard charge can fall to 3%. That leaves room for the [combined reduction of 1.2 percentage points](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#combining-demurrage-reductions) on money locked in a trading pool. If the yield rises to 4%, the same margin leaves room for just half a point in total. Narrow the discounts or change the reward before raising the cost of [essential reserves](exemptions-thresholds-and-reduced-rates.md).
+
+Use the return people could earn once the charge applies, not today's. New fixed-term savings in the UK [paid 4.52% in October 2026](where-can-people-earn-a-low-risk-return-today.md), with no charge on idle money. If that return didn't fall, a 3.8% reduced rate would be too low. A charge can [bring such returns down](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#wealth-built-from-safe-loans) where lenders compete.
 
 ## Limits of the charge
 
@@ -59,6 +61,8 @@ For control of coin supply compare a holder's net return in coins with growth in
 
 At a net staking return of 4% and supply growth of 3%, a holder's share grows by 1.04 ÷ 1.03 − 1, about 0.97%. A one percentage point deduction closes the gap if the proceeds circulate to others and supply growth stays at 3%. If the issuer burns the coins, supply growth changes too. Removing the same fraction of every final balance leaves all relative holdings unchanged.
 
+Charge [the same rate on every coin](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#one-rate-for-a-network-coin). An open network can't check who qualifies for a lower one, and without reductions the single rate can sit just above the low-risk return.
+
 Changes to issuance, operator rewards, access to delegation and voting rights can reduce the rate a network needs. It should still [keep a charge in place](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md#staking-appreciation-and-demurrage) for the low-risk returns that remain. A reward for [network security](../monetary-systems-and-monetary-policy/network-coins-tokens-and-programmable-money.md) can be necessary even where the owner needs no extra subsidy.
 
 ## Reducing existing power
@@ -73,4 +77,4 @@ An automatic rule could adjust the minimum rate on discounted balances as the lo
 
 Before cutting the rate, estimate which advantages would return if the charge fell. An owner's share may be steady because of the charge itself. If the rate is weakening [demand for the currency](monetary-demand-velocity-and-avoidance.md#implications-for-the-rate), try a reduction and check the purchasing power of the receipts. Narrow discounts if necessary to keep the reduced rate above the return.
 
-[Suspend collection](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-reduce-or-suspend-the-charge) if essential payments, privacy or fair treatment cannot be protected. Keep services funded from other revenue. The rates in these examples are illustrative.
+[Suspend collection](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#when-to-reduce-or-suspend-the-charge) if essential payments, privacy or fair treatment cannot be protected. Keep services funded from other revenue.

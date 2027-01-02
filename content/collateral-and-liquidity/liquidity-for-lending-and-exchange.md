@@ -1,53 +1,53 @@
 ---
-description: "A deposit can finance a loan or help someone exchange tokens while it continues to secure a contract."
+description: "Savings can secure a loan, and money in a trading pool can help people exchange currencies while it also secures a contract."
 ---
 
 # Liquidity for lending and exchange
 
 **Liquidity** means being able to get money when it is needed. A loan can cover a bill before savings become available. A trading pool lets someone exchange coins for the currency a supplier accepts.
 
-Maya already uses her [£500 public-service deposit](public-service-deposits-and-currency-demand.md) to [secure her rent](money-as-collateral-for-contracts.md). She could also lend it or supply a trading pool if her landlord agrees and can still collect on time.
+Maya already uses her [£500 public-service deposit](public-service-deposits-and-currency-demand.md) to [secure her rent](money-as-collateral-for-contracts.md). She could also supply a trading pool with it if her landlord agrees and can still collect on time. She can lend anything she has above that deposit.
 
 ## Single-asset lending and borrowing
 
-Dan needs £500 to repair his van. He cannot withdraw his £550 of savings until next year. As with a [loan against a savings certificate](https://www.circlefcu.org/share-secured-loans), he can pledge them. Suppose the provider can draw on them early to settle the loan. Ignore interest and fees.
+Dan needs £500 to repair his van. He cannot withdraw his £550 of savings until next year. As with a [loan against a savings certificate](https://www.circlefcu.org/share-secured-loans), he can pledge them. Suppose the provider can draw on them early to settle the loan. Ignore interest, fees and the [holding charge](reduced-demurrage-for-collateral-and-liquidity.md#the-charge-during-a-loan) for now.
 
 In a **single-asset loan**, Dan borrows pounds against pounds. He could also borrow network coins against the same coin. The loan is **fully collateralised** while the lender can recover everything due from the pledge.
 
-1. Dan locks £550. The provider reserves £500 for repayment and £50 for possible costs.
-2. Maya lends £500 to Dan, who pays the garage. Her right to repayment now secures her rent.
-3. Maya's right to repayment counts towards her £500 minimum. Dan's pledge counts towards his. Under this proposal, both qualify for public services and the provider collects [one holding charge](reduced-demurrage-for-collateral-and-liquidity.md#the-charge-during-a-loan) on the £500 backing the loan.
+1. Dan pledges £550. The provider reserves £500 for repayment and £50 for possible costs.
+2. Maya has saved another £500 on top of her deposit. She lends it to Dan, who pays the garage.
+3. Dan's pledge counts towards his own £500 minimum. Maya's loan doesn't count towards hers, so she keeps her deposit in place.
 
-![Maya lends £500 to Dan, who pays the garage. Dan locks £500 to cover repayment and sets aside a separate £50 for costs.](../../assets/images/van-loan-and-deposit.svg)
+![Maya lends £500 of spare savings to Dan, who pays the garage. Dan pledges £500 to cover repayment, which also counts as his deposit, and sets aside a separate £50 for costs.](../../assets/images/van-loan-and-deposit.svg)
 
-When Dan repays, the provider releases his savings. If he defaults on the full £500, the provider takes that sum from his savings to restore Maya's deposit. Dan keeps £50 before costs.
+When Dan repays, the provider releases his savings. If he defaults on the full £500, the provider uses them to repay Maya. Dan keeps £50 before costs and has time to rebuild his deposit.
 
 Dan can use his van again. Borrowing against savings he could already spend would give him no extra spending power.
 
-## A rent claim during the loan
+Other assets give weaker cover. If Dan pledged tokens worth £500 today, a 20% fall in their price would leave only £400 to cover a £500 debt. With pounds on both sides, the provider can count the pounds directly. It still needs to allow for interest and fees.
 
-Suppose Maya owes £120 in rent. The provider pays her landlord from Dan's locked savings. This settles her rent and repays £120 of his loan early. **Dan now owes £380.** Of the £430 still locked, £380 secures his debt and £50 remains set aside for costs.
+Without any savings to pledge, Dan could still ask for a loan. Maya would face a bigger risk of losing the money, but her own deposit would be safe because she lends only what she has above it.
 
-Each is now £120 short of the £500 minimum.
+## Whose deposit the money counts towards
 
-* **Dan** can put £120 of his own money into his account straight away. He keeps his eligibility even if Maya takes longer to restore hers.
-* **Maya** remains responsible for adding £120 to her own account. Her deposit then consists of £120 in cash and the £380 Dan owes her.
+**Each pound counts towards one person's deposit: the person who holds it.** It can be available to spend, locked, in a trading pool or pledged to a lender. A loan is a promise of money later, so it doesn't count for the lender, however well it is secured.
 
-![Dan and Maya each add £120 to reach £500. The same £380 backs both commitments, so the two deposits tie up £620 in qualifying money.](../../assets/images/after-a-rent-claim.svg)
+Counting the loan for Maya as well would cause two problems.
 
-Allow each person time to restore their balance, for example 30 days before suspending a non-essential benefit. Allow longer in hardship. Paying the missing tax alone would do nothing to restore demand for pounds.
+* **Less money than there seems to be.** Maya and Dan could each show a £500 deposit with only £500 behind the two of them. Four friends could pass the same £500 along as loans and each claim to hold the minimum. The treasury would collect £25 in place of £100.
+* **One person's missed payment would affect another.** Suppose Maya's claim on Dan also secured her rent and she fell £120 behind. Her landlord would be paid out of Dan's savings. His pledge would drop to £380, below his own minimum, even though he had paid every bill.
 
-**The two deposits tie up £620 in qualifying money.** Count the £380 backing the loan once and add the two £120 payments. A country requiring £1,000 of separate backing would need another £380.
+When each person keeps their own £500, Maya's landlord takes the £120 [from her deposit](money-as-collateral-for-contracts.md#locking-the-deposit). Dan's savings and his loan stay as they were.
 
-## Eligibility for a lending discount
+**Each pound can back one promise at a time.** The £500 Dan pledged to Maya can't also secure his rent. Any savings he hasn't promised can.
 
-Limit the [lending discount](reduced-demurrage-for-collateral-and-liquidity.md#qualifying-commitments) to loans fully secured in the same asset. If Dan pledged tokens worth £500 today, a 20% fall in their price would leave only £400 to cover a £500 debt.
+**People can borrow a deposit.** Someone without savings could borrow £500 and pledge the same £500 to the lender. They hold the money and pay the charge on it, so it supports demand for the currency and can count towards their minimum. It gives them nothing extra to spend or to offer a landlord, because all of it is already promised.
 
-With pounds on both sides, the provider can count the pounds directly. It still needs to allow for earlier claims, interest and fees. If it cannot pay the landlord on time, Maya needs separate cover.
+If a deposit is £500 per person, almost all of a country's money stays free to lend. For 50 million people the deposits come to £25 billion. That is less than 1% of the [£3.25 trillion held in UK accounts and cash](../demurrage/what-should-happen-to-the-proceeds.md#how-much-could-a-national-charge-raise).
 
 ## Token exchange liquidity
 
-Maya could instead supply pounds and network coins to a trading pool. Users can buy coins for network fees and operators can sell coins to pay bills in pounds. Maya earns a share of the trading fees.
+Maya could supply pounds and network coins to a trading pool. Users can buy coins for network fees and operators can sell coins to pay bills in pounds. Maya earns a share of the trading fees.
 
 A mill needs £950 for wages. It sells 1,000 coins into a pool holding 20,000 coins and 20,000 tokens worth £1 each. Each sale costs £3.
 
@@ -75,6 +75,6 @@ A £500 rent claim stays at £500 even if the pound buys less. Either position c
 
 Agree a lower collateral value that allows for price falls, selling costs and earlier claims. Require extra cover if the margin runs low.
 
-For her [public-service deposit](public-service-deposits-and-currency-demand.md#national-money-and-the-network-coin), only the £400 in pounds counts towards Maya's national minimum at 64p. She needs another £100. The coins may qualify separately for the network deposit.
+For her [public-service deposit](public-service-deposits-and-currency-demand.md#national-money-and-the-network-coin), only the £400 in pounds counts towards Maya's national minimum at 64p. She needs another £100. Everyone else in the pool is short at the same time, so give people time to top up. Someone who starts with £625 on each side still has £500 in pounds after that fall. The coins may qualify separately for the network deposit.
 
-A [six-month lock](reduced-demurrage-for-collateral-and-liquidity.md#six-month-commitments) prevents Maya from withdrawing at will. A valid rent claim must still be payable on time. A replacement provider could buy her share and take over the remaining term. Without a reliable way to pay early, arrange separate cover.
+A [six-month lock](reduced-demurrage-for-collateral-and-liquidity.md#locks-of-different-lengths) prevents Maya from withdrawing at will. A valid rent claim must still be payable on time. A replacement provider could buy her share and take over the remaining term. Without a reliable way to pay early, arrange separate cover.

@@ -34,7 +34,7 @@ No. The charge itself might be preventing further concentration. Even if another
 
 ## Would a charge stop people earning low-risk returns?
 
-Only on claims it reaches. A lender can earn interest on [a loan secured against a home](saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md#a-small-loan-against-an-insured-home) after the borrower spends the money. The new holder pays the charge.
+It could limit them. A lender pays nothing to the treasury on [a loan secured against a home](saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md#a-small-loan-against-an-insured-home), but keeping the money idle would cost them. They may therefore accept less interest. Where [lenders compete](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#no-reduction-for-loans), borrowers pay less and lenders gain less.
 
 ## Why keep money that carries a charge?
 
@@ -44,21 +44,51 @@ People need money they can spend reliably. If they can switch to an uncharged as
 
 Paying a supplier sooner could let them buy parts in time to finish a job. Buying an existing share may simply pass the balance to another saver. Look for [what people can now do](demurrage/monetary-demand-velocity-and-avoidance.md#the-next-holder) that they could not do before.
 
+## How much could a national charge raise?
+
+In the UK, each 1% could raise [roughly £23 billion to £32 billion a year](demurrage/what-should-happen-to-the-proceeds.md#how-much-could-a-national-charge-raise) on the money held in October 2026. That is about 2.4% to 3.5% of the tax HMRC collects.
+
+The amount is harder to predict while a country changes its monetary system. Today, repaying a bank loan removes money from circulation, so there is less to charge unless new money replaces it. Once a central authority issues all the money, repaying a loan no longer changes the supply. Receipts then depend on how much money the authority issues, how much of it people lock or supply to pools at a lower rate and how demand for the currency affects what the receipts can buy.
+
 ## Would a deposit pay for public services?
 
-At 5% a year on £500, the treasury receives £25. The £500 still belongs to the household. The [purchasing power of the tax](collateral-and-liquidity/public-service-deposits-and-currency-demand.md#the-purchasing-power-of-the-money-tax) determines how much care, equipment or other provision the treasury can fund.
+At an example rate of 5% a year on £500, the treasury receives £25. The £500 still belongs to the household. The [purchasing power of the tax](collateral-and-liquidity/public-service-deposits-and-currency-demand.md#the-purchasing-power-of-the-money-tax) determines how much care, equipment or other provision the treasury can fund.
 
-## Can the same money secure a contract and finance a loan?
+## Can the same deposit do several jobs?
 
-Yes. Maya can [secure her rent](collateral-and-liquidity/money-as-collateral-for-contracts.md) and lend to Dan if his pledged savings cover the loan and the landlord can still collect on time. After a [£120 rent claim](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#a-rent-claim-during-the-loan), Dan owes £380. Each can restore their own £500 minimum independently.
+Yes. Money someone keeps for [public services](collateral-and-liquidity/public-service-deposits-and-currency-demand.md) can also [secure their rent](collateral-and-liquidity/money-as-collateral-for-contracts.md), be locked for a lower rate and [supply a trading pool](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#security-from-a-pool), as long as the landlord can still collect on time. Each pound can back [one promise at a time](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#whose-deposit-the-money-counts-towards).
+
+## Does money someone has lent count towards their deposit?
+
+No. Only [the person holding the money](collateral-and-liquidity/liquidity-for-lending-and-exchange.md#whose-deposit-the-money-counts-towards) can count it. If it counted for the lender too, two people could both qualify with the same £500 and one person's missed rent could reduce the other's deposit. People can lend whatever they have above the minimum. A borrower who pledges money to the lender still holds it, so it counts for them.
 
 ## Why borrow money you already have?
 
-Dan's savings are tied up until next year. His van needs repairing today. A loan helps if the provider can accept the savings as security and Dan cannot withdraw them on comparable terms. Locking up £500 of freely spendable cash to borrow £500 gives him no extra spending power.
+The borrower's savings may be tied up when a bill falls due. A loan helps if the provider can accept those savings as security and the borrower cannot withdraw them on comparable terms. Locking up £500 of freely spendable cash to borrow £500 gives them no extra spending power.
 
-## Who pays a reduced charge for lending or exchange?
+## What could earn a lower charge?
 
-Maya pays [£15 a year on £500](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#the-charge-during-a-loan) at 3% because her fully secured loan also secures rent. Dan's pledge counts towards his eligibility. The provider charges those pounds once. Supplying [locked swap liquidity](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#six-month-commitments) could earn Maya the same reduction as lending.
+[Locking national money](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#locks-of-different-lengths) for a set time under a standard contract, or supplying it to a trading pool the monetary authority has approved. A longer lock earns a larger reduction. There could be a limit per person, such as the first £500, so that large holders still pay the full rate on nearly everything.
+
+## Why is there no lower rate for lending?
+
+Lenders don't need one. The charge [follows the money to whoever holds it](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#no-reduction-for-loans): the borrower until they spend it, then the person they paid. Someone who keeps £500 for a year at 5% has £475 left. Lending it interest-free leaves them with £500, and the lender and borrower can agree any rate they like, including one below zero. An extra reward could be claimed again and again by people lending to themselves.
+
+## Who decides which money earns a lower rate?
+
+[A national authority](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#who-can-offer-a-reduction), for its own currency. It can check who someone is, approve contracts and trading pools, set limits and disqualify people who break the rules. Anyone it turns down should be able to appeal.
+
+## Could a network offer lower rates on its own coin?
+
+It shouldn't. An open network can't tell who owns a wallet or why a coin is locked. A service could lock coins for thousands of customers and give them [a token they can sell at any time](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#one-rate-for-a-network-coin). They'd pay the lower rate without committing to anything. One rate for every coin leaves nothing to game.
+
+## Are the rates in the examples recommendations?
+
+No. The 5% charge, the lower rates for locking and supplying a pool and the £500 limit show how the rules could work. [Experiments with different rates](implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#the-size-of-each-reduction) would be needed to work out which ones make the most sense.
+
+## Could someone avoid the charge by lending to themselves?
+
+No. They would be [both the lender and the borrower](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#no-reduction-for-loans), so the money stays with them and pays the full charge, with or without security. Spending it and repaying the loan from later wages doesn't help either. Spending ends their charge with or without a loan, and the wages pay in full until they are spent.
 
 ## Isn't demurrage just inflation?
 
@@ -74,11 +104,11 @@ No. A charge can make lenders willing to accept less if they would otherwise kee
 
 ## Would a charge make wealth less concentrated?
 
-It depends on who pays, [who receives the proceeds](demurrage/what-should-happen-to-the-proceeds.md#changes-in-ownership) and what else people own. Cancelling the same percentage of every balance leaves everyone's share of the money unchanged.
+It can. If lenders compete, a 5% charge could push interest on safe loans from 3% down to −2%. In [one example](choosing-a-monetary-system/should-holding-money-carry-a-charge.md#wealth-built-from-safe-loans), a lender's share of a town's wealth then falls from 10% to 5.5% over 20 years instead of rising to 14.8%. The effect also depends on who pays, [who receives the proceeds](demurrage/what-should-happen-to-the-proceeds.md#changes-in-ownership) and what else people own. Cancelling the same percentage of every balance leaves everyone's share of the money unchanged.
 
 ## Has demurrage been tried?
 
-Yes, in [local currencies](evidence-and-open-questions/what-have-experiments-with-demurrage-achieved.md). Other changes, including new spending and subsidies, make it hard to tell how much the charge achieved on its own.
+Yes, in [local currencies](evidence-and-open-questions/what-have-experiments-with-demurrage-achieved.md). Other changes, including new spending and subsidies, make it hard to tell how much the charge achieved on its own. No country has a permanent charge on everyone's money today. The closest evidence comes from [banks that charged for deposits](evidence-and-open-questions/what-can-negative-interest-rates-teach-us.md). Cash-rich firms in the euro area invested more and savers in Denmark spent more.
 
 ## Who would receive a dividend?
 

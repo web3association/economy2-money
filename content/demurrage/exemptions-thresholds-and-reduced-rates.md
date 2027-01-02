@@ -8,7 +8,7 @@ Holding money gives a household the ability to pay unexpected bills or turn down
 
 ## Protecting a household reserve
 
-An **allowance** exempts part of a balance. An **equal payment** gives each person a fixed sum regardless of their balance. At a 5% annual rate, exempting the first £500 saves at most £25. Paying everyone £25 gives the same protection at £500 and above and leaves someone with less than £500 better off.
+An **allowance** exempts part of a balance. An **equal payment** gives each person a fixed sum regardless of their balance. At an example rate of 5% a year, exempting the first £500 saves at most £25. Paying everyone £25 gives the same protection at £500 and above and leaves someone with less than £500 better off.
 
 The two rules have different effects on the next pound. Below the allowance, holding another pound costs nothing. With a fixed payment the extra pound still bears the charge. An allowance per account rewards splitting. An allowance per person requires combining accounts or allocating the allowance between providers. An equal payment needs a reliable way to count people once, without recording how much each holds.
 
@@ -20,15 +20,15 @@ An allowance for each organisation rewards dividing one business into several. S
 
 ## Paying for a service
 
-A reserve helps a family meet emergencies. A [discount for a commitment](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#qualifying-commitments) has a different purpose. A contract lock can make holdings more predictable. A fully secured loan can help a borrower pay a bill. Compare each benefit with what a direct payment could buy.
+A reserve helps a family meet emergencies. A [discount for a commitment](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#combining-demurrage-reductions) has a different purpose. A lock can make holdings more predictable. A trading pool can help people exchange currencies. Only an authority that can [check who qualifies](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#who-can-offer-a-reduction) can offer one safely. Compare each benefit with what a direct payment could buy.
 
-At 3% the issuer needs five thirds of the original chargeable amount to collect as much as at 5%, before extra costs. On a fixed ledger, moving existing coins from an ordinary account to a discounted one lowers receipts even if the provider's own balances rise.
+At 4% the issuer needs a quarter more chargeable money to collect as much as at 5%, before extra costs. On a fixed ledger, moving existing coins from an ordinary account to a discounted one lowers receipts even if the provider's own balances rise.
 
 ## Combined rewards and discounts
 
 A passive investor can hire an operator and receive the remaining income. [Delegated staking and collateralised lending](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md#staking-and-lending-together) can combine income, fees and exposure to related losses. Trace the owner's whole position. A stake and a claim on the same stake cannot independently guarantee two full repayments.
 
-A [discount for exchange](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#low-risk-returns) that lets an owner earn 4% with little risk and pay only 3% leaves 1% to reinvest each year. Reduce the discount until the charge exceeds the return after costs. If the standard rate is already too low, reconsider the reward itself.
+A [discount for exchange](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#low-risk-returns) that lets an owner earn 5% with little risk and pay only 3.8% leaves 1.2% to reinvest each year. Reduce the discount until the charge exceeds the return after costs. If the standard rate is already too low, reconsider the reward itself.
 
 Apply the [minimum rate](how-should-the-rate-be-set.md#the-lowest-rate-an-owner-can-obtain) after combining all reductions. Check who covers any loss when two people claim the same collateral.
 

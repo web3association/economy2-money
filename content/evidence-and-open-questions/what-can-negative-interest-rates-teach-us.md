@@ -39,13 +39,15 @@ The researchers inferred spending from income and changes in wealth. Unrecorded 
 
 The [authors examine withdrawals and adjustments for asset transactions](https://www.ifo.de/DocDL/cesifo1_wp12732.pdf#page=18). The cash data weaken the suggestion that large cash withdrawals explain the whole result. They cannot identify everything an individual bought. An earlier car purchase could raise measured spending for two years while reducing it in the third. A sustained increase in consumption needs a longer comparison.
 
+Applied to everyone charged in 2020, the authors conclude that negative rates [probably added 0.5% to 1%](https://nielsjohannesen.net/wp-content/uploads/AJPSW2026-NegativeRates.pdf#page=20) to household consumption in Denmark that year. The lower figure covers the deposit sizes they could measure well. The higher one assumes that people with smaller and larger deposits responded in the same proportion. If every cash withdrawal in 2020 had been a response to negative rates, hoarded cash could explain about half of the higher figure. The estimate leaves out any further spending by the people who received the money.
+
 ## Business investment
 
 A firm with enough cash to buy a machine can still put off the purchase. A charge for keeping the cash changes the cost of waiting even if the firm never asks a bank for a loan.
 
 [Altavilla and colleagues](https://www.sciencedirect.com/science/article/pii/S0304405X21003020) compared firms across the euro area. Among firms that began with large liquid holdings, those exposed to negative deposit rates invested more and added less to those holdings than comparable firms whose banks did not charge them. The researchers compared firms in similar industries and locations and checked for earlier differences in behaviour.
 
-That finding supports one reason to expect a response to demurrage. It leaves open how much investment came forward from later years, whether the equipment proved useful and how firms would respond to a permanent national charge. A [discount for financing a loan](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md) would change the choice again.
+That finding supports one reason to expect a response to demurrage. It leaves open how much investment came forward from later years, whether the equipment proved useful and how firms would respond to a permanent national charge. A [lower rate for locking money](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#locks-of-different-lengths) would change the choice again.
 
 ## Bank lending and wider coverage
 
@@ -55,3 +57,11 @@ That finding supports one reason to expect a response to demurrage. It leaves op
 * **Asset prices.** The same review found limited evidence of excessive risk-taking overall and warned that local house-price bubbles were possible. It did not measure how much of any rise came from negative rates.
 
 A universal charge collected on customer balances would change bank margins and remove some ways to switch accounts. It would still leave a choice of loans, land, shares and other currencies. Compare the [net return after switching](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md) and the ability of households to protect reserves before extending these estimates to a different rule.
+
+## Loans at negative rates
+
+In August 2019 Denmark's Jyske Bank [offered 10-year mortgages at −0.5%](https://www.cnbc.com/2019/08/12/danish-bank-is-offering-10-year-mortgages-with-negative-interest-rates.html). Before fees, borrowers would pay back less than they were lent. The bank's own housing economist said fees could still leave them paying something overall.
+
+At the time banks paid 0.65% a year to hold certificates of deposit at the central bank, which [raised the charge to 0.75%](https://www.nationalbanken.dk/en/news-and-knowledge/press/archive/2019/interest-rate-reduction-12-09-2019) that September. Losing 0.5% on a well-secured loan could therefore cost less than keeping the money there.
+
+This shows that lenders can accept [less than they lent](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#wealth-built-from-safe-loans) when safe alternatives also lose money. It was one kind of loan in one country, and the central bank's charge fell on banks alone. It can't show how far rates would fall under a charge on everyone's money.

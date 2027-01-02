@@ -14,6 +14,14 @@ Ask firms which orders or investments had to wait for payment. When a supplier r
 
 Compare receipts after collection costs and relief at the prices the treasury actually pays. If holders switch and the currency weakens, could a lower rate fund more care? Show the replacement revenue needed if the charge has to stop.
 
+## Borrowing, investment and jobs
+
+Check whether [lenders actually cut rates](../choosing-a-monetary-system/should-holding-money-carry-a-charge.md#borrowing-investment-jobs-and-spending), whether new equipment goes into use and whether jobs elsewhere disappear. Count loans to buy existing assets separately, because they may only raise prices.
+
+Compare the charge with other ways to help the same borrowers, such as more competition between lenders, an advance on a confirmed order or a [change in the guarantee](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md#responsibility-for-a-shortfall). Compare a permanent charge with temporary support for orders before relying on it to steady employment.
+
+For a network, compare what users pay under each way of funding the same service, including the cost of keeping coins available.
+
 ## The return still available to an owner
 
 Compare the same starting wealth and obligations under the current rules, a lower reward or guarantee, a charge alone and their combination. Include [secured loans, insured savings, delegated stakes and combinations](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md). Record the amount available at each rate, conversion time and the ability to reinvest through a downturn.
@@ -24,9 +32,9 @@ Trace who holds the money after a loan. Compare borrowers' costs, lenders' net r
 
 ## A continuing deposit
 
-Compare three groups with the same payment service and tax bills. One can choose how much to keep in national money. A second agrees to [keep a minimum](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md). A third can also use that balance for rent and fully secured lending. Start with the same charge in all three groups. Test a discount separately.
+Compare three groups with the same payment service and tax bills. One can choose how much to keep in national money. A second agrees to [keep a minimum](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md). A third can also use that balance to secure rent and supply an approved trading pool. Start with the same charge in all three groups. Test a discount separately.
 
-Measure how many people qualify and how many distinct pounds they commit. Where a loan counts for both parties, count the backing once. Include transfers from savings, borrowing to qualify, hardship withdrawals and people who give up trying to join. Compare what receipts buy after administration and support.
+Measure how many people qualify and how many distinct pounds they commit. Check that [each pound counts for one person](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#whose-deposit-the-money-counts-towards). Include transfers from savings, borrowing to qualify, hardship withdrawals and people who give up trying to join. Compare what receipts buy after administration and support.
 
 Test a [separate coin deposit](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md#national-money-and-the-network-coin) against the same national deposit alone. Compare the cost to households, the payments the network can process during an outage and what its treasury can buy. Include an offer from operators to provide the same service for a fee.
 
@@ -34,17 +42,25 @@ A voluntary trial can show whether the deposit changes participants' behaviour. 
 
 ## The extra service from a discount
 
-Compare three options. Charge everyone the same rate, offer a direct payment for each qualifying commitment or give a [discount on the charge](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#qualifying-commitments). Give the payment and discount the same budget. Test the rent and lending discounts separately and together. For a lock, measure how much longer people keep the currency than they would anyway. For lending, count the extra borrowers who can pay a bill on time.
+Compare three options. Charge everyone the same rate, offer a direct payment for each qualifying commitment or give a [discount on the charge](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#combining-demurrage-reductions). Give the payment and discount the same budget. Test the reductions for locking and supplying a pool separately and together. For a lock, measure how much longer people keep the currency than they would anyway. For a pool, compare the prices traders get.
 
 [A study of Aave and Compound](https://www.snb.ch/dam/jcr:c571c746-d519-46b9-b4d9-0c778a49db22/sem_2024_05_24_stinner.n.pdf) found participants depositing and borrowing back the same asset to earn rewards on both sides. This inflated the recorded lending, yet the authors' model suggested that users benefited overall.
 
-Test whether one owner using several accounts can claim the lending reduction without financing anyone else. Where ownership cannot be checked reliably, reward only the time funds stay locked.
+That is why [loans get no reduction](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#no-reduction-for-loans). Test the remaining rules by trying to break them. Look for people who are registered twice, claims sold on locked money and loans counted towards a lender's deposit. Record what the checks cost, how many people are wrongly refused and how long an appeal takes.
 
-After a [£120 rent claim](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#a-rent-claim-during-the-loan), let Dan add £120 while Maya waits. Check that he still qualifies, owes £380 and has no further shortfall. Maya is still £120 short. Once both qualify again, check that the provider counts £620 of distinct backing. Try simultaneous claims during a provider failure.
+After a £120 rent claim, check that the landlord is paid on time from the tenant's own deposit. If that tenant has also lent money to someone, the borrower's deposit and debt should stay as they were. Try simultaneous claims during a provider failure.
 
-## Six-month commitments
+## The size of each reduction
 
-Compare [six-month commitments](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#six-month-commitments) with funds that providers can withdraw at any time. On £500, the extra reduction costs £2 for six months. Measure the price of the same trade before and after release, including when the largest provider leaves.
+The [rates in the examples](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#combining-demurrage-reductions) show how the rules work. They are not recommendations. Trials should compare several sizes for each reduction, including none. For instance, test locking at half a point, one point and two. Test different limits per person as well, such as £500 and £2,000. A higher limit could bring in longer commitments but gives people more to gain by cheating.
+
+Measure what each increase adds. Count the homes that no longer needed a second deposit, longer locks and better prices for traders. Stop increasing a reduction once it brings little more.
+
+Check that a reduction for locking doesn't draw in money people would otherwise have lent or spent. Lending interest-free saves the whole charge, so it should stay more attractive than leaving locked money untouched. Keep the lowest rate above the [low-risk return](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#low-risk-returns) an owner could compound on the same balance.
+
+## Locks of different lengths
+
+Compare [locks of a week, a month, six months and a year](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#locks-of-different-lengths) with funds people can withdraw at any time. Does demand become steadier, and how much of the money would have stayed in place anyway? On £500, the reduction for a six-month lock costs £2.50 over that time. For a trading pool, measure the price of the same trade before and after release, including when the largest provider leaves.
 
 For a [pool of pounds and network coins](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#security-from-a-pool), test a fall in the coin price while several landlords claim at once. Measure the pounds each receives by the deadline, after costs. Stop the discount if gains disappear after costs or a few owners can compound a lasting advantage.
 
@@ -79,7 +95,7 @@ If borrowers would have made the same repayments anyway, a [newly issued dividen
 
 Offer [automatic conversion](../superintelligence-and-money/will-people-still-want-to-hold-money.md) to similar groups at different dates. Compare the groups over the same weeks. Record voluntary balances, compulsory deposits, pledged funds and dealers' own holdings separately. Mark any overlap and count each unit once. Check what people keep when a commitment ends.
 
-If dealers take over customers' balances, they can pass the charge back through worse exchange rates. Measure the cost of converting out and back, failed payments and [what the receipts can buy](../demurrage/what-should-happen-to-the-proceeds.md#network-priorities). More transfers alone could mean more switching. Where dealers or lenders receive a discount, [test what extra service independent customers get](../demurrage/exemptions-thresholds-and-reduced-rates.md#paying-for-a-service).
+If dealers take over customers' balances, they can pass the charge back through worse exchange rates. Measure the cost of converting out and back, failed payments and [what the receipts can buy](../demurrage/what-should-happen-to-the-proceeds.md#network-priorities). More transfers alone could mean more switching. Where dealers receive a discount, [test what extra service independent customers get](../demurrage/exemptions-thresholds-and-reduced-rates.md#paying-for-a-service).
 
 ## Measurement and uncertainty
 

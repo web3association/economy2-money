@@ -16,15 +16,15 @@ The network can charge for processing a transfer while the token issuer separate
 
 ## Deposits in the network coin
 
-A Web3 network could give operators a reason to hold its coin without waiting for a government to act. For example, a storage provider could lock 100 coins to take on a year's work. If it stops storing the files, a valid claim on the deposit can help pay a replacement. A lower holding charge could reward the commitment.
+A Web3 network could give operators a reason to hold its coin without waiting for a government to act. For example, a storage provider could lock 100 coins to take on a year's work. If it stops storing the files, a valid claim on the deposit can help pay a replacement. The locked coins still pay the ordinary holding charge, and the provider earns its pay for the work. Keep [one rate for every coin](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#one-rate-for-a-network-coin), because software can't tell a useful lock from one set up to pay less.
 
-A country that uses the network for payments could separately ask residents to keep a [small coin deposit alongside national money](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md#national-money-and-the-network-coin). A fixed number of coins makes the cost of joining rise when the coin price rises. Compare that cost with paying operators directly from the national budget.
+A country has more options because it can check who its residents are. One that uses the network for payments could ask them to keep a [small coin deposit alongside national money](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md#national-money-and-the-network-coin). A fixed number of coins makes the cost of joining rise when the coin price rises. Compare that cost with paying operators directly from the national budget.
 
 ## Lending, exchange and security
 
-Pounds can secure a lease priced in pounds. Network coins can secure a contract priced in coins. Either deposit can also back a [loan in the same asset](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#eligibility-for-a-lending-discount) or supply one side of a [token swap](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#token-exchange-liquidity).
+Pounds can secure a lease priced in pounds. Network coins can secure a contract priced in coins. Either deposit can also back a [loan in the same asset](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing) or supply one side of a [token swap](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#token-exchange-liquidity).
 
-A pool pairing pounds with the network coin helps users buy coins for fees and operators convert their earnings into pounds. A supplier can [pledge a share of that pool](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#security-from-a-pool) for the amount it can reliably pay out in time. A [larger discount for a longer commitment](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#six-month-commitments) can encourage providers to stay.
+A pool pairing pounds with the network coin helps users buy coins for fees and operators convert their earnings into pounds. A supplier can [pledge a share of that pool](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#security-from-a-pool) for the amount it can reliably pay out in time. The national authority can [lower the charge on the pounds](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#who-can-offer-a-reduction) and take more off for a longer commitment, which encourages providers to stay. It can also [approve other assets](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#token-swaps-on-national-and-web3-systems). The coins pay the network's ordinary rate.
 
 ## Staking, appreciation and demurrage
 
@@ -32,9 +32,9 @@ A network can offer a substantial return to owners who delegate validation. Dedu
 
 If 100 coins become 98 after a charge while the supply falls from 1,000 to 980, the owner still holds 10%. Reissuing all 20 coins to other people with the total restored to 1,000 reduces that owner's share to 9.8%, provided the owner receives none of the reissue. Appreciation can still increase the value of those 98 coins in other currencies.
 
-Even if transaction fees cover every bill, owners who reinvest staking rewards can gain a growing share of the coins and votes. This can happen when the coin is needed only as security and customers pay in tokens. First reconsider rewards, access to staking and voting rules. Then calculate [the charge that would prevent a rising share](../demurrage/how-should-the-rate-be-set.md#network-coins) from the low-risk returns that remain, after allowing for switching and rebates.
+Even if transaction fees cover every bill, owners who reinvest staking rewards can gain a growing share of the coins and votes. This can happen when the coin is needed only as security and customers pay in tokens. First reconsider rewards, access to staking and voting rules. Then calculate [the charge that would prevent a rising share](../demurrage/how-should-the-rate-be-set.md#network-coins) from the low-risk returns that remain, after allowing for switching.
 
-Keep the charge in place even when ownership is stable, because new low-risk returns can appear. It can [pay operators, fund maintenance](../demurrage/what-should-happen-to-the-proceeds.md#network-priorities) and allow lower fees per transfer. A discount could reward operators who lock coins to secure their work. Check whether users can make more useful payments, what operators receive and how much demand for the coin remains.
+Keep the charge in place even when ownership is stable, because new low-risk returns can appear. It can [pay operators, fund maintenance](../demurrage/what-should-happen-to-the-proceeds.md#network-priorities) and allow lower fees per transfer. Operators who lock coins to secure their work pay the same rate as everyone else. Check whether users can make more useful payments, what operators receive and how much demand for the coin remains.
 
 ## Interchangeable claims
 

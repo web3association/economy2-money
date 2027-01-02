@@ -18,7 +18,7 @@ Publish the exact conversion rule, when to round and where residual fractions go
 
 Identify the issuer, currency, price index, reset date, collateral, guarantees and party entitled to payment. Review pensions, leases, wage floors and tax thresholds alongside loans and deposits. An overseas supplier may still demand the original foreign currency. A domestic conversion leaves that exchange risk in place.
 
-Introducing [demurrage](../demurrage/gesells-diagnosis-of-the-monetary-system.md) in the same unit changes what an existing balance can cover. At 5% a year, £1,000 set aside for a £1,000 bill falls to £950 in a year. The bill stays at £1,000. Allow notice, adjustment of payment dates or targeted relief for existing commitments. Permanent protection for old balances can reward those best able to acquire them before the change.
+Introducing [demurrage](../demurrage/gesells-diagnosis-of-the-monetary-system.md) in the same unit changes what an existing balance can cover. At an example rate of 5% a year, £1,000 set aside for a £1,000 bill falls to £950 in a year. The bill stays at £1,000. Allow notice, adjustment of payment dates or targeted relief for existing commitments. Permanent protection for old balances can reward those best able to acquire them before the change.
 
 Apply new terms prospectively. Identify who funds any compensation. Convert collateral and secured debt consistently and check again whether the lender retains the agreed protection.
 

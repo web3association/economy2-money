@@ -305,7 +305,7 @@ Table 4 compares [how many farmers borrowed](../evidence-and-open-questions/mone
 
 [**Phantom Liquidity in Decentralized Lending**](https://www.snb.ch/dam/jcr:c571c746-d519-46b9-b4d9-0c778a49db22/sem_2024_05_24_stinner.n.pdf) **(2024), Andreas Park and Jona Stinner**
 
-The authors identify accounts earning rewards for depositing and borrowing the same asset on Aave and Compound. This motivates the [test for lending to oneself](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#the-extra-service-from-a-discount). The study examines token rewards and finds wider benefits in its model. It does not test demurrage discounts.
+The authors identify accounts earning rewards for depositing and borrowing the same asset on Aave and Compound. This is one reason to [give loans no reduction](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#no-reduction-for-loans). It also shows why any reward should be [tested for lending to oneself](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#the-extra-service-from-a-discount). The study examines token rewards and finds wider benefits in its model. It does not test demurrage discounts.
 
 [**Uniswap Liquidity Mining Analysis**](https://gov.uniswap.org/t/uniswap-liquidity-mining-analysis/21416) **(2023), Gauntlet**
 
@@ -349,7 +349,7 @@ Follows private wages and employment after a reform in India. Compare the effect
 
 [**What defines capitalism?**](https://www.ethicalmarkets.com/wp-content/uploads/2012/03/WhatDefinesCapitalism.pdf) **(2012), Shann Turnbull**
 
-Applies time limits across organisations, land and money, including local renewable-energy-backed currencies that lose value when held. Useful historical precursor alongside [Could energy or computing capacity serve as money?](../superintelligence-and-money/energy-and-computing-credits.md).
+Applies time limits across organisations, land and money, including local renewable-energy-backed currencies that lose value when held. Useful historical precursor alongside [Energy and computing credits](../superintelligence-and-money/energy-and-computing-credits.md).
 
 **The Big Shift (2017), Deirdre Kent**
 

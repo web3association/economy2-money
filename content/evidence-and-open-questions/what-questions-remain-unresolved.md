@@ -32,11 +32,13 @@ A [public-service deposit](../collateral-and-liquidity/public-service-deposits-a
 
 A [separate network coin deposit](../collateral-and-liquidity/public-service-deposits-and-currency-demand.md#national-money-and-the-network-coin) is worthwhile only if the improvement in payment reliability justifies the extra cost and risk for households. Paying operators directly could secure the same service.
 
-The case for [reusing a deposit](../collateral-and-liquidity/money-as-collateral-for-contracts.md) depends on how many more people can rent a home and whether [a rent claim during a loan](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#a-rent-claim-during-the-loan) still pays on time in a downturn.
+The case for [reusing a deposit](../collateral-and-liquidity/money-as-collateral-for-contracts.md) depends on how many more people can rent a home and whether [a claim on money in a trading pool](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#security-from-a-pool) still pays on time in a downturn.
 
-How often would people have secured a contract or financed a loan without a [discount](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md)? Compare the extra commitments secured per pound of revenue given up with paying for that service directly.
+How large should each [reduction in the charge](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#combining-demurrage-reductions) be? The rates in the examples only show how the rules work. [Trials of several sizes](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#the-size-of-each-reduction) could show where a larger reduction stops producing longer locks or better prices. They could also show how high the [limit per person](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#who-can-offer-a-reduction) can go before cheating pays.
 
-A [six-month commitment](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#six-month-commitments) could reduce sudden withdrawals or concentrate them at expiry. Compare the prices traders receive before and after release with the cost of paying providers directly.
+How often would people have locked their money or supplied a trading pool without a [discount](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md)? Compare the extra commitments secured per pound of revenue given up with paying for that service directly.
+
+A [six-month commitment](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#locks-of-different-lengths) could reduce sudden withdrawals or concentrate them at expiry. Compare the prices traders receive before and after release with the cost of paying providers directly.
 
 ## Help without money
 

@@ -20,7 +20,7 @@ Bob has no other money to put towards the loan. After repaying £100 of principa
 
 Alice has to wait for her money and risks losing it if the bakery fails. Suppose she puts the cost of waiting and taking that risk at £5 a year for every £100 still on loan. In year one, lending has to leave her at least £50 better off than keeping the £1,000 available.
 
-[Demurrage](choosing-a-monetary-system/should-holding-money-carry-a-charge.md) is a regular charge on the money people hold. If Alice lends her £1,000, she gets [Bob's promise to repay](money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md#rent-before-the-next-repayment). She can't spend that promise like cash, so it carries no charge under this rule.
+[Demurrage](choosing-a-monetary-system/should-holding-money-carry-a-charge.md) is a regular charge on the money people hold. If Alice lends her £1,000, she gets [Bob's promise to repay](money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md#rent-before-the-next-repayment). She can't spend that promise like cash, so she [pays the treasury nothing on it](collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#no-reduction-for-loans).
 
 Suppose Alice's account earns no interest and Bob pays on time. All figures are illustrative.
 

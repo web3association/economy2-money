@@ -20,7 +20,7 @@ Prefer separation where funding is dependable. It protects transaction balances 
 
 For example, a borrower could [pledge £550 in locked savings](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#single-asset-lending-and-borrowing) against a £500 loan. The lender faces little risk of loss if the provider can use the savings to cover missed repayments and the extra £50 covers costs. An unsecured loan could help a new business with firm orders but nothing to pledge. The lender then depends more heavily on the business earning enough to repay.
 
-The proposed [lending discount](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#eligibility-for-a-lending-discount) applies only to loans fully secured in the same asset. Savers may prefer those loans or buy existing assets. Before ending banks' ability to create deposits when they lend, check [which borrowers can still get funds](../implementation-and-transition/how-can-access-to-credit-be-maintained.md#funding-sources), on what terms and how quickly.
+Once someone lends money they [no longer pay the charge on it](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#no-reduction-for-loans), so lending to the new business saves them as much as lending against savings. Savers may still prefer the safer loan or buy existing assets. Before ending banks' ability to create deposits when they lend, check [which borrowers can still get funds](../implementation-and-transition/how-can-access-to-credit-be-maintained.md#funding-sources), on what terms and how quickly.
 
 | Need | First option | Who takes the risk |
 | --- | --- | --- |

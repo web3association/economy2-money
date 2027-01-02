@@ -45,7 +45,7 @@ The [US secured overnight financing rate](https://fred.stlouisfed.org/data/SOFR)
 
 For an owner already committed to holding the coin, compare staking with leaving the same coins idle. That isolates the additional rewards and risks of staking. For someone saving to pay rent, also include the cost of protecting the exchange value or the loss if it falls.
 
-Even a modest return can compound if the owner qualifies for several discounts. The [twenty-year example](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#low-risk-returns) shows what follows if the return persists. The evidence above gives no assurance that it will.
+Even a modest return can compound if reductions apply to an owner's whole balance. The [twenty-year example](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#low-risk-returns) shows what follows if the return persists. The evidence above gives no assurance that it will.
 
 ## Returns supported by public policy
 
@@ -59,6 +59,6 @@ The [Bank of England](https://www.bankofengland.co.uk/sterling-monetary-framewor
 
 [Norwegian tax records over twenty years](https://www.nber.org/papers/w22822) show persistent differences in returns even within asset classes. The data include differences in skill and risk. [Historical comparisons across 16 economies](https://fraser.stlouisfed.org/files/docs/historical/frbsf/workingpapers/frbsf_wp2017-25.pdf) find long periods when safe returns exceeded output growth and others when they fell short. Output growth and wealth growth are different measures.
 
-These figures give little reason to charge idle sterling to offset a yield on mortgages or gilts. With stable or falling prices, or a network that rewards passive balances, the result can change. The comparison tells us how far a charge could reach those gains. [Setting the rate](how-should-the-rate-be-set.md) also requires evidence about the use of spare balances, public funding and demand for the currency.
+The UK yields above come from a system without a charge. A charge could lower them, because lenders who would otherwise pay to hold money may accept less. How far they fall depends on [competition between lenders](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#no-reduction-for-loans). The case is stronger where prices are stable or falling, or where a network rewards passive balances. [Setting the rate](how-should-the-rate-be-set.md) also requires evidence about the use of spare balances, public funding and demand for the currency.
 
 The decisive evidence would follow the same owners through renewals and downturns. Measure the amount they can place, net returns, actual losses, changes in ownership and what happens to those returns when a charge applies. Compare a change to guarantees or rewards alone. If the owners can move into an exempt claim at little cost, charging everyone else's reserves more would deepen the disadvantage.

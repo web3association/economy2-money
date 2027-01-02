@@ -1,5 +1,5 @@
 ---
-description: "How to allocate the receipts, protect essential services and test the effect on ownership."
+description: "How much a national charge could raise and how to allocate the receipts, protect essential services and test the effect on ownership."
 ---
 
 # Use of demurrage proceeds
@@ -14,6 +14,29 @@ Use national receipts first for essential public services. Once those commitment
 
 Set service budgets by the value and cost of providing them. A fall in chargeable balances can reduce receipts precisely when support is needed. Specify which other revenue will cover a shortfall. If receipts displace an existing tax, include the benefit to those who previously paid it.
 
+## How much could a national charge raise?
+
+The table applies five example rates to the [money held in the UK in October 2026](https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?DAT=RNG&FD=1&FM=Jan&FY=2026&TD=31&TM=Oct&TY=2026&html.x=66&html.y=26&SeriesCodes=LPMVWYT,LPMVWYW&UsingCodes=Y). **M1** is cash and deposits people can spend straight away. **M2** adds savings that need up to three months' notice or are fixed for up to two years.
+
+| Annual charge | On M1 of £2.29 trillion | On M2 of £3.25 trillion | M2 receipts as a share of UK tax |
+| --- | ---: | ---: | ---: |
+| 1% | £23 billion | £32 billion | 3% |
+| 2% | £46 billion | £65 billion | 7% |
+| 3% | £69 billion | £97 billion | 10% |
+| 4% | £92 billion | £130 billion | 14% |
+| 5% | £115 billion | £162 billion | 17% |
+
+For scale, HMRC [collected £937.8 billion](https://www.gov.uk/government/statistics/hmrc-tax-and-nics-receipts-for-the-uk/hmrc-tax-receipts-and-national-insurance-contributions-for-the-uk-new-annual-bulletin) in the 2025 to 2026 tax year. At 3% the receipts could equal between 7% and 10% of that.
+
+These are rough estimates before anyone changes what they do.
+
+* **Spending or investing money passes the charge on.** Someone who buys shares or pays a supplier no longer holds the money. [The next holder](monetary-demand-velocity-and-avoidance.md#the-next-holder) pays instead.
+* **The supply may change during a transition.** Today, repaying a bank loan removes money from circulation, leaving less to charge unless new money replaces it. Receipts should be easier to predict once a central authority issues all the money.
+* **Some money pays a lower rate.** People could [lock their money or supply an approved pool](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#combining-demurrage-reductions). Exempting emergency savings would also reduce the total.
+* **Receipts may buy less.** People who switch currencies sell their pounds to someone else, so the charge still applies. Weaker demand for the pound could raise the cost of the services it pays for.
+* **Fixed-term savings may not pay.** They are loans to a bank, and a [lender pays nothing on a loan](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#no-reduction-for-loans). That makes M2 the upper estimate.
+* **Some of the money is in foreign currency.** A charge on sterling wouldn't reach it.
+
 ## Replacing a tax on work
 
 A community needs £20,000 a year for a care service. It could tax earnings or collect demurrage. Suppose each owner's share of wealth is stable. Would a charge on money still be worthwhile?
@@ -27,7 +50,7 @@ Suppose residents hold £1 million on average. Allow £8,000 to collect the char
 
 With the discount the treasury collects £24,000 plus £4,000. It could remove a tax on work that raised £20,000 after costs. Someone taking an extra shift would pay less tax on the extra earnings. Someone living on savings could pay more overall. Compare the change in each household's income after both taxes and any relief.
 
-The discount costs £2,000 at these balances. Would it help more people get a home or a loan than [spending £2,000 directly](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#the-extra-service-from-a-discount)? If people would make the same commitments anyway, the uniform rate could be lower and still pay for care. At 2.8% it would raise £28,000 before costs.
+The discount costs £2,000 at these balances. Would it help more people get a home than [spending £2,000 directly](../implementation-and-transition/how-should-monetary-dividends-and-demurrage-be-tested.md#the-extra-service-from-a-discount)? If people would make the same commitments anyway, the uniform rate could be lower and still pay for care. At 2.8% it would raise £28,000 before costs.
 
 The care is the same in every case. The £20,000 of net receipts makes the £20,000 tax cut possible. Counting both as gains would count the same money twice. The gain depends on the extra work and useful commitments each arrangement encourages, the costs people incur and how the burden shifts. Repeat the calculation after people [change what they hold](monetary-demand-velocity-and-avoidance.md). If a lower rate sustains stronger demand, fewer units might buy more care.
 

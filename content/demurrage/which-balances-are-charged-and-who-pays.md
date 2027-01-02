@@ -37,15 +37,15 @@ Examine what holders can actually do. A transferable claim that reliably settles
 
 ## A loan and its collateral
 
-Alice lends Bob 1,000 existing coins for a year. Bob pays the oven maker immediately. Suppose the maker holds the coins for that year at 5%. The maker owes 50. Alice owns a claim on Bob, who still owes 1,000 unless the contract says otherwise.
+Alice lends Bob 1,000 existing coins for a year. Bob pays the oven maker immediately. Suppose the maker holds the coins for that year at 5%. The maker owes 50. Alice owns a claim on Bob and [pays nothing on it](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#no-reduction-for-loans). He owes what they agreed. If they chose interest of −3%, he repays 970. Alice receives 30 less than she lent and Bob pays 30 less. The collector still receives 50.
 
-Now let Bob also pledge 1,000 of his own coins, charged at 3%. They fall to 970. If the loan agreement separately reduces the debt to 970, Bob can use the remaining collateral to settle it. Alice receives 30 less because of the loan terms. The collector receives 30 from the collateral and 50 from the oven maker. Adding a further 30 for the reduction in Alice's claim would count income nobody collected.
+Now let Bob also pledge 1,000 of his own coins for the year. They pay 5% like any others and fall to 950, 20 short of the debt, so Bob would need to pledge slightly more or pay the charge separately. The collector receives 50 from the collateral and 50 from the oven maker. Adding a further 30 for the reduction in Alice's claim would count income nobody collected.
 
 Bob could have spent his own 1,000 on the oven and ended with the same number of coins. The arrangement needs some other benefit to justify it. A baker with no coins to pledge needs someone willing to [bear a loss](../money-creation-banking-and-credit/collateral-guarantees-and-access-to-credit.md). Test the effect on that baker separately.
 
 The creditor's return depends on the loan contract and [what protects repayment](../saving-liquidity-and-interest/sources-of-low-risk-investment-returns.md). A charge on a supplier's balance cannot directly reduce that return. New loans may be cheaper if lenders would otherwise have kept the money idle.
 
-A lower charge on Bob's pledge helps Bob first unless the agreement passes the saving to the lender. In [Maya's loan to Dan](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#the-charge-during-a-loan), the lender pays the charge and receives the reduction. Both can qualify for public services through the loan. Dan pays no second charge on the £500 backing it. Each pays on any [separate top-up](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#a-rent-claim-during-the-loan) they make.
+The pledge earns no lower rate, because [a loan hands back the spending power](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#no-reduction-for-loans) that locking money gives up. In [Dan's loan](../collateral-and-liquidity/reduced-demurrage-for-collateral-and-liquidity.md#the-charge-during-a-loan), he pays the charge on his pledged savings and the garage pays it on the money it received. Dan's pledge counts towards [his own public-service deposit](../collateral-and-liquidity/liquidity-for-lending-and-exchange.md#whose-deposit-the-money-counts-towards). The lender keeps a separate one.
 
 ## Cash and other ways to switch
 
